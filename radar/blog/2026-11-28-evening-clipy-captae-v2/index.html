@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Clipy, Captae и v2, вечер 28 ноября 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор clipy-recorder/clipy, sol1560/Captae и agentnativeinc/v2. Звёзды, лицензии и дата push сняты с GitHub 28 ноября 2026, ~21:20 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-11-28-evening-clipy-captae-v2/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-11-28-evening-clipy-captae-v2/">
+  <meta property="og:title" content="Clipy, Captae и v2: вечерний выпуск 28 ноября 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar 28 ноября 2026 — вечерний выпуск: Clipy, Captae и v2",
+        "datePublished": "2026-11-28",
+        "dateModified": "2026-11-28",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-11-28-evening-clipy-captae-v2/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор clipy, Captae и v2. Данные GitHub API на 28.11.2026, ~21:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 28.11.2026, ~21:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "28 ноября 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-11-28-evening-clipy-captae-v2/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">28 ноября 2026, вечер · 21:00 МСК · Сергей Снежко · снимок GitHub API</p>
+    <h1>GitHub Radar 28 ноября 2026 — вечерний выпуск: Clipy, Captae и v2</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — три репозитория. <a href="https://github.com/clipy-recorder/clipy">clipy-recorder/clipy</a> — запись экрана и голоса: людям уходит ссылка, ИИ-агентам — тот же материал. <a href="https://github.com/sol1560/Captae">sol1560/Captae</a> — локальный загрузчик и библиотека медиа для macOS, Windows и Linux, с расширением браузера и MCP-сервером. <a href="https://github.com/agentnativeinc/v2">agentnativeinc/v2</a> — контроль версий видеопроектов, которые делают кодинг-агенты. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 28.11.2026, ~21:20 МСК.</p>
+
+    <h2>Снимок на 28 ноября 2026</h2>
+    <p class="meta">Данные GitHub API на 28.11.2026, ~21:20 МСК. В колонке push — дата и время из этого снимка, в МСК (UTC+3). Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 28.11.2026, ~21:20 МСК</th><th>Последний push</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/clipy-recorder/clipy">clipy-recorder/clipy</a></td>
+          <td>Запись экрана и голоса: людям — ссылка на просмотр, ИИ-агентам — тот же материал</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>513</td>
+          <td>28.11.2026, 19:52 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/sol1560/Captae">sol1560/Captae</a></td>
+          <td>Локальный загрузчик и библиотека медиа для macOS, Windows и Linux, с расширением браузера и MCP-сервером</td>
+          <td>Rust</td>
+          <td>AGPL-3.0</td>
+          <td>528</td>
+          <td>28.11.2026, 19:54 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/agentnativeinc/v2">agentnativeinc/v2</a></td>
+          <td>Контроль версий видеопроектов, которые делают кодинг-агенты</td>
+          <td>Go</td>
+          <td>MIT</td>
+          <td>295</td>
+          <td>25.11.2026, 10:45 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, дата создания, признак архива, темы, homepage. Данные GitHub API на 28.11.2026, ~21:20 МСК. Архивными эти три репозитория на момент снимка не были. Лицензии в API: Apache-2.0 у clipy, AGPL-3.0 у Captae, MIT у v2. Время push в таблице переведено из UTC снимка в МСК (UTC+3): clipy — 2026-11-28T16:52:44Z, Captae — 2026-11-28T16:54:29Z, v2 — 2026-11-25T07:45:35Z. Дата создания в том же снимке: clipy — 2026-11-22T16:08:49Z (22.11.2026, 19:08 МСК), Captae — 2026-11-26T17:28:47Z (26.11.2026, 20:28 МСК), v2 — 2026-11-23T20:15:22Z (23.11.2026, 23:15 МСК). Homepage в снимке: у clipy — <a href="https://clipy.online">clipy.online</a>, у Captae поле пустое, у v2 — <a href="https://v2.video">v2.video</a>. Тем у v2 в снимке нет. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>Clipy: запись экрана, которую читает агент</h2>
+    <p><a href="https://github.com/clipy-recorder/clipy">clipy-recorder/clipy</a> в описании API — запись экрана, во время которой говорят: запись получают и люди, которым её отправили, и ИИ-агенты. Темы снимка: agent-readable, ai-agents, arec, claude-code, codex, cursor, local-first, macos, privacy, rust, screen-recorder, screen-recording, tauri, transcription, typescript, windows. Homepage в снимке — <a href="https://clipy.online">clipy.online</a>. README открывается соседней формулировкой: открытый рекордер, чтобы агент смотрел видео и видел экран.</p>
+    <p>README описывает два хода. Уже снятое отдаётся ссылкой YouTube или Loom либо файлом. Для Claude Code README показывает плагин <code>watch</code> и команды <code>/watch</code>. Для Codex, Cursor и других агентов README даёт CLI: <code>npm i -g @clipy/cli</code>, затем <code>clipy agents install</code> с именем агента и <code>clipy context import</code> по ссылке. На диске появляется папка с <code>recording.arec</code>. Второй ход — показать экран вживую: плагины <code>record</code> и <code>clipy-record</code>, кнопка Record with Clipy над полем Claude Code и остановка Stop and send. README пишет, что агент получает сказанное, клики и кадр каждого отмеченного момента. Формат AREC README называет открытым: спецификация в общественном достоянии (CC0), валидатор под MIT. Сам файл README описывает как Markdown с расшифровкой, моментами, кадрами и метками времени. Расшифровку README делает на своей машине — речь Apple на macOS, Parakeet или Whisper в остальных случаях — либо берёт субтитры YouTube и Loom. Кадры README извлекает через ffmpeg. Без модели ключевые моменты README отбирает правилами на машине. Модель (Ollama, LM Studio или свой ключ) README подключает для речевых указаний вроде «эта кнопка».</p>
+    <p>Раздел self-hosting README отделяет локальный запуск от облачной ссылки: всё в репозитории работает на своём железе, сервер поднимать не нужно, запись, расшифровка, кадры и AREC остаются в папке, агент читает их с диска. Флаг в README — <code>clipy record --local</code>. Настольное приложение README кладёт в <code>desktop/</code>: Tauri 2 на Rust и React, строка меню на macOS и трей на Windows. Язык в снимке API — Rust; темы rust и typescript совпадают с этим разделением. Таблица README про данные различает режимы: без модели и с расшифровкой на устройстве наружу ничего не уходит; Ollama и LM Studio тоже оставляют данные на машине; ключ провайдера модели отправляет текст расшифровки, подписи кликов и ограниченную выборку событий указателя и клавиш, видео и кадры README в этот набор не включает; ключ расшифровки отправляет звук провайдеру. Первая запись, которую начинает агент, по README спрашивает согласие в приложении. Лицензия кода в снимке и в README — Apache-2.0, рядом файл NOTICE. Модели речи README качает отдельно и оставляет им свои лицензии. Смотреть тем, кто хочет отдать агенту экран или уже снятое видео файлом <code>recording.arec</code>. Выпуск CLI и приложение не запускал. В снимке GitHub API на 28.11.2026, ~21:20 МСК: 513 звёзд, последний push 28.11.2026, 19:52 МСК, репозиторий не архивный.</p>
+
+    <h2>Captae: локальный загрузчик и библиотека медиа</h2>
+    <p><a href="https://github.com/sol1560/Captae">sol1560/Captae</a> в описании API — локальный загрузчик и библиотека медиа для macOS, Windows и Linux, с расширением браузера и MCP-сервером для ИИ-ассистентов. Темы снимка: browser-extension, downloader, mcp, media-library, rust, tauri, video-downloader, yt-dlp. Homepage в снимке пустой. Основной README на китайском, английский текст лежит в <code>README.en.md</code>. Оба повторяют описание API и добавляют: файлы, материалы и входы на сайты остаются на своём компьютере.</p>
+    <p>README описывает вставку ссылки или кнопку Download у видео в браузере. Веб-страницы README отдаёт yt-dlp из установщика, отдельно названы потоки M3U8 (HLS) и прямые медиассылки. Среди сайтов в README — YouTube, Bilibili, X, Douyin и TikTok, Instagram. Перед загрузкой README показывает размер каждой ступени качества; из плейлиста и поста с несколькими роликами можно выбрать часть. Для прямой трансляции README пишет, что запись начинается после Record from now, а Stop and save кладёт уже записанное в библиотеку. Библиотека ищет по названию, меткам и тексту субтитров. README перечисляет конвертацию, точную обрезку, склейку, замену дорожки и субтитры. Речь в текст README делает на машине через faster-whisper и пишет, что звук не уходит наружу. Свой ключ модели (DeepSeek, OpenAI, локальная Ollama) README использует, чтобы разложить материалы по категориям: наружу уходят название, описание и источник, а если текста мало — обложка и начало субтитров. Send to AI README описывает как текст плюс ключевые кадры в буфер обмена. MCP README даёт инструменты загрузки, конвертации, субтитров, обрезки, склейки, поиска по библиотеке и отправки в ИИ. Доступ можно закрыть целиком или по одному инструменту, вызовы пишутся в журнал. Ассистент, по README, cookie не видит. Расширение README ставит кнопкой на странице. В магазины оно не выложено: его загружают распакованным в режиме разработчика. Firefox и Safari README помечает как неподдерживаемые. Для контента с DRM (в README названы Netflix, Disney+, Spotify, Apple Music и VIP-контент) программа, по README, сразу сообщает, что скачать нельзя, и обход защиты не пытается сделать. Капчу README не решает: страницу открывают, чтобы человек прошёл проверку сам. В README есть прямая оговорка: качать только то, на что есть право, и соблюдать условия сайта и закон своей страны.</p>
+    <p>Сборки README указывает на странице Releases: dmg для macOS на Apple Silicon, установщик Windows, deb и AppImage для Linux. В установщике README отдельно держит yt-dlp, FFmpeg и aria2 и пишет, что у этих программ свои лицензии, включая GPL. Разработка README требует Rust и Node. Настольное приложение собирается через cargo и Tauri. Команда MCP в README — <code>cargo run -p captae-cli -- mcp --stdio</code>. Язык в снимке API — Rust, темы rust и tauri с этим совпадают. Лицензия в снимке API — AGPL-3.0. README для собственного кода пишет AGPL-3.0-or-later и описывает позднее смягчение этой лицензии. Пороги в звёздах из таблицы roadmap в выпуск не переносятся, порядок смены README отсылает в <code>docs/LICENSING.md</code>. Условия AGPL стоит прочитать до того, как код попадёт в продукт, в том числе если сервис отдают по сети. Смотреть тем, кто хочет локальную библиотеку скачанного видео и MCP к ней для Claude или Cursor. Выпуск приложение не запускал. В снимке GitHub API на 28.11.2026, ~21:20 МСК: 528 звёзд, последний push 28.11.2026, 19:54 МСК, репозиторий не архивный.</p>
+
+    <h2>v2: версии видеопроекта рядом с git</h2>
+    <p><a href="https://github.com/agentnativeinc/v2">agentnativeinc/v2</a> в описании API — контроль версий видеопроектов, которые делают кодинг-агенты. Тем в снимке нет. Homepage в снимке — <a href="https://v2.video">v2.video</a>. README уточняет устройство: код и текст идут через git, кадры, музыка и рендеры — в собственное хранилище v2. README пишет, что любая версия возвращается точно.</p>
+    <p>README рассчитывает проект на видео вместе с агентом вроде Claude Code или Codex. <code>v2 init</code> настраивает проект и учит агента сохранять версию после каждой правки вместе с запросом, который её попросил. <code>v2 log</code> показывает версии, новые сверху. <code>v2 diff</code> открывает их в браузере: смотреть одну, сравнить две и оставить комментарии по времени, чтобы агент поправил. <code>v2 restore</code> возвращает выбранную версию и сохраняет это как новую. <code>v2 push</code> выкладывает на v2.video и печатает приватную ссылку. Установка в README для macOS и Linux — скрипт с v2.video. README требует git и ffmpeg, пишет, что релизы подписаны, а <code>v2 update</code> проверяет подпись перед заменой. Сборку из исходников README описывает так: страница diff на Node встраивается в бинарник, затем <code>go build -o v2 ./cmd/v2</code>. <code>go install</code> README называет нерабочим: страницу нужно собрать раньше, а Go назвал бы бинарник <code>cmd</code>.</p>
+    <p>Лицензия в снимке и в README — MIT. Язык в снимке — Go. Смотреть тем, кто ведёт видеопроект агентом и хочет версии кадров рядом с git. Выпуск команды не запускал. В снимке GitHub API на 28.11.2026, ~21:20 МСК: 295 звёзд, последний push 25.11.2026, 10:45 МСК, репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, слот 21:00 МСК, собирает запись экрана, которую читает агент, локальный загрузчик медиа с MCP и контроль версий видеопроектов. У clipy лицензия снимка Apache-2.0, язык Rust, настольную часть README собирает на Tauri. У Captae лицензия снимка AGPL-3.0, README для собственного кода пишет AGPL-3.0-or-later, язык Rust. У v2 лицензия MIT, язык Go, тем в снимке нет. Звёзды в таблице — данные GitHub API на 28.11.2026, ~21:20 МСК. Запуск на своей машине в текст не входит: выпуск CLI, приложения и команды не проверял.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 28.11.2026, ~21:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
