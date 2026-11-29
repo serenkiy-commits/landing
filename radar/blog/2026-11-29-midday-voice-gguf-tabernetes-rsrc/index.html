@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>voice-isolator, gguf-radar, tabernetes и rsrc, день 29 ноября 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор inworld-ai/voice-isolator, Root0ne/gguf-radar, fzakaria/tabernetes и SamuelZ12/research-sources. Звёзды, лицензии и дата push сняты с GitHub 29 ноября 2026, ~11:20 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-11-29-midday-voice-gguf-tabernetes-rsrc/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-11-29-midday-voice-gguf-tabernetes-rsrc/">
+  <meta property="og:title" content="voice-isolator, gguf-radar, tabernetes и rsrc: дневной выпуск 29 ноября 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 29 ноября 2026, день: голосовая изоляция, проверка GGUF, Kubernetes во вкладках и чтение X/Reddit для агентов",
+        "datePublished": "2026-11-29",
+        "dateModified": "2026-11-29",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-11-29-midday-voice-gguf-tabernetes-rsrc/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор voice-isolator, gguf-radar, tabernetes и research-sources. Снимок GitHub API: 29 ноября 2026, ~11:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Снимок GitHub API: 29 ноября 2026, ~11:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "29 ноября 2026, день", "item": "https://snezhko.ru/radar/blog/2026-11-29-midday-voice-gguf-tabernetes-rsrc/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">29 ноября 2026, день · 11:00 МСК · Сергей Снежко · снимок GitHub API</p>
+    <h1>GitHub Radar — 29 ноября 2026, день: голосовая изоляция, проверка GGUF, Kubernetes во вкладках и чтение X/Reddit для агентов</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/inworld-ai/voice-isolator">inworld-ai/voice-isolator</a> в описании API — изоляция голоса: чистая речь отдельно от фонового шума и смешанного аудио. <a href="https://github.com/Root0ne/gguf-radar">Root0ne/gguf-radar</a> проверяет файлы моделей LLM на спрятанный вредоносный код и отравленные chat-шаблоны, не запуская модель, и собирает чистые копии GGUF. <a href="https://github.com/fzakaria/tabernetes">fzakaria/tabernetes</a> — кластер Kubernetes, узлы которого — вкладки браузера. <a href="https://github.com/SamuelZ12/research-sources">SamuelZ12/research-sources</a> даёт AI-агентам читать то, что веб-поиск пропускает на X, Reddit и других площадках. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Снимок GitHub API: 29 ноября 2026, ~11:20 МСК.</p>
+
+    <h2>Снимок на 29 ноября 2026</h2>
+    <p class="meta">Снимок GitHub API: 29 ноября 2026, ~11:20 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>★</th><th>Последний push</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/inworld-ai/voice-isolator">inworld-ai/voice-isolator</a></td>
+          <td>Изоляция голоса: чистая речь отдельно от шума и смешанного аудио</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>516</td>
+          <td>18.11.2026, 10:55 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Root0ne/gguf-radar">Root0ne/gguf-radar</a></td>
+          <td>Проверка GGUF на спрятанный код и отравленные шаблоны без запуска модели; чистая копия файла</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>309</td>
+          <td>29.11.2026, 00:01 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/fzakaria/tabernetes">fzakaria/tabernetes</a></td>
+          <td>Кластер Kubernetes, узлы которого — вкладки браузера</td>
+          <td>Go</td>
+          <td>MIT</td>
+          <td>228</td>
+          <td>29.11.2026, 00:47 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/SamuelZ12/research-sources">SamuelZ12/research-sources</a></td>
+          <td>Агентам — чтение X, Reddit и других площадок, которые веб-поиск покрывает плохо</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>399</td>
+          <td>29.11.2026, 05:18 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, дата создания, признак архива. Снимок GitHub API: 29 ноября 2026, ~11:20 МСК. Архивными эти четыре репозитория на момент снимка не были. Лицензии в API: Apache-2.0 у voice-isolator, MIT у gguf-radar, tabernetes и research-sources. Язык в API: Python у voice-isolator, gguf-radar и research-sources, Go у tabernetes. Даты создания в том же снимке, по МСК: voice-isolator — 16.11.2026, 21:42; gguf-radar — 27.11.2026, 19:43; tabernetes — 27.11.2026, 03:55; research-sources — 20.11.2026, 22:03. Время push в таблице переведено из UTC снимка в МСК (UTC+3): voice-isolator — 2026-11-18T07:55:17Z, gguf-radar — 2026-11-28T21:01:32Z, tabernetes — 2026-11-28T21:47:49Z, research-sources — 2026-11-29T02:18:59Z. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>voice-isolator: изоляция голоса</h2>
+    <p><a href="https://github.com/inworld-ai/voice-isolator">inworld-ai/voice-isolator</a> — открытые модели изоляции голоса 48 кГц от Inworld, лицензия Apache-2.0. Две модели: voice-isolator-v1 (офлайн, 64M параметров, лучшее качество на записях) и voice-isolator-v1-realtime (потоковая, 58M параметров, look-ahead 20 мс) для звонков и стримов. Ими чистят записи перед публикацией и датасеты речи, сохраняя тембр; вычитание голоса даёт фон или минусовку. Это не выбор говорящего и не реставрация: реставрация заявлена на v2.</p>
+
+    <h2>gguf-radar: проверка GGUF без запуска модели</h2>
+    <p><a href="https://github.com/Root0ne/gguf-radar">Root0ne/gguf-radar</a> — CLI на Python 3.10+. Он проверяет GGUF-файлы LLM на спрятанный вредоносный код после весов и на отравленные chat-шаблоны, не запуская модель, и умеет собрать чистую копию с теми же весами. Работает с локальными файлами и с моделями на Hugging Face: качает только нужные части, а ещё проверяет шаблоны Safetensors и PyTorch. Команда: <code>gguf-radar scan ./model.gguf</code>.</p>
+
+    <h2>tabernetes: Kubernetes во вкладках</h2>
+    <p><a href="https://github.com/fzakaria/tabernetes">fzakaria/tabernetes</a> — kubelet для вкладок браузера: открываешь страницу, и телефон или ПК становится узлом Kubernetes-кластера, под запускается на Linux-ядре, загруженном во вкладке. Закрыл вкладку — узел исчез, k3s переносит под. Control plane — обычный k3s на маленькой машине. Скорее эксперимент и демо, чем продакшен.</p>
+
+    <h2>research-sources: чтение X и Reddit для агентов</h2>
+    <p><a href="https://github.com/SamuelZ12/research-sources">SamuelZ12/research-sources</a> (rsrc) — CLI для AI-агентов на Python 3.11+ и uv. Он читает X, Reddit, Hacker News, YouTube и ещё несколько источников, которые веб-поиск покрывает плохо, и отдаёт один JSON с текстом, автором, датой и вовлечённостью. Без API-ключей: своя сессия нужна только для поиска по X и Reddit. Логин-стена или капча — ошибка, а не результат.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск собирает аудио-пайплайн, проверку безопасности локальных моделей, инфраструктурный эксперимент и инструмент ресёрча для агентов. voice-isolator отделяет речь от фона, gguf-radar смотрит GGUF и шаблоны без запуска модели, tabernetes делает вкладку браузера узлом Kubernetes, research-sources читает для агента площадки, которые веб-поиск покрывает плохо. Звёзды, лицензии и даты push — снимок GitHub API 29 ноября 2026, ~11:20 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Снимок GitHub API: 29 ноября 2026, ~11:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
