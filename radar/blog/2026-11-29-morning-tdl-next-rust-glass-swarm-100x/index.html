@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>tdl-next, rust-glass, Swarm и 100x, утро 29 ноября 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор beautifulrem/tdl-next, MasterKPG/rust-glass, CWNE88/swarm и DeadInternetStudios/100x-engineer-skill. Звёзды, лицензии и дата push сняты с GitHub 29 ноября 2026, ~06:20 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-11-29-morning-tdl-next-rust-glass-swarm-100x/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-11-29-morning-tdl-next-rust-glass-swarm-100x/">
+  <meta property="og:title" content="tdl-next, rust-glass, Swarm и 100x: утренний выпуск 29 ноября 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar 29 ноября 2026, утро: загрузчик Telegram на Rust, GPU-интерфейс Liquid Glass, мессенджер без серверов и скилл 100x",
+        "datePublished": "2026-11-29",
+        "dateModified": "2026-11-29",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-11-29-morning-tdl-next-rust-glass-swarm-100x/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор tdl-next, rust-glass, swarm и 100x-engineer-skill. Снимок GitHub API: 29.11.2026, ~06:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Снимок GitHub API: 29.11.2026, ~06:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "29 ноября 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-11-29-morning-tdl-next-rust-glass-swarm-100x/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">29 ноября 2026, утро · 06:00 МСК · Сергей Снежко · снимок GitHub API</p>
+    <h1>GitHub Radar 29 ноября 2026, утро: загрузчик Telegram на Rust, GPU-интерфейс Liquid Glass, мессенджер без серверов и скилл 100x</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/beautifulrem/tdl-next">beautifulrem/tdl-next</a> в описании API — быстрый возобновляемый загрузчик, выгрузчик и экспортёр Telegram на Rust: командная строка и полноэкранный TUI. <a href="https://github.com/MasterKPG/rust-glass">MasterKPG/rust-glass</a> — UI-фреймворк на Rust с отрисовкой на GPU в стиле Liquid Glass и immediate mode API. <a href="https://github.com/CWNE88/swarm">CWNE88/swarm</a> в описании API — serverless, end-to-end encrypted messaging and calls: сообщения и звонки без сервера, со сквозным шифрованием. <a href="https://github.com/DeadInternetStudios/100x-engineer-skill">DeadInternetStudios/100x-engineer-skill</a> в описании API назван скиллом бывшего инженера Cursor, который превращает промпты в формально проверенный код для продакшена: это формулировка авторов. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Снимок GitHub API: 29.11.2026, ~06:20 МСК.</p>
+
+    <h2>Снимок на 29 ноября 2026</h2>
+    <p class="meta">Снимок GitHub API: 29.11.2026, ~06:20 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 29.11.2026, ~06:20 МСК</th><th>Последний push</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/beautifulrem/tdl-next">beautifulrem/tdl-next</a></td>
+          <td>CLI и полноэкранный TUI на Rust: скачивание, загрузка и экспорт медиа Telegram с докачкой</td>
+          <td>Rust</td>
+          <td>AGPL-3.0</td>
+          <td>655</td>
+          <td>29.11.2026, 05:18 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/MasterKPG/rust-glass">MasterKPG/rust-glass</a></td>
+          <td>UI-фреймворк на GPU в стиле Liquid Glass, immediate mode API</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>182</td>
+          <td>29.11.2026, 04:38 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/CWNE88/swarm">CWNE88/swarm</a></td>
+          <td>Сообщения и звонки без сервера; в описании API — со сквозным шифрованием</td>
+          <td>Rust</td>
+          <td>GPL-3.0</td>
+          <td>111</td>
+          <td>28.11.2026, 13:16 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/DeadInternetStudios/100x-engineer-skill">DeadInternetStudios/100x-engineer-skill</a></td>
+          <td>Скилл для Claude Code, Cursor и Codex. Слова про бывшего инженера Cursor и формальную проверку — формулировка авторов</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>1826</td>
+          <td>28.11.2026, 23:53 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, дата создания, признак архива, темы, адрес репозитория. Снимок GitHub API: 29.11.2026, ~06:20 МСК. Архивными эти четыре репозитория на момент снимка не были. Лицензии в API: AGPL-3.0 у tdl-next, Apache-2.0 у rust-glass, GPL-3.0 у swarm, MIT у 100x-engineer-skill. Даты создания в том же снимке, по МСК: tdl-next — 26.11.2026, 20:00; rust-glass — 25.11.2026, 23:56; swarm — 25.11.2026, 10:49; 100x-engineer-skill — 23.11.2026, 14:06. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>tdl-next: загрузчик и экспорт Telegram</h2>
+    <p><a href="https://github.com/beautifulrem/tdl-next">beautifulrem/tdl-next</a> в описании API — быстрый возобновляемый загрузчик, выгрузчик и экспортёр Telegram на Rust, командная строка и полноэкранный TUI. README называет программу <code>tdln</code> и описывает её как clean-room переписывание на Rust по мотивам <a href="https://github.com/iyear/tdl">iyear/tdl</a>: каталоги <code>~/.tdl-next</code> и переменные <code>TDLN_*</code> отделены от старого tdl. В возможностях README — параллельные передачи по дата-центрам, докачка по чанкам через SQLite WAL, вывод JSON и JSONL, локальный HTTP-стриминг на <code>127.0.0.1</code>, фильтры по расширению, MIME и размеру. Ключи авторизации README предлагает держать в связке ключей ОС или в файле <code>vault.enc</code> (Argon2id и ChaCha20-Poly1305) и пишет, что в SQLite они не попадают. Темы репозитория: CLI, downloader, MTProto, ratatui, Telegram, TUI. Поле homepage в API ведёт на пакет npm <code>tdl-next</code>. Смотреть тем, кто скачивает и выгружает медиа Telegram из терминала и хочет отдельный профиль рядом со старым tdl. Инструмент входит в аккаунт Telegram: перед запуском стоит прочитать <code>docs/security.md</code> в репозитории. Лицензия в снимке API — AGPL-3.0, бейдж README указывает AGPL-3.0-only. Это копилефт: условия важно прочитать до того, как код попадёт в продукт или сервис. Методика замеров из README лежит в <code>docs/benchmarks.md</code>; цифры оттуда в этот выпуск не перенесены. В снимке GitHub API на 29.11.2026, ~06:20 МСК: 655 звёзд, язык Rust, последний push 29.11.2026, 05:18 МСК, репозиторий не архивный.</p>
+
+    <h2>rust-glass: GPU-интерфейс в стиле Liquid Glass</h2>
+    <p><a href="https://github.com/MasterKPG/rust-glass">MasterKPG/rust-glass</a> в описании API — UI-фреймворк на Rust с отрисовкой на GPU в стиле Liquid Glass и immediate mode API. README сравнивает API с egui и перечисляет преломление, размытие, пружинные анимации, списки любой длины, поля ввода и поддержку скринридеров через AccessKit. Для сборки README указывает Rust 1.90 или новее и GPU с Vulkan, DirectX 12 или Metal. Темы: glassmorphism, GUI, immediate-mode, liquid-glass, wgpu, winit. Поле homepage в API ведёт на крейт <code>rust-glass</code> на crates.io. README называет проект ранним и пишет, что вклады кодом закрыты. Там же сказано, что это независимый проект и в нём нет кода, шрифтов, иконок и изображений Apple. По скринридерам README сообщает о проверке через Windows UI Automation и о том, что VoiceOver и Orca ещё не пробовали. В снимке API <code>license.spdx_id</code> — Apache-2.0. README формулирует лицензию как MIT или Apache-2.0 на выбор: перед использованием стоит открыть оба файла, <code>LICENSE-MIT</code> и <code>LICENSE-APACHE</code>. Замеры кадра README относит к одной встроенной графике Intel; в таблицу выпуска они не входят. В снимке GitHub API на 29.11.2026, ~06:20 МСК: 182 звезды, язык Rust, последний push 29.11.2026, 04:38 МСК, репозиторий не архивный.</p>
+
+    <h2>swarm: сообщения и звонки без сервера</h2>
+    <p><a href="https://github.com/CWNE88/swarm">CWNE88/swarm</a> в описании API — сообщения и звонки без сервера, со сквозным шифрованием. README описывает обмен без серверов, аккаунтов, имён пользователя и номеров телефона: личность — ключ, который на новом устройстве восстанавливают по 12 словам. В том же тексте — одна личность сразу на нескольких устройствах (README указывает предел в 8), групповые чаты, передача файлов, голосовые и видеозвонки (README указывает потолок 4K при наличии графического чипа), демонстрация экрана и управление мышью и клавиатурой чужого рабочего стола с разрешения. Клиент README описывает как один исполняемый файл: окно, терминальный интерфейс и командная строка. Сборки в README: Linux x86-64, Linux ARM, Windows 10 и новее, Android 8 и новее. Порт по умолчанию в README — UDP 1977. Как устроено шифрование, README отсылает к встроенному руководству <code>app/manual/manual.md</code>. Удалённое управление рабочим столом README описывает как функцию с разрешением: условия из руководства стоит прочитать до включения. Вклады кодом README не принимает и пишет, что проект ведёт один человек. Тем в ответе API нет. В снимке API <code>license.spdx_id</code> — GPL-3.0. README указывает GNU GPL версии 3 или, по выбору, любой более поздней. Это копилефт: условия важно прочитать до того, как код попадёт в продукт. В снимке GitHub API на 29.11.2026, ~06:20 МСК: 111 звёзд, язык Rust, последний push 28.11.2026, 13:16 МСК, репозиторий не архивный.</p>
+
+    <h2>100x-engineer-skill: скилл для агентов</h2>
+    <p><a href="https://github.com/DeadInternetStudios/100x-engineer-skill">DeadInternetStudios/100x-engineer-skill</a> в описании API — скилл бывшего инженера Cursor, который превращает промпты в формально проверенный код, готовый к продакшену. README повторяет эту фразу и от первого лица добавляет: больше 1000 pull request в продакшен каждый месяц и доля откатов ниже 2%. Слова «former Cursor engineer», «formally verified» и личные цифры автора выпуск передаёт как формулировки описания и README. По README это открытый скилл для Claude Code, Cursor и Codex: задача дробится на блоки, для блока записывают состояние, переходы, предусловия, постусловия, инварианты и liveness, затем проверка обходит модель. В разделе про смысл слова verified README различает три режима: exhaustive — все состояния модели в заданных границах; bounded — поиск упёрся в лимит, и README прямо пишет, что это не доказательство; sampled — выбранные или случайные случаи. Значок README помечает статус beta. Для запуска README указывает Claude Code, Cursor или Codex и Node.js 22 или новее. На главной странице README команд установки нет: они вынесены в <code>docs/install.md</code>, релиз там закреплён версией и SHA-256. Темы: agent-skills, ai-agents, claude-code, codex, cursor, formal-verification. Лицензия MIT. В снимке GitHub API на 29.11.2026, ~06:20 МСК: 1826 звёзд, язык JavaScript, последний push 28.11.2026, 23:53 МСК, репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает четыре репозитория: клиент Telegram на Rust, GPU-интерфейс, мессенджер без сервера и скилл для агентов. tdl-next — CLI и TUI <code>tdln</code>, в API лицензия AGPL-3.0, язык Rust; ключи аккаунта README предлагает хранить локально, условия AGPL стоит прочитать до использования в продукте или сервисе. rust-glass — immediate mode UI на GPU; в API лицензия Apache-2.0, README предлагает MIT или Apache-2.0 на выбор, проект ранний, вклады кодом закрыты. swarm — один бинарник для сообщений и звонков, в описании API сквозное шифрование; лицензия в API GPL-3.0, устройство шифрования README выносит в руководство. 100x-engineer-skill — скилл для Claude Code, Cursor и Codex, лицензия MIT, язык JavaScript; «former Cursor engineer» и «formally verified» остаются формулировками авторов, а README само сужает проверку до модели и её границ и отдельно говорит, что bounded-режим доказательством не является. Запуск на своей машине в текст не входит, пока не проверен отдельно. Снимок GitHub API: 29.11.2026, ~06:20 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Снимок GitHub API: 29.11.2026, ~06:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
