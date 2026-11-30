@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>unprompted, LumReels, splat-to-model и Reims-Go, день 30 ноября 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор mocasus/unprompted, lumtekvn/lumreels, hinderling/splat-to-model и Nwflower/Reims-Go. Звёзды, лицензии и дата push сняты с GitHub 30 ноября 2026, ~11:24 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-11-30-midday-unprompted-lumreels-splat-reims/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-11-30-midday-unprompted-lumreels-splat-reims/">
+  <meta property="og:title" content="unprompted, LumReels, splat-to-model и Reims-Go: дневной выпуск 30 ноября 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 30 ноября 2026, день: анти-слоп для веб-агентов, вертикальное видео из текста, сплаты в модели Blender и macOS VM на Windows",
+        "datePublished": "2026-11-30",
+        "dateModified": "2026-11-30",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-11-30-midday-unprompted-lumreels-splat-reims/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор unprompted, LumReels, splat-to-model и Reims-Go. Снимок GitHub API: 30.11.2026, ~11:24 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Снимок GitHub API: 30.11.2026, ~11:24 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "30 ноября 2026, день", "item": "https://snezhko.ru/radar/blog/2026-11-30-midday-unprompted-lumreels-splat-reims/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">30 ноября 2026, день · 11:00 МСК · Сергей Снежко · снимок GitHub API</p>
+    <h1>GitHub Radar — 30 ноября 2026, день: анти-слоп для веб-агентов, вертикальное видео из текста, сплаты в модели Blender и macOS VM на Windows</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/mocasus/unprompted">mocasus/unprompted</a> в описании API — универсальный скилл веб-дизайна против шаблонного вида: правила, референсные токены и автоматический UI-линтер для кодинг-агентов. <a href="https://github.com/lumtekvn/lumreels">lumtekvn/lumreels</a> в описании API собирает вертикальное видео в 100+ стилях: модель пишет сцену кодом HTML, SVG и WebGL и рендерит MP4 9:16 с музыкой и голосом на английском или вьетнамском; рядом MCP, CLI и REST. <a href="https://github.com/hinderling/splat-to-model">hinderling/splat-to-model</a> в описании API — сквозной workflow и шаблон: 3D Gaussian Splats становятся фотореалистичными моделями Blender/Cycles без пересечений геометрии, работу ведут сотрудничающие агенты. <a href="https://github.com/Nwflower/Reims-Go">Nwflower/Reims-Go</a> в описании API — портативный запуск виртуальной машины macOS с ускорением GPU на Windows. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Снимок GitHub API: 30.11.2026, ~11:24 МСК.</p>
+
+    <h2>Снимок на 30 ноября 2026</h2>
+    <p class="meta">Снимок GitHub API: 30.11.2026, ~11:24 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 30.11.2026, ~11:24 МСК</th><th>Последний push</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/mocasus/unprompted">mocasus/unprompted</a></td>
+          <td>Правила, токены и UI-линтер против шаблонного веб-дизайна для кодинг-агентов</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>460</td>
+          <td>30.11.2026, 08:36 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/lumtekvn/lumreels">lumtekvn/lumreels</a></td>
+          <td>Текст в вертикальное 9:16 видео: сцена кодом HTML/SVG/WebGL, MP4 с музыкой и голосом</td>
+          <td>Python</td>
+          <td>NOASSERTION</td>
+          <td>144</td>
+          <td>29.11.2026, 09:49 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/hinderling/splat-to-model">hinderling/splat-to-model</a></td>
+          <td>Workflow: 3D Gaussian Splat в фотореалистичную модель Blender/Cycles</td>
+          <td>Python</td>
+          <td>не указана</td>
+          <td>97</td>
+          <td>29.11.2026, 17:26 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Nwflower/Reims-Go">Nwflower/Reims-Go</a></td>
+          <td>Портативный запуск macOS VM с GPU-ускорением на Windows</td>
+          <td>Go</td>
+          <td>Apache-2.0</td>
+          <td>706</td>
+          <td>30.11.2026, 11:19 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, адрес репозитория. Снимок GitHub API: 30.11.2026, ~11:24 МСК. Архивными эти четыре репозитория на момент снимка не были. Лицензии в API: MIT у unprompted, Apache-2.0 у Reims-Go. У lumreels spdx_id — NOASSERTION, имя лицензии в том же объекте — Other. У splat-to-model поле лицензии null — лицензия не указана. Поле <code>pushed_at</code> в снимке записано в UTC, в таблице оно переведено в МСК (UTC+3): unprompted — 2026-11-30T05:36:29Z, это 30.11.2026, 08:36 МСК; lumreels — 2026-11-29T06:49:42Z, это 29.11.2026, 09:49 МСК; splat-to-model — 2026-11-29T14:26:05Z, это 29.11.2026, 17:26 МСК; Reims-Go — 2026-11-30T08:19:10Z, это 30.11.2026, 11:19 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Язык в API у lumreels — Python; быстрый старт в README при этом просит Node.js.</p>
+
+    <h2>unprompted: правила и линтер веб-дизайна для агентов</h2>
+    <p><a href="https://github.com/mocasus/unprompted">mocasus/unprompted</a> в описании API — универсальный скилл веб-дизайна против шаблонного вида, правила, референсные токены и автоматический UI-линтер для кодинг-агентов. README собирает три слоя. Первый — 40 правил в семи скиллах: интерфейс, текст, доступность, мобильная вёрстка, SVG и графики, исходный код. Второй — свой <code>DESIGN.md</code> или один из шести архетипов, которые README называет проверенными по WCAG: atelier, ledger, press, instrument, nordic, brutalist. Третий — проверки на Node.js без npm-зависимостей: сканер <code>slop-audit</code> на 22 правила, проверка контраста WCAG 2.2, git-хук, GitHub Action и MCP-сервер из четырёх инструментов. README указывает Node.js 20 или новее. Режим during ведёт работу по ходу и закрывает содержательный ответ блоком UNPROMPTED DELIVERY GATE. Режим after сначала показывает замечания вида <code>[U-xx] file:line</code> и ждёт согласия на правки. Смотреть тем, кто отдаёт вёрстку кодинг-агенту и хочет одни и те же ограничения и в скилле, и в отдельной проверке. Оценки экранов на картинках README этот выпуск не перепроверял. Лицензия в снимке API и в README — MIT. В снимке GitHub API на 30.11.2026, ~11:24 МСК: 460 звёзд, язык JavaScript, последний push 30.11.2026, 08:36 МСК, репозиторий не архивный.</p>
+
+    <h2>LumReels: текст в вертикальное видео</h2>
+    <p><a href="https://github.com/lumtekvn/lumreels">lumtekvn/lumreels</a> в описании API превращает текст в вертикальное видео в 100+ стилях. Модель кодирует каждую сцену на HTML, SVG и WebGL и собирает MP4 9:16 с музыкой и голосом на английском или вьетнамском. Для агентов в том же описании названы MCP, CLI и REST. README уточняет кадр 1080×1920 и рендер через HyperFrames в headless Chrome при 30 кадрах в секунду. Стиль README описывает как текстовый файл, не как готовый ролик. Длительность в README — от 3 секунд до 10 минут. Музыку и эффекты README называет синтезированными: 6 стилей музыки и около 30 эффектов, сведение к −14 LUFS. Английский голос — Kokoro, вьетнамский — VieNeu, оба локально, запасной путь — edge-tts. Сцену пишет Claude: либо по ключу <code>ANTHROPIC_API_KEY</code>, либо через установленный Claude Code. Если ни того ни другого нет, задача ждёт сцену от внешнего агента по MCP или REST. Для запуска README просит Node.js 22 или новее, ffmpeg и Google Chrome. Веб-интерфейс README помечает как вьетнамский. API, CLI и MCP принимают текст на любом языке, подробные документы тоже на вьетнамском. Команда <code>npm start</code> по README сначала проверяет GitHub и предлагает обновиться через <code>git pull</code>. Режим правки своего видео README помечает как beta и просит отдельную установку: Python 3.10–3.12 и около 6 ГБ вместе с моделью речи. Язык в API — Python. Смотреть тем, кто собирает вертикальные ролики из текста и хочет отдать создание сцены агенту. В снимке API spdx_id — NOASSERTION, имя лицензии — Other. Файл LICENSE открывается текстом MIT, README тоже пишет MIT. Следом в том же файле перечислены чужие компоненты, среди них шрифты SIL OFL 1.1 и GSAP со стандартной лицензией GreenSock; README отдельно называет HyperFrames (Apache-2.0). Домашняя страница в API — <a href="https://reels.lumtek.net">reels.lumtek.net</a>. В снимке GitHub API на 30.11.2026, ~11:24 МСК: 144 звезды, последний push 29.11.2026, 09:49 МСК, репозиторий не архивный.</p>
+
+    <h2>splat-to-model: сплат в модель Blender</h2>
+    <p><a href="https://github.com/hinderling/splat-to-model">hinderling/splat-to-model</a> в описании API — сквозной workflow и шаблон. 3D Gaussian Splats становятся фотореалистичными моделями Blender/Cycles без пересечений геометрии, работу ведут сотрудничающие агенты. README делит путь на две фазы. Первая — съёмка в сплат без накопленного дрейфа: повторные проходы, COLMAP или pycolmap, обучение в Brush или nerfstudio, экспорт <code>.ply</code> и <code>transforms.json</code>. README пишет, что Blender 5.3 и новее открывает <code>.ply</code> сплата сам. Вторая — сборка сцены по зонам: отдельные модули на Python, сборка в Blender, проверка пересечений через BVHTree и сравнение краёв кадра сплата и модели. Каталог <code>scenes/</code> README оставляет локальным: в git он не входит. Для новой сцены README просит Python 3.10 или новее, numpy, scipy, pillow и matplotlib, Blender 5.3 или новее, а для первой фазы ещё pycolmap или COLMAP и Brush либо nerfstudio. Это набор шагов и скриптов шаблона. Смотреть тем, кто уже снимает комнату в 3D Gaussian Splatting и хочет редактируемую сцену Cycles. В снимке API лицензия null: файла лицензии в корне нет, права на код из снимка не следуют. В снимке GitHub API на 30.11.2026, ~11:24 МСК: 97 звёзд, язык Python, последний push 29.11.2026, 17:26 МСК, репозиторий не архивный.</p>
+
+    <h2>Reims-Go: macOS VM на Windows</h2>
+    <p><a href="https://github.com/Nwflower/Reims-Go">Nwflower/Reims-Go</a> в описании API — портативный запуск виртуальной машины macOS с ускорением GPU на Windows. Вторая фраза описания на китайском говорит то же: VM macOS с графическим ускорением на x86 Windows. README называет программу окном Windows для проекта <a href="https://github.com/steelbrain/reims-vgpu">reims-vgpu</a>. Графику Metal README отдаёт дискретной видеокарте Windows через Vulkan. Сборку README не требует: с Releases берётся <code>reims-go.exe</code>, среду выполнения ставят из окна. README прямо пишет, что проект на ранней итерации и функции с интерфейсом ещё меняются. Требования README: Windows 10 или 11, 64 бита, в BIOS включены Intel VT-x или AMD-V, дискретная видеокарта с Vulkan, рекомендация README — NVIDIA RTX, от 16 ГБ памяти, диск от 150 ГБ, минимум 60 ГБ, лучше не системный. После установки README описывает общий буфер обмена, включая картинки, общую папку и точку восстановления перед обновлением системы. Сборка из исходников в README идёт через Go, Node.js, pnpm и Wails. Смотреть тем, кому нужен графический лаунчер такой VM на Windows. Ограничение README выносит отдельно: файлов системы Apple в репозитории нет, установщик качается с Apple на этой машине, а лицензия macOS разрешает виртуализацию только на оборудовании Apple. На другом железе README просит оценить риск самому и пишет, что проект с Apple не связан. Лицензия кода в снимке API — Apache-2.0. QEMU и прочие части среды README относит к отдельным программам, их лицензии — в NOTICE.md. В снимке GitHub API на 30.11.2026, ~11:24 МСК: 706 звёзд, язык Go, последний push 30.11.2026, 11:19 МСК, репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, собирает четыре репозитория вокруг агентов, картинки и локального запуска. unprompted переводит ограничения веб-дизайна в скилл и отдельную проверку на Node.js 20+; лицензия MIT, язык в API — JavaScript. LumReels собирает вертикальный MP4 из текста: сцену пишет модель кодом HTML, SVG и WebGL, для старта README просит Node.js 22+, ffmpeg и Chrome, а язык в API — Python. У lumreels spdx_id в снимке — NOASSERTION: файл LICENSE начинается с MIT и следом перечисляет чужие лицензии компонентов. splat-to-model — шаблон из двух фаз, от съёмки сплата до модели Blender/Cycles; язык Python, лицензия в API не указана, права на код из снимка не следуют. Reims-Go — окно Windows для GPU-ускоренной VM macOS поверх reims-vgpu; лицензия Apache-2.0, язык Go, README отдельно напоминает про лицензию macOS и оборудование Apple. Ни один из четырёх на момент снимка не был архивным. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Снимок GitHub API: 30.11.2026, ~11:24 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Снимок GitHub API: 30.11.2026, ~11:24 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
