@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Heeler, everystate, Editroom и go-bot, вечер 30 ноября 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор ZingerLittleBee/Heeler, mattzcarey/everystate, robbietilton/Editroom и xyc999-ai/go-bot. Звёзды, лицензии и дата push сняты с GitHub 30 ноября 2026, ~21:22 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-11-30-evening-heeler-everystate-editroom-go-bot/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-11-30-evening-heeler-everystate-editroom-go-bot/">
+  <meta property="og:title" content="Heeler, everystate, Editroom и go-bot: вечерний выпуск 30 ноября 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 30 ноября 2026, вечер: консоль агентов на iPhone, проверка TLA+ без Java, монтаж видео на Mac и свой персональный агент",
+        "datePublished": "2026-11-30",
+        "dateModified": "2026-11-30",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-11-30-evening-heeler-everystate-editroom-go-bot/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Heeler, everystate, Editroom и go-bot. Снимок GitHub API: 30.11.2026, ~21:22 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Снимок GitHub API: 30.11.2026, ~21:22 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "30 ноября 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-11-30-evening-heeler-everystate-editroom-go-bot/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">30 ноября 2026, вечер · 21:00 МСК · Сергей Снежко · снимок GitHub API</p>
+    <h1>GitHub Radar — 30 ноября 2026, вечер: консоль агентов на iPhone, проверка TLA+ без Java, монтаж видео на Mac и свой персональный агент</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/ZingerLittleBee/Heeler">ZingerLittleBee/Heeler</a> в описании API — нативная консоль iPhone и iPad для Claude Code, Codex и других кодинг-агентов на своих машинах: подключение по SSH к Herdr TUI, Core, Rex или Tmux. <a href="https://github.com/mattzcarey/everystate">mattzcarey/everystate</a> в описании API — быстрый движок формальной проверки; README уточняет, что это проверка спецификаций TLA+ и конфигов TLC без Java. <a href="https://github.com/robbietilton/Editroom">robbietilton/Editroom</a> в описании API — быстрый монтаж видео на Mac. <a href="https://github.com/xyc999-ai/go-bot">xyc999-ai/go-bot</a> в описании API — открытая замена Muse, Grok Bot и dots, со своей моделью. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Снимок GitHub API: 30.11.2026, ~21:22 МСК.</p>
+
+    <h2>Снимок на 30 ноября 2026</h2>
+    <p class="meta">Снимок GitHub API: 30.11.2026, ~21:22 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 30.11.2026, ~21:22 МСК</th><th>Последний push</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/ZingerLittleBee/Heeler">ZingerLittleBee/Heeler</a></td>
+          <td>Консоль iPhone и iPad для Claude Code, Codex и других агентов на своих машинах, по SSH</td>
+          <td>Swift</td>
+          <td>Apache-2.0</td>
+          <td>958</td>
+          <td>30.11.2026, 21:17 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/mattzcarey/everystate">mattzcarey/everystate</a></td>
+          <td>Проверка спецификаций TLA+ и конфигов TLC без Java</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>859</td>
+          <td>30.11.2026, 16:38 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/robbietilton/Editroom">robbietilton/Editroom</a></td>
+          <td>Монтаж видео на Mac: цвет, звук, экспорт и правка открытого проекта через MCP</td>
+          <td>Swift</td>
+          <td>MIT</td>
+          <td>1282</td>
+          <td>30.11.2026, 07:16 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/xyc999-ai/go-bot">xyc999-ai/go-bot</a></td>
+          <td>Свой персональный агент в Docker: своя модель, браузер, документы и память</td>
+          <td>Go</td>
+          <td>MIT</td>
+          <td>920</td>
+          <td>30.11.2026, 14:32 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, адрес репозитория. Снимок GitHub API: 30.11.2026, ~21:22 МСК. Архивными эти четыре репозитория на момент снимка не были. Лицензии в API: Apache-2.0 у Heeler, MIT у everystate, Editroom и go-bot. Поле <code>pushed_at</code> в снимке записано в UTC, в таблице оно переведено в МСК (UTC+3): Heeler — 2026-11-30T18:17:43Z, это 30.11.2026, 21:17 МСК; everystate — 2026-11-30T13:38:48Z, это 30.11.2026, 16:38 МСК; Editroom — 2026-11-30T04:16:36Z, это 30.11.2026, 07:16 МСК; go-bot — 2026-11-30T11:32:02Z, это 30.11.2026, 14:32 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Язык в API у everystate — Rust; README рядом публикует npm-пакет и сборку WebAssembly. У go-bot язык в API — Go; быстрый старт в README идёт через Docker и не просит локальный Go.</p>
+
+    <h2>Heeler: консоль агентов на iPhone и iPad</h2>
+    <p><a href="https://github.com/ZingerLittleBee/Heeler">ZingerLittleBee/Heeler</a> в описании API — нативная консоль iPhone и iPad для Claude Code, Codex и других кодинг-агентов на своих машинах. Подключение README описывает по SSH к Herdr TUI, приложению Herdr или Herdr Core, Tmux либо Rex. README пишет, что агенты продолжают работать на своих машинах, а код не проходит через серверы проекта. Список агентов, чат и живой терминал — на телефоне. README называет чат для Claude Code, Codex, Pi, Oh My Pi, Grok Build, OpenCode, Antigravity CLI, Droid, Amp и Devin CLI на macOS и Linux и отдельно говорит, что на нативном Windows программ в чате меньше. Живой терминал README отдаёт libghostty. Уведомление о статусе Blocked или Done README описывает как сквозное шифрование и пишет, что релей не читает содержимое. В приложение README встраивает Tailscale, ZeroTier, EasyTier и tailcat, плюс jump host. Ставить README предлагает из App Store или TestFlight. На машине нужен включённый SSH и один из бэкендов: Herdr TUI, Herdr Core, Tmux 3.3 или новее, Rex. Для пары с Herdr TUI README просит Herdr 0.7.5 или новее и Node 20 или новее. Сборка самого приложения — SwiftUI, iOS 18 или новее. README прямо пишет, что проект не связан с Herdr, App Store доступен не в каждом регионе, а шероховатости ещё остаются. Смотреть тем, кто держит кодинг-агентов на своих машинах и хочет отвечать им с iPhone или iPad, не поднимая отдельный сервер для кода. Домашняя страница в API — <a href="https://heeler.bybee.dev">heeler.bybee.dev</a>. Лицензия в снимке API — Apache-2.0. В снимке GitHub API на 30.11.2026, ~21:22 МСК: 958 звёзд, язык Swift, последний push 30.11.2026, 21:17 МСК, репозиторий не архивный.</p>
+
+    <h2>everystate: проверка TLA+ без Java</h2>
+    <p><a href="https://github.com/mattzcarey/everystate">mattzcarey/everystate</a> в описании API — быстрый движок формальной проверки. README сужает это до проверки моделей TLA+: программа читает файлы <code>.tla</code> и конфиги TLC <code>.cfg</code>, обходит достижимые состояния и печатает результат в формате TLC. Java README не требует. В том же README — проверка safety и liveness, случайная симуляция <code>-simulate</code> для моделей, которые не перебрать целиком, параллельный поиск <code>-workers</code>, переводчик PlusCal <code>everystate pcal</code> и команда <code>everystate conform</code>, которая сверяет журнал настоящей системы со спецификацией. Для скриптов и агентов README даёт флаг <code>-json</code>. Скилл <code>skills/formal-verification</code> README предлагает скопировать в каталог скиллов агента, например <code>.claude/skills/</code>. Установка в README: <code>npm install -g everystate</code> с готовым бинарником для Linux, macOS и Windows, формула Homebrew <code>mattzcarey/tap/everystate</code> или <code>cargo install everystate</code>. Тот же npm-пакет README описывает как движок на WebAssembly для Node, Bun и воркеров: сборка WASM однопоточная и примерно вдвое медленнее нативной, файловые операторы community-модулей ей недоступны. Чего README не обещает: состояния только в памяти, практический потолок — несколько миллионов различных состояний, нет дискового хранилища состояний, нет подмены Java-модулей, доказательства TLAPS разбираются и пропускаются. Сходимость с TLC README относит к <code>CONFORMANCE.md</code> и пишет, что на моделях tlaplus/Examples до 5 секунд совпали 122 из 122 по результату и точному числу состояний, а на своём наборе TLC <code>test-model</code> — 389 из 414. Скорость README сравнивает на 4-ядерной Linux-машине и отсылает метод в <code>BENCHMARK.md</code>. Эти прогоны выпуск не повторял. Смотреть тем, кто описывает протокол или гонку на TLA+ и хочет проверку из терминала или из агента без Java. Язык в API — Rust. Лицензия в снимке API и в README — MIT. В снимке GitHub API на 30.11.2026, ~21:22 МСК: 859 звёзд, последний push 30.11.2026, 16:38 МСК, репозиторий не архивный.</p>
+
+    <h2>Editroom: монтаж на Mac и правка через MCP</h2>
+    <p><a href="https://github.com/robbietilton/Editroom">robbietilton/Editroom</a> в описании API — быстрый и сильный монтаж видео на Mac. README ставит рядом цветокоррекцию, рамы скорости, переходы, сведение звука, целевую громкость и экспорт в разных кадрах. Размер приложения README называет 7,5 МБ и пишет о воспроизведении 4K в реальном времени без прокси. Эти замеры выпуск не проверял. Установка README — DMG из GitHub Releases, дальше программа сама ищет обновления. Монтаж в README: разрез, ripple delete, отрыв звука, стоп-кадр, реверс, текст и плашки, свои сочетания клавиш. Цвет — свои LUT или готовый вид, затем экспозиция, контраст, баланс белого и насыщенность. Звук — соло и уровни по дорожкам, выравнивание громкости, экспорт под цель вроде −14 LUFS. Поиск README описывает по содержимому кадра и по расшифровке речи. Блок Magic в README принимает текстовый запрос и отдаёт работу одному из трёх исполнителей: Claude через приложение Claude и план пользователя, ChatGPT через ChatGPT или Codex, либо локальная модель Apple на самом Mac. Локальный путь README связывает с Apple Intelligence и macOS 26 или новее. Claude и ChatGPT README пускает к открытому проекту по MCP, со своим курсором на таймлайне; ключи API README для этого не просит. Отменить правку Magic README пишет, что можно. Требования README: macOS 14 или новее и Mac на Apple silicon. Сборка из исходников — Xcode 26 или новее, схема Editroom. Форматы, которые macOS сам не открывает, README отдаёт отдельной программе FFmpeg 9.1 под GNU LGPL 2.1 или новее; обновления — Sparkle, лицензия MIT. Лицензия самого приложения в снимке API и в README — MIT. Смотреть тем, кто монтирует на Mac с Apple silicon и хочет отдать часть склейки Claude, ChatGPT или локальной модели. Домашняя страница в API — <a href="https://robbietilton.com/editroom">robbietilton.com/editroom</a>. В снимке GitHub API на 30.11.2026, ~21:22 МСК: 1282 звезды, язык Swift, последний push 30.11.2026, 07:16 МСК, репозиторий не архивный.</p>
+
+    <h2>go-bot: персональный агент со своей моделью</h2>
+    <p><a href="https://github.com/xyc999-ai/go-bot">xyc999-ai/go-bot</a> в описании API — открытая замена Muse, Grok Bot и dots, со своей моделью. README называет те же три ориентира полнее: Meta Muse, OpenAI dots и Grok Bot, и описывает проект как harness и своего персонального агента на Go. Локальный запуск README относит к личному использованию, разработке и проверке. Быстрый старт качает скрипт установщика по <code>curl</code> и передаёт его в Bash: скрипт забирает <code>compose.yaml</code>, пример <code>.env</code> и <code>configs/default.yaml</code>, при отсутствии создаёт <code>.env</code> и тянет опубликованные образы Controller, Host и Redis. Затем <code>docker compose up -d</code> поднимает Controller и Redis. Хост аккаунта README описывает как отдельный контейнер, который Controller создаёт, когда аккаунт открывают. Образы README помечает как AMD64 и ARM64. Исходники и локальный Go для этого пути не нужны. Веб-клиент README открывает на <code>http://127.0.0.1:8080</code>. Настольные клиенты — macOS и Windows из Releases, они сами идут на локальный Controller. Android README отдаёт APK из Assets того же релиза, iOS — приглашением TestFlight. Модель в README не встроена: в настройках выбирают протокол OpenAI Responses или Anthropic Messages и вписывают URL, ключ и хотя бы один идентификатор модели. Поиск в вебе README включает отдельным ключом DeepSeek, Zhipu, Doubao, Tavily, Brave Search или Firecrawl; для Keenable README пишет, что ключ не нужен. Картинки — через плагин Gemini API CLI и его ключ. Новому аккаунту README сразу ставит agent-browser и OfficeCLI. Проактивные подсказки README по умолчанию выключены: после рабочей модели их включают в настройках, и они тратят кредит модели и подключённых сервисов. Телефон README соединяет с Controller через Tailscale Serve или любой уже доступный HTTPS. Внутри README делит роли так: Controller отдаёт веб и HTTP/SSE и заводит хосты, Redis хранит аккаунты, настройки и состояние хостов, Host зовёт провайдера модели напрямую и держит инструменты, журнал сессии, память, расписания и вложения. В образ Host README включает Chromium, Python, Node.js и среду для документов. Отдельный путь README описывает для команд: Controller и Redis в Docker, а хост каждого аккаунта — инстанс Alibaba Cloud ECI. Этот путь сам создаёт облачные ресурсы и может их тарифицировать; локальный установщик его не готовит. Разработка вне Docker в README просит Go 1.26 или новее, Redis и Node.js 22.12 или новее для фронтенда. Смотреть тем, кто хочет своего агента с браузером, документами и памятью на своей машине и готов принести endpoint модели. Язык в API — Go. Лицензия в снимке API и в конце README — MIT, чужие компоненты README относит к <code>THIRD_PARTY_NOTICES.md</code>. В снимке GitHub API на 30.11.2026, ~21:22 МСК: 920 звёзд, последний push 30.11.2026, 14:32 МСК, репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, собирает четыре репозитория вокруг своих машин, а не вокруг чужого чата в браузере. Heeler — консоль iPhone и iPad к агентам, которые уже крутятся на своих компьютерах: нужен SSH и Herdr, Tmux или Rex, лицензия Apache-2.0, язык Swift, iOS 18 или новее. everystate проверяет спецификации TLA+ и конфиги TLC без Java и отдаёт агенту JSON и скилл; язык в API — Rust, лицензия MIT, состояния README держит в памяти. Editroom — монтаж на Mac с Apple silicon, macOS 14 или новее, с правкой открытого проекта через MCP; лицензия MIT, язык Swift, форматы вне macOS README открывает отдельным FFmpeg под LGPL. go-bot поднимает персонального агента в Docker и просит свой endpoint модели; лицензия MIT, язык Go, проактивный режим README по умолчанию выключен. Ни один из четырёх на момент снимка не был архивным. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Снимок GitHub API: 30.11.2026, ~21:22 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Снимок GitHub API: 30.11.2026, ~21:22 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
