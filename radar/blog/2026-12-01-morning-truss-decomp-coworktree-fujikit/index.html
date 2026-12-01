@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>truss, fast-decomp, git-coworktree и fujikit, утро 1 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор finiteloop/truss, DimitriFourny/fast-decomp, dwisiswant0/git-coworktree и maam00/fujikit. Звёзды, лицензии и дата push сняты с GitHub 1 декабря 2026, ~06:21 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-01-morning-truss-decomp-coworktree-fujikit/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-01-morning-truss-decomp-coworktree-fujikit/">
+  <meta property="og:title" content="truss, fast-decomp, git-coworktree и fujikit: утренний выпуск 1 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 1 декабря 2026, утро: язык для кода от агентов, быстрый декомпилятор x86-64, worktree с copy-on-write и SDK для камер Fujifilm",
+        "datePublished": "2026-12-01",
+        "dateModified": "2026-12-01",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-01-morning-truss-decomp-coworktree-fujikit/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор truss, fast-decomp, git-coworktree и fujikit. Снимок GitHub API: 01.12.2026, ~06:21 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Снимок GitHub API: 01.12.2026, ~06:21 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "1 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-01-morning-truss-decomp-coworktree-fujikit/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">1 декабря 2026, утро · 06:00 МСК · Сергей Снежко · снимок GitHub API</p>
+    <h1>GitHub Radar — 1 декабря 2026, утро: язык для кода от агентов, быстрый декомпилятор x86-64, worktree с copy-on-write и SDK для камер Fujifilm</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/finiteloop/truss">finiteloop/truss</a> в описании API — язык программирования для программ, которые пишут агенты. <a href="https://github.com/DimitriFourny/fast-decomp">DimitriFourny/fast-decomp</a> в описании API — сверхбыстрый декомпилятор x86-64. <a href="https://github.com/dwisiswant0/git-coworktree">dwisiswant0/git-coworktree</a> в описании API — git worktree с copy-on-write на APFS, btrfs и XFS. <a href="https://github.com/maam00/fujikit">maam00/fujikit</a> в описании API — открытый Swift SDK, CLI для macOS и спецификация протокола для камер Fujifilm серии X: слоты C1–C7 по USB, бэкап по BLE, импорт по Wi-Fi и конвертация RAW в камере. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Снимок GitHub API: 01.12.2026, ~06:21 МСК.</p>
+
+    <h2>Снимок на 1 декабря 2026</h2>
+    <p class="meta">Снимок GitHub API: 01.12.2026, ~06:21 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 01.12.2026, ~06:21 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/finiteloop/truss">finiteloop/truss</a></td>
+          <td>Язык для кода, который пишут ИИ-агенты: проверка человеком и корректность вместо удобства написания</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>258</td>
+          <td>30.11.2026, 08:08 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/DimitriFourny/fast-decomp">DimitriFourny/fast-decomp</a></td>
+          <td>Статический декомпилятор x86-64 для PE и ELF: C-подобный псевдокод по каждой функции</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>489</td>
+          <td>29.11.2026, 19:55 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/dwisiswant0/git-coworktree">dwisiswant0/git-coworktree</a></td>
+          <td>Worktree с общими блоками данных на APFS, btrfs и XFS</td>
+          <td>Go</td>
+          <td>Apache-2.0</td>
+          <td>101</td>
+          <td>01.12.2026, 03:42 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/maam00/fujikit">maam00/fujikit</a></td>
+          <td>SDK, CLI для macOS и протокол камер Fujifilm X: слоты C1–C7, бэкап, импорт и RAW</td>
+          <td>Swift</td>
+          <td>MIT</td>
+          <td>148</td>
+          <td>30.11.2026, 19:18 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, адрес репозитория. Снимок GitHub API: 01.12.2026, ~06:21 МСК. Архивными эти четыре репозитория на момент снимка не были. Лицензии в API: Apache-2.0 у truss и git-coworktree, MIT у fast-decomp и fujikit. У git-coworktree среди топиков снимка есть coding-agents. Поле <code>pushed_at</code> в снимке записано в UTC, в таблице оно переведено в МСК (UTC+3): truss — 2026-11-30T05:08:31Z, это 30.11.2026, 08:08 МСК; fast-decomp — 2026-11-29T16:55:38Z, это 29.11.2026, 19:55 МСК; git-coworktree — 2026-12-01T00:42:46Z, это 01.12.2026, 03:42 МСК; fujikit — 2026-11-30T16:18:25Z, это 30.11.2026, 19:18 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>truss: язык для кода от агентов</h2>
+    <p><a href="https://github.com/finiteloop/truss">finiteloop/truss</a> в описании API — язык программирования для программ, которые пишут агенты. README называет Truss языком, оптимизированным под код, который пишут ИИ-агенты. Приоритет в README — проверка человеком и корректность вместо удобства написания: на этапе написания токены уходят на формальную проверку корректности и производительности. Текст README подписан Bret Taylor. Смотреть тем, кто проверяет код, который написал агент, и закладывает токены на формальную проверку уже на этапе написания. Лицензия в снимке API — Apache-2.0. Язык репозитория — Rust. В снимке GitHub API на 01.12.2026, ~06:21 МСК: 258 звёзд, последний push 30.11.2026, 08:08 МСК, репозиторий не архивный.</p>
+
+    <h2>fast-decomp: декомпилятор x86-64</h2>
+    <p><a href="https://github.com/DimitriFourny/fast-decomp">DimitriFourny/fast-decomp</a> в описании API — сверхбыстрый декомпилятор x86-64. README описывает статический декомпилятор x86-64 для PE и ELF: для каждой функции он выдаёт C-подобный псевдокод, чтобы ИИ-агент или человек мог читать программу, искать по ней и аннотировать её. Статус в README — experimental. Вход README называет так: код MSVC, gcc, clang и mingw. Сравнение с Ghidra 12.2 README приводит как 201–543 раза быстрее на тех же stripped-бинарниках: по замерам автора в README. Смотреть тем, кто читает PE или ELF сам или через агента и хочет псевдокод по функциям. Статус experimental и этот состав входа — граница, которую README называет прямо. Лицензия в снимке API — MIT. Язык репозитория — Rust. В снимке GitHub API на 01.12.2026, ~06:21 МСК: 489 звёзд, последний push 29.11.2026, 19:55 МСК, репозиторий не архивный.</p>
+
+    <h2>git-coworktree: worktree с copy-on-write</h2>
+    <p><a href="https://github.com/dwisiswant0/git-coworktree">dwisiswant0/git-coworktree</a> в описании API — git worktree с copy-on-write на APFS, btrfs и XFS. Команда <code>git coworktree add</code> в README создаёт worktree, который делит блоки данных с уже существующим, и за счёт этого занимает меньше места на диске. Остальные подкоманды README описывает как обычный git worktree. Для copy-on-write README просит git 2.36 или новее и одну из систем: macOS с APFS либо Linux с reflink на btrfs или XFS. На других файловых системах, включая Windows, <code>add</code> работает как обычный <code>git worktree add</code>. Установка в README: <code>go install go.dw1.io/git-coworktree@latest</code> или файлы из релизов. Там же есть готовый промпт, чтобы кодинг-агент поставил инструмент, и хуки для worktree агентов. Среди топиков репозитория в снимке API есть coding-agents. Смотреть тем, кто держит несколько worktree на APFS, btrfs или XFS, и тем, кто отдаёт установку кодинг-агенту. Общие блоки README относит к этим файловым системам. Лицензия в снимке API — Apache-2.0. Язык репозитория — Go. В снимке GitHub API на 01.12.2026, ~06:21 МСК: 101 звезда, последний push 01.12.2026, 03:42 МСК, репозиторий не архивный.</p>
+
+    <h2>fujikit: SDK для камер Fujifilm</h2>
+    <p><a href="https://github.com/maam00/fujikit">maam00/fujikit</a> в описании API — открытый Swift SDK, CLI для macOS и спецификация протокола для камер Fujifilm серии X. Описание перечисляет слоты C1–C7 по USB, бэкап по BLE, импорт по Wi-Fi и конвертацию RAW в камере и называет SDK безопасным. CLI <code>fuji</code> README описывает для macOS: бэкап и запись слотов C1–C7 по USB, импорт фото по Wi-Fi камеры без приложения Fujifilm XApp и RAW-конвертацию процессором камеры. README пишет, что сторонних зависимостей нет. Версия языка в README — Swift 6. Платформы README называет так: iOS 18 или новее и macOS 15 или новее. Перед каждой записью README требует свежий бэкап и проверку чтением. Документ протокола — <code>FUJIFILM-PROTOCOL.md</code>. Смотреть тем, кто снимает на Fujifilm серии X и хочет эти операции из CLI <code>fuji</code> на macOS или из SDK. Слово safe в описании API рядом с правилом README: свежий бэкап перед записью и проверка чтением. Лицензия в снимке API — MIT. Язык в API — Swift. В снимке GitHub API на 01.12.2026, ~06:21 МСК: 148 звёзд, последний push 30.11.2026, 19:18 МСК, репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает четыре репозитория. truss — язык под код ИИ-агентов: приоритет README — проверка человеком и корректность вместо удобства написания, на этапе написания токены уходят на формальную проверку корректности и производительности, текст README подписан Bret Taylor; лицензия Apache-2.0, язык Rust. fast-decomp — статический декомпилятор x86-64 для PE и ELF, статус experimental, на входе код MSVC, gcc, clang и mingw, на выходе C-подобный псевдокод функции; лицензия MIT, язык Rust. Сравнение с Ghidra 12.2 в 201–543 раза на тех же stripped-бинарниках — по замерам автора в README. git-coworktree командой <code>git coworktree add</code> создаёт worktree с общими блоками данных на APFS, btrfs и XFS при git 2.36 или новее; на других файловых системах, включая Windows, add работает как обычный git worktree add; лицензия Apache-2.0, язык Go, среди топиков есть coding-agents, установка — <code>go install</code> или релиз, плюс промпт для кодинг-агента и хуки для worktree агентов. fujikit — Swift SDK, CLI <code>fuji</code> для macOS и спецификация протокола камер Fujifilm серии X: слоты C1–C7 по USB, импорт по Wi-Fi без Fujifilm XApp, RAW процессором камеры, бэкап по BLE в описании API; перед записью README требует свежий бэкап и проверку чтением; лицензия MIT, Swift 6, iOS 18 или новее и macOS 15 или новее, документ протокола — <code>FUJIFILM-PROTOCOL.md</code>. Ни один из четырёх на момент снимка не был архивным. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Снимок GitHub API: 01.12.2026, ~06:21 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Снимок GitHub API: 01.12.2026, ~06:21 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
