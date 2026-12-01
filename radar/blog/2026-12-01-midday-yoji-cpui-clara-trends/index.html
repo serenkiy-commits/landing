@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>yoji, cpui, clara и google-trends-for-agent, день 1 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор firecrawl/yoji, DEEIX-AI/cpui, sherwinvishesh/clara и meka-im/google-trends-for-agent. Звёзды, лицензии и дата push сняты с GitHub 1 декабря 2026, ~11:23 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-01-midday-yoji-cpui-clara-trends/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-01-midday-yoji-cpui-clara-trends/">
+  <meta property="og:title" content="yoji, cpui, clara и google-trends-for-agent: дневной выпуск 1 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 1 декабря 2026, день: рабочий стол задач и агентов, UI на Rust без GPU, доска в Markdown для кодинг-агентов и Trends для CLI и MCP",
+        "datePublished": "2026-12-01",
+        "dateModified": "2026-12-01",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-01-midday-yoji-cpui-clara-trends/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор yoji, cpui, clara и google-trends-for-agent. Снимок GitHub API: 01.12.2026, ~11:23 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Снимок GitHub API: 01.12.2026, ~11:23 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "1 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-01-midday-yoji-cpui-clara-trends/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">1 декабря 2026, день · 11:00 МСК · Сергей Снежко · снимок GitHub API</p>
+    <h1>GitHub Radar — 1 декабря 2026, день: рабочий стол задач и агентов, UI на Rust без GPU, доска в Markdown для кодинг-агентов и Trends для CLI и MCP</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/firecrawl/yoji">firecrawl/yoji</a> в описании API — минимальное агентное рабочее пространство, которое собирает нужное в одном месте. <a href="https://github.com/DEEIX-AI/cpui">DEEIX-AI/cpui</a> в описании API — нативные десктопные приложения на Rust с рендером на CPU. <a href="https://github.com/sherwinvishesh/clara">sherwinvishesh/clara</a> в описании API — управление проектами для команд, которые работают с кодинг-агентами: доска — Markdown в репозитории, люди пользуются CLI и веб-доской, агенты — MCP. <a href="https://github.com/meka-im/google-trends-for-agent">meka-im/google-trends-for-agent</a> в описании API — открытая (MIT) альтернатива pytrends для ИИ-агентов, CLI и MCP: калиброванный дневной объём поиска через 59 якорей Google Ads. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Снимок GitHub API: 01.12.2026, ~11:23 МСК.</p>
+
+    <h2>Снимок на 1 декабря 2026</h2>
+    <p class="meta">Снимок GitHub API: 01.12.2026, ~11:23 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 01.12.2026, ~11:23 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/firecrawl/yoji">firecrawl/yoji</a></td>
+          <td>Десктоп: задачи, календарь, инбокс и чаты агентов; данные в своём деплое Convex</td>
+          <td>TypeScript</td>
+          <td>Apache-2.0</td>
+          <td>290</td>
+          <td>01.12.2026, 05:24 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/DEEIX-AI/cpui">DEEIX-AI/cpui</a></td>
+          <td>Нативный UI на Rust: кадр рисуется на CPU, без GPU</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>247</td>
+          <td>01.12.2026, 11:06 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/sherwinvishesh/clara">sherwinvishesh/clara</a></td>
+          <td>Доска в Markdown репозитория: CLI и веб для людей, MCP для агентов</td>
+          <td>TypeScript</td>
+          <td>Apache-2.0</td>
+          <td>230</td>
+          <td>01.12.2026, 07:20 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/meka-im/google-trends-for-agent">meka-im/google-trends-for-agent</a></td>
+          <td>CLI и MCP к Google Trends: оценка дневного объёма по якорям</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>111</td>
+          <td>01.12.2026, 10:58 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, адрес репозитория. Снимок GitHub API: 01.12.2026, ~11:23 МСК. Архивными эти четыре репозитория на момент снимка не были. Лицензии в API: Apache-2.0 у yoji, cpui и clara, MIT у google-trends-for-agent. У yoji список топиков в снимке пуст. У cpui среди топиков снимка есть rust, gui и immediate-mode. У clara — coding-agents, mcp, kanban и markdown. У google-trends-for-agent — ai-agents, mcp, google-trends, pytrends и seo. Поле <code>pushed_at</code> в снимке записано в UTC, в таблице оно переведено в МСК (UTC+3): yoji — 2026-12-01T02:24:33Z, это 01.12.2026, 05:24 МСК; cpui — 2026-12-01T08:06:50Z, это 01.12.2026, 11:06 МСК; clara — 2026-12-01T04:20:13Z, это 01.12.2026, 07:20 МСК; google-trends-for-agent — 2026-12-01T07:58:14Z, это 01.12.2026, 10:58 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>yoji: задачи, календарь и агенты на одном столе</h2>
+    <p><a href="https://github.com/firecrawl/yoji">firecrawl/yoji</a> в описании API — минимальное агентное рабочее пространство, которое собирает нужное в одном месте. README описывает десктоп: список задач с клавиатуры, календарь сессий, пункт меню-бара (на Windows и Linux — трей) с тем, что идёт сейчас и дальше, быстрое добавление из любого приложения, один инбокс для Slack и Asana и чаты с агентами Capy рядом. Данные README кладёт в деплой Convex, который принадлежит вам: бесплатный проект Convex Cloud или Convex на своём сервере. На деплой — один владелец. README называет софт ранним: сегодня приложение работает на macOS, и для Mac нужен Apple Silicon; сборки Windows и Linux — preview; телефонное приложение в открытый релиз не входит. Скачанный yoji по README не требует Node, git и терминала: на dashboard.convex.dev создают проект, вставляют Deployment URL, выпускают deploy key с именем yoji — с правом деплоить код, читать и писать переменные окружения и запускать внутренние функции — и нажимают Set up yoji. README описывает ключ как одноразовый для этой настройки: он держится в памяти и не сохраняется. Подписанные сборки Mac README обещает на GitHub Releases, когда выйдет первый релиз; до этого тот же README отправляет собирать приложение самому. Сборка из исходников: Apple Silicon Mac либо компьютер Windows или Linux для preview, Node 24 или новее, pnpm 11, затем <code>git clone</code>, <code>pnpm run setup</code> и <code>pnpm dev</code>. README просит именно <code>pnpm run setup</code>: у pnpm 10 и более ранних версий <code>pnpm setup</code> — встроенная команда. Смотреть тем, кто хочет задачи, календарь, инбокс и чаты агентов в одном десктопном приложении и готов держать свой деплой Convex. Лицензия в снимке API и в README — Apache-2.0; README отдельно пишет, что имя, логотип, blossom и значки лицензия не покрывает, и опубликованному форку нужны свои имя и значок. Язык репозитория — TypeScript. В снимке GitHub API на 01.12.2026, ~11:23 МСК: 290 звёзд, последний push 01.12.2026, 05:24 МСК, репозиторий не архивный.</p>
+
+    <h2>cpui: нативный UI на CPU</h2>
+    <p><a href="https://github.com/DEEIX-AI/cpui">DEEIX-AI/cpui</a> в описании API — нативные десктопные приложения на Rust, рендер на CPU. README называет CPUI нативным UI-фреймворком: кадр рисуется целиком на CPU, GPU не нужен, браузера и скриптового рантайма нет. Окна, методы ввода, буфер обмена, диалоги файлов и доступность README отдаёт интерфейсам операционной системы. Интерфейс — функция состояния приложения: виджет возвращает результат в месте вызова, и README приводит обработчик клика как <code>if ui.button("Save").clicked()</code>. Оформление задаётся цепочками вроде <code>.p(24).gap(12)</code>. README пишет о 40+ виджетах, среди них таблицы, деревья, виртуальные списки, диалоги и тосты. Серию 0.1 README называет первым релизом. Цифры в README — замеры автора: окно 800×600 в простое занимает 27 МБ; пример <code>hello</code> собирается в исполняемый файл 2 МБ и открывает окно в пределах 100 мс на macOS; полный кадр 800×600 занимает около 0.1 мс; прокрутка списка на 100 000 строк — около 0.2 мс на кадр. Старт в README: в <code>Cargo.toml</code> зависимость <code>cpui = "0.1.2"</code>, тип с <code>impl App</code> и вызов <code>cpui::run</code>. Пошаговый разбор README отправляет на сайт проекта, адрес в API — <a href="https://cpui.io">cpui.io</a>. Примеры из репозитория: <code>cargo run --release -p cpui --example hello</code> и <code>gallery</code>. Таблица платформ README: macOS 13, Windows 10 и Linux с glibc 2.28 — verified; iOS 16 и Android 8 (API 26) — experimental, проверка в симуляторе и эмуляторе. Бейдж README указывает Rust 1.89 или новее. Смотреть тем, кто пишет десктоп на Rust и хочет интерфейс без GPU. Лицензия в снимке API — Apache-2.0. Язык репозитория — Rust. Среди топиков снимка есть gui и immediate-mode. В снимке GitHub API на 01.12.2026, ~11:23 МСК: 247 звёзд, последний push 01.12.2026, 11:06 МСК, репозиторий не архивный.</p>
+
+    <h2>clara: доска в Markdown для команд с агентами</h2>
+    <p><a href="https://github.com/sherwinvishesh/clara">sherwinvishesh/clara</a> в описании API — управление проектами для команд, которые работают с кодинг-агентами. Доска — Markdown в репозитории; люди пользуются CLI и веб-доской, агенты — MCP. README ставит доску в папку <code>.clara/</code>: тикеты как Markdown, история как append-only лог, и то и другое мержит git. README не требует сервера, базы и аккаунта. Веб-доска слушает только 127.0.0.1. Агент берёт тикет на ветке, в своём git worktree. Проверки доски должны пройти на коммите, который он сдаёт, и работу утверждает человек: агент не может сам перевести её в done, сменить того, кто ревьюит, или пометить команду оболочки как доверенную. README не запускает то, что названо в конфиге репозитория, пока человек на этой машине не прочитал это и не подтвердил. Рядом README описывает вторую память: заметки, тикеты, спринты, людей, документы репозитория и файлы кода, на которые они ссылаются, как один граф. Старт без своего репозитория: <code>npx clara-ipm demo</code> — временный проект и скриптовые агенты, ключи и модели не нужны, до Ctrl-C. На своём репозитории README просит Node 22 или новее, затем <code>npm install --save-dev clara-ipm</code>, <code>npx clara init</code>, <code>npx clara add</code> и <code>npx clara serve</code>. Пакет называется <code>clara-ipm</code>; команды <code>clara</code> и <code>clara-ipm</code> README описывает как одну программу. До установки README просит писать <code>npx clara-ipm</code>: на npm имя <code>clara</code> занято другим пакетом. Агента подключают командой <code>npx clara-ipm setup claude</code> — или codex, cursor, gemini, antigravity, opencode, copilot. README пишет о 19 инструментах MCP. Импорт README перечисляет так: Jira, Linear, GitHub issues, Trello, Beads, Backlog.md и Vibe Kanban. Утверждение готовой работы README оставляет человеку. Агенты необязательны: README называет Clara полной доской и без них. Смотреть тем, кто ведёт задачи в git рядом с кодом и пускает кодинг-агентов в отдельные worktree с ревью. Лицензия в снимке API — Apache-2.0. Язык репозитория — TypeScript. Среди топиков снимка есть coding-agents, mcp и kanban. В снимке GitHub API на 01.12.2026, ~11:23 МСК: 230 звёзд, последний push 01.12.2026, 07:20 МСК, репозиторий не архивный.</p>
+
+    <h2>google-trends-for-agent: Trends для CLI и MCP</h2>
+    <p><a href="https://github.com/meka-im/google-trends-for-agent">meka-im/google-trends-for-agent</a> в описании API — открытая (MIT) альтернатива pytrends для ИИ-агентов, CLI и MCP: калиброванный дневной объём поиска через 59 якорей Google Ads. README называет программу <code>gtfa</code> и прямо предупреждает: проект неофициальный, с Google не связан и Google его не одобряет; он вызывает недокументированные публичные эндпоинты Google Trends, они могут измениться или перестать отвечать, а использование может расходиться с условиями Google. README просит лёгкий разбор, не массовый сбор и не режим с гарантией доступности. Вместо сырой кривой 0–100 README описывает ответ как устойчивый JSON, оценку дневного объёма, графики и явные коды ошибок. Формулу README пишет так: термины и региональные якоря ставятся на общую шкалу 0–100, затем <code>traffic = round(score ÷ anchorLevel × dailySearches)</code>. Это оценка по якорю, не измеренный объём поиска Google. Если калибровки нет или якорь не проходит проверку надёжности, <code>traffic</code> остаётся <code>null</code>. Каталог README называет MEKA v1: 59 якорей Google Ads Keyword Planner в 7 регионах, ревизия в README — 2026-11-19. Калибровка в README относится к веб-поиску в категории 0. Старт: Node.js 20 или новее и команда <code>npx -y -p google-trends-for-agent gtfa snapshot Sora --geo US --json --pretty</code>. Глобальная установка — <code>npm install -g google-trends-for-agent</code>. Локальный MCP README поднимает процессом <code>npx</code> с аргументами <code>-y -p google-trends-for-agent gtfa-mcp</code>. Команды README: <code>gtfa snapshot</code>, <code>gtfa ask</code>, <code>gtfa compare</code> до пяти слов и <code>gtfa now</code> по странам, README пишет до 30 стран. Инструменты MCP в README: <code>trends_snapshot</code>, <code>trends_ask</code>, <code>trends_compare</code>, <code>trends_now</code>. По умолчанию запрос идёт с этой машины; README учитывает <code>HTTPS_PROXY</code> и <code>HTTP_PROXY</code> и отдельно описывает выход через Apify Actor. Смотреть тем, кто из CLI или агента хочет оценку интереса и дневного объёма и принимает границу README: неофициальные эндпоинты и оценка по якорям. Лицензия в снимке API — MIT. Язык репозитория — TypeScript. Среди топиков снимка есть google-trends, mcp и pytrends. В снимке GitHub API на 01.12.2026, ~11:23 МСК: 111 звёзд, последний push 01.12.2026, 10:58 МСК, репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, собирает четыре репозитория вокруг агентов и локального запуска. yoji — десктоп задач, календаря, инбокса Slack и Asana и чатов агентов Capy; данные в своём деплое Convex, Mac требует Apple Silicon, Windows и Linux в README помечены как preview, до первого релиза README отправляет собирать приложение самому на Node 24 или новее и pnpm 11; лицензия Apache-2.0, язык TypeScript. cpui — UI-фреймворк на Rust с рендером на CPU; старт с <code>cpui = "0.1.2"</code>, платформы README делит на verified (macOS 13, Windows 10, Linux с glibc 2.28) и experimental (iOS 16, Android 8); цифры памяти и кадров в README — замеры автора; лицензия Apache-2.0, язык Rust. clara держит доску в Markdown папки <code>.clara/</code>, веб слушает 127.0.0.1, агент работает в своём worktree, а в done работу переводит человек; старт — <code>npx clara-ipm demo</code> или установка <code>clara-ipm</code> на Node 22 или новее; лицензия Apache-2.0, язык TypeScript. google-trends-for-agent (<code>gtfa</code>) отдаёт CLI и MCP оценку дневного объёма по 59 якорям; README помечает проект как неофициальный и считает объём оценкой по якорю, не измерением Google; старт на Node.js 20 или новее командой <code>npx -y -p google-trends-for-agent gtfa snapshot</code>; лицензия MIT, язык TypeScript. Ни один из четырёх на момент снимка не был архивным. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Снимок GitHub API: 01.12.2026, ~11:23 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Снимок GitHub API: 01.12.2026, ~11:23 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
