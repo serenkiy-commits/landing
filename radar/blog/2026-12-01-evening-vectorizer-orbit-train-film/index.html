@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>rustorizer, Orbit, Golden Line и make-the-film, вечер 1 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор dqev/rustorizer, emilnator/orbit, StarKnightt/golden-line и JamesDimachkie/make-the-film. Звёзды, лицензии и дата push сняты с GitHub 1 декабря 2026, 21:20 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-01-evening-vectorizer-orbit-train-film/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-01-evening-vectorizer-orbit-train-film/">
+  <meta property="og:title" content="rustorizer, Orbit, Golden Line и make-the-film: вечерний выпуск 1 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 1 декабря 2026, вечерний выпуск: PNG в SVG на Rust, браузер Orbit, бесконечный поезд в браузере и навык агента для коротких фильмов",
+        "datePublished": "2026-12-01",
+        "dateModified": "2026-12-01",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-01-evening-vectorizer-orbit-train-film/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор rustorizer, Orbit, Golden Line и make-the-film. Данные на 1 декабря 2026, 21:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные на 1 декабря 2026, 21:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "1 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-01-evening-vectorizer-orbit-train-film/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">1 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · снимок GitHub API</p>
+    <h1>GitHub Radar — 1 декабря 2026, вечерний выпуск: PNG в SVG на Rust, браузер Orbit, бесконечный поезд в браузере и навык агента для коротких фильмов</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/dqev/rustorizer">dqev/rustorizer</a> в описании API — векторизатор PNG в SVG на Rust. <a href="https://github.com/emilnator/orbit">emilnator/orbit</a> в описании API — Orbit Browser: быстрый тихий браузер для Mac, Rust и gpui поверх Chromium. <a href="https://github.com/StarKnightt/golden-line">StarKnightt/golden-line</a> в описании API — бесконечная кинематографическая поездка на паровозе от золотого часа к сумеркам в браузере: three.js на WebGPU, всё сделано кодом, собрано Claude Sonnet Next. <a href="https://github.com/JamesDimachkie/make-the-film">JamesDimachkie/make-the-film</a> в описании API — навык агента, чтобы кодинг-агенты делали короткие фильмы и motion-ролики с синхронными картинкой и звуком из открытого брифа. Все четыре молодые: в публичном API GitHub дата создания приходится на конец ноября 2026. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные на 1 декабря 2026, 21:20 МСК.</p>
+
+    <h2>Снимок на 1 декабря 2026</h2>
+    <p class="meta">Данные на 1 декабря 2026, 21:20 МСК. Снимок с живого GitHub API около 18:20 UTC. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 01.12.2026, 21:20 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/dqev/rustorizer">dqev/rustorizer</a></td>
+          <td>Растр в редактируемый SVG: терминал, браузер и HTTP API</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>256</td>
+          <td>01.12.2026, 18:19 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/emilnator/orbit">emilnator/orbit</a></td>
+          <td>Браузер для macOS: оболочка на Rust и gpui поверх Chromium</td>
+          <td>Rust</td>
+          <td>GPL-3.0</td>
+          <td>156</td>
+          <td>01.12.2026, 12:07 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/StarKnightt/golden-line">StarKnightt/golden-line</a></td>
+          <td>Бесконечная поездка на паровозе в браузере, three.js на WebGPU</td>
+          <td>HTML</td>
+          <td>MIT</td>
+          <td>184</td>
+          <td>30.11.2026, 11:19 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/JamesDimachkie/make-the-film">JamesDimachkie/make-the-film</a></td>
+          <td>Навык агента: короткий фильм со звуком из открытого брифа</td>
+          <td>не указан</td>
+          <td>Apache-2.0</td>
+          <td>172</td>
+          <td>30.11.2026, 08:22 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, адрес репозитория. Данные на 1 декабря 2026, 21:20 МСК. Архивными эти четыре репозитория на момент снимка не были. Лицензии в API: MIT у rustorizer и golden-line, GPL-3.0 у orbit, Apache-2.0 у make-the-film. Язык репозитория: Rust у rustorizer и orbit, HTML у golden-line. У make-the-film язык в GitHub не указан: поле <code>language</code> в снимке пустое. Поле <code>pushed_at</code> в снимке записано в UTC, в таблице оно переведено в МСК (UTC+3): rustorizer — 2026-12-01T15:19:51Z, это 01.12.2026, 18:19 МСК; orbit — 2026-12-01T09:07:23Z, это 01.12.2026, 12:07 МСК; golden-line — 2026-11-30T08:19:59Z, это 30.11.2026, 11:19 МСК; make-the-film — 2026-11-30T05:22:03Z, это 30.11.2026, 08:22 МСК. Дата создания в том же API приходится на конец ноября 2026: rustorizer — 30 ноября 2026, orbit — 28 ноября 2026, golden-line и make-the-film — 29 ноября 2026. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>rustorizer: растр в редактируемый SVG</h2>
+    <p><a href="https://github.com/dqev/rustorizer">dqev/rustorizer</a> в описании API — векторизатор PNG в SVG на Rust. README шире по входу: PNG, JPEG, WebP, BMP и GIF, на выходе SVG. Программа написана на Rust. README описывает три входа с одними и теми же настройками: терминал, браузер и HTTP API, и пишет, что одинаковые вход и настройки задуманы давать одинаковый результат. Трассировка в README идёт по реальным пикселям: генеративную модель, которая угадывает формы, README не использует. Соседние цвета делят общие точки границы, сглаженные края разбирает марковское случайное поле, плавные переходы цвета README собирает как градиенты SVG, а круг, треугольник и прямоугольник могут стать простыми фигурами. Простой старт в README: <code>git clone</code>, затем <code>./install.sh</code> — скрипт ставит Rust, если его нет, собирает проект и добавляет команду <code>rustorizer</code> в <code>PATH</code>. Дальше <code>rustorizer ui</code> открывает локальный сайт на <code>127.0.0.1:8080</code>, студия конвертации — <code>/studio</code>. Команда <code>rustorizer logo.png</code> сохраняет <code>logo.svg</code>. Пресеты README: <code>clipart</code>, <code>gradient</code>, <code>photo</code>, <code>line</code>. Есть флаги <code>--remove-background</code>, <code>--algorithm no-overlap</code> и <code>--debug-xray</code>. Свой хостинг README описывает через <code>docker compose up -d --build</code> и через бинарник <code>vector-api</code>. У HTTP API в README лимит тела 20 МБ и включён CORS; пример ответа <code>/health</code> показывает версию 0.1.0. Поле homepage в API — <a href="https://rustorizer.devc.in/">rustorizer.devc.in</a>. Смотреть тем, кому нужен локальный перевод растра в редактируемый SVG: из терминала, в браузере на своей машине или своим API. Лицензия в снимке и в README — MIT. Язык репозитория — Rust. Репозиторий создан 30 ноября 2026. В снимке на 1 декабря 2026, 21:20 МСК: 256 звёзд, последний push 01.12.2026, 18:19 МСК, репозиторий не архивный.</p>
+
+    <h2>orbit: браузер для Mac на Rust и Chromium</h2>
+    <p><a href="https://github.com/emilnator/orbit">emilnator/orbit</a> в описании API — Orbit Browser, быстрый тихий браузер для Mac: Rust и gpui поверх Chromium. README уточняет устройство: оболочка на Rust и <a href="https://github.com/zed-industries/zed/tree/main/crates/gpui">gpui</a>, страницы — собственный вид Chromium внутри окна gpui, встроенный через CEF 158. Прокрутка, ввод и отрисовка страницы остаются у Chromium, боковая панель и окружение страницы — у gpui. README даёт ссылку на скачивание, <a href="https://browsewithorbit.com">browsewithorbit.com</a>, и отдельно описывает сборку. Слой движка README начинает с <a href="https://github.com/bokuweb/gpui-cef">bokuweb/gpui-cef</a> (MIT OR Apache-2.0). Иконки — Tabler Icons, MIT. Сборка в README: <code>brew install cmake ninja just</code>, затем <code>just doctor</code> и <code>just run</code>. <code>just run</code> собирает <code>target/bundle/orbit-browser.app</code> и открывает его. README пишет, что Xcode.app для сборки не нужен, а голый исполняемый файл из <code>cargo run</code> не стартует: CEF ищет framework и helper внутри бандла. Бинарники CEF README оценивает примерно в 500 МБ, их скачивает первая сборка. В возможностях README перечисляет боковую панель со Spaces, закреплённые и открытые вкладки, которые можно переименовать, командную строку, расширения Chrome (Manifest V3), звонок, который выносится со страницы, и видео, которое всплывает, когда вкладку покидают, на сайтах, где команда Picture in Picture уже выносила ролик. Ссылку из другого приложения README умеет отправлять в space по сайту. Shift-клик открывает маленькое окно поверх страницы, по образцу Peek в Arc. Закреплённая вкладка показывает счётчик непрочитанного из заголовка веб-приложения, командная строка отвечает на суммы, а скопированная ссылка теряет параметры трекинга. README прямо пишет, что остальная работа прибывает быстро, и текущим списком считает <code>git log</code> и проверки в <code>scripts/smoke_test.py</code>. Поверх страницы gpui рисовать не может: всё, что над ней, README делает полосой, отдельным окном или боковой панелью. Ограничения README выносит отдельно. Со штатным CEF нет H.264, AAC и HEVC, Widevine нет: стриминговые сайты README открывает в WebKit, со своими входами и без расширений. Сборок с Developer ID пока нет, обновлятор не подключён, passkeys требуют entitlement от Apple. Приложение только для macOS: задание Windows из CI README убрало, каталог <code>platform/wry</code> не поддерживается. README помечает часть контура как непроверенную на практике: смоук-тест, бандл релиза, подпись, нотаризация и обновлятор написаны вдали от Mac; задание CI на macOS гоняет смоук на dev-бандле и на ad-hoc релизе. Смотреть тем, кто хочет браузер для Mac с оболочкой на Rust и расширениями Chrome и готов читать ограничения README до сборки. Лицензия в снимке API и в README — GPL-3.0, это копилефт. README формулирует условие так: программой можно пользоваться, её можно менять и передавать дальше, а то, что передаётся дальше и собрано из неё, должно идти вместе с исходным кодом и под той же лицензией. Рядом README отдельно указывает лицензии частей: слой движка начат с gpui-cef под MIT OR Apache-2.0, вендоренная копия gpui из Zed — Apache-2.0, CEF и Chromium — лицензии семейства BSD, иконки — MIT. Язык репозитория — Rust. Репозиторий создан 28 ноября 2026. В снимке на 1 декабря 2026, 21:20 МСК: 156 звёзд, последний push 01.12.2026, 12:07 МСК, репозиторий не архивный.</p>
+
+    <h2>golden-line: бесконечный поезд в браузере</h2>
+    <p><a href="https://github.com/StarKnightt/golden-line">StarKnightt/golden-line</a> в описании API — бесконечная кинематографическая поездка на паровозе от золотого часа к сумеркам, в браузере: three.js на WebGPU, всё сделано кодом, собрано Claude Sonnet Next. README описывает ту же сцену: поля, озёра, реки, сосновый лес, тоннели, станционные городки и каменный виадук, свет поезда зажигается к сумеркам. Поезд, земля, деревья, вода, небо, пар, звук и интерфейс README называет сделанными в коде: за ними нет файлов изображений, 3D-моделей и аудиозаписей. Живая страница README — <a href="https://starknightt.github.io/golden-line/">starknightt.github.io/golden-line</a>. Параметр <code>?director=1</code> сам переключает камеры и прячет интерфейс. README требует WebGPU: текущие Chrome или Edge и настольный GPU. Сборка и замер README относит к RTX 4060; экран загрузки на этой карте с локальной копии держится около 10 секунд. Звук браузер включает после первого щелчка или клавиши. Локально README предлагает открыть <code>index.html</code>: один файл около 1.8 МБ, three.js внутри, запускается с диска. Чтобы менять сцену: <code>pnpm install</code>, <code>pnpm dev</code>, <code>pnpm build</code>. GitHub Pages отдаёт корневой <code>index.html</code> с ветки <code>master</code>. Клавиши README: <code>C</code> — кабина, <code>D</code> — режим режиссёра, <code>1</code>–<code>5</code> — пять камер, <code>W</code> и <code>S</code> — скорость от стоянки до 130 км/ч, крейсерская 65. На сенсорном экране README оставляет взгляд и две кнопки; камеру и скорость меняет клавиатура. Мобильной версии README нет, сборка и замер сделаны в Chromium на Windows. Объём README называет около 23 000 строк JavaScript в 107 файлах <code>src/</code>, без пустых строк и комментариев. Линия бесконечная: семь типов местности, первый отрезок задан вручную, дальше порядок мешается от зерна. Замер в README: 150 секунд режима режиссёра в headless Chromium, 1920×1080, RTX 4060, 29 ноября 2026, команда <code>pnpm perf --seconds 150</code>. По всем кадрам README даёт медиану 6.8 мс на 21 985 кадрах и прямо пишет, что сумерки в эти цифры не входят. Отдельный критик в README сравнил камеры с фотографиями за два круга и нашёл шесть крупных проблем; последний круг правок закрыл все шесть, а следующего круга критика не было — README пишет, что это по просьбе владельца, поэтому правки независимо не подтверждены. README перечисляет и оставшиеся отличия от фотографий: пар мягче, тень поезда без контура локомотива, в кабине экипаж выглядит как манекены. Ролик <code>pnpm video</code> README собирает покадрово из самой поездки, без записи экрана; файлов видео в репозитории нет. Как собрано: README пишет, что Claude Sonnet Next собрал сцену в Claude Code по брифу <code>PROMPT.md</code>, с навыком world-taste; строка credits называет автора Prasenjit Nayak. Смотреть тем, кто хочет открыть процедурную WebGPU-сцену в настольном Chrome или Edge и готов к требованию видеокарты. Лицензия в снимке и в README — MIT. Язык репозитория в снимке — HTML: собранная поездка лежит одним <code>index.html</code>, исходники README кладёт в JavaScript. Репозиторий создан 29 ноября 2026. В снимке на 1 декабря 2026, 21:20 МСК: 184 звезды, последний push 30.11.2026, 11:19 МСК, репозиторий не архивный.</p>
+
+    <h2>make-the-film: навык агента для коротких фильмов</h2>
+    <p><a href="https://github.com/JamesDimachkie/make-the-film">JamesDimachkie/make-the-film</a> в описании API — навык агента, чтобы кодинг-агенты делали короткие фильмы и motion-ролики с синхронными картинкой и звуком из открытого брифа. README называет его навыком на 57 строк в <code>SKILL.md</code>: агент делает короткий фильм с нуля, своим рендерером и синтезированным звуком на тех же часах, без видеофреймворков и без шаблонов. Формула README — одна строка на входе, один фильм на выходе. Навык задаёт ход работы и оставляет предмет, эстетику, темп, рендерер и звук автору. Шаги README такие: выбрать предмет, где есть действие и причинность; сформулировать фильм в двух предложениях и посмотреть первый кадр; дёшево проверить самый рискованный кусок; собрать полную черновую копию со звуком; пройти места, где фильм обычно ломается, и чинить причину; сдать файл, проверив декодирование, точную длительность, синхрон картины и звука, громкость и пиковый запас, и честно сообщить, если звук не был прослушан. Установка в README при установленном Node.js: <code>npx skills add JamesDimachkie/make-the-film</code>. README перечисляет Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode и любого агента, который читает Agent Skills. Второй путь — скопировать каталог <code>skills/make-the-film/</code> в каталог навыков агента. README показывает фрагменты 32-секундного фильма, сделанного с этим навыком: тушь, 16-битный пиксель-арт, воксели, пластилиновая покадровка, объёмный мех, каньон лучевым маршем и дракон из частиц. Подпись README относит этот фильм к Python, NumPy и шейдерам OpenGL/GLSL и пишет, что в нём нет моделей генерации видео, Blender и Remotion. Это описание примера в README, не обещание вида любого следующего ролика. Требования README: <code>ffmpeg</code> и <code>ffprobe</code> в <code>PATH</code>. Для сложных шейдеров README рекомендует сильный локальный или облачный GPU NVIDIA; машины только с CPU README тоже допускает, особенно для чёткого 2D, пикселя и вектора. Смотреть тем, кто уже работает в кодинг-агенте и хочет отдать ему порядок сборки короткого фильма из открытого брифа, а картинку и звук оставить за брифом. Лицензия в снимке и в README — Apache-2.0. Язык в GitHub не указан. Репозиторий создан 29 ноября 2026. В снимке на 1 декабря 2026, 21:20 МСК: 172 звезды, последний push 30.11.2026, 08:22 МСК, репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, собирает четыре молодых репозитория: все созданы в конце ноября 2026, и число звёзд в снимке — интерес на эту дату, не долгая репутация. rustorizer переводит растр в SVG на Rust, из терминала, локального браузера и HTTP API; README описывает трассировку пикселей и прямо пишет, что генеративную модель программа не использует; старт — <code>./install.sh</code> и <code>rustorizer ui</code>; лицензия MIT, язык Rust, создан 30 ноября 2026. orbit — браузер для macOS, оболочка на Rust и gpui поверх Chromium через CEF; лицензия GPL-3.0, копилефт: передавая сборку дальше, README требует отдать исходный код под той же лицензией. README ограничивает его macOS, штатным CEF без H.264, AAC, HEVC и Widevine, отсутствием подписи Developer ID и тем, что часть релизного контура написана вдали от Mac. Язык Rust, создан 28 ноября 2026. golden-line — бесконечная поездка на паровозе в одной вкладке, three.js на WebGPU, сцена и звук из кода; нужен настольный Chrome или Edge с WebGPU, мобильной версии README не даёт; цифры кадров в README — замер автора на RTX 4060, и сумерки в него не входят; лицензия MIT, язык в снимке HTML, создан 29 ноября 2026. make-the-film — навык на 57 строк, а не видеоредактор: он задаёт порядок работы агента над коротким фильмом из открытого брифа. Старт — <code>npx skills add JamesDimachkie/make-the-film</code>, на машине нужны <code>ffmpeg</code> и <code>ffprobe</code>. Лицензия Apache-2.0, язык в GitHub не указан, создан 29 ноября 2026. Ни один из четырёх на момент снимка не был архивным. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Данные на 1 декабря 2026, 21:20 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные на 1 декабря 2026, 21:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
