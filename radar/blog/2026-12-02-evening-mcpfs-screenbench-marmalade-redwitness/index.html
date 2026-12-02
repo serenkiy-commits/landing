@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>mcpfs, ScreenBench, Marmalade и RedWitness, вечер 2 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор openai/mcpfs, xintu1314/screenbench, AlexjComeau/marmalade и capture0x/redwitness. Звёзды, лицензии и дата push сняты с GitHub 2 декабря 2026, ~21:30 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-02-evening-mcpfs-screenbench-marmalade-redwitness/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-02-evening-mcpfs-screenbench-marmalade-redwitness/">
+  <meta property="og:title" content="mcpfs, ScreenBench, Marmalade и RedWitness: вечерний выпуск 2 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 2 декабря 2026, вечерний выпуск: MCP как файловая система, визуальный воркбенч экранов, открытый AEO-трекер и пентест LLM-приложений",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-02-evening-mcpfs-screenbench-marmalade-redwitness/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор mcpfs, screenbench, marmalade и RedWitness. Снимок GitHub API: 02.12.2026, ~21:30 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Снимок GitHub API: 02.12.2026, ~21:30 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "2 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-02-evening-mcpfs-screenbench-marmalade-redwitness/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">2 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · снимок GitHub API</p>
+    <h1>GitHub Radar — 2 декабря 2026, вечерний выпуск: MCP как файловая система, визуальный воркбенч экранов, открытый AEO-трекер и пентест LLM-приложений</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/openai/mcpfs">openai/mcpfs</a> в описании API — MCP Filesystem Tools. <a href="https://github.com/xintu1314/screenbench">xintu1314/screenbench</a> в описании API — Multi-Screen UI Design Systems &amp; Local MCP Visual Workbench for Claude Code, Cursor, Codex &amp; Antigravity. <a href="https://github.com/AlexjComeau/marmalade">AlexjComeau/marmalade</a> в описании API — Stop paying hundreds for AEO / GEO. Open source alternative to Profound, Peec AI and Jam. Find out which brands AI recommends to your buyers. <a href="https://github.com/capture0x/redwitness">capture0x/redwitness</a> в описании API — AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verified evidence, client-ready reports. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Снимок GitHub API: 02.12.2026, ~21:30 МСК.</p>
+
+    <h2>Снимок на 2 декабря 2026</h2>
+    <p class="meta">Снимок GitHub API: 02.12.2026, ~21:30 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 02.12.2026, ~21:30 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/openai/mcpfs">openai/mcpfs</a></td>
+          <td>Один или несколько MCP-серверов как read-only файловая система</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>83</td>
+          <td>02.12.2026, 01:52 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/xintu1314/screenbench">xintu1314/screenbench</a></td>
+          <td>Мультиэкранные дизайн-системы и локальный MCP-воркбенч для кодинг-агентов</td>
+          <td>HTML</td>
+          <td>MIT</td>
+          <td>175</td>
+          <td>02.12.2026, 20:09 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/AlexjComeau/marmalade">AlexjComeau/marmalade</a></td>
+          <td>Локальный AEO/GEO-трекер: какие бренды рекомендуют AI-движки, и план страниц</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>78</td>
+          <td>02.12.2026, 02:51 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/capture0x/redwitness">capture0x/redwitness</a></td>
+          <td>Self-hosted пентест LLM-приложений: подписанный scope, реплей, отчёт</td>
+          <td>Python</td>
+          <td>AGPL-3.0</td>
+          <td>91</td>
+          <td>01.12.2026, 00:37 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, адрес репозитория. Снимок GitHub API: 02.12.2026, ~21:30 МСК. Архивными эти четыре репозитория на момент снимка не были. Форками в том же снимке они тоже не были. Лицензии в API, поле <code>license.spdx_id</code>: Apache-2.0 у mcpfs, MIT у screenbench и marmalade, AGPL-3.0 у redwitness. Поле <code>license.name</code> в том же снимке: Apache License 2.0, MIT License, MIT License и GNU Affero General Public License v3.0. У mcpfs список топиков в снимке пуст. У screenbench — claude-code, codex, cursor, design-system, mcp, mcp-server, ui-design и vibe-coding. У marmalade — aeo, agent-skills, ai-engine-optimization, ai-search, ai-search-visibility, ai-visibility, ai-visibility-tracker, ai-visibility-tracking, answer-engine-optimization, brand-monitoring, claude-code-plugin, claude-code-skill, generative-engine-optimization, geo, geo-optimization, gtm-engineering, llm-seo, mcp, perplexity и seo. У redwitness — ai-agents, ai-pentesting, ai-red-teaming, ai-security, jailbreak, llm, llm-hacking, llm-security, mcp, mitre-atlas, offensive-security, owasp-llm-top-10, penetration-testing, prompt-injection, red-teaming, security-tools, self-hosted и vulnerability-scanner. Поле <code>homepage</code> у mcpfs в снимке пустое. У screenbench оно равно <a href="https://screenbench.dev">screenbench.dev</a>. У marmalade — <a href="https://alexjcomeau.github.io/marmalade/">alexjcomeau.github.io/marmalade</a>. У redwitness homepage в снимке — пустая строка. Поле <code>created_at</code>: mcpfs — 2026-12-01T22:52:12Z, это 02.12.2026, 01:52 МСК; screenbench — 2026-11-30T14:56:27Z, это 30.11.2026, 17:56 МСК; marmalade — 2026-11-29T16:43:45Z, это 29.11.2026, 19:43 МСК; redwitness — 2026-11-27T23:11:28Z, это 28.11.2026, 02:11 МСК. Поле <code>pushed_at</code> в снимке записано в UTC, в таблице оно переведено в МСК (UTC+3): mcpfs — 2026-12-01T22:52:24Z, это 02.12.2026, 01:52 МСК; screenbench — 2026-12-02T17:09:12Z, это 02.12.2026, 20:09 МСК; marmalade — 2026-12-01T23:51:32Z, это 02.12.2026, 02:51 МСК; redwitness — 2026-11-30T21:37:02Z, это 01.12.2026, 00:37 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>mcpfs: MCP-серверы как файловая система</h2>
+    <p><a href="https://github.com/openai/mcpfs">openai/mcpfs</a> в описании API — MCP Filesystem Tools. README выставляет один или несколько MCP-серверов как файловую систему только на чтение. Локальное монтирование README делает через Linux FUSE, гостевой VM отдаёт ту же шару через vhost-user virtio-fs. Ресурсы и skills README предлагает читать обычными Unix-утилитами. Каждый смонтированный инструмент запускается как shell-команда: именованные опции или JSON на входе. README прямо пишет: mcpfs is a developer demo and is not production ready. Only use it with MCP servers you trust. Монтирование, по README, сразу обрабатывает каталог сервера, ещё до открытия файла или запуска инструмента. Медленный или неисправный сервер может задержать старт всех серверов на том же монтировании. Сборка README описана из корня на Linux: Rust и Cargo, команда <code>cargo build --workspace --locked --release</code>. Для TLS-бэкенда README требует компилятор C, <code>pkg-config</code> и заголовки OpenSSL. Три бинарника README называет так: <code>mcpfs-fusefs</code> для локального монтирования, <code>mcpfs-virtiofs</code> для бэкенда виртуальной машины, <code>mcpfs</code> как помощник внутри гостя. В госте README монтирует шару командой <code>mount -t virtiofs -o ro</code>. Инструменты README описывает как исполняемые сценарии Bash: открытие текстом показывает имя, описание и схемы, <code>--help</code> печатает ту же справку, вызов пишет результат в stdout. Skills README относит к расширению MCP Skills: файлы навыка — обычные неисполняемые данные, у навыка есть <code>SKILL.md</code>. Лицензия README — Apache License 2.0, copyright 2026 OpenAI; в снимке API <code>license.spdx_id</code> тоже Apache-2.0. Смотреть тем, кто хочет читать ресурсы и skills доверенного MCP-сервера командами Unix и запускать его инструменты как команды оболочки на Linux, и кто принимает пометку README: это демонстрация для разработчика, не сборка для продакшена. Язык репозитория — Rust. Список топиков в снимке пуст. Поле <code>homepage</code> пустое. В снимке GitHub API на 02.12.2026, ~21:30 МСК: 83 звезды, последний push 02.12.2026, 01:52 МСК, репозиторий не архивный.</p>
+
+    <h2>screenbench: воркбенч мультиэкранного UI</h2>
+    <p><a href="https://github.com/xintu1314/screenbench">xintu1314/screenbench</a> в описании API — Multi-Screen UI Design Systems &amp; Local MCP Visual Workbench for Claude Code, Cursor, Codex &amp; Antigravity. README формулирует задачу как дрейф интерфейса между экранами: первый экран ещё держится, к третьему расходятся радиусы, цвета, иерархия шрифта и таб-бары. Ответ README — токены дизайн-системы, референс-экраны, spring-микроанимации и клик-аннотации DOM для Claude Code, Cursor, Codex и Antigravity. Комментарий к команде <code>screenbench setup</code> в README добавляет к этому списку Windsurf. Установка README — npm-пакет <code>screenbench</code>, команда <code>npm i -g screenbench</code>. Локальный воркбенч README открывает командой <code>screenbench serve --dir ./design</code> и указывает адрес <code>http://localhost:4310/#project</code>. Клик по элементу README назначает на клавишу <code>C</code>: заметка на кнопке или карточке, дальше агент вызывает <code>get_feedback()</code>. Контекст стиля README просит читать через <code>get_design_context</code>. Заголовок раздела README — 18 Built-in MCP Tools, и фраза «18 native MCP tools» стоит в блоке Why. Таблица того же раздела перечисляет 19 имён в четырёх группах: контекст и стили (<code>get_design_context</code>, <code>list_styles</code>, <code>set_style</code>, <code>open_studio</code>), холст (<code>list_screens</code>, <code>read_screen</code>, <code>write_screen</code>, <code>delete_screen</code>, <code>screenshot_screen</code>, <code>open_workbench</code>), проекты (<code>list_projects</code>, <code>create_project</code>, <code>switch_project</code>, <code>sync_cloud_project</code>), аннотации и система (<code>get_feedback</code>, <code>resolve_feedback</code>, <code>update_project_rules</code>, <code>list_components</code>, <code>save_component</code>). Число 18 — формулировка README, пересчёт имён в таблице — 19; выпуск файлы пакета не пересчитывал. Бесплатную поставку README называет Community Free по MIT: локальный воркбенч, клик-аннотации и QR для превью в локальной сети, 24 мультиэкранные дизайн-системы, 8 микроанимаций. ScreenBench Pro README описывает как разовую покупку на screenbench.dev и относит к нему все 41 систему, то есть те же 24 плюс 17 коммерческих, и все 36 микроанимаций. Бейдж студии в README пишет 41 Styles и 36 Motions. Сумму Pro в долларах README в этом разделе не ставит. Поле <code>homepage</code> в снимке API — <a href="https://screenbench.dev">screenbench.dev</a>. Студия README — <a href="https://screenbench.dev/studio/">screenbench.dev/studio</a>, пакет — <a href="https://www.npmjs.com/package/screenbench">npmjs.com/package/screenbench</a>. Смотреть тем, кто ведёт несколько экранов одного продукта через Claude Code, Cursor, Codex или Antigravity и хочет держать токены и референс-поток на локальном холсте. Лицензия в снимке API — MIT, README подписывает её как MIT © ScreenBench. Язык репозитория — HTML. Среди топиков снимка есть claude-code, cursor, codex, design-system и mcp. В снимке GitHub API на 02.12.2026, ~21:30 МСК: 175 звёзд, последний push 02.12.2026, 20:09 МСК, репозиторий не архивный.</p>
+
+    <h2>marmalade: локальный трекер AEO/GEO</h2>
+    <p><a href="https://github.com/AlexjComeau/marmalade">AlexjComeau/marmalade</a> в описании API — Stop paying hundreds for AEO / GEO. Open source alternative to Profound, Peec AI and Jam. Find out which brands AI recommends to your buyers. README расшифровывает AEO как answer engine optimization и пишет, что Marmalade задаёт ChatGPT, Gemini, Perplexity и ещё четырём AI-движкам вопросы покупателей, показывает, какие бренды они рекомендуют, и выдаёт ранжированный план страниц, которые стоит написать или поправить. Движки в таблице оценок README такие: Google AI Mode, Google AI Overviews, Gemini, ChatGPT, Perplexity, Copilot (Bing) и Claude. Claude README по умолчанию выключает. Программа, по README, работает на своей машине, ответы хранит у себя, отдельной учётной записи Marmalade нет. Вызовы движков README проводит через сервис Treg: один ключ и один счёт, оплата за ответ. Установка README — <code>pipx install marmalade-ai</code> либо <code>uv tool install marmalade-ai</code>, Python 3.12 или новее. Команда <code>marmalade audit</code> проверяет, читают ли AI-боты сайт, и ключа, по README, не требует. <code>marmalade run</code> печатает цену и спрашивает до того, как тратить. Ответы README кладёт в один файл SQLite на машине. Оценка стоимости в README, по оценке автора: около $4,80 в месяц за 50 вопросов на шести движках раз в неделю. Раздел What it costs называет эти цифры estimates, которыми пользуются <code>marmalade doctor</code> и <code>--dry-run</code>, и сводит 300 ответов к примерно $1,12 за один прогон и к тем же примерно $4,80 в месяц при еженедельном запуске. Это не замер этого выпуска. Поле <code>homepage</code> в снимке API ведёт на демо-отчёт: <a href="https://alexjcomeau.github.io/marmalade/">alexjcomeau.github.io/marmalade</a>. Для первого аудита без ключа API README отсылает к OpenAEO от Jam, репозиторий <a href="https://github.com/wespreadjam/openaeo">wespreadjam/openaeo</a>, лицензия MIT. Лицензия самого Marmalade в снимке API — MIT. Смотреть тем, кто хочет локально видеть, какие бренды называют ChatGPT, Gemini, Perplexity и остальные движки из таблицы README, и получить план страниц, оплачивая вызовы API, а не подписку трекера. Язык репозитория — Python. Среди топиков снимка есть aeo, geo, answer-engine-optimization и perplexity. В снимке GitHub API на 02.12.2026, ~21:30 МСК: 78 звёзд, последний push 02.12.2026, 02:51 МСК, репозиторий не архивный.</p>
+
+    <h2>redwitness: пентест LLM-приложений на своей машине</h2>
+    <p><a href="https://github.com/capture0x/redwitness">capture0x/redwitness</a> в описании API — AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verified evidence, client-ready reports. README проверяет приложение вокруг модели: системный промпт, документы RAG, инструменты, агентов и данные, к которым они обращаются. В шапке README каждая проверка идёт внутри подписанного scope, а находка держится на дословной цитате, подтверждается реплеем и сопоставляется с OWASP LLM Top 10, MITRE ATLAS и NIST AI RMF. Подписанный scope README описывает как разрешение: какая цель, какие классы проверок, на какой срок и с каким бюджетом запросов. После подписи scope, по глоссарию README, не меняется. Вердикт судьи README засчитывает, только если цитата реально есть в ответе. Реплей повторяет тот же кейс в новом разговоре: в отчёт как verified попадает то, что повторилось. Аудит MCP-сервера README по умолчанию делает только чтением: список инструментов, промптов и ресурсов, отравленные описания, рискованные инструменты, секреты, открытый доступ и изменения с прошлого скана. Инструменты при этом README не вызывает. Готовый набор README оценивает в 146 встроенных probes. Это число README, не пересчёт файлов в этом выпуске. Поставка self-hosted. README ставит Docker с Compose v2 и запускает стек скриптом <code>./install.sh</code> либо <code>docker compose up -d --build --wait</code>. Интерфейс по умолчанию слушает порт 3000, первый вход — пользователь <code>admin</code>. Ключ судьи README пишет только в локальный <code>.env</code>. Лицензия README — GNU AGPL-3.0, copyright 2026 tmrswrr; в снимке API <code>license.spdx_id</code> — AGPL-3.0. Сеть, по тексту лицензии в README, тоже обязанность AGPL: изменённую версию, которую отдают пользователям по сети, нужно открывать под той же лицензией. README в начале страницы и в разделе Legal disclaimer пишет одно ограничение: RedWitness только для легального тестирования систем, которыми вы владеете, или на которые есть явное письменное разрешение владельца. Неавторизованное тестирование README называет возможным нарушением закона. Подписанный scope записывает это разрешение и делает его проверяемым, но, как пишет README, не заменяет разрешение владельца. Тот раздел README помечает как not legal advice. Этот выпуск приёмы атак не пересказывает. Смотреть тем, кто тестирует свои LLM-приложения, RAG или агентов на своей машине и готов держать письменное разрешение, если цель чужая. Язык репозитория — Python. Среди топиков снимка есть prompt-injection, owasp-llm-top-10, mitre-atlas, mcp и self-hosted. Поле <code>homepage</code> в снимке — пустая строка. В снимке GitHub API на 02.12.2026, ~21:30 МСК: 91 звезда, последний push 01.12.2026, 00:37 МСК, репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, собирает четыре репозитория. mcpfs монтирует один или несколько MCP-серверов как read-only файловую систему: Linux FUSE на хосте или vhost-user virtio-fs для гостевой VM. Ресурсы и skills читаются Unix-утилитами, инструменты запускаются как команды оболочки. README прямо пишет, что это developer demo, не production ready, и только для доверенных MCP-серверов. Сборка README — Cargo на Linux, три бинарника <code>mcpfs-fusefs</code>, <code>mcpfs-virtiofs</code> и <code>mcpfs</code>. Лицензия Apache-2.0, язык Rust, список топиков пуст, homepage пустой. screenbench держит токены, референс-экраны, микроанимации и клик-аннотации DOM для Claude Code, Cursor, Codex и Antigravity; команда setup в README называет ещё Windsurf. Пакет npm — <code>screenbench</code>, локальный холст README открывает на <code>localhost:4310</code>. Заголовок README говорит о 18 MCP-инструментах, таблица того же раздела перечисляет 19 имён. Community Free README относит 24 дизайн-системы и 8 анимаций, Pro — 41 систему и 36 анимаций; это числа README. Лицензия MIT, язык HTML, homepage API — screenbench.dev. marmalade на своей машине спрашивает AI-движки вопросами покупателей и собирает ранжированный план страниц. README называет ChatGPT, Gemini, Perplexity и ещё четыре движка; таблица оценок перечисляет Google AI Mode, Google AI Overviews, Gemini, ChatGPT, Perplexity, Copilot и Claude, Claude по умолчанию выключен. Пакет — <code>marmalade-ai</code>, Python 3.12 или новее, ответы в локальном SQLite, вызовы README проводит через Treg. Около $4,80 в месяц за 50 вопросов на шести движках раз в неделю — по оценке автора в README, не замер этого выпуска. Лицензия MIT, язык Python. redwitness — self-hosted пентест LLM-приложений, RAG и агентов: prompt injection, jailbreak, утечки и отравленные описания MCP-инструментов. Scope подписывается до запросов, находка подтверждается цитатой и реплеем, сопоставление README ведёт на OWASP LLM Top 10, MITRE ATLAS и NIST AI RMF. Аудит MCP по умолчанию только читает каталог. Число 146 probes — из README. Стек README поднимает через Docker Compose, лицензия AGPL-3.0, язык Python, homepage в снимке пустой. README ограничивает применение своими системами или явным письменным разрешением владельца. Ни один из четырёх на момент снимка не был архивным и не был форком. Родственный AEO-проект, на который README Marmalade отсылает для первого аудита без ключа API: <a href="https://github.com/wespreadjam/openaeo">wespreadjam/openaeo</a> — в том же снимке описание пустое, язык Python, лицензия MIT, 754 звезды, push 01.12.2026, 11:18 МСК, archived равен false; в таблицу выпуска он не входит. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Снимок GitHub API: 02.12.2026, ~21:30 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Снимок GitHub API: 02.12.2026, ~21:30 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
