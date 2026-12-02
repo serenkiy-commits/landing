@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>LingBot-Map 2.0, VSRustium, UI Moments и SeniorMode, день 2 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор Robbyant/lingbot-map-v2, rokartur/vsrustium, guanmo-ai/ui-moments и EnesKeremAYDIN/SeniorMode. Звёзды, лицензии и дата push сняты с GitHub 2 декабря 2026, ~11:23 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-02-midday-lingbot-vsrustium-uimoments-senior/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-02-midday-lingbot-vsrustium-uimoments-senior/">
+  <meta property="og:title" content="LingBot-Map 2.0, VSRustium, UI Moments и SeniorMode: дневной выпуск 2 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 2 декабря 2026, дневной выпуск: потоковая 3D-реконструкция, VS Code на Rust, галерея интерактивного UI и инженерные знания для кодинг-агентов",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-02-midday-lingbot-vsrustium-uimoments-senior/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор lingbot-map-v2, vsrustium, ui-moments и SeniorMode. Снимок GitHub API: 02.12.2026, ~11:23 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Снимок GitHub API: 02.12.2026, ~11:23 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "2 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-02-midday-lingbot-vsrustium-uimoments-senior/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">2 декабря 2026, день · 11:00 МСК · Сергей Снежко · снимок GitHub API</p>
+    <h1>GitHub Radar — 2 декабря 2026, дневной выпуск: потоковая 3D-реконструкция, VS Code на Rust, галерея интерактивного UI и инженерные знания для кодинг-агентов</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/Robbyant/lingbot-map-v2">Robbyant/lingbot-map-v2</a> в описании API — LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction, потоковая 3D-реконструкция, которую можно пересобирать. <a href="https://github.com/rokartur/vsrustium">rokartur/vsrustium</a> в описании API — VS Code, rebuilt in Rust, VS Code, собранный заново на Rust. <a href="https://github.com/guanmo-ai/ui-moments">guanmo-ai/ui-moments</a> в описании API — A hands-on gallery of interactive UI and motion, галерея интерактивного интерфейса и движения, которую можно потрогать руками. <a href="https://github.com/EnesKeremAYDIN/SeniorMode">EnesKeremAYDIN/SeniorMode</a> в описании API — Real-world engineering knowledge for AI coding agents, инженерные знания из практики для ИИ-агентов кодинга. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Снимок GitHub API: 02.12.2026, ~11:23 МСК.</p>
+
+    <h2>Снимок на 2 декабря 2026</h2>
+    <p class="meta">Снимок GitHub API: 02.12.2026, ~11:23 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 02.12.2026, ~11:23 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/Robbyant/lingbot-map-v2">Robbyant/lingbot-map-v2</a></td>
+          <td>Потоковая 3D-реконструкция: позы камеры, глубина и уверенность из RGB</td>
+          <td>Python</td>
+          <td>NOASSERTION</td>
+          <td>622</td>
+          <td>02.12.2026, 09:57 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/rokartur/vsrustium">rokartur/vsrustium</a></td>
+          <td>VS Code 1.148.0 как нативное приложение на Rust и GPUI</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>466</td>
+          <td>02.12.2026, 04:37 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/guanmo-ai/ui-moments">guanmo-ai/ui-moments</a></td>
+          <td>Галерея интерактивного UI и анимаций, живые примеры в браузере</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>390</td>
+          <td>01.12.2026, 18:31 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/EnesKeremAYDIN/SeniorMode">EnesKeremAYDIN/SeniorMode</a></td>
+          <td>Библиотека инженерных решений и навык для кодинг-агентов</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>215</td>
+          <td>30.11.2026, 20:55 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, адрес репозитория. Снимок GitHub API: 02.12.2026, ~11:23 МСК. Архивными эти четыре репозитория на момент снимка не были. Форками в том же снимке они тоже не были. Лицензии в API: <code>license.spdx_id</code> равен <code>NOASSERTION</code> у lingbot-map-v2, поле <code>license.name</code> там — Other; MIT у vsrustium, ui-moments и SeniorMode. У lingbot-map-v2 среди топиков снимка есть 3d-vision, reconstruction и slam. У ui-moments — animation, design, gallery, micro-interactions, motion и ui. У SeniorMode — agent-skills, ai-coding, claude-code, claude-skills, codex, developer-tools, gemini-cli-extension, local-first, mcp, mcp-server, software-architecture и software-engineering. У vsrustium список топиков в снимке пуст. Поле <code>homepage</code> у lingbot-map-v2 и vsrustium в снимке пустое. У ui-moments оно равно <a href="https://guanmo-ai.github.io/ui-moments/">guanmo-ai.github.io/ui-moments</a>. У SeniorMode — <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/">eneskeremaydin.github.io/SeniorMode/shuffle</a>. Поле <code>created_at</code>: lingbot-map-v2 — 2026-11-26T10:17:03Z, это 26.11.2026, 13:17 МСК; vsrustium — 2026-11-25T10:08:13Z, это 25.11.2026, 13:08 МСК; ui-moments — 2026-11-26T09:44:40Z, это 26.11.2026, 12:44 МСК; SeniorMode — 2026-11-26T23:39:40Z, это 27.11.2026, 02:39 МСК. Поле <code>pushed_at</code> в снимке записано в UTC, в таблице оно переведено в МСК (UTC+3): lingbot-map-v2 — 2026-12-02T06:57:34Z, это 02.12.2026, 09:57 МСК; vsrustium — 2026-12-02T01:37:11Z, это 02.12.2026, 04:37 МСК; ui-moments — 2026-12-01T15:31:24Z, это 01.12.2026, 18:31 МСК; SeniorMode — 2026-11-30T17:55:15Z, это 30.11.2026, 20:55 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>lingbot-map-v2: потоковая 3D-реконструкция</h2>
+    <p><a href="https://github.com/Robbyant/lingbot-map-v2">Robbyant/lingbot-map-v2</a> в описании API — LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction. README называет выпуск Geometric Streaming Base Model (without GCR) и подписывает его командой Robbyant Team. README пишет, что модель предсказывает позы камеры и плотную геометрию по входящей последовательности RGB и обучена для причинного онлайн-потока. Из кадра README перечисляет позу камеры, внутренние параметры, глубину и уверенность. Запуск README описывает из командной строки и покадрово, через выбор ключевых кадров. Сравнение с LingBot-Map (V1) README относит к Table 2 технического отчёта: sequence-averaged Sim(3)-aligned ATE в метрах, меньше — лучше, по всем 11 траекториям KITTI, 7 VBR и 10 Oxford Spires. В этой таблице README для LingBot-Map 2.0 (Online Streaming) стоят 17.56 м на KITTI, 17.01 м на VBR и 6.17 м на Oxford Spires; у V1 в той же таблице — 24.07, 31.12 и 8.25; у VGGT-Ω в офлайн-режиме — 122.19, 65.65 и 10.11. Это числа README и отчёта, не замер этого выпуска. Установка README: conda-окружение с Python 3.11, PyTorch 2.8 или новее, GPU с BF16 и CUDA 12.8, затем <code>pip install -e .</code> из корня. Веса README указывает как пару <code>config.json</code> и <code>model_weights.pt</code> модели Hugging Face <code>robbyant/lingbot-map-v2-base-streaming</code>; <code>download_model.py</code> сверяет SHA-256 весов. Зеркало README даёт на ModelScope, <code>Robbyant/lingbot-map-v2</code>. Инференс — <code>infer.py</code>, просмотр — <code>demo.py</code> на Viser, по умолчанию <code>127.0.0.1:8080</code>. README пишет, что первые восемь кадров инициализируют поток: первые семь вызовов возвращают <code>None</code>, восьмой — предсказания префикса. Онлайн-демо README указывает на <a href="https://huggingface.co/spaces/robbyant/lingbot-v2-space">Hugging Face Spaces</a>. Отчёт — <a href="https://arxiv.org/abs/2611.36099">arxiv.org/abs/2611.36099</a>, страница проекта — <a href="https://technology.robbyant.com/lingbot-map-v2">technology.robbyant.com/lingbot-map-v2</a>. В новостях README: 21.11.2026 — код причинного потокового инференса, 23.11.2026 — бенчмарк, 30.11.2026 — интерактивное демо. Раздел лицензии README пишет, что исходный код и веса Geometric Streaming Base Model команда Robbyant лицензирует по <a href="https://github.com/Robbyant/lingbot-map-v2/blob/main/LICENSE.txt">CC BY-NC 4.0</a>, copyright 2026 The Robbyant Team Authors; чужие компоненты сохраняют свои лицензии, список — в <code>LICENSES/THIRD_PARTY.md</code>. Поле API <code>license.spdx_id</code> при этом <code>NOASSERTION</code>, <code>license.name</code> — Other: автоматический детектор SPDX метку CC BY-NC 4.0 в этот идентификатор не положил. Смотреть тем, кому нужна причинная потоковая реконструкция RGB в позу и глубину на своей BF16-видеокарте и кто принимает некоммерческие условия CC BY-NC 4.0 на код и веса. Язык репозитория — Python. Среди топиков снимка есть 3d-vision, reconstruction и slam. В снимке GitHub API на 02.12.2026, ~11:23 МСК: 622 звезды, последний push 02.12.2026, 09:57 МСК, репозиторий не архивный.</p>
+
+    <h2>vsrustium: VS Code на Rust</h2>
+    <p><a href="https://github.com/rokartur/vsrustium">rokartur/vsrustium</a> в описании API — VS Code, rebuilt in Rust. README уточняет: VS Code 1.148.0, собранный как нативное приложение на Rust поверх <a href="https://www.gpui.rs">GPUI</a>. Workbench, редактор и сервисы README относит к Rust; расширения, по README, идут без изменений в собственном extension host VS Code, на Bun. README прямо пишет, что это не форк: в репозитории лежит порт, а VS Code — обычный checkout тега релиза, который сборка читает и не правит. Сборки README обещает для macOS и Linux; Windows в работе. Таблица бенчмарка README — открытие исходников VS Code 1.148.0, 21 627 файлов, тёплый кэш, медиана 5 прогонов, релизные сборки с настройками по умолчанию и теми же встроенными расширениями, ИИ в VS Code выключен, а VSRustium его не включает. Машина в README — Mac Studio, M1 Max, 32 ГБ, macOS 27. В этой таблице окно с папкой: 0,66 с у VSRustium и 0,67 с у VS Code 1.148.0; готовность, когда CPU успокоился: 2,9 с и 5,1 с; пик памяти footprint всех процессов: 488 МиБ и 1042 МиБ; у Zed 1.30.2 в той же колонке footprint README ставит 378 МиБ. Методика README отсылает к <code>port/tools/bench</code> и <code>port/results/benchmark.md</code>. Это таблица README, не прогон этого выпуска. Покрытие README считает из <code>port/ledger.md</code>: 465 из 550 пунктов готовы (84%); 435 из 435 частей VS Code 1.148.0, которые порт покрывает, совпадают с upstream один к одному; открыты 85 рабочих пунктов — 7 для Linux, 35 для Windows, 43 на подъём до VS Code 1.148.0; 155 частей оставлены намеренно. Среди оставленных README называет ИИ-функции, сервисы Microsoft, телеметрию, remote и туннели, тестовую инфраструктуру upstream и слои Electron, IPC и DOM, которые нативное приложение заменяет. Блок Cost в README считает работу агентов: 441 сессия с 23.11.2026 по 01.12.2026, 120 498 вызовов моделей, 15,9 млрд токенов, 8 908 долларов по прайсу OpenRouter за тип токена. Это учёт README, не проверка счетов этого выпуска. Скачивание README ведёт в Releases: macOS <code>darwin-arm64</code> и <code>darwin-x64</code>, подпись и нотаризация, самообновление; Linux <code>linux-x64</code> и <code>linux-arm64</code>, архивы <code>.tar.gz</code> и AppImage, glibc 2.39 или новее; Nix — <code>nix run github:rokartur/vsrustium</code>. Сборка README требует стабильный Rust, cargo-gc 0.2.0, Bun 1.4.5, Node.js 24 и Zig 0.17, плюс checkout <code>microsoft/vscode</code> ветки 1.148.0. Лицензия в снимке API — MIT. Файл <code>LICENSE.txt</code> держит копирайт Artur Rok и Microsoft Corporation. README пишет, что проект не связан с Microsoft, а Visual Studio Code — товарный знак Microsoft. Смотреть тем, кто хочет нативный редактор с видом и API расширений VS Code 1.148.0 на macOS или Linux и готов читать, какие 85 пунктов ещё открыты. Язык репозитория — Rust. Список топиков в снимке пуст. В снимке GitHub API на 02.12.2026, ~11:23 МСК: 466 звёзд, последний push 02.12.2026, 04:37 МСК, репозиторий не архивный.</p>
+
+    <h2>ui-moments: галерея интерактивного UI</h2>
+    <p><a href="https://github.com/guanmo-ai/ui-moments">guanmo-ai/ui-moments</a> в описании API — A hands-on gallery of interactive UI and motion. README называет проект UI Moments и пишет, что его ведёт 观默 (Guanmo). В основной галерее README считает 144 отобранных работы. Ещё 181 пример README относит к разделу Other и к поиску. Это числа README, не пересчёт файлов в этом выпуске. Категории README перечисляет так: базовые контролы (Ink Switch, Detent Dial, Hold to Confirm и другие), визуальные взаимодействия, жесты и физика, отклик действий, поля форм, цвет, оригинальные лоадеры с настройкой размера, цвета и длительности и выгрузкой HTML или JSX, 90 живых демо компонентов. Повторное использование README описывает с карточки: Copy prompt даёт ссылку, исходный файл или точку входа и локальную установку. Для Ink Switch, Detent Dial и Jelly Cube README предлагает скачать отдельный HTML и открыть его офлайн. Локальный запуск README ставит так: Node.js 22.18+ или 24.11+, npm и Python 3, затем <code>npm run setup</code>, <code>npm run build</code>, <code>npm run package:site</code> и <code>python3 -m http.server 5173 --bind 127.0.0.1 --directory _site</code>. Каталог <code>_site/</code> README называет готовым статическим сайтом. Поле <code>homepage</code> в снимке API — <a href="https://guanmo-ai.github.io/ui-moments/">guanmo-ai.github.io/ui-moments</a>. Браузерные проверки README: <code>npx playwright install --only-shell chromium firefox webkit</code>, затем <code>npm test</code> и <code>npm run test:cards</code>. Код проекта README лицензирует по MIT; примеры на чужих библиотеках компонентов и шрифты сохраняют свои уведомления, список — в <code>CREDITS.md</code>. Смотреть тем, кто собирает интерактивные контролы и анимации и хочет открыть пример в браузере, скопировать HTML или найти исходник карточки. Лицензия в снимке API — MIT. Язык репозитория — JavaScript. Среди топиков снимка есть animation, gallery, micro-interactions и motion. В снимке GitHub API на 02.12.2026, ~11:23 МСК: 390 звёзд, последний push 01.12.2026, 18:31 МСК, репозиторий не архивный.</p>
+
+    <h2>SeniorMode: инженерные знания для агентов</h2>
+    <p><a href="https://github.com/EnesKeremAYDIN/SeniorMode">EnesKeremAYDIN/SeniorMode</a> в описании API — Real-world engineering knowledge for AI coding agents. README формулирует то же короче: агент умеет писать код, SeniorMode добавляет ему библиотеку инженерных решений и порядок, в котором их применять. В шапке README стоят четыре счётчика: 107 инженерных решений, 13 категорий, 16 инженерных стандартов, 5 поддерживаемых агентов. Это формулировка README. Пять агентов README называет явно: Codex, Claude Code, Cursor, Gemini CLI и OpenCode. Установщик README — <code>npx skills@1.9.0 add EnesKeremAYDIN/SeniorMode --skill seniormode</code> с флагом <code>--agent</code> и <code>--copy -y</code>; для установщика Vercel README требует Node.js 22.20+. Свой CLI README запускает из checkout через <code>node bin/seniormode.js</code> и требует Node.js 22.13.0+; команды <code>install</code>, <code>status</code>, <code>update</code> и <code>uninstall</code> пишут навык в уже существующий проект и, по README, не трогают чужие правки. Ручной путь README — скопировать каталог <code>skills/seniormode</code> целиком, вместе с <code>SKILL.md</code>, ссылками и лицензиями. README пишет, что навык, CLI и MCP работают локально и ключ API SeniorMode не нужен; учётная запись может понадобиться самому агенту. MCP README описывает как семь инструментов только на чтение поверх stdio: <code>search_patterns</code>, <code>get_pattern</code>, <code>compare_approaches</code>, <code>get_checklist</code>, <code>list_standards</code>, <code>get_standard</code> и <code>get_workflow</code>. Поиск CLI и MCP README относит к тем же английским записям и к SQLite в памяти для запросов на английском и турецком. Поле <code>homepage</code> в снимке API ведёт на живой пример шаффла: <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/">eneskeremaydin.github.io/SeniorMode/shuffle</a>. Раздел лицензии README делит текст надвое: код и сценарии навыка — <a href="https://github.com/EnesKeremAYDIN/SeniorMode/blob/main/LICENSE">MIT</a>, библиотека инженерных решений и сгенерированные страницы каталога — <a href="https://github.com/EnesKeremAYDIN/SeniorMode/blob/main/LICENSE-CONTENT.md">CC BY 4.0</a>. В снимке API <code>license.spdx_id</code> — MIT: детектор берёт файл <code>LICENSE</code>. Политика безопасности README пишет, что локальные CLI и MCP не отправляют телеметрию SeniorMode. Смотреть тем, кто хочет положить агенту Codex, Claude Code, Cursor, Gemini CLI или OpenCode локальный набор решений и чеклистов и готов держать код по MIT, а тексты решений по CC BY 4.0. Язык репозитория — JavaScript. Среди топиков снимка есть agent-skills, claude-code, codex, mcp и local-first. В снимке GitHub API на 02.12.2026, ~11:23 МСК: 215 звёзд, последний push 30.11.2026, 20:55 МСК, репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, собирает четыре репозитория. lingbot-map-v2 — геометрическая потоковая база LingBot-Map 2.0 без GCR: входящий RGB уходит в позу камеры, внутренние параметры, глубину и уверенность. README ставит Python 3.11, PyTorch 2.8+ и GPU с BF16; веса — пара <code>config.json</code> и <code>model_weights.pt</code>, демо на Viser слушает <code>127.0.0.1:8080</code>. Метры ATE 17.56 / 17.01 / 6.17 — таблица README по техническому отчёту, не замер этого выпуска. Код и веса README лицензирует по CC BY-NC 4.0; в API <code>license.spdx_id</code> — NOASSERTION, <code>license.name</code> — Other. Язык Python, среди топиков есть slam. vsrustium собирает VS Code 1.148.0 нативным приложением на Rust и GPUI: порт в этом репозитории, исходники VS Code — отдельный checkout тега, расширения README запускает в extension host на Bun. Сборки README описывает для macOS и Linux, Windows в работе. Цифры окна 0,66 с, готовности 2,9 с и покрытия 465 из 550 — из README и <code>port/ledger.md</code>. Сумма 8 908 долларов — учёт токенов в README по прайсу OpenRouter. Лицензия MIT, язык Rust, список топиков пуст. ui-moments — галерея 观默: README считает 144 работы в основной витрине и 181 пример в Other. Локально README собирает сайт в <code>_site/</code> на Node.js 22.18+ или 24.11+ и Python 3. Код проекта — MIT, чужие компоненты остаются при своих лицензиях в <code>CREDITS.md</code>. Язык JavaScript, homepage API — guanmo-ai.github.io/ui-moments. SeniorMode кладёт агенту локальную библиотеку решений: README считает 107 решений, 13 категорий, 16 стандартов и пять агентов — Codex, Claude Code, Cursor, Gemini CLI, OpenCode. MCP README описывает семью инструментами только на чтение, ключ SeniorMode README не требует. Код и сценарии — MIT, тексты решений — CC BY 4.0, в API SPDX стоит MIT. Язык JavaScript. Ни один из четырёх на момент снимка не был архивным и не был форком. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Снимок GitHub API: 02.12.2026, ~11:23 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Снимок GitHub API: 02.12.2026, ~11:23 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
