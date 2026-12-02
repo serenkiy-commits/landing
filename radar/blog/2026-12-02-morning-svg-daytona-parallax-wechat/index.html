@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Unlimited-SVG, open-daytona, img-auto-parallax и WeCom Notify, утро 2 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор baidu/Unlimited-SVG, andylizf/open-daytona, antfu/img-auto-parallax и xuliang2024/wechat-notify-agent. Звёзды, лицензии и дата push сняты с GitHub 2 декабря 2026, ~06:24 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-02-morning-svg-daytona-parallax-wechat/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-02-morning-svg-daytona-parallax-wechat/">
+  <meta property="og:title" content="Unlimited-SVG, open-daytona, img-auto-parallax и WeCom Notify: утренний выпуск 2 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 2 декабря 2026, утренний выпуск: изображение в редактируемый SVG, песочницы агентов на Slurm, параллакс фото на устройстве и шлюз уведомлений в WeChat",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-02-morning-svg-daytona-parallax-wechat/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Unlimited-SVG, open-daytona, img-auto-parallax и wechat-notify-agent. Снимок GitHub API: 02.12.2026, ~06:24 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Снимок GitHub API: 02.12.2026, ~06:24 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "2 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-02-morning-svg-daytona-parallax-wechat/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">2 декабря 2026, утро · 06:00 МСК · Сергей Снежко · снимок GitHub API</p>
+    <h1>GitHub Radar — 2 декабря 2026, утренний выпуск: изображение в редактируемый SVG, песочницы агентов на Slurm, параллакс фото на устройстве и шлюз уведомлений в WeChat</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/baidu/Unlimited-SVG">baidu/Unlimited-SVG</a> в описании API — Unlimited SVG Works: Trace On, проекция визуальных миров в SVG-Anything. <a href="https://github.com/andylizf/open-daytona">andylizf/open-daytona</a> в описании API — свои песочницы для RL агентов на кластерах Slurm: rootless gVisor, без Docker и без root, клиент — немодифицированный Daytona Python SDK. <a href="https://github.com/antfu/img-auto-parallax">antfu/img-auto-parallax</a> в описании API — WebComponent на замену <code>&lt;img&gt;</code>: глубина и параллакс у фото, прямо на устройстве. <a href="https://github.com/xuliang2024/wechat-notify-agent">xuliang2024/wechat-notify-agent</a> в описании API — шлюз уведомлений WeCom и WeChat, открытая замена Server酱 и PushPlus: один HTTP-запрос от Claude Code или AI-агента доходит до личного WeChat. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Снимок GitHub API: 02.12.2026, ~06:24 МСК.</p>
+
+    <h2>Снимок на 2 декабря 2026</h2>
+    <p class="meta">Снимок GitHub API: 02.12.2026, ~06:24 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 02.12.2026, ~06:24 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/baidu/Unlimited-SVG">baidu/Unlimited-SVG</a></td>
+          <td>Мультимодальная модель: изображение в структурированный редактируемый SVG</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>1425</td>
+          <td>01.12.2026, 13:10 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/andylizf/open-daytona">andylizf/open-daytona</a></td>
+          <td>Песочницы для RL агентов на Slurm: gVisor без root, клиент — Daytona SDK</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>156</td>
+          <td>02.12.2026, 05:57 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/antfu/img-auto-parallax">antfu/img-auto-parallax</a></td>
+          <td>WebComponent вместо img: глубина и параллакс фото на устройстве</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>613</td>
+          <td>02.12.2026, 06:06 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/xuliang2024/wechat-notify-agent">xuliang2024/wechat-notify-agent</a></td>
+          <td>Самохостинг-шлюз: HTTP от агента в личный WeChat через WeCom</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>135</td>
+          <td>01.12.2026, 14:52 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, адрес репозитория. Снимок GitHub API: 02.12.2026, ~06:24 МСК. Архивными эти четыре репозитория на момент снимка не были. Форками в том же снимке они тоже не были. Лицензии в API: MIT у Unlimited-SVG, img-auto-parallax и wechat-notify-agent, Apache-2.0 у open-daytona. У open-daytona среди топиков снимка есть llm-agents. У img-auto-parallax — depth-estimation, webcomponents и webgpu. У wechat-notify-agent — ai-agent, claude-code, codex и cursor. У Unlimited-SVG список топиков в снимке пуст. Поле <code>created_at</code>: Unlimited-SVG — 2026-11-25T03:33:15Z, это 25.11.2026, 06:33 МСК; open-daytona — 2026-11-29T00:21:53Z, это 29.11.2026, 03:21 МСК; img-auto-parallax — 2026-11-30T07:59:14Z, это 30.11.2026, 10:59 МСК; wechat-notify-agent — 2026-11-30T09:07:21Z, это 30.11.2026, 12:07 МСК. Поле <code>pushed_at</code> в снимке записано в UTC, в таблице оно переведено в МСК (UTC+3): Unlimited-SVG — 2026-12-01T10:10:38Z, это 01.12.2026, 13:10 МСК; open-daytona — 2026-12-02T02:57:22Z, это 02.12.2026, 05:57 МСК; img-auto-parallax — 2026-12-02T03:06:32Z, это 02.12.2026, 06:06 МСК; wechat-notify-agent — 2026-12-01T11:52:53Z, это 01.12.2026, 14:52 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>Unlimited-SVG: изображение в редактируемый SVG</h2>
+    <p><a href="https://github.com/baidu/Unlimited-SVG">baidu/Unlimited-SVG</a> в описании API — Unlimited SVG Works: Trace On, проекция визуальных миров в SVG-Anything. Запись в README от 2026/12/01 называет Unlimited-SVG мультимодальной моделью, которая перерисовывает любое изображение в структурированный редактируемый SVG и активирует 0.5B параметров. README пишет, что полный SVG сложного изображения часто длиннее 10 000 токенов, и собирает модель на DeepSeek-OCR. На входе DeepEncoder, по README, сжимает изображение 2048 × 2048 в 1024 визуальных токена и сохраняет мелкий текст, тонкие штрихи и координаты. На декодировании README описывает mixture-of-experts: на токен активируется около 0.5B параметров. Там же README относит длинную генерацию к компактной локальной модели и называет внешние API — GPT-6.2 Astra, Claude Fable 5.2 и Gemini 4 Argon — тяжёлой альтернативой. Это формулировка README, не замер этого выпуска. Инференс README описывает с корня репозитория на x86-64 Linux: <code>uv</code>, совместимый драйвер NVIDIA и свободный GPU с BF16. Веса — модель Hugging Face <code>baidu/Unlimited-SVG</code>, глобальный инференс 2048 × 2048. Длинную сторону README приводит к 2048 с сохранением пропорций и кладёт картинку на серый холст 2048 × 2048, без тайлинга; прозрачные пиксели сначала композитятся на белый. По умолчанию примеры жадные: <code>do_sample=False</code> в Transformers и <code>temperature=0</code> в vLLM. Для CAD, схем и графиков README советует низкую температуру, например 0–0.3; для фото и натуральных сцен — 0.5–0.8. В README есть пути и на Transformers, и на vLLM. Заметки релиза от 2026/12/01 указывают демо на <a href="https://huggingface.co/spaces/akhaliq/Unlimited-SVG-ZeroGPU">Hugging Face Spaces</a> и веса на <a href="https://modelscope.cn/models/baidu/Unlimited-SVG">ModelScope</a>. Смотреть тем, кто хочет редактируемый SVG из изображения на своей BF16-видеокарте и держит Linux x86-64. Лицензия в снимке API — MIT. Язык репозитория — Python. В снимке GitHub API на 02.12.2026, ~06:24 МСК: 1425 звёзд, последний push 01.12.2026, 13:10 МСК, репозиторий не архивный.</p>
+
+    <h2>open-daytona: песочницы агентов на Slurm</h2>
+    <p><a href="https://github.com/andylizf/open-daytona">andylizf/open-daytona</a> в описании API — свои песочницы для RL агентов на кластерах Slurm: rootless gVisor, без Docker и без root, клиент — немодифицированный Daytona Python SDK. README подписывает проект именем Zhifei Li, Princeton University, и сразу пишет: проект не аффилирован с Daytona Platforms, Inc. и не одобрен этой компанией. Сайт в README — <a href="https://zhifei.li/open-daytona/">zhifei.li/open-daytona</a>. Три опоры README такие. gVisor обслуживает системные вызовы песочницы в пользовательском пространстве: демон узла перезапускает себя через <code>unshare -Ur</code>, <code>runsc</code> работает как root собственного user namespace, setuid-помощник не нужен, subuid и делегированный cgroup тоже. Узлам нужны включённые непривилегированные user namespace. У песочницы свой сетевой стек, потолок диска с ENOSPC внутри и лимит памяти, который завершает крупнейший процесс с кодом 137, а песочница остаётся. Пул — это задания Slurm: pilot-задания превращают обычные аллокации в ёмкость, Dockerfile собирается один раз на пул в общий кэш образов, шлюз кладёт create на наименее загруженный узел и предпочитает узел, где образ уже есть. Шлюз запускает песочницы по 0.8 ядра и ставит лишние create в очередь FIFO. Клиент — официальный Python SDK <code>daytona</code> без правок: README пишет, что проверены линии 0.x и 2.x, рядом свой API <code>/v1</code>, клиент на стандартной библиотеке и asyncio-адаптер для RL. Про Harbor README сообщает отдельно: немодифицированный Harbor прошёл 78 из 89 задач Terminal-Bench 2.0 с oracle-агентом. Это число из README и <code>docs/daytona-compat.md</code>, не из этого выпуска. Требования README: Linux x86_64 или aarch64, где работает <code>unshare -Ur true</code>; Python 3.9 или новее, только стандартная библиотека; <code>curl</code>, <code>bzip2</code>, <code>tar</code>, для общего кэша образов ещё <code>lz4</code>; десятки гигабайт локального диска узла; для пула — Slurm и файловая система, общая для login-узла и вычислительных узлов. Быстрый старт на одном узле поднимает <code>sbxd/sbxd.py</code> и <code>gateway/gateway.py</code>, затем создаёт песочницу через SDK. Для пула README предлагает отдать развёртывание кодинг-агенту по <code>skills/deploy-pool/SKILL.md</code> и <code>skills/connect-sdk/SKILL.md</code>. Замер в README: те же 1 536 записанных эпизодов terminal-agent RL, без модели и без GPU. При запуске всех сразу медиана готовности песочницы после create — 4,0 с, у hosted Daytona в той же таблице — 32,1 с. Это таблица README, ссылка на методику — <code>docs/results.md</code>. Границы README называет прямо: нет входящих портов, нет Docker-in-Docker, GPU только NVIDIA и все GPU песочницы на одном узле, один шлюз по обычному HTTP на доверенной сети. Смотреть тем, у кого уже есть Slurm и кто хочет песочницы агентов через Daytona SDK на своих узлах. Лицензия в снимке API — Apache-2.0. Язык репозитория — Python. Среди топиков снимка есть llm-agents. В снимке GitHub API на 02.12.2026, ~06:24 МСК: 156 звёзд, последний push 02.12.2026, 05:57 МСК, репозиторий не архивный.</p>
+
+    <h2>img-auto-parallax: параллакс фото на устройстве</h2>
+    <p><a href="https://github.com/antfu/img-auto-parallax">antfu/img-auto-parallax</a> в описании API — WebComponent на замену <code>&lt;img&gt;</code>: глубина и параллакс у фото, прямо на устройстве. README повторяет это и даёт установку <code>pnpm add img-auto-parallax</code>, регистрацию через <code>import 'img-auto-parallax/define'</code> и тег <code>&lt;img-auto-parallax src="/photo.jpg" alt="..."&gt;</code>. Площадка и документация — <a href="https://img-auto-parallax.vercel.app">img-auto-parallax.vercel.app</a>. README пишет, что эффект питает <a href="https://vgpu.sh">vgpu</a> от Vercel. Два условия README ставит явно. Нужен secure context: страница по <code>https://</code> или <code>localhost</code>. По обычному <code>http://</code> каждый элемент рисуется как обычный <code>&lt;img&gt;</code>. WebGPU и события движения устройства требуют этого контекста. На iOS Safari жест пользователя нужен до доступа к движению устройства: тап по изображению запрашивает разрешение сам; из своего интерфейса README вызывает <code>getGyroPermission()</code> и <code>requestGyroPermission()</code> внутри обработчика клика. Файл <code>packages/img-auto-parallax/models/NOTICE.md</code> перечисляет модели глубины. В комплекте Depth Anything V2 Small, ONNX q4f16, лицензия Apache-2.0; варианты Base и Large этой модели, по NOTICE, под CC-BY-NC-4.0 и в комплект не входят. Рядом FastDepth, вход 320×256, лицензия MIT. MiDaS v2.1 small в комплект не входит и по NOTICE подгружается по запросу с <code>vgpu.sh</code>. Лицензия репозитория в README — MIT, файл <code>LICENSE.md</code>. Смотреть тем, кто хочет заменить статичное фото компонентом с глубиной и параллаксом в браузере и готов отдавать страницу по HTTPS. Лицензия в снимке API — MIT. Язык репозитория — TypeScript. Среди топиков снимка есть depth-estimation и webgpu. В снимке GitHub API на 02.12.2026, ~06:24 МСК: 613 звёзд, последний push 02.12.2026, 06:06 МСК, репозиторий не архивный.</p>
+
+    <h2>wechat-notify-agent: шлюз уведомлений в WeChat</h2>
+    <p><a href="https://github.com/xuliang2024/wechat-notify-agent">xuliang2024/wechat-notify-agent</a> в описании API — шлюз уведомлений WeCom и WeChat, открытая замена Server酱 и PushPlus: одно HTTP-сообщение от Claude Code или AI-агента доходит до личного WeChat. README называет проект WeCom Notify и описывает самохостинг: один раз задаются учётные данные приложения WeCom или webhook группового робота, дальше выдаётся ключ с префиксом <code>wk_live_</code>. Вызов — <code>POST /v1/messages</code> с <code>Bearer</code>. Схема в README: Starlette принимает запрос, ставит его в очередь PostgreSQL и отвечает 202, воркер забирает аренду и шлёт сообщение в официальный канал WeCom, плагин WeChat показывает его в личном WeChat. README пишет, что Redis и отдельная очередь не нужны: Python и PostgreSQL, в диаграмме — PostgreSQL 16 и <code>SKIP LOCKED</code>. Состояния в README: <code>queued</code>, <code>sending</code>, <code>sent</code>, <code>partial</code>, <code>failed</code>, <code>dead</code>. Повтор закрывает <code>Idempotency-Key</code>, плюс окно против дублей 15 минут. Лимит по умолчанию в README — 20 сообщений в минуту на одного получателя. Ошибка приходит объектом <code>error</code> с полями <code>code</code>, <code>message</code>, <code>detail</code> и <code>fix</code>. Два канала README различает так: своё приложение WeCom по <code>userid</code> или <code>@all</code> и webhook группового робота; для webhook README требует домен <code>qyapi.weixin.qq.com</code>. Секреты README описывает как AES-256-GCM, ключ API хранится хешем. Запуск в README — <code>docker compose up -d</code>, проверка <code>GET /healthz</code>, консоль на порту 8000 по пути <code>/console</code>. Отдельное условие README: публичный IP сервера нужно внести в доверенные IP приложения WeCom, иначе создание канала и отправка возвращают <code>IP_NOT_TRUSTED</code>, errcode <code>60020</code>. В списке проверок README — 76 автоматических тестов на временной PostgreSQL и имитации WeCom в памяти; README пишет, что эти тесты реальных сообщений не отправляют. Рядом README указывает опытную станцию <a href="https://botcall.me">botcall.me</a>. Смотреть тем, кто хочет хук Claude Code, Codex, Cursor или CI довести до личного WeChat со своего сервера. Лицензия в снимке API — MIT. Язык в API — Python. Среди топиков снимка есть ai-agent, claude-code, codex и cursor. В снимке GitHub API на 02.12.2026, ~06:24 МСК: 135 звёзд, последний push 01.12.2026, 14:52 МСК, репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает четыре репозитория. Unlimited-SVG — мультимодальная модель Baidu: изображение 2048 × 2048 уходит в редактируемый SVG, на входе 1024 визуальных токена, на токене около 0.5B активных параметров, инференс README описывает на x86-64 Linux с GPU BF16, пути Transformers и vLLM, по умолчанию жадная генерация; лицензия MIT, язык Python. Сравнение с внешними API в README — формулировка README. open-daytona поднимает песочницы агентов на Slurm через gVisor в user namespace и отдаёт их немодифицированному Daytona Python SDK; Python 3.9+, стандартная библиотека; README отдельно пишет, что проект не связан с Daytona Platforms, Inc. Числа Harbor (78 из 89) и медиана готовности 4,0 с против 32,1 с у hosted — из таблиц README, прогон 1 536 эпизодов там без модели и без GPU. Границы README: нет входящих портов, нет Docker-in-Docker, GPU только NVIDIA на одном узле, шлюз по HTTP на доверенной сети. Лицензия Apache-2.0, язык Python, среди топиков есть llm-agents. img-auto-parallax ставится как WebComponent на место <code>&lt;img&gt;</code>, эффект на устройстве через vgpu; по обычному HTTP элемент остаётся обычной картинкой, на iOS нужен жест для гироскопа. В NOTICE.md в комплекте Depth Anything V2 Small (Apache-2.0) и FastDepth (MIT); лицензия репозитория MIT, язык TypeScript. wechat-notify-agent — самохостинг-шлюз на Python и PostgreSQL: <code>POST /v1/messages</code> от агента или CI уходит в WeCom и дальше в личный WeChat; ключ с префиксом <code>wk_live_</code>, состояния доставки, <code>Idempotency-Key</code>, доверенный IP приложения обязателен. Лицензия MIT, язык Python. Ни один из четырёх на момент снимка не был архивным. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Снимок GitHub API: 02.12.2026, ~06:24 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Снимок GitHub API: 02.12.2026, ~06:24 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
