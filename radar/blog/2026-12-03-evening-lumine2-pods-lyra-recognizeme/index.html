@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Lumine 2, Pods, Lyra и RecognizeMe, вечер 3 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор LumineResearch/Lumine2, superultrainc/pods, luka0x12/Lyra и RyouDYFZ/RecognizeMe. Звёзды, лицензии и дата push сняты с GitHub 3 декабря 2026, ~21:29 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-03-evening-lumine2-pods-lyra-recognizeme/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-03-evening-lumine2-pods-lyra-recognizeme/">
+  <meta property="og:title" content="Lumine 2, Pods, Lyra и RecognizeMe: вечер 3 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 3 декабря 2026, вечер: игровой агент на одном GPU, AirPods на Linux, модель на 326 млн параметров с нуля и разблокировка Mac лицом",
+        "datePublished": "2026-12-03",
+        "dateModified": "2026-12-03",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-03-evening-lumine2-pods-lyra-recognizeme/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Lumine2, pods, Lyra и RecognizeMe. Снимок GitHub API: 03.12.2026, ~21:29 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Снимок GitHub API: 03.12.2026, ~21:29 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "3 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-03-evening-lumine2-pods-lyra-recognizeme/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">3 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · снимок GitHub API</p>
+    <h1>GitHub Radar — 3 декабря 2026, вечер: игровой агент на одном GPU, AirPods на Linux, модель на 326 млн параметров с нуля и разблокировка Mac лицом</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. У <a href="https://github.com/LumineResearch/Lumine2">LumineResearch/Lumine2</a> и <a href="https://github.com/superultrainc/pods">superultrainc/pods</a> поле <code>description</code> в API пустое. Заголовок README Lumine 2 называет проект первым агентом общего назначения, который проходит полные AAA-игры: он смотрит на экран, играет клавиатурой и мышью и при необходимости думает, как человек. README Pods начинается с фразы AirPods on Linux, made by Superwhisper: батарея каждого наушника и кейса, режимы шумоподавления и микрофон, который не переключает воспроизведение в профиль гарнитуры. <a href="https://github.com/luka0x12/Lyra">luka0x12/Lyra</a> в описании API — декодер-трансформер на 326 млн параметров, обученный с нуля на 6,4 млрд токенов на одной RTX 3060 Ti, с полным контуром предобучения, SFT и инференса. <a href="https://github.com/RyouDYFZ/RecognizeMe">RyouDYFZ/RecognizeMe</a> в описании API — Unlock your Mac with a glance, в конце строки эмодзи глаза. README уточняет: локальное распознавание лица на экране блокировки для Mac на Apple silicon. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Снимок GitHub API: 03.12.2026, ~21:29 МСК.</p>
+
+    <h2>Снимок на 3 декабря 2026</h2>
+    <p class="meta">Снимок GitHub API: 03.12.2026, ~21:29 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 03.12.2026, ~21:29 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/LumineResearch/Lumine2">LumineResearch/Lumine2</a></td>
+          <td>Игровой агент на Qwen3.5-9B: смотрит экран и отдаёт клавиши и мышь</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>511</td>
+          <td>03.12.2026, 06:17 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/superultrainc/pods">superultrainc/pods</a></td>
+          <td>AirPods на Linux: батарея, шумодав и микрофон без профиля гарнитуры</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>342</td>
+          <td>03.12.2026, 06:13 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/luka0x12/Lyra">luka0x12/Lyra</a></td>
+          <td>Декодер на 326 млн параметров: предобучение, SFT и чат с одной RTX 3060 Ti</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>227</td>
+          <td>03.12.2026, 18:20 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/RyouDYFZ/RecognizeMe">RyouDYFZ/RecognizeMe</a></td>
+          <td>Локальное распознавание лица на экране блокировки Mac с Apple silicon</td>
+          <td>Swift</td>
+          <td>GPL-3.0</td>
+          <td>221</td>
+          <td>03.12.2026, 18:37 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, признак форка, топики, адрес репозитория. Снимок GitHub API: 03.12.2026, ~21:29 МСК. Архивными эти четыре репозитория на момент снимка не были. Форками в том же снимке они тоже не были. Лицензии в API: Apache-2.0 у Lumine2, MIT у pods, Apache-2.0 у Lyra, GPL-3.0 у RecognizeMe. У всех четырёх список топиков в снимке пуст. Поле homepage у всех четырёх пустое. Поле <code>description</code> у Lumine2 и pods в снимке пустое. Поле <code>created_at</code>: Lumine2 — 2026-11-30T13:16:58Z, это 30.11.2026, 16:16 МСК; pods — 2026-11-27T18:33:39Z, это 27.11.2026, 21:33 МСК; Lyra — 2026-12-02T20:52:39Z, это 02.12.2026, 23:52 МСК; RecognizeMe — 2026-12-01T10:20:31Z, это 01.12.2026, 13:20 МСК. Поле <code>pushed_at</code> в снимке записано в UTC, в таблице оно переведено в МСК (UTC+3): Lumine2 — 2026-12-03T03:17:47Z, это 03.12.2026, 06:17 МСК; pods — 2026-12-03T03:13:35Z, это 03.12.2026, 06:13 МСК; Lyra — 2026-12-03T15:20:21Z, это 03.12.2026, 18:20 МСК; RecognizeMe — 2026-12-03T15:37:50Z, это 03.12.2026, 18:37 МСК. Ветка по умолчанию в снимке у всех четырёх — <code>main</code>. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>Lumine 2: экран, клавиатура и одна видеокарта</h2>
+    <p><a href="https://github.com/LumineResearch/Lumine2">LumineResearch/Lumine2</a> в снимке API без описания. Заголовок README — Lumine 2: The First Generalist Agent that Completes Full-Length AAA Games. Дальше README пишет, что агент смотрит на экран, играет клавиатурой и мышью и думает, когда это нужно. База README — Qwen3.5-9B: наблюдение 720p на 5 Гц, действия клавиатуры и мыши на 30 Гц, память SASH на двух масштабах времени. README расшифровывает SASH так: до 24 секунд последних кадров и до 15 эпизодов рассуждения внутри окна 128K. Движок README называет своим и пишет, что он укладывается в одну RTX 5090 D v2 рядом с игрой, с пиком 14,1 ГБ видеопамяти и средними 136 мс на шаг, пока рядом запущен Genshin Impact. Список прохождений README: основная история Cyberpunk 2077 за 23,7 часа, Marvel’s Spider-Man 2 примерно за 23 часа, сюжет Мондштадта в Genshin Impact за 14,3 часа с Adventure Rank 19, персонаж World of Warcraft до 31 уровня за 21 час. Там же README пишет про нулевой перенос на дополнение Cyberpunk 2077: Phantom Liberty и про 35 оценённых игр, из них 14 не виденных на обучении. Открытыми README называет сервер в каталоге <code>server/</code>, клиент Windows в <code>client/</code>, 8 788 часов данных по 134 играм на Hugging Face и два набора весов, Lumine2 и Lumine2-EN. Сервер README требует Linux <code>x86_64</code>, Ubuntu 22.04 или 24.04 либо WSL2, Python 3.13, CUDA 13.0 или 13.3. Адаптированными и проверенными README называет только RTX 5090 и H100 и не гарантирует работу на других GPU. Клиент — Windows 10 или 11, Python 3.10 и выше. Старт сервера в README: <code>bash install.sh</code>, затем <code>bash start.sh --idle-reset-secs 3600</code>, признак готовности — строка Uvicorn на порту 8000. Режим по умолчанию README называет Adaptive Thinking, флаг <code>--no-reasoning</code> оставляет только действия и помечает его как режим для тестов. Чтобы повторить скорость из технического отчёта, README просит выставить <code>KV_CACHE_DTYPE=bf16</code> до старта. Клиент README ставит через <code>client/install.ps1</code> и запускает <code>run.py</code> с <code>MODEL_API_URL</code>, именем процесса, промптом игры и инструкцией. Готовые промпты README кладёт для Genshin Impact, Cyberpunk 2077 и Marvel’s Spider-Man 2, на китайском и английском. Остановка README — Ctrl+F12 или Ctrl+C. Один шаг README описывает как 200 мс: <code>dx dy wheel</code> и шесть кусков клавиш по 33 мс, словарь — 85 клавиш. Таблица README для локальной RTX 5090 D v2 даёт 156 мс на шаг полного контекста, 4,79× к BF16, пик 14,1 ГБ, средние 136 мс и 99,6% действий внутри 200 мс. Это числа README, не замер этого выпуска. README ссылается на страницу проекта lumine2-ai.org и на технический отчёт arXiv:2612.02332. Раздел Safety прямо пишет, что ввод идёт событиями ОС и не заперт в окне игры, сервер без аутентификации слушает <code>0.0.0.0</code>, а агента README не предназначает для чита в онлайн-мультиплеере и для автоматизации, которая нарушает правила игры. Смотреть тем, кто готов к связке RTX 5090 или H100 и читает это предупреждение до запуска клиента. Лицензия в снимке API — Apache-2.0. README относит код, документацию и веса к Apache License 2.0, а датасет Lumine2-data — к CC BY 4.0. Язык репозитория — Python. Список топиков в снимке пуст. В снимке GitHub API на 03.12.2026, ~21:29 МСК: 511 звёзд, последний push 03.12.2026, 06:17 МСК, репозиторий не архивный.</p>
+
+    <h2>Pods: микрофон AirPods без провала в гарнитуру</h2>
+    <p><a href="https://github.com/superultrainc/pods">superultrainc/pods</a> в снимке API без описания. Шапка README: AirPods on Linux, made by Superwhisper. README перечисляет батарею каждого наушника и кейса, режимы Off, Transparency, Adaptive и Noise Cancellation, Conversation Awareness, One-Bud ANC, определение уха и микрофон, который включается сразу и не роняет качество музыки. Команда установки README — <code>curl -fsSL https://github.com/superultrainc/pods/releases/latest/download/install.sh | sh</code>, для x86-64 и ARM64. Демон README называет <code>podsd.service</code>, это user-юнит systemd, не root. На хосте, где systemd не даёт непривилегированному пользовательскому пространству имён монтировать файловые системы, README приводит Ubuntu 24.04 по умолчанию: служба всё равно стартует, но без этой песочницы файловой системы. Микрофон README описывает отдельно: обычный профиль гарнитуры не запрашивается, звук читается собственным протоколом AirPods и отдаётся в PipeWire источником на 64 кГц, так что запись не снимает воспроизведение с A2DP. Буфер README — 75 мс для диктовки и 85 мс для общего потока. Команды <code>pods set microphone off</code> и <code>always</code> README ставит рядом. Скорость README подписывает как границы тестов, не как лучший случай: смена Adaptive noise — в пределах 100 мс, смена режима со стебля и батарея по эфиру — в пределах секунды, первый звук при входе в уже идущий общий поток — меньше 100 мс. Первые четыре границы README относит к CI на симулированных AirPods, две последние — к ручному прогону на настоящих наушниках в <code>docs/hardware-tests.md</code>. Это формулировки README, не замер этого выпуска. Панели README: Omarchy, GNOME Shell 46–51, KDE Plasma 6, трей Waybar и любой StatusNotifierItem. Установщик README ищет <code>pacman</code>, <code>apt-get</code>, <code>dnf</code> или <code>zypper</code> и ставит PipeWire, слой PulseAudio и BlueZ. Список выпусков README: Arch, Omarchy и CachyOS; Ubuntu 24.04 и новее, Linux Mint 22 и новее, Debian 13 и новее; Fedora 40 и новее, RHEL, AlmaLinux, Rocky Linux и CentOS Stream 10; openSUSE Tumbleweed; NixOS через flake. Бинарники README собраны под glibc 2.39 и новее. Для батареи кейса и автоподключения README просит <code>Experimental = true</code> в <code>/etc/bluetooth/main.conf</code>. CLI README: <code>pods status</code>, <code>pods watch</code>, <code>pods set noise anc</code>, шина <code>com.superwhisper.Pods</code>. Раздел credits ссылается на Kavish Devar и <a href="https://github.com/librepods-org/librepods">LibrePods</a> за разбор протокола. Контуры наушников README берёт со страницы Apple и выносит их из MIT. Смотреть тем, кто носит AirPods на Linux и заранее включает экспериментальный BlueZ. Лицензия в снимке API — MIT. README тоже подписывает исходники MIT. Язык репозитория — Rust. Список топиков в снимке пуст. В снимке GitHub API на 03.12.2026, ~21:29 МСК: 342 звезды, последний push 03.12.2026, 06:13 МСК, репозиторий не архивный.</p>
+
+    <h2>Lyra: предобучение на 8 ГБ видеопамяти</h2>
+    <p><a href="https://github.com/luka0x12/Lyra">luka0x12/Lyra</a> в описании API — декодер-трансформер на 326 млн параметров, обученный с нуля на 6,4 млрд токенов на одной RTX 3060 Ti, с полным контуром предобучения, SFT и инференса. README повторяет размер и число токенов и добавляет 8 ГБ видеопамяти у той же карты. Автора README называет 14-летним и пишет, что он из Сербии. Это формулировка README, не проверка личности в этом выпуске. Предобучение README подписывает как PTL-1: 195 312 шагов, смесь FineWeb-Edu 70%, Cosmopedia v2 20% и Python-Edu 10%, валидационный лосс 2,32 ната, перплексия 10,19. SFT README называет Second Voice: около 78 тысяч примеров, батчи по длине и маска лосса только на ответах ассистента. Железо README — одна RTX 3060 Ti и 32 ГБ оперативной памяти, около 10 000 ток/с на предобучении, около 180 часов и около 57 кВт⋅ч. Это числа README, не замер этого выпуска. Файлы README раскладывает так: <code>model.py</code> с RMSNorm, SwiGLU, QK-norm и масштабом остатка, <code>data.py</code>, <code>train.py</code>, <code>sft_data.py</code>, <code>instruct.py</code>, <code>chat.py</code>, <code>generate.py</code>, <code>pretrain_test.py</code> и <code>tools/export_release.py</code>. Журнал поломок README выносит в <code>docs/architecture.md</code> и в самом README кратко называет четыре случая: лосс на панели был в 8 раз выше из-за деления аккумулятора, <code>--resume</code> поднимал старый <code>best.pt</code> и выбрасывал часы счёта, CUDA graphs вместе с <code>set_to_none=True</code> роняли память, а на 1,5 млрд токенов базовая модель ещё путала факты. Для чата без своего обучения README клонирует не этот GitHub-репозиторий, а <a href="https://huggingface.co/luka0x12/Lyra-326M-Instruct">luka0x12/Lyra-326M-Instruct</a>, ставит <code>torch</code>, <code>sentencepiece</code>, <code>safetensors</code> и <code>numpy</code> и запускает <code>python chat.py</code>. Базовые веса README кладёт отдельно, в luka0x12/Lyra-326M-base. Свой файл личности <code>data/sft/lyra_sft.jsonl</code> README оценивает в 1 000 примеров. Смотреть тем, кто хочет прочитать весь цикл на одной потребительской карте и заранее разделяет лицензию кода и лицензию весов. Лицензия в снимке API — Apache-2.0. README делит её: код — Apache-2.0, веса — CC-BY-NC-4.0, потому что в SFT входят DailyDialog (CC BY-NC-SA 4.0) и некоммерческие части Tulu-3, файл <code>lyra_sft.jsonl</code> — CC0. В таблицу снимка поставлено значение API, Apache-2.0. Язык репозитория — Python. Список топиков в снимке пуст. В снимке GitHub API на 03.12.2026, ~21:29 МСК: 227 звёзд, последний push 03.12.2026, 18:20 МСК, репозиторий не архивный.</p>
+
+    <h2>RecognizeMe: лицо остаётся на этом Mac</h2>
+    <p><a href="https://github.com/RyouDYFZ/RecognizeMe">RyouDYFZ/RecognizeMe</a> в описании API — Unlock your Mac with a glance, в конце строки эмодзи глаза. README уточняет продукт: локальное приложение распознавания лица для экрана блокировки на Mac с Apple silicon и камерой, macOS 15 или новее. Для macOS 26 и новее README пишет стиль Liquid Glass у кольца регистрации и кнопок, для macOS 15 — полупрозрачный запасной вид. Установщик README — <code>.pkg</code> со страницы Releases. Он кладёт <code>/Applications/RecognizeMe.app</code> и панель <code>/Library/PreferencePanes/RecognizeMe.prefPane</code> в System Settings. Проверку подписи релиза README даёт командой <code>spctl -a -vv /Applications/RecognizeMe.app</code>. Сценарий README: камера и Accessibility, пароль входа в локальный Keychain, основное лицо и по желанию запасное. На экране блокировки HUD опускается от выреза или от верхнего края. Опция Delay unlock after locking screen по README включена по умолчанию: после ручной блокировки приложение ждёт, пока лица не будет 1,5 секунды, либо нажатия клавиши или клика. Пробуждение из сна и выход из заставки это ожидание пропускают. При совпадении лица README описывает ввод пароля из Keychain по символам как события Unicode и нажатие Return, только если поле пароля <code>loginwindow</code> в фокусе и пустое. Лимит несовпадений README — от 1 до 10, по умолчанию 5. Отдельное окно повторной аутентификации Touch ID или паролем по README по умолчанию выключено. Камера на пустом экране останавливается через 1, 2 или 5 минут, по умолчанию через 2. Постепенная эволюция шаблона README держит исходный слепок и отвергает обновление, если сходство с оригиналом падает ниже порога от 0,75 до 0,95, по умолчанию 0,85. Раздел безопасности README пишет, что распознавание, антиспуф, шифрование шаблонов и Keychain остаются на Mac, биометрия и телеметрия не уходят в сеть, единственный исходящий запрос — лента обновлений Sparkle 2 на GitHub Releases. Кадры лица README не пишет на диск, на диске лежат шаблоны AES-256-GCM. Камера README — обычное 2D RGB, на экране блокировки только встроенная камера Mac или дисплея Apple. README прямо пишет, что без глубины и инфракрасного датчика повтор с безрамочного монитора или 3D-маска остаются риском, и что это удобство, а не замена Touch ID, FileVault или пароля macOS. С Apple проект README не аффилирует. После холодной перезагрузки с FileVault README просит один обычный ввод пароля: агент стартует только после первого входа. Сборка README требует Xcode 27 и новее, проект в формате Xcode 27, API SDK macOS 26 и 27. Sparkle подключается через Swift Package Manager, в README пин <code>2.10.1</code>. Веса CoreML и подмодуль AntiSpoofLiveness README берёт через Git LFS. Команды сборки README — два вызова <code>xcodebuild</code> для схем RecognizeMe и RecognizeMeSettings и <code>bash Packaging/build_pkg.sh</code>. Статус без секретов README печатает флагом <code>--status</code>. Смотреть тем, кто хочет локальный вход лицом на Apple silicon и читает развилку лицензий до установки <code>.pkg</code>. Лицензия в снимке API — GPL-3.0. README сужает её: исходники приложения, панели и скриптов — GPL-3.0-only, веса AntiSpoofLiveness и FacePrintArcFace — отдельные некоммерческие условия, а собранный релиз целиком README называет строго некоммерческим. В таблице снимка стоит значение API, GPL-3.0. Язык репозитория — Swift. Список топиков в снимке пуст. В снимке GitHub API на 03.12.2026, ~21:29 МСК: 221 звезда, последний push 03.12.2026, 18:37 МСК, репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, собирает четыре репозитория. Lumine 2 — игровой агент поверх Qwen3.5-9B: 720p на 5 Гц, действия на 30 Гц, память SASH до 24 секунд кадров и 15 эпизодов, сервер на Python 3.13 под CUDA 13.0 или 13.3. README называет адаптированными и проверенными только RTX 5090 и H100 и приводит для локальной RTX 5090 D v2 пик 14,1 ГБ и средние 136 мс на шаг. Прохождения Cyberpunk 2077, Spider-Man 2, Genshin Impact и World of Warcraft README даёт часами. Эти числа — формулировка README. Там же README предупреждает, что ввод идёт на уровне ОС, сервер без аутентификации слушает <code>0.0.0.0</code>, а онлайн-мультиплеер и обход правил игры в назначение не входят. Поле описания в API пустое. Лицензия в API — Apache-2.0, README ту же лицензию ставит на код и веса, датасет — CC BY 4.0. Язык Python, топиков в снимке нет. Pods поднимает AirPods на Linux: батарея, четыре режима прослушивания, микрофон в PipeWire на 64 кГц без профиля гарнитуры, демон <code>podsd.service</code> от пользователя. README ограничивает бинарники glibc 2.39 и новее и просит экспериментальный BlueZ для батареи кейса. Границы задержек README относит к CI и к ручному прогону в <code>docs/hardware-tests.md</code>. Поле описания в API пустое. Лицензия MIT, язык Rust. Lyra — декодер на 326 млн параметров и 6,4 млрд токенов на одной RTX 3060 Ti с 8 ГБ по README. Предобучение README считает как 195 312 шагов и лосс 2,32 ната, SFT — около 78 тысяч примеров, стену времени — около 180 часов и около 57 кВт⋅ч. Чат README запускает из весов на Hugging Face, не из клона этого репозитория. Лицензия в API — Apache-2.0, README оставляет её коду, а веса переводит в CC-BY-NC-4.0. Язык Python. RecognizeMe вводит пароль macOS с экрана блокировки по лицу, локально, на Apple silicon и macOS 15 или новее. README требует Xcode 27 для сборки, хранит шаблоны в AES-256-GCM и прямо пишет, что обычная RGB-камера не заменяет датчик глубины, а продукт не заменяет Touch ID. Лицензия в API — GPL-3.0, README ставит GPL-3.0-only на свой код и называет собранный <code>.pkg</code> некоммерческим из-за весов моделей. Язык Swift. Ни один из четырёх на момент снимка не был архивным и не был форком. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Снимок GitHub API: 03.12.2026, ~21:29 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Снимок GitHub API: 03.12.2026, ~21:29 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
