@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Forma, Huncrow, ane-native и limn, утро 3 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор wrong-nebula/forma, Licoy/huncrow, paoloanzn/ane-native и ekesti/limn. Звёзды, лицензии и дата push сняты с GitHub 3 декабря 2026, ~06:31 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-03-morning-forma-huncrow-ane-limn/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-03-morning-forma-huncrow-ane-limn/">
+  <meta property="og:title" content="Forma, Huncrow, ane-native и limn: утренний выпуск 3 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 3 декабря 2026, утренний выпуск: 3D-движок для агентов, нативный редактор на Go, инференс на Apple Neural Engine и лексическая подсветка синтаксиса",
+        "datePublished": "2026-12-03",
+        "dateModified": "2026-12-03",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-03-morning-forma-huncrow-ane-limn/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор forma, huncrow, ane-native и limn. Снимок GitHub API: 03.12.2026, ~06:31 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Снимок GitHub API: 03.12.2026, ~06:31 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "3 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-03-morning-forma-huncrow-ane-limn/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">3 декабря 2026, утро · 06:00 МСК · Сергей Снежко · снимок GitHub API</p>
+    <h1>GitHub Radar — 3 декабря 2026, утренний выпуск: 3D-движок для агентов, нативный редактор на Go, инференс на Apple Neural Engine и лексическая подсветка синтаксиса</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/wrong-nebula/forma">wrong-nebula/forma</a> в описании API — pure-Rust rewrite of headless Blender на 1.2 MB для AI-агентов: 3D B-rep, CLI и MCP-сервер. <a href="https://github.com/Licoy/huncrow">Licoy/huncrow</a> в описании API — лёгкий редактор кода на чистом Go без WebView для macOS, Windows и Linux, со встроенными LSP, графом Git, предпросмотром Markdown и терминалом. <a href="https://github.com/paoloanzn/ane-native">paoloanzn/ane-native</a> в описании API — библиотека инференса на Apple Neural Engine. <a href="https://github.com/ekesti/limn">ekesti/limn</a> в описании API — быстрый синхронный лексический подсветчик синтаксиса без зависимостей: один механизм, компактный и самодостаточный. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Снимок GitHub API: 03.12.2026, ~06:31 МСК.</p>
+
+    <h2>Снимок на 3 декабря 2026</h2>
+    <p class="meta">Снимок GitHub API: 03.12.2026, ~06:31 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 03.12.2026, ~06:31 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/wrong-nebula/forma">wrong-nebula/forma</a></td>
+          <td>Полиэдральный 3D-движок на Rust для агентов: CLI, WASM и MCP</td>
+          <td>Rust</td>
+          <td>GPL-3.0</td>
+          <td>1265</td>
+          <td>03.12.2026, 03:57 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Licoy/huncrow">Licoy/huncrow</a></td>
+          <td>Нативный редактор кода на Go без WebView: LSP, Git, терминал</td>
+          <td>Go</td>
+          <td>AGPL-3.0</td>
+          <td>136</td>
+          <td>03.12.2026, 06:22 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/paoloanzn/ane-native">paoloanzn/ane-native</a></td>
+          <td>Инференс на Apple Neural Engine из C и C++</td>
+          <td>C++</td>
+          <td>BSD-3-Clause</td>
+          <td>202</td>
+          <td>02.12.2026, 18:48 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/ekesti/limn">ekesti/limn</a></td>
+          <td>Лексическая подсветка синтаксиса без зависимостей, одни токены в нескольких рантаймах</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>91</td>
+          <td>02.12.2026, 20:52 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, признак форка, топики, адрес репозитория. Снимок GitHub API: 03.12.2026, ~06:31 МСК. Архивными эти четыре репозитория на момент снимка не были. Форками в том же снимке они тоже не были. Лицензии в API: GPL-3.0 у forma, AGPL-3.0 у huncrow, BSD-3-Clause у ane-native, MIT у limn. У forma среди топиков снимка есть ai-agents, mcp, cad, gltf, step и 3d. У huncrow — code-editor, developer-tools, lsp, mygo, git и terminal. У limn — syntax-highlighting, language-detection, typescript, rust, go, zig и c. У ane-native список топиков в снимке пуст. Поле homepage: у huncrow — <a href="https://huncrow.com">https://huncrow.com</a>, у ane-native — ane-native.dev, у limn — <a href="https://ekesti.github.io/limn/">https://ekesti.github.io/limn/</a>, у forma поле homepage пустое. Поле <code>created_at</code>: forma — 2026-12-02T18:09:07Z, это 02.12.2026, 21:09 МСК; huncrow — 2026-11-30T08:05:57Z, это 30.11.2026, 11:05 МСК; ane-native — 2026-12-01T09:45:11Z, это 01.12.2026, 12:45 МСК; limn — 2026-11-28T20:09:50Z, это 28.11.2026, 23:09 МСК. Поле <code>pushed_at</code> в снимке записано в UTC, в таблице оно переведено в МСК (UTC+3): forma — 2026-12-03T00:57:40Z, это 03.12.2026, 03:57 МСК; huncrow — 2026-12-03T03:22:49Z, это 03.12.2026, 06:22 МСК; ane-native — 2026-12-02T15:48:20Z, это 02.12.2026, 18:48 МСК; limn — 2026-12-02T17:52:47Z, это 02.12.2026, 20:52 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>Forma: 3D-труба для агента вместо bpy</h2>
+    <p><a href="https://github.com/wrong-nebula/forma">wrong-nebula/forma</a> в описании API — pure-Rust rewrite of headless Blender объёмом 1.2 MB: 3D B-rep modeling engine, CLI и MCP-сервер для AI-агентов. Шапка README называет другой объём: ~1.7 MB native / ~0.8 MB WASM, чистый Rust, headless-движок полиэдрального 3D для агентов, те же три входа — CLI, WASM и MCP. README пишет, что Forma заменяет у headless Blender работу агента с сеткой, булевыми операциями и студийным превью: один бинарник вместо стека 953 MB и скриптов <code>bpy</code>. Язык в README — декларативный Forma-Pipe, пример цепочки <code>box | bevel | shell | cut</code>. Селекторы README перечисляет словами, без целочисленных индексов вершин: <code>vertical</code>, <code>top_rim</code>, <code>bottom_rim</code>, <code>outer_rim</code>, <code>top</code>, <code>sides</code>. Ядро README описывает как полиэдральную сетку двойной точности, BVH-локальные булевы операции, bevel с сохранением колец, shell, Catmull-Clark, <code>pipe</code>, <code>loft</code>, винтовую <code>thread</code>, <code>sweep</code>, <code>text3d</code> и линейный или радиальный pattern. Рендер README называет встроенным и без GPU: четыре вида Front / Right / Top / Iso в PNG и чертёж SVG 1200×900 командой <code>forma draw</code>. Импорт README указывает для <code>.glb</code>, <code>.obj</code> и <code>.stl</code>. Экспорт — <code>.glb</code>, фасетный STEP ISO 10303-21 без аналитических цилиндров и NURBS, <code>.3mf</code>, <code>.stl</code>, <code>.obj</code>, <code>.svg</code>, <code>.png</code> и <code>.blend</code> через необязательный мост в Blender. Отдельный крейт <code>forma-server</code> README описывает как opt-in HTTP/1.1 и пишет, что на CLI, <code>forma-mcp</code> и npm/WASM-бандл он не влияет. Для агента README даёт четыре входа: <a href="https://github.com/wrong-nebula/forma/blob/main/SKILL.md">SKILL.md</a>, <a href="https://github.com/wrong-nebula/forma/blob/main/llms.txt">llms.txt</a>, <a href="https://github.com/wrong-nebula/forma/blob/main/AGENTS.md">AGENTS.md</a> и грамматику <code>grammar/forma_pipe.gbnf</code>. MCP в README — четыре инструмента, <code>eval</code>, <code>inspect</code>, <code>tx</code> и <code>export</code>, команда запуска <code>npx -y -p forma-3d forma-3d-mcp</code>. Пакет npm README называет <code>forma-3d</code>. Сводная таблица README сравнивает stock headless Blender 5.3 (<code>bpy</code>) и Forma: холодный старт eval с экспортом GLB — 1 306,8 мс против 16,9 мс (в той же ячейке 5,4 мс для batch flange), токены завершения в среднем по 12 моделям — 294 661 против 84 551, pass rate — 79,1% против 95,5–100%, объём — 953 MB против ~1,7–1,8 MB native и ~0,8 MB WASM, пик RSS — 223 MB против ~6–14 MB, в скобках 6,1 MB на macOS и 13,5 MB на Linux, бюджет схемы MCP — 789 токенов <code>o200k</code> на 4 инструмента. Строка aggregate той же таблицы README подписана как 67 парных прогонов и делит pass на P@1 / P@3: 55,2% · 79,1% у <code>bpy</code> и 67,2% · 95,5% у Forma, среднее объёмное IoU 0,768 против 0,944, сокращение completion-токенов 3,49×. Методика README указывает в <code>docs/EXTENDED_BENCHMARK_REPORT.md</code> и <code>docs/VERIFICATION_REPORT.md</code>. Это числа README, не замер этого выпуска. Объём 1.2 MB есть только в описании API; шапка и таблица README пишут другие величины. Смотреть тем, кто хочет отдать агенту декларативную 3D-трубу и готов к GPL. Лицензия в снимке API — GPL-3.0. README подписывает файл LICENSE как GPL-3.0-or-later. Язык репозитория — Rust. Среди топиков снимка есть ai-agents и mcp. В снимке GitHub API на 03.12.2026, ~06:31 МСК: 1265 звёзд, последний push 03.12.2026, 03:57 МСК, репозиторий не архивный.</p>
+
+    <h2>Huncrow: редактор на Go без WebView</h2>
+    <p><a href="https://github.com/Licoy/huncrow">Licoy/huncrow</a> в описании API — быстрый лёгкий редактор кода, отрисованный на чистом Go без WebView, для macOS, Windows и Linux, со встроенными LSP, графом Git, предпросмотром Markdown и терминалом. README повторяет это и пишет, что приложение собрано на <a href="https://github.com/egoist/mygo">mygo</a>. README выводит имя из hunger crow: голодная ворона, которая хочет открыть файлы в один миг. Редактор README описывает так: панели рядом с перетаскиваемой границей, вкладки с закреплением, кодировки UTF-8, UTF-8 BOM, UTF-16 LE/BE, GBK, GB18030, Big5, Shift-JIS и Latin-1, перевод строки LF или CRLF, автоопределение отступа. Файлы больше 20 МиБ README открывает только для чтения, файлы больше 256 МиБ отклоняет. Рядом README называет определение бинарных файлов, diff конфликта с диском и нативный просмотр PNG, JPEG, GIF, WebP, BMP, ICO и SVG. Клиент LSP README перечисляет заранее настроенным для Go (<code>gopls</code>), TypeScript и JavaScript (<code>typescript-language-server</code>), Python (<code>pyright</code>), Rust (<code>rust-analyzer</code>) и C/C++ (<code>clangd</code>), плюс свои серверы в <code>settings.json</code>. Если сервер не найден, README обещает подсказку установки. Поиск README собирает в одну строку Omnibar: файлы, команды через <code>&gt;</code>, символы через <code>@</code>, строка через <code>:</code>, поиск по проекту через <code>#</code>. Git README описывает как панель статуса, stage и unstage, коммит, ветки, push, pull, fetch и sync, граф коммитов в несколько дорожек и diff рабочего дерева, индекса, коммита и конфликта с диском. Перед отменой изменений README пишет про локальную резервную копию. Предпросмотр Markdown README называет нативным, без WebView: таблицы, списки задач, цитаты, картинки и подсветка в блоках кода. Терминал — нативный PTY в нижней панели, несколько сессий, палитра ANSI из 16 цветов. Для путей <code>\wsl.localhost</code> README пишет, что папка открывается на месте, Git и языковые серверы работают внутри дистрибутива, терминал стартует в нём же. Тем README перечисляет 17, среди них Huncrow, GitHub, Catppuccin, Tokyo Night, Gruvbox, Nord и Dracula, и отдельно импорт цветовых тем VS Code из локального JSON или VSIX, с Open VSX, из Visual Studio Marketplace или по прямому URL. Языки интерфейса README называет так: английский, упрощённый китайский, традиционный китайский и подключаемые JSON-пакеты. Сборки README отдаёт через GitHub Releases: macOS 13 и новее, подписанный и нотаризованный dmg для arm64 и amd64; Windows — установщик exe без прав администратора или переносной zip для x64 и Arm64; Linux — deb, rpm или tar.gz для amd64 и arm64, без WebKitGTK. У каждого релиза README указывает файл <code>SHA256SUMS</code>. Сборка из исходников README требует Go 1.27.4, cgo не нужен, команда разработки — <code>go tool mygo dev</code>. Сайт в поле homepage API — <a href="https://huncrow.com">huncrow.com</a>. Смотреть тем, кто хочет нативный редактор на Go и заранее принимает AGPL. Лицензия в снимке API — AGPL-3.0. README ссылается на GNU Affero General Public License v3.0. Язык репозитория — Go. Среди топиков снимка есть developer-tools, lsp и mygo. В снимке GitHub API на 03.12.2026, ~06:31 МСК: 136 звёзд, последний push 03.12.2026, 06:22 МСК, репозиторий не архивный.</p>
+
+    <h2>ane-native: инференс на Apple Neural Engine</h2>
+    <p><a href="https://github.com/paoloanzn/ane-native">paoloanzn/ane-native</a> в описании API — библиотека инференса на Apple Neural Engine. README уточняет вход: C или C++17, два способа описать вычисление. Без своего MIL граф собирается из операций вроде умножения матриц, сложения и ReLU, SDK сам порождает MIL и упаковывает веса. Со своим MIL в сессию передаётся текст программы и веса; README относит сюда операции, которых нет в сборщике графа, и приводит max pooling. Оба пути README сводит к одной сессии: записать входы, выполнить, прочитать выходы, следующую порцию входов гонять без повторной компиляции. Условия README: Mac на Apple silicon, Apple Command Line Tools, CMake 3.21 или новее. Пример <code>ane_matmul_cpp</code> README приводит с таким выводом: <code>A x B = [19 22; 43 50]</code> и <code>A x I = [1 2; 3 4]</code>. Примеры сложения двух векторов, из C и из рукописного MIL на C++, README приводит со строкой <code>A + B = [5, 0, 3, 5]</code>. Это текст README про примеры, не прогон этого выпуска. Для готового классификатора README отсылает к <code>benchmarks/README.md</code> и к разделу про MobileNetV2; цифры оттуда в этот выпуск не переносились. Подключение README описывает через FetchContent из Releases: CMake сверяет архив с SHA-256 релиза. Локальная установка — <code>find_package(ane-native 0.1 CONFIG REQUIRED)</code> и цель <code>ane::ane_native</code>. Рантайм README называет приватным фреймворком <code>AppleNeuralEngine.framework</code>. Проверенная конфигурация README: M4, macOS 26.7.1 (25G241), Apple clang 21.0.0. Поле homepage в API — ane-native.dev. Смотреть тем, кто пишет C или C++ под Apple silicon и хочет вызов Neural Engine без своего MIL, либо уже держит MIL и готов жить на приватном фреймворке указанной сборки macOS. Лицензия в снимке API — BSD-3-Clause. README называет BSD 3-Clause. Язык репозитория — C++. Список топиков в снимке пуст. В снимке GitHub API на 03.12.2026, ~06:31 МСК: 202 звезды, последний push 02.12.2026, 18:48 МСК, репозиторий не архивный.</p>
+
+    <h2>limn: одна грамматика, несколько рантаймов</h2>
+    <p><a href="https://github.com/ekesti/limn">ekesti/limn</a> в описании API — быстрый синхронный лексический подсветчик синтаксиса без зависимостей, единый, компактный и самодостаточный. README повторяет определение и сразу ставит границу: лексический подсветчик не строит AST и не решает символы между областями видимости. Для семантической подсветки или совпадения со скоупами TextMate в VS Code README отсылает к Tree-sitter или Shiki. Общая спецификация грамматики README компилирует в рантаймы Go, Rust, JS/TS и Zig, плюс готовую библиотеку с ABI C99; токены README называет одинаковыми между целями. В комплекте README указывает 85 языков и 26 тем, офлайн-определение языка, рендер HTML и 24-битный ANSI, потоковую выдачу токенов без копирования. Размер README приводит так: выборочные импорты, около 116 КБ gzip в JS на все 85 языков, 26 тем и офлайн-детектор. Скорость в прозе README — 48–330 МБ/с на сквозном HTML. Таблица README сравнивает limn с Chroma <code>v2.27.0</code>, syntect <code>5.3.0</code> на <code>onig</code>, Prism <code>1.30.0</code>, highlight.js <code>11.12.0</code> и Shiki <code>4.6.0</code> на файлах около 3–4 КБ; воспроизведение README кладёт в <code>docs/benchmarks.md</code>. Это таблица README, не замер этого выпуска. Установка README раскладывает по целям: <code>go get github.com/ekesti/limn</code>, <code>cargo add limn-hl</code>, <code>npm install limn-hl</code>, <code>zig fetch</code> по git-адресу репозитория, C99 — <code>liblimn</code> и <code>limn.h</code> из GitHub Releases, CLI — <code>go install github.com/ekesti/limn/cmd/limn@latest</code>. Площадка README — <a href="https://ekesti.github.io/limn/">ekesti.github.io/limn</a>, то же значение в поле homepage API. Подпись README: Ray (<a href="https://github.com/so1ve">so1ve</a>) и Ekesti Labs, лицензия MIT. Смотреть тем, кому нужна одна лексическая подсветка в Go, Rust, JS и Zig и кто не ждёт от неё разрешения символов. Лицензия в снимке API — MIT. Язык в API — TypeScript. Среди топиков снимка есть syntax-highlighting, rust, go и zig. В снимке GitHub API на 03.12.2026, ~06:31 МСК: 91 звезда, последний push 02.12.2026, 20:52 МСК, репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает четыре репозитория. Forma — полиэдральный 3D-движок на Rust для агентов: язык Forma-Pipe, селекторы граней без индексов вершин, CLI, WASM и MCP из четырёх инструментов <code>eval</code>, <code>inspect</code>, <code>tx</code> и <code>export</code>, пакет npm <code>forma-3d</code>. Описание API говорит про объём 1.2 MB, шапка README — про ~1.7 MB native / ~0.8 MB WASM, сводная таблица README сравнивает Forma со stock headless Blender 5.3 и кладёт методику в <code>docs/EXTENDED_BENCHMARK_REPORT.md</code>. Эти числа — формулировка README. Лицензия в API — GPL-3.0, README подписывает GPL-3.0-or-later, язык Rust, среди топиков есть ai-agents и mcp. Huncrow — редактор на Go поверх mygo, без WebView: LSP для gopls, typescript-language-server, pyright, rust-analyzer и clangd, граф Git, нативный Markdown, PTY-терминал, 17 тем, сборки macOS, Windows и Linux с <code>SHA256SUMS</code>. README ограничивает крупные файлы: больше 20 МиБ только чтение, больше 256 МиБ отказ. Сборка README требует Go 1.27.4 и не требует cgo. Лицензия AGPL-3.0, язык Go. ane-native гоняет инференс на Apple Neural Engine из C и C++17: граф без рукописного MIL или свой текст MIL, сессия переиспользуется без повторной компиляции. README требует Apple silicon, Command Line Tools и CMake 3.21+, называет рантайм приватным <code>AppleNeuralEngine.framework</code> и фиксирует проверенную связку M4, macOS 26.7.1 (25G241), Apple clang 21.0.0. Цифры MobileNetV2 README выносит в <code>benchmarks/README.md</code>, в этот текст они не входили. Лицензия BSD-3-Clause, язык C++, топиков в снимке нет. limn — лексический подсветчик: одна грамматика в Go, Rust, JS/TS, Zig и C99, 85 языков и 26 тем по README, около 116 КБ gzip в JS, проза README даёт 48–330 МБ/с. README прямо пишет, что AST и межобластные символы он не строит. Сравнительная таблица с Chroma, syntect, Prism, highlight.js и Shiki лежит в README, воспроизведение — в <code>docs/benchmarks.md</code>. Лицензия MIT, язык в API — TypeScript. Ни один из четырёх на момент снимка не был архивным и не был форком. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Снимок GitHub API: 03.12.2026, ~06:31 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Снимок GitHub API: 03.12.2026, ~06:31 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
