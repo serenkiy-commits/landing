@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>nvdriver, BasinKV, Browser-Pilot и Nails, полдень 3 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор QuixiAI/nvdriver, zellige-ai/basinkv, kasonye/browser-pilot и wesleygrimes/nails. Звёзды, лицензии и дата push сняты с GitHub 3 декабря 2026, ~11:25 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-03-midday-nvdriver-basinkv-bp-nails/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-03-midday-nvdriver-basinkv-bp-nails/">
+  <meta property="og:title" content="nvdriver, BasinKV, Browser-Pilot и Nails: полуденный выпуск 3 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 3 декабря 2026, полуденный выпуск: открытый драйвер GPU NVIDIA на Rust, разреженный KV-кэш, браузерный QA для агентов и Rails на Rust",
+        "datePublished": "2026-12-03",
+        "dateModified": "2026-12-03",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-03-midday-nvdriver-basinkv-bp-nails/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор nvdriver, basinkv, browser-pilot и nails. Снимок GitHub API: 03.12.2026, ~11:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Снимок GitHub API: 03.12.2026, ~11:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "3 декабря 2026, полдень", "item": "https://snezhko.ru/radar/blog/2026-12-03-midday-nvdriver-basinkv-bp-nails/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">3 декабря 2026, полдень · 11:00 МСК · Сергей Снежко · снимок GitHub API</p>
+    <h1>GitHub Radar — 3 декабря 2026, полуденный выпуск: открытый драйвер GPU NVIDIA на Rust, разреженный KV-кэш, браузерный QA для агентов и Rails на Rust</h1>
+    <p>Полуденный выпуск, слот 11:00 МСК, — четыре репозитория. У <a href="https://github.com/QuixiAI/nvdriver">QuixiAI/nvdriver</a> поле <code>description</code> в API пустое. README открывается так: <code>nvdriver</code> (<code>nvidia_rs.ko</code>) — чистый <code>#![no_std]</code> Rust-драйвер ядра Linux для GPU NVIDIA, задуманный как замена проприетарному модулю ядра для базовой поддержки железа, CUDA, 3D (Vulkan/OpenGL) и вывода картинки. <a href="https://github.com/zellige-ai/basinkv">zellige-ai/basinkv</a> в описании API — Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1, разреженный KV-кэш с потолком видеопамяти для llama.cpp, SGLang и vLLM V1. <a href="https://github.com/kasonye/browser-pilot">kasonye/browser-pilot</a> в описании API — Ultra-fast, high-accuracy native CDP interactive browser QA engine and MCP server for AI coding agents, нативный интерактивный движок QA браузера на CDP и MCP-сервер для кодинг-агентов. <a href="https://github.com/wesleygrimes/nails">wesleygrimes/nails</a> в описании API — Rails conventions in Rust: generators, Active Record-style models, migrations, jobs, mailers and browser tests, on SQLite or Postgres, соглашения Rails на Rust: генераторы, модели в духе Active Record, миграции, джобы, почта и браузерные тесты, на SQLite или Postgres. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Снимок GitHub API: 03.12.2026, ~11:25 МСК.</p>
+
+    <h2>Снимок на 3 декабря 2026</h2>
+    <p class="meta">Снимок GitHub API: 03.12.2026, ~11:25 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 03.12.2026, ~11:25 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/QuixiAI/nvdriver">QuixiAI/nvdriver</a></td>
+          <td>Чистый Rust-модуль ядра Linux для GPU NVIDIA, со штатным userspace CUDA и llama.cpp</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>5889</td>
+          <td>03.12.2026, 11:21 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/zellige-ai/basinkv">zellige-ai/basinkv</a></td>
+          <td>Разреженный KV-кэш с потолком VRAM для llama.cpp, SGLang и vLLM V1</td>
+          <td>Python</td>
+          <td>NOASSERTION</td>
+          <td>148</td>
+          <td>03.12.2026, 06:37 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/kasonye/browser-pilot">kasonye/browser-pilot</a></td>
+          <td>Нативный движок QA браузера на CDP и BiDi и MCP из шести инструментов</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>102</td>
+          <td>03.12.2026, 11:12 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/wesleygrimes/nails">wesleygrimes/nails</a></td>
+          <td>Соглашения Rails на Rust: генераторы, модели, миграции, джобы, почта и тесты в браузере</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>80</td>
+          <td>03.12.2026, 05:00 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, признак форка, топики, адрес репозитория. Снимок GitHub API: 03.12.2026, ~11:25 МСК. Архивными эти четыре репозитория на момент снимка не были. Форками в том же снимке они тоже не были. Лицензии в API: MIT у nvdriver, NOASSERTION у basinkv (поле <code>license.name</code> — Other), MIT у browser-pilot, Apache-2.0 у nails. У basinkv среди топиков снимка есть llm, kv-cache, llama-cpp, sglang, vllm, cuda, quantization, sparse-attention, apple-silicon, metal и rocm. У nails — rust, rails, activerecord, axum, orm, sqlite, postgresql, scaffolding, mvc и web-framework. У nvdriver и browser-pilot список топиков в снимке пуст. Поле homepage: у basinkv — <a href="https://zellige.ai">https://zellige.ai</a>, у nvdriver, browser-pilot и nails поле homepage пустое. Поле <code>description</code> у nvdriver в снимке пустое. Поле <code>created_at</code>: nvdriver — 2026-11-27T20:42:34Z, это 27.11.2026, 23:42 МСК; basinkv — 2026-12-01T00:32:11Z, это 01.12.2026, 03:32 МСК; browser-pilot — 2026-12-02T08:55:44Z, это 02.12.2026, 11:55 МСК; nails — 2026-12-01T15:56:27Z, это 01.12.2026, 18:56 МСК. Поле <code>pushed_at</code> в снимке записано в UTC, в таблице оно переведено в МСК (UTC+3): nvdriver — 2026-12-03T08:21:43Z, это 03.12.2026, 11:21 МСК; basinkv — 2026-12-03T03:37:34Z, это 03.12.2026, 06:37 МСК; browser-pilot — 2026-12-03T08:12:03Z, это 03.12.2026, 11:12 МСК; nails — 2026-12-03T02:00:09Z, это 03.12.2026, 05:00 МСК. Ветка по умолчанию в снимке: <code>master</code> у nvdriver, <code>main</code> у трёх остальных. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>nvdriver: модуль ядра на Rust вместо закрытого драйвера</h2>
+    <p><a href="https://github.com/QuixiAI/nvdriver">QuixiAI/nvdriver</a> в снимке API без описания. README называет проект <code>nvdriver</code> и модуль <code>nvidia_rs.ko</code>: чистый <code>#![no_std]</code> Rust-драйвер ядра Linux для GPU NVIDIA. Цель README — полная замена проприетарного модуля ядра в четырёх контурах: базовая поддержка железа, CUDA, 3D через Vulkan и OpenGL, вывод картинки на Linux-десктопе через Wayland, X11 и KMS. README пишет, что модуль работает с немодифицированным userspace NVIDIA: <code>libcuda.so</code>, <code>libnvidia-ml.so</code>, <code>nvidia-smi</code>, NVENC и NVDEC, PyTorch, cuDNN, NCCL, <code>llama.cpp</code>, Vulkan и OpenGL. Рядом README называет отдельные модули <code>nvidia_rs_modeset.ko</code>, <code>nvidia_rs_drm.ko</code> и <code>nvidia_rs_peermem.ko</code>, плюс мосты <code>CONFIG_MODVERSIONS</code> к штатным <code>nvidia-uvm.ko</code>, <code>nvidia-modeset.ko</code> и <code>nvidia-drm.ko</code>. Поколения README перечисляет так: до GSP — Maxwell, Pascal и Volta, дальше Turing, Ampere, Hopper, Ada Lovelace, Blackwell и Rubin. Сборка README требует Linux <code>x86_64</code> или <code>arm64</code>, заголовки ядра, цель Rust <code>x86_64-unknown-none</code> или <code>aarch64-unknown-none</code> и уже установленные библиотеки userspace NVIDIA. Команда проверки в README — <code>sh tools/validate_all.sh</code>, пошаговая установка по дистрибутивам вынесена в <a href="https://github.com/QuixiAI/nvdriver/blob/master/docs/INSTALL.md">docs/INSTALL.md</a>. Раздел ограничений README прямо пишет, что штатный вывод картинки (<code>nvidia_rs_modeset.ko</code> и <code>nvidia_rs_drm.ko</code>) ещё в работе: дальше по списку KMS, обучение линка DP, HDMI и eDP, EDID и живой скан. Там же README относит проверенный на железе паритет к Tesla V100 (GV100), а живой bring-up и CUDA — к RTX 4090 (AD102), RTX 4060 (AD107), RTX 3090 (GA102) и RTX 3050 / 3050 Ti Laptop (GA107M). Таблица README «Performance vs. Proprietary NVIDIA 580.178.04» на Tesla V100-SXM2-32GB сравнивает <code>llama.cpp</code> Prompt Eval (<code>pp512</code>): 31 067 ток/с у проприетарного драйвера и 34 884 ток/с у nvdriver, в той же ячейке дельта +12,3%. Это числа README, не замер этого выпуска. Смотреть тем, кто собирает локальный CUDA и <code>llama.cpp</code> на Linux и готов читать ограничения README до загрузки модуля в ядро. Лицензия в снимке API — MIT. Язык репозитория — Rust. Список топиков в снимке пуст. В снимке GitHub API на 03.12.2026, ~11:25 МСК: 5889 звёзд, последний push 03.12.2026, 11:21 МСК, репозиторий не архивный.</p>
+
+    <h2>BasinKV: KV-кэш с потолком видеопамяти</h2>
+    <p><a href="https://github.com/zellige-ai/basinkv">zellige-ai/basinkv</a> в описании API — разреженный KV-кэш с ограниченной видеопамятью для llama.cpp, SGLang и vLLM V1. README повторяет определение: выгрузка разреженного KV в оперативную память хоста и на NVMe для этих трёх движков, без дообучения и без новых весов, штатные ядра FlashAttention и FlashInfer внутри CUDA-графов. README описывает потолок так: у каждой полноаттенционной головы фиксированный рабочий набор на GPU, по умолчанию <code>W = 2 048</code> токенов, полная история KV остаётся в pinned RAM или на NVMe. Имя README расшифровывает отдельно: BasinKV — открытая реализация и расширение архитектуры OasisKV, статья README указывает как arXiv:2608.08097. Для совместимости v0.1 README сохраняет пространство имён <code>oasiskv</code> в пакете Python, флагах CLI, ключах конфига и именах классов. Три входа README раскладывает по таблице: локальный длинный контекст через llama.cpp с закреплённым патчем, многопользовательский сервис через SGLang и установщик <code>apply_wiring.py</code>, префиксный кэш в RAM или на NVMe через немодифицированный <code>vllm serve</code> и плагин <code>KVConnectorBase_V1</code>. Таблица поддерживаемых семейств README даёт плотные GQA и MHA (примеры — Qwen3-8B, Llama 3.1/3.3, Mistral, Phi-4) как Yes на всех трёх движках и отдельно ставит отказ на старте для MLA: DeepSeek-V3/R1, GLM-5 и Kimi K2. Полная матрица README лежит в <a href="https://github.com/zellige-ai/basinkv/blob/main/docs/SUPPORTED_MODELS.md">docs/SUPPORTED_MODELS.md</a>. Раздел бенчмарков README отсылает к <code>docs/summaries/benchmark-track-a-oasiskv.md</code>. Одна строка таблицы llama.cpp в README: <code>Qwen3-8B</code> Q4_K_M на 128K, A100-80GB PCIe, базовая линия 54,28 ток/с, BasinKV 124,29 ток/с (2,29×), в колонке проверки качества — 16/18 coding при <code>W = 4 096</code>. Это строка README, не прогон этого выпуска. Проверка README для CPU — <code>pip install -e ".[dev]"</code> и <code>pytest tests/ -q</code>, CUDA-тесты README пропускает без GPU. Сайт в поле homepage API — <a href="https://zellige.ai">zellige.ai</a>. Смотреть тем, кто упирается в линейный рост KV на llama.cpp, SGLang или vLLM и заранее сверяет, не попала ли модель в строку отказа MLA. Лицензия в снимке API — NOASSERTION, имя лицензии в том же объекте — Other. README в разделе License пишет Apache-2.0 и ссылается на файл <code>LICENSE</code>. Файл <code>LICENSE</code> в репозитории начинается с заголовка Apache License Version 2.0. В таблицу снимка поставлено значение API, NOASSERTION. Язык репозитория — Python. Среди топиков снимка есть llm, kv-cache и vllm. В снимке GitHub API на 03.12.2026, ~11:25 МСК: 148 звёзд, последний push 03.12.2026, 06:37 МСК, репозиторий не архивный.</p>
+
+    <h2>Browser-Pilot: шесть инструментов MCP вместо слепого скрипта</h2>
+    <p><a href="https://github.com/kasonye/browser-pilot">kasonye/browser-pilot</a> в описании API — быстрый нативный интерактивный движок QA браузера на CDP и MCP-сервер для кодинг-агентов. README даёт короткое имя <code>bp</code> и ставит границу зависимостей: ноль Playwright, ноль Puppeteer, ноль <code>geckodriver</code>. Два протокола README называет так: Chromium CDP для Chrome, Edge, Brave и Chromium, W3C WebDriver BiDi для Firefox, с порогом v129+ / v141+ Gecko. Агентов README перечисляет списком: GitHub Copilot, Claude Code, OpenAI Codex, OpenCode, Cursor и Antigravity. Контур README — постоянный цикл Observe, Act, Verify, а не одноразовый скрипт селекторов. MCP README сводит к шести инструментам: <code>bp_session</code>, <code>bp_observe</code>, <code>bp_act</code>, <code>bp_assert</code>, <code>bp_telemetry</code> и <code>bp_report</code>. После <code>npm link</code> README обещает две команды, <code>bp</code> и <code>bp-mcp</code>. Установка README требует Node.js <code>&gt;= 20.19.0</code> и локальный Chrome, Edge или Chromium. Три способа подключения README описывает отдельно: профиль роли командой <code>bp open http://localhost:3000 --role reviewer</code>, живое подключение Chrome 144+ через <code>bp attach --chrome</code> и расширение MV3 из каталога <code>./extension</code> через <code>bp attach --ext</code>. Навык и запись MCP README ставит командой <code>bp install-skills --global --with-rules --with-mcp</code>. Таблица README «Benchmarks (Chromium 158, Torture Test Arena)» приводит задержки: скан 4-Way Fusion 5–25 мс, круг IPC именованного канала меньше 2 мс в тёплом состоянии и около 10 мс в холодном, полный интерактивный шаг около 65 мс на локальном UI и около 165 мс при живом SSE, микробатч из трёх шагов около 255 мс. Это таблица README, не замер этого выпуска. Строка <code>npm test</code> в README подписана как юнит-тесты плюс 18 сценариев Chromium CDP и 8 сценариев Firefox BiDi. Смотреть тем, кто хочет отдать кодинг-агенту наблюдение и проверку страницы через короткий MCP и не хочет тащить Playwright в сам сервер. Лицензия в снимке API — MIT. README тоже ссылается на MIT. Язык репозитория — TypeScript. Список топиков в снимке пуст. В снимке GitHub API на 03.12.2026, ~11:25 МСК: 102 звезды, последний push 03.12.2026, 11:12 МСК, репозиторий не архивный.</p>
+
+    <h2>Nails: Rails-контур на синхронном Rust</h2>
+    <p><a href="https://github.com/wesleygrimes/nails">wesleygrimes/nails</a> в описании API — соглашения Rails на Rust: генераторы, модели в духе Active Record, миграции, джобы, почтовые отправщики и браузерные тесты, на SQLite или Postgres. README повторяет это и сразу даёт команды: <code>nails new</code>, <code>nails g scaffold</code>, <code>db:migrate</code>, фикстуры и системные тесты с теми же именами и той же раскладкой каталогов, что у Rails. Модели и контроллеры README описывает как обычный синхронный Rust, без <code>.await</code>. Пример модели в README — структура с <code>#[nails::model]</code> и <code>#[has_many(Comment, dependent = destroy)]</code>, выборка <code>Post::where_eq("published", true).order("created_at DESC").load()</code>. Список возможностей README: Active Record с валидациями, колбэками, транзакциями, <code>has_many</code>, <code>has_one</code>, <code>through</code>, полиморфными связями и <code>includes</code>; контроллеры и маршруты с <code>resources</code>, strong params, <code>before_action</code>, <code>respond_to</code>, flash и подписанными и зашифрованными cookies; шаблоны Jinja с именами хелперов Rails (<code>link_to</code>, <code>form_with</code>, <code>content_for</code>, партиалы и JSON-вью); генераторы <code>scaffold</code>, <code>model</code>, <code>migration</code>, <code>controller</code>, <code>job</code>, <code>mailer</code>, <code>script</code>, <code>system_test</code> и <code>authentication</code>; джобы с <code>perform_later</code>, ретраями, продолжениями, лимитами параллелизма, батчами и расписанием <code>config/recurring.yml</code>; тесты с фикстурами, <code>assert_select</code> и системными тестами в headless Chrome. База README по умолчанию — SQLite, Postgres включается флагом <code>-d postgresql</code>. Под капотом README называет <a href="https://github.com/tokio-rs/axum">axum</a> и tokio для HTTP и <a href="https://github.com/mitsuhiko/minijinja">minijinja</a> для вью. Установка CLI README делает из чекаута: <code>cargo install --path crates/nails-cli</code>. Сгенерированное приложение README сажает на этот чекаут по пути, другой путь задаётся <code>NAILS_PATH</code>. Заметка README: проект молодой, его делает один человек, для сайд-проектов, не для продакшена; недостающие куски Rails README ведёт в issues с меткой rails parity. Сравнение README с Loco короткое: у Loco код приложения асинхронный и SeaORM, у Nails синхронные модели и свой слой Active Record, имена скопированы с Rails насколько это позволяет Rust. Отдельной строкой README отделяет себя от гида Rust on Nails: то шаблон и руководство, не этот фреймворк, проекты не связаны. Про Rails README пишет, что Nails независим и не аффилирован с проектом Ruby on Rails. Карта имён лежит в <a href="https://github.com/wesleygrimes/nails/blob/main/docs/rails-to-nails.md">docs/rails-to-nails.md</a>. Смотреть тем, кто хочет каркас в именах Rails на Rust и принимает пометку experimental из README. Лицензия в снимке API — Apache-2.0. README в разделе License пишет выбор: Apache License 2.0 или MIT. В таблице снимка стоит значение API, Apache-2.0. Язык репозитория — Rust. Среди топиков снимка есть rails, activerecord и axum. В снимке GitHub API на 03.12.2026, ~11:25 МСК: 80 звёзд, последний push 03.12.2026, 05:00 МСК, репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Полуденный выпуск, 11:00, собирает четыре репозитория. nvdriver — модуль ядра <code>nvidia_rs.ko</code> на <code>#![no_std]</code> Rust. Поле описания в API пустое, определение взято из README: замена проприетарного модуля для железа, CUDA, Vulkan/OpenGL и будущего вывода картинки, со штатным userspace включая <code>nvidia-smi</code>, PyTorch и <code>llama.cpp</code>. README относит проверенный на железе паритет к Tesla V100 и называет живой CUDA-bring-up на RTX 4090, 4060, 3090 и 3050 / 3050 Ti Laptop, а штатный вывод на монитор оставляет в работе. Таблица README против драйвера 580.178.04 приводит для <code>llama.cpp</code> <code>pp512</code> 31 067 ток/с и 34 884 ток/с. Эти числа — формулировка README. Лицензия в API — MIT, язык Rust, топиков в снимке нет. BasinKV держит разреженный KV для llama.cpp, SGLang и vLLM V1, с рабочим набором <code>W = 2 048</code> токенов на голову по README и полной историей в RAM или на NVMe. README отказывает на старте семейству MLA, в примерах DeepSeek-V3/R1, GLM-5 и Kimi K2, и кладёт матрицу в <code>docs/SUPPORTED_MODELS.md</code>. Строка README по Qwen3-8B Q4_K_M на 128K — 54,28 ток/с против 124,29 ток/с, с пометкой 16/18 coding. Лицензия в API — NOASSERTION (имя Other), README и заголовок файла <code>LICENSE</code> говорят Apache-2.0. Язык Python, среди топиков есть llm и vllm, homepage — zellige.ai. Browser-Pilot (<code>bp</code>) — QA браузера без Playwright, Puppeteer и <code>geckodriver</code>: Chromium CDP и Firefox BiDi, шесть инструментов MCP <code>bp_session</code>, <code>bp_observe</code>, <code>bp_act</code>, <code>bp_assert</code>, <code>bp_telemetry</code> и <code>bp_report</code>, Node.js <code>&gt;= 20.19.0</code>. Таблица задержек README подписана как Chromium 158. Лицензия MIT, язык TypeScript, топиков в снимке нет. Nails переносит имена Rails в синхронный Rust: <code>nails new</code>, <code>nails g scaffold</code>, <code>db:migrate</code>, SQLite по умолчанию и Postgres через <code>-d postgresql</code>, под капотом axum, tokio и minijinja. README помечает проект как experimental и не для продакшена. Лицензия в API — Apache-2.0, README предлагает Apache-2.0 или MIT. Язык Rust, среди топиков есть rails и activerecord. Ни один из четырёх на момент снимка не был архивным и не был форком. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Снимок GitHub API: 03.12.2026, ~11:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Снимок GitHub API: 03.12.2026, ~11:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
