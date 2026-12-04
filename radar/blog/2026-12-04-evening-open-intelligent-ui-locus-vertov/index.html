@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>open-intelligent-ui, Locus и Vertov, вечер 4 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор wzc520pyfm/open-intelligent-ui, sao-coding/locus и ankurmans/vertov-screen-recorder. Звёзды, лицензии и дата push сняты с GitHub 4 декабря 2026, 21:20 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-04-evening-open-intelligent-ui-locus-vertov/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-04-evening-open-intelligent-ui-locus-vertov/">
+  <meta property="og:title" content="open-intelligent-ui, Locus и Vertov: вечерний выпуск 4 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 4 декабря 2026, вечерний выпуск: генеративный интерфейс без каталога компонентов, клиент баз данных на Rust и запись экрана на своём Cloudflare",
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-04-evening-open-intelligent-ui-locus-vertov/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор open-intelligent-ui, locus и vertov-screen-recorder. Данные GitHub API на 4 декабря 2026, 21:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 4 декабря 2026, 21:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "4 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-04-evening-open-intelligent-ui-locus-vertov/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">4 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 4 декабря 2026, 21:20 МСК</p>
+    <h1>GitHub Radar — 4 декабря 2026, вечерний выпуск: генеративный интерфейс без каталога компонентов, клиент баз данных на Rust и запись экрана на своём Cloudflare</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — три репозитория. <a href="https://github.com/wzc520pyfm/open-intelligent-ui">wzc520pyfm/open-intelligent-ui</a> в описании API — генеративный интерфейс без каталога компонентов: модель собирает страницы на UI SDK и DESIGN.md. <a href="https://github.com/sao-coding/locus">sao-coding/locus</a> в описании API — клиент баз данных для Windows на Rust и GPUI. <a href="https://github.com/ankurmans/vertov-screen-recorder">ankurmans/vertov-screen-recorder</a> в описании API — открытый рекордер экрана и видеосообщения для Show-First Work. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 4 декабря 2026, 21:20 МСК.</p>
+
+    <h2>Снимок на 4 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 4 декабря 2026, 21:20 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 04.12.2026, 21:20 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/wzc520pyfm/open-intelligent-ui">wzc520pyfm/open-intelligent-ui</a></td>
+          <td>Генеративный интерфейс без каталога компонентов: модель собирает страницы на UI SDK и DESIGN.md</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>299</td>
+          <td>30.11.2026, 12:36 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/sao-coding/locus">sao-coding/locus</a></td>
+          <td>Клиент баз данных для Windows на Rust и GPUI</td>
+          <td>Rust</td>
+          <td>AGPL-3.0</td>
+          <td>219</td>
+          <td>04.12.2026, 14:50 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/ankurmans/vertov-screen-recorder">ankurmans/vertov-screen-recorder</a></td>
+          <td>Открытый рекордер экрана и видеосообщения для Show-First Work</td>
+          <td>TypeScript</td>
+          <td>AGPL-3.0</td>
+          <td>518</td>
+          <td>29.11.2026, 11:48 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, дата создания. Данные GitHub API на 4 декабря 2026, 21:20 МСК. Архивными эти три репозитория на момент снимка не были. Лицензии в API: MIT у open-intelligent-ui; AGPL-3.0 у locus и vertov-screen-recorder. Поле <code>created_at</code>: open-intelligent-ui — 2026-11-22T06:22:10Z, это 22.11.2026, 09:22 МСК; locus — 2026-11-17T03:22:55Z, это 17.11.2026, 06:22 МСК; vertov-screen-recorder — 2026-11-21T13:22:12Z, это 21.11.2026, 16:22 МСК. Поле <code>pushed_at</code> в снимке записано в UTC, в таблице оно переведено в МСК (UTC+3): open-intelligent-ui — 2026-11-30T09:36:06Z, это 30.11.2026, 12:36 МСК; locus — 2026-12-04T11:50:12Z, это 04.12.2026, 14:50 МСК; vertov-screen-recorder — 2026-11-29T08:48:49Z, это 29.11.2026, 11:48 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>open-intelligent-ui: страницы без каталога компонентов</h2>
+    <p><a href="https://github.com/wzc520pyfm/open-intelligent-ui">wzc520pyfm/open-intelligent-ui</a> в описании API — генеративный интерфейс без каталога компонентов: модель собирает страницы на UI SDK и DESIGN.md. README уточняет механизм: модель пишет разметку в духе MDX, отрисовщик сразу собирает из этого потока интерфейс; UI SDK даёт поведение 55 виджетов, темы берутся из токенов DESIGN.md. Лицензия в API — MIT, разрешительная; README отдельно оставляет под Apache-2.0 файлы, сгенерированные из UI SDK. В снимке: 299 звёзд, язык TypeScript, последний push 30.11.2026, 12:36 МСК; репозиторий не архивный.</p>
+
+    <h2>Locus: клиент баз данных на Rust и GPUI</h2>
+    <p><a href="https://github.com/sao-coding/locus">sao-coding/locus</a> в описании API — клиент баз данных для Windows, собранный на Rust и GPUI. README добавляет три факта: отрисовка на GPU, Windows 10 и 11, один небольшой exe. Лицензия AGPL-3.0 — копилефт: изменённую программу при распространении нужно отдавать под той же лицензией. В снимке: 219 звёзд, язык Rust, последний push 04.12.2026, 14:50 МСК; репозиторий не архивный.</p>
+
+    <h2>Vertov: запись экрана на своём аккаунте Cloudflare</h2>
+    <p><a href="https://github.com/ankurmans/vertov-screen-recorder">ankurmans/vertov-screen-recorder</a> в описании API — открытый рекордер экрана и видеосообщения для Show-First Work. README ставит его на свой аккаунт Cloudflare: Workers, D1, R2 и Queues, расширение Chrome на Manifest V3 и транскрипт с таймкодами для агента. Лицензия AGPL-3.0 — копилефт, включая сетевое использование: если изменённый сервис отдают пользователям по сети, исходники этой версии нужно предлагать им. В снимке: 518 звёзд, язык TypeScript, последний push 29.11.2026, 11:48 МСК; репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, собирает три репозитория. open-intelligent-ui — генеративный интерфейс без каталога компонентов: модель пишет разметку в духе MDX, UI SDK с 55 виджетами рисует её сразу, темы из токенов DESIGN.md; лицензия MIT, у файлов из UI SDK в README отдельно Apache-2.0, язык TypeScript, 299 звёзд. locus — клиент баз данных для Windows 10 и 11 на Rust и GPUI, отрисовка на GPU, один небольшой exe; лицензия AGPL-3.0, копилефт, язык Rust, 219 звёзд. vertov-screen-recorder — запись экрана и видеосообщения на своём аккаунте Cloudflare (Workers, D1, R2, Queues), расширение Chrome Manifest V3, транскрипт с таймкодами для агента; лицензия AGPL-3.0, копилефт, включая сетевое использование, язык TypeScript, 518 звёзд. Ни один из трёх на момент снимка не был архивным. Запуск на своей машине в текст не входит: локально эти три репозитория не проверялись. Данные GitHub API на 4 декабря 2026, 21:20 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 4 декабря 2026, 21:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
