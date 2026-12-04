@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>RustCord, Qwen-Audio-Jev, VideoRSI и GPT с нуля, день 4 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор VRonGitHub/RustCord, QwenAudio/Qwen-Audio-Jev, Steller-Chen/VideoRSI-code и l0K1ngg/how-to-train-your-gpt-zh. Звёзды, лицензии и дата push сняты с GitHub 4 декабря 2026, ~11:25 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-04-midday-rustcord-qwenjev-videorsi-gpt-zh/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-04-midday-rustcord-qwenjev-videorsi-gpt-zh/">
+  <meta property="og:title" content="RustCord, Qwen-Audio-Jev, VideoRSI и GPT с нуля: дневной выпуск 4 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 4 декабря 2026, дневной выпуск: нативный клиент Discord на Rust, решение по аудио за один проход, код VideoRSI и китайский курс GPT с нуля",
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-04-midday-rustcord-qwenjev-videorsi-gpt-zh/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор RustCord, Qwen-Audio-Jev, VideoRSI-code и how-to-train-your-gpt-zh. Данные GitHub API на 04.12.2026 ~11:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 04.12.2026 ~11:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "4 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-04-midday-rustcord-qwenjev-videorsi-gpt-zh/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">4 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 04.12.2026 ~11:25 МСК</p>
+    <h1>GitHub Radar — 4 декабря 2026, дневной выпуск: нативный клиент Discord на Rust, решение по аудио за один проход, код VideoRSI и китайский курс GPT с нуля</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/VRonGitHub/RustCord">VRonGitHub/RustCord</a> в описании API — лёгкий нативный клиент Discord для Windows, Linux и macOS, написанный на Rust, без Electron и без браузерного движка. <a href="https://github.com/QwenAudio/Qwen-Audio-Jev">QwenAudio/Qwen-Audio-Jev</a> в описании API превращает аудио, вопрос на естественном языке и явное пространство ответов в структурированное решение: отдельная decision head возвращает вероятности или оценку за один проход, обусловленный вопросом, без авторегрессивной генерации ответа и без разбора ответа из свободного текста. <a href="https://github.com/Steller-Chen/VideoRSI-code">Steller-Chen/VideoRSI-code</a> в описании API — код для VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation, проверяемое самоулучшение для генерации видео из кода. <a href="https://github.com/l0K1ngg/how-to-train-your-gpt-zh">l0K1ngg/how-to-train-your-gpt-zh</a> в описании API — китайская версия курса How to Train Your GPT: GPT с нуля, токенизация, внимание, обучение, инференс и дообучение LoRA, QLoRA и DPO, каждая строка с китайскими комментариями. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 04.12.2026 ~11:25 МСК.</p>
+
+    <h2>Снимок на 4 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 04.12.2026 ~11:25 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 04.12.2026, ~11:25 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/VRonGitHub/RustCord">VRonGitHub/RustCord</a></td>
+          <td>Лёгкий нативный клиент Discord для Windows, Linux и macOS на Rust, без Electron и браузерного движка</td>
+          <td>Rust</td>
+          <td>не указана в API (NOASSERTION)</td>
+          <td>248</td>
+          <td>04.12.2026, 04:14 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/QwenAudio/Qwen-Audio-Jev">QwenAudio/Qwen-Audio-Jev</a></td>
+          <td>Аудио, вопрос и явное пространство ответов в вероятности или оценку за один проход</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>221</td>
+          <td>03.12.2026, 18:41 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Steller-Chen/VideoRSI-code">Steller-Chen/VideoRSI-code</a></td>
+          <td>Код VideoRSI: проверяемое самоулучшение генерации видео из кода</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>220</td>
+          <td>02.12.2026, 08:36 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/l0K1ngg/how-to-train-your-gpt-zh">l0K1ngg/how-to-train-your-gpt-zh</a></td>
+          <td>Китайская версия курса: GPT с нуля, комментарий к каждой строке на китайском</td>
+          <td>Jupyter Notebook</td>
+          <td>MIT</td>
+          <td>300</td>
+          <td>04.12.2026, 07:39 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, адрес репозитория. У Qwen-Audio-Jev в том же снимке есть поле homepage. Данные GitHub API на 04.12.2026 ~11:25 МСК. Архивными эти четыре репозитория на момент снимка не были. Лицензии в API: у RustCord стоит NOASSERTION — в таблице это «не указана в API (NOASSERTION)»; MIT у Qwen-Audio-Jev и how-to-train-your-gpt-zh; Apache-2.0 у VideoRSI-code. Поле <code>pushed_at</code> в снимке записано в UTC, в таблице оно переведено в МСК (UTC+3): RustCord — 2026-12-04T01:14:46Z, это 04.12.2026, 04:14 МСК; Qwen-Audio-Jev — 2026-12-03T15:41:38Z, это 03.12.2026, 18:41 МСК; VideoRSI-code — 2026-12-02T05:36:39Z, это 02.12.2026, 08:36 МСК; how-to-train-your-gpt-zh — 2026-12-04T04:39:25Z, это 04.12.2026, 07:39 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>RustCord: нативный клиент Discord на Rust</h2>
+    <p><a href="https://github.com/VRonGitHub/RustCord">VRonGitHub/RustCord</a> в описании API — лёгкий нативный клиент Discord для Windows, Linux и macOS, написанный на Rust. Без Electron и без браузерного движка. В снимке: 248 звёзд, лицензия в API — NOASSERTION, в таблице «не указана в API (NOASSERTION)», язык Rust, последний push 04.12.2026, 04:14 МСК; репозиторий не архивный.</p>
+
+    <h2>Qwen-Audio-Jev: решение по аудио за один проход</h2>
+    <p><a href="https://github.com/QwenAudio/Qwen-Audio-Jev">QwenAudio/Qwen-Audio-Jev</a> в описании API превращает аудио, вопрос на естественном языке и явное пространство ответов в структурированное решение. Отдельная decision head возвращает вероятности или оценку за один проход, обусловленный вопросом, без авторегрессивной генерации ответа и без разбора ответа из свободного текста. Поле homepage — <a href="https://qwenaudio.github.io/qwen-audio-jev/">qwenaudio.github.io/qwen-audio-jev</a>. В снимке: 221 звезда, лицензия MIT, язык Python, последний push 03.12.2026, 18:41 МСК; репозиторий не архивный.</p>
+
+    <h2>VideoRSI-code: код VideoRSI</h2>
+    <p><a href="https://github.com/Steller-Chen/VideoRSI-code">Steller-Chen/VideoRSI-code</a> в описании API — Code for VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation. По-русски это код для VideoRSI: проверяемое самоулучшение для генерации видео из кода. В снимке: 220 звёзд, лицензия Apache-2.0, язык Python, последний push 02.12.2026, 08:36 МСК; репозиторий не архивный.</p>
+
+    <h2>how-to-train-your-gpt-zh: китайский курс GPT с нуля</h2>
+    <p><a href="https://github.com/l0K1ngg/how-to-train-your-gpt-zh">l0K1ngg/how-to-train-your-gpt-zh</a> в описании API — How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释. Это китайская версия курса: GPT с нуля — токенизация, внимание, обучение, инференс, LoRA, QLoRA и DPO, каждая строка с китайскими комментариями. В снимке: 300 звёзд, лицензия MIT, язык Jupyter Notebook, последний push 04.12.2026, 07:39 МСК; репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, собирает четыре репозитория. RustCord — лёгкий нативный клиент Discord для Windows, Linux и macOS на Rust, без Electron и без браузерного движка; лицензия в API не указана (NOASSERTION), язык Rust, 248 звёзд. Qwen-Audio-Jev превращает аудио, вопрос на естественном языке и явное пространство ответов в структурированное решение: decision head возвращает вероятности или оценку за один проход, без авторегрессивной генерации ответа и без разбора ответа из свободного текста; homepage — qwenaudio.github.io/qwen-audio-jev; лицензия MIT, язык Python, 221 звезда. VideoRSI-code — код для VideoRSI, проверяемое самоулучшение генерации видео из кода; лицензия Apache-2.0, язык Python, 220 звёзд. how-to-train-your-gpt-zh — китайская версия курса How to Train Your GPT: GPT с нуля, токенизация, внимание, обучение, инференс, LoRA, QLoRA и DPO, каждая строка с китайскими комментариями; лицензия MIT, язык Jupyter Notebook, 300 звёзд. Ни один из четырёх на момент снимка не был архивным. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Данные GitHub API на 04.12.2026 ~11:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 04.12.2026 ~11:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
