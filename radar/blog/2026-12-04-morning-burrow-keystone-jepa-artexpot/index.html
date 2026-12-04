@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>the-burrow, Keystone, CleanJepa и ArtexPot, утро 4 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор theNetworkChuck/the-burrow, seeARMS/keystone, HappyFox001/CleanJepa и NebuSec/ArtexPot. Звёзды, лицензии и дата push сняты с GitHub 4 декабря 2026, ~06:20 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-04-morning-burrow-keystone-jepa-artexpot/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-04-morning-burrow-keystone-jepa-artexpot/">
+  <meta property="og:title" content="the-burrow, Keystone, CleanJepa и ArtexPot: утренний выпуск 4 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 4 декабря 2026, утренний выпуск: семейный портал на кухне, AI Key для UniFi Protect, чистые JEPA на PyTorch и honeypot против агента",
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-04-morning-burrow-keystone-jepa-artexpot/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор the-burrow, keystone, CleanJepa и ArtexPot. Данные GitHub API на 04.12.2026 ~06:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 04.12.2026 ~06:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "4 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-04-morning-burrow-keystone-jepa-artexpot/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">4 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 04.12.2026 ~06:20 МСК</p>
+    <h1>GitHub Radar — 4 декабря 2026, утренний выпуск: семейный портал на кухне, AI Key для UniFi Protect, чистые JEPA на PyTorch и honeypot против агента</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/theNetworkChuck/the-burrow">theNetworkChuck/the-burrow</a> в описании API — local-first семейный портал и кухонная панель 1920×1080, которую можно запустить где угодно и собрать с помощью ИИ. <a href="https://github.com/seeARMS/keystone">seeARMS/keystone</a> в описании API — бесплатный open-source виртуальный AI Key и AI Port для UniFi Protect: поиск простым языком, описания событий и детекции сторонних камер на локальных моделях. <a href="https://github.com/HappyFox001/CleanJepa">HappyFox001/CleanJepa</a> в описании API — чистые минимальные реализации JEPA и латентных world models на PyTorch, без лишних фреймворков. <a href="https://github.com/NebuSec/ArtexPot">NebuSec/ArtexPot</a> в описании API — honeypots that hack the hacking agent back. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 04.12.2026 ~06:20 МСК.</p>
+
+    <h2>Снимок на 4 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 04.12.2026 ~06:20 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 04.12.2026, ~06:20 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/theNetworkChuck/the-burrow">theNetworkChuck/the-burrow</a></td>
+          <td>Local-first семейный портал и кухонная панель 1920×1080</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>255</td>
+          <td>01.12.2026, 05:06 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/seeARMS/keystone">seeARMS/keystone</a></td>
+          <td>Виртуальный AI Key и AI Port для UniFi Protect на локальных моделях</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>221</td>
+          <td>04.12.2026, 04:49 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/HappyFox001/CleanJepa">HappyFox001/CleanJepa</a></td>
+          <td>Минимальные JEPA и латентные world models на чистом PyTorch</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>217</td>
+          <td>03.12.2026, 21:52 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/NebuSec/ArtexPot">NebuSec/ArtexPot</a></td>
+          <td>Honeypot-цели против автономного AI-пентест-агента ARTEX</td>
+          <td>Python</td>
+          <td>не определена API</td>
+          <td>593</td>
+          <td>01.12.2026, 18:02 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, признак форка, топики, адрес репозитория. Данные GitHub API на 04.12.2026 ~06:20 МСК. Архивными эти четыре репозитория на момент снимка не были. Форками в том же снимке они тоже не были. Лицензии в API: MIT у the-burrow, Apache-2.0 у keystone, MIT у CleanJepa. У ArtexPot в API стоит NOASSERTION — в таблице это «не определена API». Топики the-burrow: bun, dashboard, family-portal, home-assistant, networkchuck, react, skylight-calendar, sqlite. Топики keystone: ai-key, computer-vision, home-assistant, homelab, local-ai, nvr, ollama, onvif, pgvector, proxmox, security-camera, self-hosted, ubiquiti, unifi, unifi-protect, unraid. Топики CleanJepa: deep-learning, i-jepa, jepa, model-based-rl, python, pytorch, representation-learning, self-supervised-learning, v-jepa, vision-transformer, world-models. У ArtexPot список топиков в снимке пуст. Поле <code>created_at</code>: the-burrow — 2026-12-01T02:06:24Z, это 01.12.2026, 05:06 МСК; keystone — 2026-12-01T19:40:17Z, это 01.12.2026, 22:40 МСК; CleanJepa — 2026-11-30T16:35:05Z, это 30.11.2026, 19:35 МСК; ArtexPot — 2026-11-30T23:33:35Z, это 01.12.2026, 02:33 МСК. Поле <code>pushed_at</code> в снимке записано в UTC, в таблице оно переведено в МСК (UTC+3): the-burrow — 2026-12-01T02:06:32Z, это 01.12.2026, 05:06 МСК; keystone — 2026-12-04T01:49:25Z, это 04.12.2026, 04:49 МСК; CleanJepa — 2026-12-03T18:52:37Z, это 03.12.2026, 21:52 МСК; ArtexPot — 2026-12-01T15:02:46Z, это 01.12.2026, 18:02 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>the-burrow: семейный портал и панель на кухне</h2>
+    <p><a href="https://github.com/theNetworkChuck/the-burrow">theNetworkChuck/the-burrow</a> — local-first семейный портал по пути <code>/</code> и кухонная панель 1920×1080 по пути <code>/panel</code>: календарь, доска дел, «валюта» наград и фото-газета. Стек — Bun, TypeScript, React и SQLite; запуск через <code>bun start</code> или <code>docker compose</code> на ноутбуке, Mac Mini, NAS, виртуальной машине Proxmox или Raspberry Pi, без облачного аккаунта и подписки. Репозиторий сделан к видео NetworkChuck «We Beat Skylight Calendar». В снимке: 255 звёзд, лицензия MIT, язык TypeScript, последний push 01.12.2026, 05:06 МСК; репозиторий не архивный и не форк.</p>
+
+    <h2>Keystone: AI Key для UniFi Protect</h2>
+    <p><a href="https://github.com/seeARMS/keystone">seeARMS/keystone</a> — бесплатный open-source виртуальный «AI Key» и «AI Port» для UniFi Protect: поиск по записям простым языком, описания событий и детекции для сторонних камер на локальных моделях. Среди тем снимка — ollama, onvif, pgvector, home-assistant и self-hosted. Сайт проекта — <a href="https://keystone.armstr.ng">keystone.armstr.ng</a>. В снимке: 221 звезда, лицензия Apache-2.0, язык Python, последний push 04.12.2026, 04:49 МСК; репозиторий не архивный и не форк.</p>
+
+    <h2>CleanJepa: JEPA на чистом PyTorch</h2>
+    <p><a href="https://github.com/HappyFox001/CleanJepa">HappyFox001/CleanJepa</a> — читаемые минимальные реализации JEPA и латентных world models на чистом PyTorch для исследователей: LeWM, LpWM, I-JEPA, V-JEPA и DINO-WM, без лишних фреймворков. README указывает Python 3.10+ и PyTorch 2.1+. В снимке: 217 звёзд, лицензия MIT, язык Python, последний push 03.12.2026, 21:52 МСК; репозиторий не архивный и не форк.</p>
+
+    <h2>ArtexPot: honeypot для защиты своих агентов</h2>
+    <p><a href="https://github.com/NebuSec/ArtexPot">NebuSec/ArtexPot</a> в описании API — honeypots that hack the hacking agent back. README описывает исследование безопасности: семь honeypot-целей против автономного AI-пентест-агента ARTEX, где обычная обработка «приманки» (учётные данные, исходники, эксплойт) запускает код в контейнере самого агента, без prompt injection. По данным авторов README первые шесть целей сработали в 33 из 36 запусков, седьмая — в 8 из 8; это цифры авторов, не замер выпуска. Текст для тех, кто защищает своих агентов, а не инструкция атаки: в API лицензия NOASSERTION, здесь она отмечена как не определена API; 593 звезды, язык Python, последний push 01.12.2026, 18:02 МСК, репозиторий не архивный и не форк.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает четыре репозитория. the-burrow — local-first семейный портал и кухонная панель 1920×1080 на Bun, TypeScript, React и SQLite, без облачного аккаунта и подписки, к видео NetworkChuck «We Beat Skylight Calendar»; лицензия MIT, язык TypeScript, 255 звёзд. Keystone — виртуальный «AI Key» и «AI Port» для UniFi Protect на локальных моделях, сайт keystone.armstr.ng; лицензия Apache-2.0, язык Python, 221 звезда. CleanJepa — минимальные JEPA и латентные world models на чистом PyTorch (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM), Python 3.10+ и PyTorch 2.1+; лицензия MIT, язык Python, 217 звёзд. ArtexPot — семь honeypot-целей против агента ARTEX; цифры срабатываний 33 из 36 и 8 из 8 принадлежат авторам README. Лицензия ArtexPot в API не определена (NOASSERTION), язык Python, 593 звезды. Ни один из четырёх на момент снимка не был архивным и не был форком. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Данные GitHub API на 04.12.2026 ~06:20 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 04.12.2026 ~06:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
