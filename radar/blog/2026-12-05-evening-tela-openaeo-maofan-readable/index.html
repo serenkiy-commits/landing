@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>tela, OpenAEO, MaoFan и readable, вечер 5 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор sfumato-ai/tela, wespreadjam/openaeo, huladabang/luci-theme-maofan и starx237/readable-ai-writing. Звёзды, лицензии и дата push сняты с GitHub 5 декабря 2026, 21:29 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-05-evening-tela-openaeo-maofan-readable/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-05-evening-tela-openaeo-maofan-readable/">
+  <meta property="og:title" content="tela, OpenAEO, MaoFan и readable: вечерний выпуск 5 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 5 декабря 2026, вечерний выпуск: инференс MiniMax-H3 на C++ и CUDA, открытый аудит AEO, тема OpenWrt и промпт читаемого текста",
+        "datePublished": "2026-12-05",
+        "dateModified": "2026-12-05",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-05-evening-tela-openaeo-maofan-readable/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор tela, OpenAEO, MaoFan и readable-ai-writing. Данные GitHub API на 05.12.2026, 21:29 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 05.12.2026, 21:29 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "5 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-05-evening-tela-openaeo-maofan-readable/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">5 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 05.12.2026, 21:29 МСК</p>
+    <h1>GitHub Radar — 5 декабря 2026, вечерний выпуск: инференс MiniMax-H3 на C++ и CUDA, открытый аудит AEO, тема OpenWrt и промпт читаемого текста</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/sfumato-ai/tela">sfumato-ai/tela</a> в описании API — bare-metal движок инференса MiniMax-H3 на C++20 и CUDA. В той же строке стоят «+81% faster than ComfyUI», потоковая видеопамять 6 ГБ, нативные кадры 4–16 Мп, FL2VA и decoder-free pi-H3 1.5, в скобках v0.4.1. <a href="https://github.com/wespreadjam/openaeo">wespreadjam/openaeo</a> в API без описания; README называет его свободным AEO: навык, которым кодинг-агент проводит аудит продукта, и база знаний к этому методу. <a href="https://github.com/huladabang/luci-theme-maofan">huladabang/luci-theme-maofan</a> в описании API — MaoFan（猫点饭）, современная минимальная тема и панель домашней сети для OpenWrt / ImmortalWrt 24.10+. <a href="https://github.com/starx237/readable-ai-writing">starx237/readable-ai-writing</a> в описании API — сильный промпт, чтобы GPT писал по-человечески. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 05.12.2026, 21:29 МСК.</p>
+
+    <h2>Снимок на 5 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 05.12.2026, 21:29 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 05.12.2026, 21:29 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/sfumato-ai/tela">sfumato-ai/tela</a></td>
+          <td>Движок инференса MiniMax-H3 на C++20 и CUDA: видео, звук и кадры, один бинарник без Python</td>
+          <td>C++</td>
+          <td>NOASSERTION</td>
+          <td>557</td>
+          <td>05.12.2026, 20:50 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/wespreadjam/openaeo">wespreadjam/openaeo</a></td>
+          <td>Навык AEO-аудита для кодинг-агента и база знаний; поле description в API пустое</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>939</td>
+          <td>01.12.2026, 11:18 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/huladabang/luci-theme-maofan">huladabang/luci-theme-maofan</a></td>
+          <td>Тема LuCI и панель домашней сети для OpenWrt / ImmortalWrt</td>
+          <td>JavaScript</td>
+          <td>Apache-2.0</td>
+          <td>397</td>
+          <td>04.12.2026, 13:15 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/starx237/readable-ai-writing">starx237/readable-ai-writing</a></td>
+          <td>Промпт читаемого текста для GPT и 30 проверочных тем</td>
+          <td>не определён</td>
+          <td>CC-BY-4.0</td>
+          <td>410</td>
+          <td>30.11.2026, 09:40 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. Данные GitHub API на 05.12.2026, 21:29 МСК. Архивными эти четыре репозитория на момент снимка не были. Лицензии в API: у tela поле <code>license.spdx_id</code> равно <code>NOASSERTION</code>, имя лицензии — Other; у openaeo — MIT; у luci-theme-maofan — Apache-2.0; у readable-ai-writing — CC-BY-4.0. MIT — разрешительная лицензия: в производной программе сохраняют уведомление об авторстве и текст лицензии. Apache-2.0 тоже разрешительная: к уведомлению добавляются указание изменений и патентная оговорка. CC-BY-4.0 — лицензия Creative Commons на материал: копировать и менять можно с указанием автора. У tela SPDX в API не определён, условия лежат в файле <code>LICENSE</code>. Поле <code>language</code> у readable-ai-writing в снимке пустое: API язык не назвал. Поле <code>description</code> у openaeo в снимке пустое. Поле <code>pushed_at</code> записано в UTC, в таблице оно переведено в МСК (UTC+3): tela — 2026-12-05T17:50:40Z, это 05.12.2026, 20:50 МСК; openaeo — 2026-12-01T08:18:23Z, это 01.12.2026, 11:18 МСК; luci-theme-maofan — 2026-12-04T10:15:37Z, это 04.12.2026, 13:15 МСК; readable-ai-writing — 2026-11-30T06:40:50Z, это 30.11.2026, 09:40 МСК. Даты создания из того же снимка, тоже в МСК: tela — 29.11.2026, 23:33; openaeo — 29.11.2026, 22:24; luci-theme-maofan — 02.12.2026, 16:34; readable-ai-writing — 29.11.2026, 08:34. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>tela: инференс MiniMax-H3 на C++20 и CUDA</h2>
+    <p><a href="https://github.com/sfumato-ai/tela">sfumato-ai/tela</a> в описании API — bare-metal движок инференса MiniMax-H3 на C++20 и CUDA. В той же строке: «+81% faster than ComfyUI», «6 GB VRAM streaming», «native 4–16 MP stills», FL2VA, decoder-free pi-H3 1.5 и пометка v0.4.1. Строк «+81%» и «v0.4.1» в README нет: это текст описания, выпуск скорость не мерил. README описывает один бинарник на C++20 и CUDA без Python для семейства MiniMax-H3: Ref2VA, FL2VA, MiniMax-H3-Image и pi-H3. Рядом — флаги CLI, постоянный HTTP-сервер и навык агента. Команды бинарника в README: <code>tela render</code>, <code>tela serve</code>, <code>tela doctor</code>, <code>tela quantize</code>. Готовые сборки README относит к Linux и Windows, архитектуры <code>sm_86</code>, <code>sm_89</code> и <code>sm_120</code>; для них нужны драйвер NVIDIA с CUDA 12.8+ и <code>ffmpeg</code> в <code>PATH</code>. Сборка из исходников в README требует CUDA Toolkit 12.8+, CMake 3.28+, Ninja и <code>g++-13</code> или <code>g++-15</code> на Linux либо MSVC 2022 на Windows.</p>
+    <p>Свои цифры README даёт отдельно и этот выпуск их не повторял прогоном. Холодный старт README называет в 2,4–3,2 раза быстрее ComfyUI 0.45, плотный INT8 на RTX 4090 — тоже быстрее. Потоковую подкачку hugepage README опускает до видеокарт на 6 ГБ. Нативные кадры в README — 16,82 Мп; в примечании к таблице весов есть строка «25-step 4 to 16 MP stills». Веса README предлагает качать отдельно: калиброванные INT4 на Hugging Face <code>sfumato-ai/MiniMax-H3-INT4</code> и NVFP4 на <code>sfumato-ai/MiniMax-H3-NVFP4</code>. Поле homepage в API ведёт на первый из этих адресов. Лицензия в API — <code>NOASSERTION</code>. Файл <code>LICENSE</code> озаглавлен Sfumato Source-Available Community License, версия 1.0, декабрь 2026. Бесплатный грант в файле — для личных, любительских или некоммерческих целей частного лица; для аккредитованного учебного заведения или некоммерческого исследовательского института, строго для некоммерческих исследований или обучения; либо для юридического лица, у которого и годовая валовая выручка, и суммарное внешнее финансирование строго ниже 1&nbsp;000&nbsp;000 долларов США каждое. Если выручка или финансирование достигает этого порога, файл требует отдельную платную коммерческую лицензию до промышленного использования, хостинга и распространения; контакт в файле — francesco@sfumato.ai. README добавляет, что базовые веса MiniMax-H3 остаются под MiniMax-H3 Community License Agreement. В снимке: 557 звёзд, язык C++, последний push 05.12.2026, 20:50 МСК; репозиторий не архивный.</p>
+
+    <h2>OpenAEO: навык аудита и база знаний</h2>
+    <p><a href="https://github.com/wespreadjam/openaeo">wespreadjam/openaeo</a> в снимке API без описания, без homepage и без топиков. README расшифровывает имя как свободный открытый AEO и отвечает на вопрос, как попасть в рекомендации, когда покупатель спрашивает ChatGPT, Claude, Gemini, Perplexity, Copilot и Google AI, чем пользоваться. В репозитории README держит две части. Первая — навык: кодинг-агент проводит аудит продукта вручную бесплатными средствами и заканчивает ранжированным списком правок. Вторая — база знаний: метод, разборы и плейбуки, записанные по аудитам, которые авторы делали для основателей в Jam. README прямо пишет: без ключей API, без платных инструментов, без панели. Лицензия в README и в API — MIT.</p>
+    <p>Шаги навыка в таблице README такие. Собрать 20–30 вопросов покупателей и не считать в оценку вопросы с названием бренда. Прогнать каждый вопрос через Claude из чистой папки и собрать пакет для вставки в ChatGPT, Gemini, Perplexity, Google AI Mode и Copilot. Разделить упоминания, ссылки и настоящие рекомендации. Сверить цены, тарифы и функции с живым сайтом. Посмотреть, какие страницы конкурентов цитирует модель, что ранжируется в Google и где вас нет в списках, тредах Reddit и роликах YouTube. Проверить <code>robots.txt</code>, не режет ли CDN краулеров, страницы на JavaScript, цены текстом, schema, canonical, noindex, <code>llms.txt</code> и карты сайта. Отдельно — рекомендует ли кодинг-агент продукт и ставится ли он по одной документации. Дальше — список правок со ссылкой на доказательство и черновики страниц, писем и правок кода, если вы согласились. Замер README предлагает в GA4 или PostHog. Повторный прогон тех же вопросов README сохраняет, чтобы было видно, что сдвинулось. После аудита README открывает <code>aeo/report.md</code> и каталог <code>aeo/fixes/</code>. Установка для Claude Code в README — две команды плагина: <code>/plugin marketplace add wespreadjam/openaeo</code> и <code>/plugin install openaeo@jam</code>. Другим агентам README предлагает клонировать репозиторий и отдать файл <code>skills/openaeo/SKILL.md</code>. Вспомогательным скриптам нужен Python 3 и больше ничего. Чего навык не делает, README пишет отдельно: это один аккуратный проход. Он не гоняет сотни вопросов по расписанию, не собирает ответы всех движков сам, не ведёт историю и графики и не открывает pull request, пока вы спите. Это README относит к продукту Jam и говорит, что отчёт заканчивается короткой заметкой с пометкой «реклама»: навык сделал Jam. В снимке: 939 звёзд, язык Python, последний push 01.12.2026, 11:18 МСК; репозиторий не архивный.</p>
+
+    <h2>MaoFan: тема LuCI и панель домашней сети</h2>
+    <p><a href="https://github.com/huladabang/luci-theme-maofan">huladabang/luci-theme-maofan</a> в описании API — MaoFan（猫点饭）, современная минимальная тема и панель домашней сети для OpenWrt / ImmortalWrt 24.10+. README шире по прошивкам: OpenWrt, ImmortalWrt и iStoreOS на LuCI с ucode, ветки 23.05, 24.10 и 25.12+. Цель в README — сдержанный интерфейс, ясные данные, мало записей во флеш и вёрстка под разные экраны, без правок уже настроенных сети, межсетевого экрана, беспроводной сети и ускорения. Таблица совместимости README: OpenWrt 24.10 и ImmortalWrt 24.10 / SNAPSHOT поддерживаются полностью, 23.05 — если есть ucode LuCI, 25.12+ ставится через <code>apk</code>, iStoreOS на базе 23.05 / 24.10 поддерживается. OpenWrt 21.02, 22.03 и старый Lua LEDE README помечает как неподдерживаемые. Объём установки README называет меньше 0,5 МБ. Внутри — статический <code>maofan-stun</code> на чистом C, около 60 КБ, без посторонних библиотек. Если <code>nlbwmon</code> не установлен, README включает ядерный <code>nf_conntrack_acct</code> для скорости по устройству и трафика за сегодня и 7 дней; если установлен — берёт его и месячную статистику.</p>
+    <p>Поставить README предлагает одной строкой по SSH: скрипт <code>install.sh</code> с GitHub или через зеркальный префикс, с проверкой SHA256. Параметры в README: <code>--no-enable</code>, <code>--version</code>, <code>--uninstall</code>. Снятие README описывает как возврат темы на Argon или Bootstrap без изменений сетевой конфигурации. Вручную README качает из Releases три пакета без привязки к архитектуре — <code>maofan-data</code>, <code>luci-app-maofan</code>, <code>luci-theme-maofan</code> — и ставит их через <code>opkg</code>. Для сборки в дерево OpenWrt README добавляет ещё <code>maofan-stun</code> и по желанию <code>nlbwmon</code>. Поле homepage в API — <code>https://mao.fan</code>. Лицензия в API и в README — Apache-2.0. README сохраняет совместимые стили и указание авторства официальной <code>luci-theme-bootstrap</code> из ветки <code>openwrt-24.10</code> репозитория <code>openwrt/luci</code>; подробности README отсылает в <code>NOTICE</code>. В снимке: 397 звёзд, язык JavaScript, последний push 04.12.2026, 13:15 МСК; репозиторий не архивный.</p>
+
+    <h2>readable-ai-writing: промпт и 30 проверочных тем</h2>
+    <p><a href="https://github.com/starx237/readable-ai-writing">starx237/readable-ai-writing</a> в описании API — сильный промпт, чтобы GPT писал по-человечески. Английский заголовок README — Make AI-Writing More Readable. README говорит, что в репозитории одна инструкция по письму для GPT и набор тем, на которых эту инструкцию можно проверить. Файлы README перечисляет так: <code>自然语言写作规则.md</code> — полный текст правил, <code>benchmark/prompts.json</code> — 30 тем. У каждой темы четыре поля: номер, жанр, область и сам текст задания. Сцены README раскладывает на учебные, технические, исследовательские, деловые и публичные: от учебника и разбора инцидента до отчёта, поста и устного вступления. Две темы — на переписывание: трудный фрагмент учебника нужно пересказать так, чтобы его прочитал студент, и не потерять содержание. Большинство тем, по README, задают читателя и объём. В теме с фрагментом статьи данные заданы; там, где нужны свои цифры, README разрешает их придумать. Способ применения в README: отдать модели полный текст правил, приложить поле <code>prompt</code> одной темы и при проверке читать ответ по предложениям, сверяя с правилами.</p>
+    <p>Оговорки README стоит прочитать до использования. Метод README собирал в первую очередь под серию GPT-6.x. Для Claude, Gemini и других моделей README пишет, что он может быть сильно избыточным, и предлагает сократить. Проверки README относит в основном к китайскому; как правила ведут себя в английском, README называет неизвестным. Промпт, по README, сильно снижает «ощущение ИИ» на уровне грамматической формы и не меняет статистику logits на выходе модели. Детекторам вроде pangram, которые смотрят распределение токенов, README отводит мало шансов. Класть правила в system prompt и вырезать вводные исключения README не советует: автор пишет, что защитный стиль промпта нужен GPT, чтобы не плыть по краевым случаям, и требование «всегда говори по-человечески» скорее ударит по надёжности работы. Лицензия в API — CC-BY-4.0. Язык API не определил. В снимке: 410 звёзд, последний push 30.11.2026, 09:40 МСК; репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, собирает четыре репозитория. tela в описании API — движок инференса MiniMax-H3 на C++20 и CUDA; формулировки «+81% faster than ComfyUI» и v0.4.1 стоят в этом описании, в README их нет. README описывает один бинарник без Python, команды <code>tela render</code>, <code>tela serve</code>, <code>tela doctor</code> и <code>tela quantize</code>, готовые сборки Linux и Windows под драйвер с CUDA 12.8+ и свои замеры против ComfyUI 0.45, которые выпуск не повторял. SPDX в API — NOASSERTION. Файл LICENSE — Sfumato Source-Available Community License v1.0: бесплатный грант обрывается, если годовая выручка или суммарное внешнее финансирование достигает 1&nbsp;000&nbsp;000 долларов США. Базовые веса MiniMax-H3 README оставляет под отдельным соглашением MiniMax. Язык C++, 557 звёзд, последний push 05.12.2026, 20:50 МСК. openaeo в API без описания. README — это навык AEO-аудита и база знаний: 20–30 вопросов, прогон через Claude, пакет для других движков, сверка с сайтом и список правок в <code>aeo/report.md</code>. Скриптам нужен Python 3. Планировщик, своя история графиков и ночные pull request README прямо исключает и относит к продукту Jam; в конце отчёта README ставит короткую пометку, что это реклама. Лицензия MIT, язык Python, 939 звёзд, последний push 01.12.2026, 11:18 МСК. luci-theme-maofan — тема и панель домашней сети для LuCI на ucode. README поддерживает OpenWrt, ImmortalWrt и iStoreOS 23.05 / 24.10 / 25.12+ и не поддерживает 21.02, 22.03 и старый Lua. Объём установки в README — меньше 0,5 МБ, три пакета <code>ipk</code>, снятие темы без правок сети. Лицензия Apache-2.0, язык JavaScript, 397 звёзд, последний push 04.12.2026, 13:15 МСК. readable-ai-writing — один файл правил письма и 30 тем в <code>prompts.json</code>. README ограничивает метод серией GPT-6.x и в основном китайским, не обещает сдвиг logits и не советует класть правила в system prompt. Лицензия CC-BY-4.0, язык в API не определён, 410 звёзд, последний push 30.11.2026, 09:40 МСК. Ни один из четырёх на момент снимка не был архивным. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Данные GitHub API на 05.12.2026, 21:29 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 05.12.2026, 21:29 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
