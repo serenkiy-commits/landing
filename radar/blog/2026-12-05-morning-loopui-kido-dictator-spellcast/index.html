@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>LoopUI, kido, Dictator и Spellcast3D, утро 5 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор rodrigonso/loopui, kido-sh/kido, sarvarbekabdupattoyev/dictator-win и IgorAherne/Spellcast3d. Звёзды, лицензии и дата push сняты с GitHub 5 декабря 2026, ~06:26 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-05-morning-loopui-kido-dictator-spellcast/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-05-morning-loopui-kido-dictator-spellcast/">
+  <meta property="og:title" content="LoopUI, kido, Dictator и Spellcast3D: утренний выпуск 5 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 5 декабря 2026, утренний выпуск: нативный UI-фреймворк для агентов, микро-ВМ Darwin, диктовка в Windows и локальные 3D-ассеты",
+        "datePublished": "2026-12-05",
+        "dateModified": "2026-12-05",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-05-morning-loopui-kido-dictator-spellcast/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор loopui, kido, dictator-win и Spellcast3d. Данные GitHub API на 05.12.2026 ~06:26 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 05.12.2026 ~06:26 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "5 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-05-morning-loopui-kido-dictator-spellcast/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">5 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 05.12.2026 ~06:26 МСК</p>
+    <h1>GitHub Radar — 5 декабря 2026, утренний выпуск: нативный UI-фреймворк для агентов, микро-ВМ Darwin, диктовка в Windows и локальные 3D-ассеты</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/rodrigonso/loopui">rodrigonso/loopui</a> в описании API — нативный десктопный UI-фреймворк для агентов, Windows и macOS, на C++. <a href="https://github.com/kido-sh/kido">kido-sh/kido</a> в описании API — лёгкие микро-ВМ macOS на Apple Silicon и ARM64 Linux; слово fast в этом описании принадлежит тексту репозитория. <a href="https://github.com/sarvarbekabdupattoyev/dictator-win">sarvarbekabdupattoyev/dictator-win</a> в описании API — ИИ-агент для Windows, который печатает сказанное: диктовка в любое приложение, любая модель, Telegram по заданным правилам. <a href="https://github.com/IgorAherne/Spellcast3d">IgorAherne/Spellcast3d</a> в описании API — генерация 3D-ассетов конвейером image, 3d, retopo, texture для разработки игр, видеокарта от 8 ГБ. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 05.12.2026 ~06:26 МСК.</p>
+
+    <h2>Снимок на 5 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 05.12.2026 ~06:26 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 05.12.2026, ~06:26 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/rodrigonso/loopui">rodrigonso/loopui</a></td>
+          <td>Нативный UI-фреймворк для агентов: Windows и macOS, C++</td>
+          <td>C++</td>
+          <td>Apache-2.0</td>
+          <td>223</td>
+          <td>04.12.2026, 09:30 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/kido-sh/kido">kido-sh/kido</a></td>
+          <td>Микро-ВМ с ядром Darwin на Apple Silicon и ARM64 Linux</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>533</td>
+          <td>03.12.2026, 17:39 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/sarvarbekabdupattoyev/dictator-win">sarvarbekabdupattoyev/dictator-win</a></td>
+          <td>ИИ-агент для Windows: диктовка в приложения и Telegram по правилам владельца</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>751</td>
+          <td>04.12.2026, 15:32 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/IgorAherne/Spellcast3d">IgorAherne/Spellcast3d</a></td>
+          <td>Локальный конвейер картинка, 3D, ретопология и текстура</td>
+          <td>Python</td>
+          <td>AGPL-3.0</td>
+          <td>395</td>
+          <td>03.12.2026, 20:57 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, признак форка, топики, адрес репозитория. Данные GitHub API на 05.12.2026 ~06:26 МСК. Архивными эти четыре репозитория на момент снимка не были. Форками в том же снимке они тоже не были. Лицензии в API: Apache-2.0 у loopui, kido и dictator-win; AGPL-3.0 у Spellcast3d. Список топиков loopui в снимке пуст. Топики kido: apple-silicon, arm64, containers, darwin, kvm, macos, microvm, oci, sandbox, virtualization, xnu. Топики dictator-win: ai-agent, dictation, telegram, whisper, windows. Топики Spellcast3d: 3d, game-development, gamedev, games, generative-ai. Поле homepage: у loopui пустое; у kido — <a href="https://kido.sh">https://kido.sh</a>; у dictator-win — <a href="https://diktator.uz">https://diktator.uz</a>; у Spellcast3d в API записано spellcast3d.com. Поле <code>created_at</code>: loopui — 2026-11-23T00:01:40Z, это 23.11.2026, 03:01 МСК; kido — 2026-11-23T04:43:15Z, это 23.11.2026, 07:43 МСК; dictator-win — 2026-12-03T11:33:09Z, это 03.12.2026, 14:33 МСК; Spellcast3d — 2026-11-25T00:49:15Z, это 25.11.2026, 03:49 МСК. Поле <code>pushed_at</code> в снимке записано в UTC, в таблице оно переведено в МСК (UTC+3): loopui — 2026-12-04T06:30:00Z, это 04.12.2026, 09:30 МСК; kido — 2026-12-03T14:39:29Z, это 03.12.2026, 17:39 МСК; dictator-win — 2026-12-04T12:32:42Z, это 04.12.2026, 15:32 МСК; Spellcast3d — 2026-12-03T17:57:41Z, это 03.12.2026, 20:57 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>LoopUI: нативный интерфейс, который агент может собрать и прогнать</h2>
+    <p><a href="https://github.com/rodrigonso/loopui">rodrigonso/loopui</a> в описании API — agent-first native desktop UI framework для Windows и macOS на C++. README ставит отрисовку на стек системы: Direct3D 11 и DirectWrite на Windows, Metal и Core Text на macOS, без web view. Фреймворк README отдаёт одной статической библиотекой, <code>LoopUI.lib</code> или <code>libLoopUI.a</code>; приложение реализует шесть функций. Интерфейс — immediate-mode, раскладка названа именами flexbox. CLI <code>loopui</code> README описывает как harness: собрать приложение, запустить его вне экрана, послать ввод, сдвинуть виртуальное время, прочитать дерево UI, снять скриншот и посчитать работу кадра. Те же команды README складывает в файлы <code>.test</code> для CI. README помечает проект как pre-1.0: минорный релиз может сменить API; экранный чтец и IME ещё не входят в поставку. Платформы README: Windows 10 и 11, цели x64 и ARM64, и macOS 14+ на Apple Silicon. Лицензия в API и в README — Apache-2.0, разрешительная: в производной программе сохраняют уведомление об авторстве и текст лицензии. Список топиков в снимке пуст, поле homepage пустое. В снимке: 223 звезды, язык C++, последний push 04.12.2026, 09:30 МСК; репозиторий не архивный и не форк.</p>
+
+    <h2>kido: контейнер с ядром Darwin, не копия macOS</h2>
+    <p><a href="https://github.com/kido-sh/kido">kido-sh/kido</a> в описании API — микро-ВМ macOS на Apple Silicon и ARM64 Linux. README сужает это: <code>kido run</code> поднимает контейнер, внутри которого грузится ядро Darwin (XNU); README пишет, что подъём занимает около секунды. Система внутри — KidoDarwin: открытый XNU Apple, launchd и небольшой набор Unix-утилит. На Mac README стартует ВМ через Virtualization.framework, на ARM64 Linux — своим KVM VMM; QEMU README включает переменной <code>KIDO_BACKEND=qemu</code>. Образ README называет отдельной загрузкой около 30 МБ. Граница README: собственные бинарники Apple собраны под arm64e и в KidoDarwin не стартуют; программ только под x86_64 нет, Rosetta нет; GUI-приложения README не запускает. Командные утилиты macOS arm64 README запускает, если в образе есть нужные функции и библиотеки. Лицензия kido в API — Apache-2.0. README отдельно выносит образ Darwin и QEMU: у них свои лицензии, список образа лежит в LICENSING.md репозитория kido-sh/darwin, QEMU README относит к GPL-2.0. Сайт в поле homepage — <a href="https://kido.sh">kido.sh</a>. Среди топиков снимка — microvm, sandbox, darwin, kvm и xnu. В снимке: 533 звезды, язык Rust, последний push 03.12.2026, 17:39 МСК; репозиторий не архивный и не форк.</p>
+
+    <h2>Dictator для Windows: диктовка и агент Hermes</h2>
+    <p><a href="https://github.com/sarvarbekabdupattoyev/dictator-win">sarvarbekabdupattoyev/dictator-win</a> в описании API — ИИ-агент для ПК на Windows: печатает сказанное, диктовка в любое приложение, модель на выбор, Telegram по правилам владельца. README называет проект портом Telegram Dictator для macOS. На машине README ставит Hermes Agent: он читает и пишет в Telegram в пределах выданных прав, управляет Windows и вводит диктовку. Два режима README: native, полный контроль через терминал, файлы, приложения и UI Automation, и Docker, контейнер <code>dictator-agent</code>, где ключ модели в контейнер не входит, а сеть можно отключить флагом <code>--network none</code>. Речь README отдаёт Whisper: <code>large-v3-turbo</code> при видеокарте NVIDIA, иначе <code>small</code>. Интерфейс README перечисляет на узбекском, английском и русском. Система README: Windows 10 1809+ или Windows 11, 64-bit. Установщик README называет ещё не подписанным: SmartScreen может показать предупреждение Windows. Лицензия в API — Apache-2.0. Среди топиков снимка — ai-agent, dictation, whisper и windows. Сайт в поле homepage — <a href="https://diktator.uz">diktator.uz</a>. В снимке: 751 звезда, язык Python, последний push 04.12.2026, 15:32 МСК; репозиторий не архивный и не форк.</p>
+
+    <h2>Spellcast3D: картинка, сетка, ретопология и текстура на своём ПК</h2>
+    <p><a href="https://github.com/IgorAherne/Spellcast3d">IgorAherne/Spellcast3d</a> в описании API — генерация 3D-ассетов конвейером image, 3d, retopo, texture для разработки игр, видеокарта от 8 ГБ. README описывает локальное приложение: его открывает браузер, модели считаются на своём ПК. Требования README: Windows 10 или 11, 64-bit, либо Linux с glibc 2.35 и новее; NVIDIA от 8 ГБ видеопамяти, GTX 10xx и новее; 16 ГБ оперативной памяти; около 103 ГБ на диске под библиотеки и модели. Стадии README идут пакетом: сначала изображения всех ассетов, затем 3D, затем ретопология, затем проекция. Картинки по умолчанию рисует Qwen-Image 2.1 Turbo, сетку — Pixal3D, чистую низкополигональную сетку с UV — TriFlow, LATO.2 или Instant Meshes, выпечку текстур README относит к собственному baker и называет экспорт GLB, FBX, OBJ и карт PBR. Лицензия самого Spellcast3D, включая baker, в API и в таблице README — AGPL-3.0: это копилефт, и при отдаче изменённой программы по сети исходники этой версии нужно предлагать пользователям. README отдельно пишет, что у частей свои лицензии и перед продажей сделанного их надо прочитать: часть разрешает только некоммерческое использование. Среди топиков снимка — 3d, gamedev и generative-ai. Поле homepage в API — spellcast3d.com. В снимке: 395 звёзд, язык Python, последний push 03.12.2026, 20:57 МСК; репозиторий не архивный и не форк.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает четыре репозитория. loopui — нативный UI-фреймворк на C++ для Windows 10/11 и macOS 14+: Direct3D 11 или Metal, одна статическая библиотека, шесть функций приложения, harness <code>loopui</code> гоняет интерфейс вне экрана и складывает проверки в <code>.test</code>. README помечает его как pre-1.0, без экранного чтеца и IME. Лицензия Apache-2.0, язык C++, 223 звезды. kido поднимает контейнер с открытым ядром Darwin: Virtualization.framework на Apple Silicon и свой KVM на ARM64 Linux, образ README оценивает примерно в 30 МБ. Собственные бинарники Apple, программы только под x86_64 и GUI README не запускает. Лицензия кода kido — Apache-2.0, у образа Darwin и у QEMU лицензии отдельные; язык Rust, 533 звезды. dictator-win — порт Telegram Dictator на Windows с агентом Hermes, диктовкой Whisper и двумя режимами, native и Docker. Установщик README называет ещё не подписанным. Лицензия Apache-2.0, язык Python, 751 звезда. Spellcast3d гоняет на своём ПК пакетом стадии картинка, 3D, ретопология и проекция; README требует NVIDIA от 8 ГБ, 16 ГБ RAM и около 103 ГБ диска. Лицензия программы — AGPL-3.0, у моделей и отдельных инструментов в README свои лицензии, часть из них только для некоммерческого использования; язык Python, 395 звёзд. Ни один из четырёх на момент снимка не был архивным и не был форком. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Данные GitHub API на 05.12.2026 ~06:26 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 05.12.2026 ~06:26 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
