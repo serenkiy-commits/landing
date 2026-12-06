@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>tui, eBPFOS и skills, утро 6 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор vercel-labs/tui, eunomia-bpf/ebpfos и ibelick/skills. Звёзды, лицензии и дата push сняты с GitHub 6 декабря 2026, ~06:25 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-06-morning-tui-ebpfos-ibelick-skills/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-06-morning-tui-ebpfos-ibelick-skills/">
+  <meta property="og:title" content="tui, eBPFOS и skills: утренний выпуск 6 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 6 декабря 2026, утренний выпуск: терминальные приложения на TypeScript с нативной сборкой, компиляция Linux в eBPF и навыки агента",
+        "datePublished": "2026-12-06",
+        "dateModified": "2026-12-06",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-06-morning-tui-ebpfos-ibelick-skills/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор tui, eBPFOS и skills. Данные GitHub API на 06.12.2026 ~06:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 06.12.2026 ~06:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "6 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-06-morning-tui-ebpfos-ibelick-skills/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">6 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 06.12.2026 ~06:25 МСК</p>
+    <h1>GitHub Radar — 6 декабря 2026, утренний выпуск: терминальные приложения на TypeScript с нативной сборкой, компиляция Linux в eBPF и навыки агента</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — три репозитория. <a href="https://github.com/vercel-labs/tui">vercel-labs/tui</a> в описании API — быстрые терминальные приложения на TypeScript, собранные в нативный код. Слово Fast в этой строке принадлежит тексту репозитория. <a href="https://github.com/eunomia-bpf/ebpfos">eunomia-bpf/ebpfos</a> в описании API — скомпилировать Linux в eBPF и сделать из этого динамически компонуемую операционную систему. <a href="https://github.com/ibelick/skills">ibelick/skills</a> в описании API — «Making things with agents.», делать вещи с агентами. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 06.12.2026 ~06:25 МСК.</p>
+
+    <h2>Снимок на 6 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 06.12.2026 ~06:25 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 06.12.2026, ~06:25 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/vercel-labs/tui">vercel-labs/tui</a></td>
+          <td>Терминальные приложения на TypeScript со сборкой в нативный файл</td>
+          <td>TypeScript</td>
+          <td>Apache-2.0</td>
+          <td>361</td>
+          <td>05.12.2026, 18:42 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/eunomia-bpf/ebpfos">eunomia-bpf/ebpfos</a></td>
+          <td>Компиляция Linux в eBPF и динамически компонуемая ОС</td>
+          <td>Python</td>
+          <td>GPL-2.0</td>
+          <td>336</td>
+          <td>06.12.2026, 02:32 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/ibelick/skills">ibelick/skills</a></td>
+          <td>Навыки, чтобы делать вещи с агентами</td>
+          <td>Markdown</td>
+          <td>MIT</td>
+          <td>496</td>
+          <td>04.12.2026, 11:41 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, homepage. Данные GitHub API на 06.12.2026 ~06:25 МСК. Архивными эти три репозитория на момент снимка не были. Лицензии в API: Apache-2.0 у tui, GPL-2.0 у ebpfos, MIT у skills. Apache-2.0 и MIT — разрешительные лицензии: в производной программе сохраняют уведомление об авторстве и текст лицензии. У Apache-2.0 к этому добавляются указание изменений и патентная оговорка. GPL-2.0 — копилефт: при распространении изменённой программы её исходный код отдают на условиях GPL-2.0. Поле homepage: у tui — <a href="https://tui-sdk.dev">https://tui-sdk.dev</a>; у ebpfos пустое; у skills — <a href="https://ibelick.com/skills">https://ibelick.com/skills</a>. Поле <code>pushed_at</code> записано в UTC, в таблице оно переведено в МСК (UTC+3): tui — 2026-12-05T15:42:35Z, это 05.12.2026, 18:42 МСК; ebpfos — 2026-12-05T23:32:59Z, это 06.12.2026, 02:32 МСК; skills — 2026-12-04T08:41:04Z, это 04.12.2026, 11:41 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>tui: терминал на TypeScript и один нативный файл</h2>
+    <p><a href="https://github.com/vercel-labs/tui">vercel-labs/tui</a> в описании API — Fast terminal apps in TypeScript, compiled to native. README называет tui библиотекой TypeScript для терминальных приложений. <code>runApp</code> запускает приложение из функции <code>view</code>, которая рисует весь экран из состояния; библиотека берёт на себя клавиши, вставку, мышь, ширины Unicode и разницу кадров. Тот же файл README запускает на Node.js 24 или новее и собирает в один нативный исполняемый файл через <a href="https://www.npmjs.com/package/scriptc">scriptc</a>. В шапке README стоит бейдж Vercel Labs Experiment. В тексте README пишет, что tui экспериментальный и API изменится до версии 1.0. Установка в README: <code>npm install tui</code> и <code>npm install -D scriptc</code>, в <code>package.json</code> нужно <code>"type": "module"</code>. Нативный файл README собирает при наличии clang и линковщика и отсылает предпосылки в Quick Start на tui-sdk.dev. Пример <code>app.ts</code> в README — список на <code>Listbox</code>: стрелки двигают выбор, Enter берёт значение, Ctrl+C выходит. <code>node app.ts</code> запускает файл без сборки, <code>npx scriptc build app.ts -o app</code> пишет исполняемый файл.</p>
+    <p>Состав README перечисляет так. Компоненты <code>Listbox</code>, <code>CheckboxGroup</code>, <code>Tabs</code>, <code>Table</code>, <code>Input</code>, <code>Textarea</code>, <code>Dialog</code> и <code>ScrollArea</code> рисуются каждый кадр из состояния. <code>definePrimitive</code> собирает свой компонент на том же контракте состояния, фокуса и изменений. <code>tui/prompt</code> — текст, выбор, множественный выбор, подтверждение, спиннер и прогресс под курсором. <code>createMarkdown</code> и <code>drawLines</code> раскладывают абзацы, заголовки, списки, код, таблицы и строчные стили по ширине. <code>createCanvas</code>, <code>drawShader</code>, <code>createChart</code> и <code>createImage</code> — пиксели, точки Брайля, шейдеры, графики и изображения. <code>createSpring</code>, <code>createTransition</code> и функции плавности двигают числа к цели на следующих кадрах. <code>createFilter</code>, <code>findMatch</code> и <code>drawMatches</code> ищут строки в длинном списке; <code>drawMeter</code> и <code>drawSparkline</code> рисуют одно значение и его историю. <code>widthOf</code>, <code>wrap</code> и <code>truncate</code> README относит к ширинам Unicode 17. Раздел Built for agents: <code>tui/agent</code> — MCP-сервер, агент читает запущенное приложение и действует в нём через <code>snapshot</code> и <code>act</code>. <code>createTestApp</code> гоняет приложение без терминала: тест жмёт клавиши, печатает, кликает и читает экран.</p>
+    <p>Примеры README запускает из клона командой <code>node examples/fluid.ts</code>. В списке: <code>hello.ts</code> — чат с полем ввода и журналом у свежей строки; <code>table.ts</code> — таблица запусков, выбранная строка и копирование значения; <code>logs.ts</code> — журнал, который README называет миллионом строк, с фильтром по мере ввода; <code>motion.ts</code> — пружины, переходы, график, измеритель и спарклайн; <code>shader.ts</code> — тор на ray marching, туннель и плазма; <code>fluid.ts</code> — жидкость, которую двигает указатель. Раздел Performance README приводит свои замеры и отсылает к странице, где описано, как их получили; команда прогона — <code>pnpm bench:node-vs-native</code>. Нативные исполняемые файлы, по README, стартуют примерно за 2 мс, и до первого кадра это до 80 раз быстрее, чем на Node.js. Бинарник README называет примерно в 50 раз меньше среды Node.js (2,2 МБ после strip) и по памяти примерно в 20 раз меньше (около 4 МБ против 93 МБ). Этот выпуск прогон не повторял. Лицензия в API и в README — Apache-2.0. Поле homepage — <a href="https://tui-sdk.dev">https://tui-sdk.dev</a>. В снимке: 361 звезда, язык TypeScript, последний push 05.12.2026, 18:42 МСК; репозиторий не архивный.</p>
+
+    <h2>eBPFOS: функции Linux как компоненты eBPF</h2>
+    <p><a href="https://github.com/eunomia-bpf/ebpfos">eunomia-bpf/ebpfos</a> в описании API — Compile Linux into eBPF and make it a dynamically composable operating system. Подзаголовок README другой: превратить весь Linux в динамически компонуемые компоненты eBPF, чтобы работающее ядро подменяло любую функцию для одного сервиса за раз. README описывает ход так. Компилятор компонентов переводит каждую функцию C настроенного ядра, как она написана, в программу eBPF и собирает программы с их закрытыми членами в компоненты. Верификатор eBPF в ядре и JIT проходят по каждой программе на сборке, результаты попадают в загрузочный образ; загруженное ядро, по README, исполняет этот код без проверок на обычных путях. Новая версия компонента грузится рядом с работающей и выбирается для одной области: вся машина, дерево процессов, cgroup, один объект или один запрос внутри приложения. Снятие публикации возвращает прежний выбор. README прямо пишет, что область выбирает код, а состояние ядра остаётся общим и читается через объявленные данные: откат возвращает выбор кода, записи приложений остаются как есть. Компонент README собирает под каталог и сведения о типах того ядра, на котором он запускается. Статус в README — исследовательский прототип для x86-64 на закреплённом Linux 7.1.8. Проверенные компоненты несут гарантии верификатора в рамках их контрактов нагрузки; доверенные компоненты, по README, работают с этими проверками, записанными как пропущенные.</p>
+    <p>Что README относит к поддержке. Каждая функция C Linux 7.1.8 компилируется в программу eBPF; на каждой конфигурации как eBPF запускаются все, кроме одной, а верификатор в ядре принимает 66–70%. Живая замена и возврат, по README, покрывают 91,5–91,8% функций, без заранее заготовленного хука. Команды README: <code>ebpfos fetch</code>, <code>component build</code>, <code>list</code>, <code>publish</code>, <code>rollback</code> и <code>vm</code>. <code>ebpfos mcp</code> отдаёт агентам первые пять из этого списка как инструменты. Модель на Lean, по README, доказывает четыре гарантии таких обновлений: 164 файла, около 30 тысяч строк, 1&nbsp;704 теоремы и леммы, без <code>sorry</code>. Имена четырёх гарантий в этом абзаце README не названы. Таблица ниже — из README, не из снимка API. Этот выпуск сборки не повторял.</p>
+    <table>
+      <thead>
+        <tr><th>Конфигурация ядра</th><th>Функции C</th><th>Запускаются как eBPF</th><th>Прошли верификатор</th><th>Заменены и возвращены вживую</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>01-minimal</td>
+          <td>22&nbsp;217</td>
+          <td>22&nbsp;216</td>
+          <td>15&nbsp;540 (69,9%)</td>
+          <td>20&nbsp;117</td>
+        </tr>
+        <tr>
+          <td>02-network</td>
+          <td>26&nbsp;867</td>
+          <td>26&nbsp;866</td>
+          <td>18&nbsp;794 (70,0%)</td>
+          <td>24&nbsp;327</td>
+        </tr>
+        <tr>
+          <td>03-filesystems</td>
+          <td>30&nbsp;738</td>
+          <td>30&nbsp;737</td>
+          <td>20&nbsp;539 (66,8%)</td>
+          <td>28&nbsp;132 (91,5%)</td>
+        </tr>
+        <tr>
+          <td>04-isolation</td>
+          <td>31&nbsp;692</td>
+          <td>31&nbsp;691</td>
+          <td>20&nbsp;980 (66,2%)</td>
+          <td>29&nbsp;094 (91,8%)</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Записанные прогоны README относит к гостям KVM на 4 vCPU и даёт ссылку на запись каждого числа. Полный список с каждой ценой README кладёт в <code>docs/evaluation/paper-numbers.md</code>. Таблица пропускной способности против Native: BIND, DNS по TCP — 14,0×; Unbound, DNS по TCP — 11,6×; Apache, статический HTTP — 11,0× (13,45× в одиночку); Memcached GET — 2,9×; Redis GET — 2,5×, p99 2,6–2,9 мс → 0,58–0,85 мс. Надбавку за Linux, собранный связанным eBPF, README оценивает от 1,014× (Redis GET) до 1,142× (nginx) относительно нативной сборки на десяти чередующихся парах. Отдельными записями README показывает замену ext4 и драйвера virtio-net целиком, поток из 12 публикаций под нагрузкой PostgreSQL, вид только из проверенного кода для контейнера, конфигурацию ядра на один процесс, код ядра на один запрос и агента, который меняет ядро в своей области. Цифры этих записей лежат в README по ссылкам на каталог <code>experiments/</code>. Этот выпуск прогоны не повторял.</p>
+    <p>Быстрый старт README требует хост x86-64 Linux, Python 3.12 или новее, LLVM 18 (<code>clang-18</code>, <code>opt-18</code>), QEMU и <code>/dev/kvm</code>. Готовые ядра и пользовательское пространство гостя README кладёт в комплект релиза. В примере команда клонирует репозиторий разреженно (<code>configs</code>, <code>runtime</code>, <code>tools</code>, <code>examples</code>), а комментарий в блоке оценивает комплект v0.1.0 в 1,6 ГБ. Пример hello меняет <code>getpgid(0)</code> на 63001 для рабочего процесса в одной cgroup: рабочий видит 0 → 63001 → 0 на публикации и откате, процесс вне cgroup на том же ядре остаётся на 0. Сборку из исходников README описывает отдельно, через Docker и подмодуль ядра. Лицензия в снимке API — GPL-2.0. В README бейдж и раздел License говорят GPL-2.0-only, кроме файлов, где SPDX называет другую лицензию; подмодуль Linux и остальные зависимости README оставляет на их собственных условиях. Поле homepage в снимке пустое. Язык в API — Python. В снимке: 336 звёзд, последний push 06.12.2026, 02:32 МСК; репозиторий не архивный.</p>
+
+    <h2>skills: навыки, которые агент ставит одной командой</h2>
+    <p><a href="https://github.com/ibelick/skills">ibelick/skills</a> в описании API — Making things with agents. README повторяет эту строку и предлагает смотреть навыки на <a href="https://www.ui-skills.com/skills/ibelick">ui-skills.com/skills/ibelick</a>. Поле homepage в снимке — другой адрес, <a href="https://ibelick.com/skills">https://ibelick.com/skills</a>. Установка в README — одна команда: <code>npx skills add ibelick/skills</code>. Из локальной копии README запускает <code>npx skills add .</code> в корне репозитория. Лицензия в README и в API — MIT.</p>
+    <p>Дальше README даёт список навыков, по одной строке на каждый. <code>extract-taste</code> превращает сайт, изображение или видео в холст вкуса: палитра, шрифты, типографика и ключевые элементы, собранные заново настоящим кодом. <code>session-reels</code> превращает прошлые сессии кодинг-агента в ленту коротких роликов, которую листают. <code>filming-software</code> снимает продуктовые ролики: движения камеры, жёсткие склейки и покадровая отрисовка. <code>photographing-software</code> делает фотографические изображения программ на реалистичных экранах устройств. <code>device-frames</code> вставляет скриншоты, видео и живые макеты в корпус устройства. <code>create-canvas</code> собирает свободный холст, чтобы разглядывать идеи и сравнивать их. <code>component-canvas</code> показывает живые компоненты интерфейса и их варианты на холсте с панорамой и масштабом. <code>create-design-md</code> записывает токены и правила уже существующего продукта в <code>DESIGN.md</code>. <code>improve-ui</code> проверяет поверхность продукта и пишет планы реализации по тем проблемам интерфейса, которые проверка подтвердила. <code>ui-skills-root</code> подбирает наименьший полезный набор UI-навыков под задачу. <code>baseline-ui</code> поправляет отступы, иерархию, типографику и раскладку. <code>fixing-accessibility</code> проверяет и правит проблемы доступности в интерфейсах. <code>fixing-metadata</code> правит метаданные страницы, превью в поиске и карточки для соцсетей. <code>fixing-motion-performance</code> ищет и убирает дёрганье анимации. В снимке: 496 звёзд, язык Markdown, последний push 04.12.2026, 11:41 МСК; репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает три репозитория. tui — библиотека терминальных приложений на TypeScript: <code>runApp</code> и функция <code>view</code>, тот же файл на Node.js 24 или новее и один нативный исполняемый файл через scriptc, clang и линковщик. README помечает проект как экспериментальный, с API до версии 1.0, и описывает MCP-сервер <code>tui/agent</code> с <code>snapshot</code> и <code>act</code>. Замеры старта, размера и памяти README приводит свои, выпуск их не повторял. Лицензия Apache-2.0, язык TypeScript, 361 звезда, последний push 05.12.2026, 18:42 МСК, homepage tui-sdk.dev. eBPFOS в описании API компилирует Linux в eBPF. README сужает это до прототипа на x86-64 и закреплённого Linux 7.1.8: компоненты из функций C, публикация на одну область, откат выбора кода при общем состоянии ядра. В таблице README верификатор принимает от 66,2% до 70,0% функций, живая замена на двух старших конфигурациях — 91,5% и 91,8%. Прогоны на гостях KVM README записывает отдельно, выпуск их не повторял. В API лицензия GPL-2.0, в README — GPL-2.0-only с оговоркой про чужие SPDX и подмодуль Linux. Язык в API — Python, 336 звёзд, последний push 06.12.2026, 02:32 МСК, homepage пустой. skills — список навыков и команда <code>npx skills add ibelick/skills</code>. README отсылает смотреть их на ui-skills.com, поле homepage в API — ibelick.com/skills. Лицензия MIT, язык Markdown, 496 звёзд, последний push 04.12.2026, 11:41 МСК. Ни один из трёх на момент снимка не был архивным. Запуск на своей машине в текст не входит: локально эти три репозитория не проверялись. Данные GitHub API на 06.12.2026 ~06:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 06.12.2026 ~06:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
