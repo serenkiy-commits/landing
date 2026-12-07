@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>MuseLink, MFlashKV, walle и Blender MCP, утро 7 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор Aenvo/MuseLink, MiniMax-AI/MFlashKV, sidharthrajaram/walle и EL4CTEO/rust-blender-mcp. Звёзды, лицензии и дата push сняты с GitHub 7 декабря 2026, ~06:30 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-07-morning-muselink-mflashkv-walle-blender/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-07-morning-muselink-mflashkv-walle-blender/">
+  <meta property="og:title" content="MuseLink, MFlashKV, walle и Blender MCP: утренний выпуск 7 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 7 декабря 2026, утренний выпуск: коннектор Muse к своим компьютерам, блоки NVMe для ядер ускорителя, уборка следов агента и MCP Blender на Rust",
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-07",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-07-morning-muselink-mflashkv-walle-blender/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор MuseLink, MFlashKV, walle и rust-blender-mcp. Данные GitHub API на 07.12.2026 ~06:30 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 07.12.2026 ~06:30 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "7 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-07-morning-muselink-mflashkv-walle-blender/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">7 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 07.12.2026 ~06:30 МСК</p>
+    <h1>GitHub Radar — 7 декабря 2026, утренний выпуск: коннектор Muse к своим компьютерам, блоки NVMe для ядер ускорителя, уборка следов агента и MCP Blender на Rust</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/Aenvo/MuseLink">Aenvo/MuseLink</a> в описании API — безопасно подключать несколько Muse к компьютерам Windows, Linux и macOS через Serve только внутри Tailnet или через шифрованные HTTPS-туннели: токены на дерево папок, песочница записи в Windows, вынесенная консоль подтверждения с PIN и временное автоодобрение, которое живёт только в памяти. Слово securely в этой строке принадлежит тексту описания. У <a href="https://github.com/MiniMax-AI/MFlashKV">MiniMax-AI/MFlashKV</a> поле description в API пустое. <a href="https://github.com/sidharthrajaram/walle">sidharthrajaram/walle</a> в описании API — уборка следов за кодинг-агентами вроде Claude Code и Codex: локальная утилита, навык и расширение строки меню. <a href="https://github.com/EL4CTEO/rust-blender-mcp">EL4CTEO/rust-blender-mcp</a> в описании API — Blender MCP на Rust; в той же строке стоит «20x faster tool calls». Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 07.12.2026 ~06:30 МСК.</p>
+
+    <h2>Снимок на 7 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 07.12.2026 ~06:30 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 07.12.2026, ~06:30 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/Aenvo/MuseLink">Aenvo/MuseLink</a></td>
+          <td>Коннектор: несколько Muse к компьютерам Windows, Linux и macOS</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>539</td>
+          <td>07.12.2026, 05:41 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/MiniMax-AI/MFlashKV">MiniMax-AI/MFlashKV</a></td>
+          <td>Ядра ускорителя читают и пишут блоки по 4 КиБ на NVMe</td>
+          <td>C++</td>
+          <td>MIT</td>
+          <td>399</td>
+          <td>06.12.2026, 18:36 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/sidharthrajaram/walle">sidharthrajaram/walle</a></td>
+          <td>Локальная уборка следов Claude Code и Codex</td>
+          <td>Swift</td>
+          <td>MIT</td>
+          <td>322</td>
+          <td>05.12.2026, 00:41 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/EL4CTEO/rust-blender-mcp">EL4CTEO/rust-blender-mcp</a></td>
+          <td>MCP-сервер Blender на Rust</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>243</td>
+          <td>06.12.2026, 01:45 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, homepage. Данные GitHub API на 07.12.2026 ~06:30 МСК. Архивными эти четыре репозитория на момент снимка не были, форками в том же ответе тоже не числились. Лицензии в API: MIT у MuseLink, MFlashKV и walle, Apache-2.0 у rust-blender-mcp. MIT и Apache-2.0 — разрешительные лицензии: в производной программе сохраняют уведомление об авторстве и текст лицензии. У Apache-2.0 к этому добавляются указание изменений и патентная оговорка. Поле homepage: у MuseLink — <a href="https://github.com/Aenvo/MuseLink/blob/main/README.en.md#quick-start">https://github.com/Aenvo/MuseLink/blob/main/README.en.md#quick-start</a>; у MFlashKV и rust-blender-mcp оно <code>null</code>; у walle — пустая строка. Поле <code>created_at</code> в UTC, в МСК (UTC+3): MuseLink — 2026-11-24T04:17:14Z, это 24.11.2026, 07:17 МСК; MFlashKV — 2026-12-05T06:13:39Z, это 05.12.2026, 09:13 МСК; walle — 2026-12-01T21:06:56Z, это 02.12.2026, 00:06 МСК; rust-blender-mcp — 2026-12-03T19:33:16Z, это 03.12.2026, 22:33 МСК. Поле <code>pushed_at</code> тоже в UTC: MuseLink — 2026-12-07T02:41:28Z, это 07.12.2026, 05:41 МСК; MFlashKV — 2026-12-06T15:36:13Z, это 06.12.2026, 18:36 МСК; walle — 2026-12-04T21:41:55Z, это 05.12.2026, 00:41 МСК; rust-blender-mcp — 2026-12-05T22:45:04Z, это 06.12.2026, 01:45 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что делает» у MFlashKV взята из первого абзаца README: в API описания нет.</p>
+
+    <h2>MuseLink: свои компьютеры для нескольких Muse</h2>
+    <p><a href="https://github.com/Aenvo/MuseLink">Aenvo/MuseLink</a> в описании API подключает несколько Muse к машинам Windows, Linux и macOS. Английский README называет проект так: Remote &amp; Multi-Device Connector for Muse. Бейдж в шапке README — Tauri 2. Рядом лежат README на китайском, английском, японском и корейском. Поле homepage ведёт на якорь Quick start английского файла. Слово securely стоит в описании API. README перечисляет механизмы, на которые опирается эта строка, и этот выпуск их на машине не проверял.</p>
+    <p>Входа README называет три, все как шифрованный HTTPS. Tailscale Funnel — по умолчанию, адрес доступен из интернета, вход по токену. Tailscale Serve — только внутри своего Tailnet, наружу вход не выходит. Именованный туннель Cloudflare — свой домен, тоже с токеном. README пишет, что постоянный публичный IP и проброс портов для этого не нужны, и что Serve не поднимает уже открытый Funnel в публичный режим, а Funnel не превращает готовый Serve в публичный сам. Каждая машина получает своё имя и свой коннектор. На одной машине README выдаёт отдельный токен каждому Muse: на диск ложится только SHA-256, открытый текст показывается один раз при создании или смене. Токену задают набор операций и дерево каталогов. Быстрый старт README начинает с установки <a href="https://tailscale.com/download">Tailscale</a> и входа в аккаунт. Дальше пять шагов: запустить подсказку на страницах Overview или Connection, выбрать папки или диски, выпустить токен и поднять выбранный вход, сохранить имя машины и отправить Muse текст подключения, затем прочитать внутри разрешённого круга файл без чувствительных данных и сверить ответ. В режиме диска README по умолчанию отмечает все местные фиксированные диски. Индекс файлов README строит в фоне: на Windows — встроенный Everything, если он есть; на macOS — Spotlight, а для путей вне Spotlight — свой обход каталогов.</p>
+    <p>Чтение и запись README держит в сохранённой области и в правах текущей учётной записи. По умолчанию из области выпадают каталоги ключей и токенов, среди них <code>~/.muse-bridge</code>, <code>~/.ssh</code>, <code>~/.aws</code>, <code>~/.gnupg</code>, <code>~/.docker</code>, <code>~/.kube</code>, <code>~/.azure</code>, gcloud, <code>~/.npmrc</code>, <code>~/.pypirc</code>, связка ключей macOS и хранилища Chrome, Edge и Firefox. Системные каталоги, автозагрузка, профили оболочки, <code>.gitconfig</code> и каталог самой программы README закрывает на запись. Чтение и атомарная запись идут через проверенный дескриптор ОС. Команды README включает только на Windows и по умолчанию выключает. После включения команда идёт в песочницу <code>CreateRestrictedToken(WRITE_RESTRICTED)</code> плюс JobObject с жёсткими пределами памяти и числа процессов. У каждого рабочего каталога свой SID, выведенный из SHA-256. Запись README ограничивает подкаталогом проекта и временным каталогом задания; корень диска отклоняется. Чтение песочница не изолирует: оно идёт с правами текущего пользователя. README отдельно пишет, что в ограниченный токен входят SID Everyone (S-1-1-0) и RESTRICTED (S-1-5-12), поэтому место, куда эти SID могут писать, остаётся доступным на запись. Сбой инициализации песочницы README описывает как отказ, без тихого перехода к запуску без песочницы. На Linux и macOS раздел сборки прямо говорит: выполнение команд пока только Windows, на этих системах оно остаётся выключенным и закрывается ошибкой.</p>
+    <p>Консоль <code>/approval</code> README по умолчанию выключает: маршруты <code>/approval/*</code> тогда отвечают 404. Рекомендуемая связка в том же разделе — Tailscale Serve (только Tailnet) и отдельный PIN на опасные действия. Запрос на <code>/approval/*</code> с заголовком Authorization README отклоняет, так что токен Muse с префиксом <code>mfa_</code> до консоли, самоодобрения и автоодобрения не доходит. Браузер пара README одноразовым кодом в памяти на 3 минуты. Если вход публичный (Funnel или Cloudflare), страница пары тоже публична, и README просит включить PIN. Целый файл через <code>/agent/v1/read</code> README ограничивает 10&nbsp;МиБ JSON, одну запись — теми же 10&nbsp;МиБ, сырой <code>raw=1</code> — 32&nbsp;МиБ на запрос. Скриншоты README относит к интерфейсу v0.5.0 и помечает имена, пути, адреса и токены как выдуманные для картинки. Запрос GitHub Releases <code>releases/latest</code> на момент снимка отдал тег v0.5.4, опубликованный 2026-12-06T14:32:54Z, это 06.12.2026, 17:32 МСК. Состав релиза README перечисляет так: Windows portable zip и setup exe (нужен WebView2), Linux AppImage и deb, macOS universal dmg и zip. Рядом лежит <code>SHA256SUMS.txt</code>. Исполняемые файлы и установщики README называет неподписанными, поэтому Windows может показать неизвестного издателя; бесплатную подпись Windows README просит у SignPath Foundation. Сборки macOS README называет ad-hoc signed и без нотаризации Apple Developer ID: Gatekeeper останавливает первый запуск после загрузки из браузера. Сборка из исходников в README: Node.js 22.12 или новее, pnpm и Rust; на Windows ещё WebView2 и Visual Studio C++ Build Tools; на macOS — Xcode Command Line Tools. Старый файловый интерфейс README выводит из протокола <a href="https://github.com/TTNAN/muse-file-bridge">TTNAN/muse-file-bridge</a> v0.3 и по умолчанию держит <code>/api/*</code> выключенным. Лицензия в README и в API — MIT. В снимке: 539 звёзд, язык Rust, создан 24.11.2026, 07:17 МСК, последний push 07.12.2026, 05:41 МСК; репозиторий не архивный. Запуск на своей машине в этот выпуск не входит.</p>
+
+    <h2>MFlashKV: блоки по 4 КиБ с ускорителя на NVMe</h2>
+    <p><a href="https://github.com/MiniMax-AI/MFlashKV">MiniMax-AI/MFlashKV</a> в поле description API пустое: значение <code>null</code>. README начинает так: MFlashKV даёт ядрам ускорителя читать и писать блоки по 4&nbsp;КиБ на NVMe SSD. У каждого IoLink своя пара очередей ввода-вывода NVMe. Приложение группирует запросы по линку и ставит на нативный поток две стадии: ускоритель выпускает первую волну на submit и дочитывает пакет на finish. Цель на Linux владеет контроллером и отдаёт наружу очереди, слоты данных и doorbell. Таблица README делит инициаторов на два. NVIDIA CUDA: варп GPU ведёт пару очередей RoCEv2 RC через DOCA GPUNetIO. Ascend 950 AIV: AIV ведёт отдельную очередь UDMA к сегментам, которые отдаёт местная CPU-точка URMA. Оба бэкенда принимают один и тот же массив дескрипторов. PDF README кладёт в <a href="https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf">docs/MFlashKV-MiniMax.pdf</a>. Поле homepage — <code>null</code>. Запрос <code>releases/latest</code> вернул 404: опубликованного latest-релиза в этом ответе нет.</p>
+    <p>Модуль <code>mflashkv_target.ko</code> README ставит на машину с SSD. Он забирает выбранный контроллер NVMe целиком, создаёт очереди для инициатора и открывает <code>/dev/mflashkv_target</code>. До захвата README просит размонтировать файловые системы, выключить swap на контроллере и остановить ввод-вывод ко всем его пространствам имён. После отвязки штатного драйвера <code>nvme</code> Linux теряет блочный доступ к этим пространствам. Захват README описывает так: данные на носителе сохраняются, старт и остановка модуля заново поднимают контроллер и очереди в памяти и не форматируют носитель. Запись README описывает иначе: пример <code>write</code> обходит файловую систему и считает блоки по 4&nbsp;КиБ от начала пространства имён 1. Блок может лежать в файле, в таблице разделов или в метаданных файловой системы. Перезапись метаданных может сделать всю файловую систему немонтируемой, и возврат штатного драйвера такую запись не отменяет. README отсылает пример записи на отдельный выключенный SSD, содержимое которого можно затереть. На машине с SSD <code>getconf PAGESIZE</code> должен вернуть 4096.</p>
+    <p>Сборка README сводит в таблицу. CUDA-инициатор: Linux x86-64, GPU Hopper или новее, NIC RoCEv2 из списка DOCA GPUNetIO, C++17, CUDA Toolkit, DOCA 3.4, заголовки libibverbs и libmlx5, GPUDirect RDMA для регистрации буфера GPU. Команда в таблице — <code>make -j cuda DEPTH=256</code>. В тексте примера глубина очереди — 256, 512, 1024 или 2048, значение по умолчанию README называет 2048, а показанная команда передаёт 256; вызывающий код README просит собирать с тем же <code>MFLASHKV_IO_DEPTH</code>. При <code>ARCH</code> по умолчанию <code>sm_90</code> и <code>DEPTH=256</code> библиотека и примеры <code>read</code> и <code>write</code> попадают в <code>build/cuda/sm_90/d256/</code>. Ascend-инициатор: Linux AArch64, Ascend 950 AIV, UDMA, CANN с Bisheng, совпадающие исходники и библиотека ACLSHMEM, заголовки HCCP, libRA и liburma. README пишет, что сборка проверена на CANN 9.2.0 и заголовках HCCP из hcomm 9.2.2. Цель: дерево сборки ядра, совпадающее с запущенным ядром, OFED для verbs или UBCORE для URMA. Этот выпуск сборку не повторял. Лицензия в API и бейдж README — MIT. Язык в API — C++. В снимке: 399 звёзд, создан 05.12.2026, 09:13 МСК, последний push 06.12.2026, 18:36 МСК; репозиторий не архивный.</p>
+
+    <h2>walle: уборка следов Claude Code и Codex</h2>
+    <p><a href="https://github.com/sidharthrajaram/walle">sidharthrajaram/walle</a> в описании API убирает следы за кодинг-агентами вроде Claude Code и Codex. Это локальная утилита, навык и расширение строки меню. README перечисляет, что остаётся: снимки отмены целых папок, недописанные git-пакеты, черновые клоны в <code>/tmp</code>, старые worktree задач, копии копий. Фразу «tens of GB a week» README ставит для занятой машины и не описывает, как это число получено. Дальше README даёт четыре причины держать отдельную утилиту. Разбор идёт через уже установленные Claude Code или Codex: чужой сервис файлы не видит. Заметки, что оставить и что пропускать, переносятся на следующую уборку. Проверка раз в 10 минут говорит, когда куча выросла, и показывает, что заполняет диск снова. Перед удалением README отсекает то, что занято, недавно менялось или ещё не отправлено в удалённый репозиторий. Платформа в бейдже README — macOS 13+, Apple silicon или Intel. Поле homepage в API — пустая строка.</p>
+    <p>Установка в README — одна строка: <code>curl -fsSL https://raw.githubusercontent.com/sidharthrajaram/walle/main/install.sh | bash</code>. Скрипт кладёт <code>walle</code> в <code>~/.local/bin</code> и приложение строки меню в <code>~/Applications</code>, затем задаёт два вопроса. Из исходников README запускает <code>./install.sh</code> и просит Xcode command line tools. Команды README сводит в таблицу. <code>walle</code> показывает, как занят диск. <code>walle scan</code> ищет, что убрать. <code>walle review</code> ведёт по одному объекту: что это, какого размера и почему удаление README считает безопасным; <code>c</code> убирает, <code>n</code> пропускает. <code>walle clean</code> убирает всё, что прошло эту проверку. <code>walle note</code> и файл <code>WALLE.md</code> в каталоге проекта записывают, что оставить; заметку можно взять и из файла через <code>walle note --file</code>. <code>walle cozy</code> показывает уборку вживую, <code>walle theme</code> меняет оформление. Строка меню README показывает, сколько гигабайт можно убрать, и проверяет это каждые 10 минут. Раздел For agents задаёт другой порядок: установка с <code>--no-setup</code>, вопрос человеку, каким аналитиком пользоваться (<code>claude</code>, <code>codex</code> или <code>off</code>), какие папки не трогать и нужна ли иконка, затем <code>walle setup --yes --analyst</code>. Скан для агента — <code>walle scan --fast --json</code>. Чистить README разрешает только то, что человек одобрил, командой <code>walle clean</code> с идентификаторами, и прямо пишет агенту не удалять файлы самому через <code>rm</code>. Дальше README отсылает к <code>skills/walle/SKILL.md</code>. Раздел Privacy: запуск местный, телеметрии нет; если анализ включён, свои Claude или Codex видят пути и размеры под учётной записью пользователя; журнал лежит в <code>~/.walle/</code>. Запрос GitHub Releases <code>releases/latest</code> отдал тег v0.1.5, опубликованный 2026-12-04T21:41:56Z, это 05.12.2026, 00:41 МСК, в ту же минуту, что и <code>pushed_at</code>. Лицензия в API и в README — MIT. Язык в API — Swift. В снимке: 322 звезды, создан 02.12.2026, 00:06 МСК, последний push 05.12.2026, 00:41 МСК; репозиторий не архивный. Этот выпуск скрипт установки не запускал.</p>
+
+    <h2>rust-blender-mcp: транзакции в сцене Blender</h2>
+    <p><a href="https://github.com/EL4CTEO/rust-blender-mcp">EL4CTEO/rust-blender-mcp</a> в описании API — Blender MCP на Rust. В той же строке API и в подзаголовке README стоит «20x faster tool calls». README разворачивает состав так. 26 типизированных инструментов для моделирования, материалов, UV, запекания, анимации, рендера и экспорта, чтобы модель реже писала Python. Каждое изменение — транзакция: один шаг отмены, diff сцены в ответе и откат, если шаг не прошёл. Сервер умеет показать одну картинку: подписанные ракурсы, камеру, вьюпорт, каркас или текстуру. Python по умолчанию идёт под сторожевой политикой, а флаг <code>--exec off</code> выключает его совсем. Платформы README — Windows, Linux и macOS, Blender 4.2 или новее. Бейджи README ведут на крейт <code>rust-blender-mcp</code> и пакет <code>@el4cteo/rust-blender-mcp</code>. Поле homepage в API — <code>null</code>.</p>
+    <p>Раздел Speed README ставит картинку. Подпись к ней называет четыре пары: старт 15&nbsp;мс против 1,0&nbsp;с, строка Python 2,6&nbsp;мс против 53&nbsp;мс, чтение сцены 0,3&nbsp;мс против 53&nbsp;мс, снимок вьюпорта 50&nbsp;мс против 424&nbsp;мс. Замер README делает против <a href="https://github.com/ahujasid/mcp-for-blender">ahujasid/mcp-for-blender</a> 2.4.1, оба сервера на одном Blender 5.3 под Windows 11. Повторить замер README предлагает файлом <code>docs/bench.mjs</code>. Этот выпуск замер не повторял. Установка в README: <code>npm install -g @el4cteo/rust-blender-mcp</code> или <code>cargo install rust-blender-mcp</code>, затем <code>rust-blender-mcp install</code> добавляет расширение в Blender, а <code>claude mcp add --scope user blender -- rust-blender-mcp</code> регистрирует сервер в Claude. Для другого клиента README даёт блок <code>mcpServers</code> с командой <code>rust-blender-mcp</code>. <code>rust-blender-mcp doctor</code> проверяет цепочку. В Blender боковую панель 3D Viewport README открывает клавишей N, вкладка MCP показывает статус моста, подключённых клиентов и PID Blender.</p>
+    <p>Таблица инструментов README делит имена на группы. See: <code>scene</code>, <code>inspect</code>, <code>look</code>, <code>measure</code>, <code>check</code>, <code>docs</code>. Build: <code>object</code>, <code>modifier</code>, <code>mesh_edit</code>, <code>mesh_get</code>, <code>mesh_set</code>, <code>set</code>. Shade: <code>material</code>, <code>nodes</code>, <code>uv</code>, <code>bake</code>, <code>assets</code> (Poly Haven). Animate and render: <code>animate</code>, <code>stage</code>, <code>render</code>. Files: <code>export</code>, <code>import</code>, <code>file</code>, <code>undo</code>, <code>session</code>. Всё остальное — <code>exec</code>, Python как транзакция. Рядом четыре промпта: <code>game_asset</code>, <code>product_render</code>, <code>print_ready</code>, <code>review_scene</code>. И три ресурса: <code>blender://scene</code>, <code>blender://file</code>, <code>blender://instances</code>. Флаги: <code>--exec off|guarded|full</code> (переменная <code>BMCP_EXEC</code>, по умолчанию <code>guarded</code>), <code>--read-only</code> (<code>BMCP_READ_ONLY</code>) отказывает во всём, что меняет сцену или пишет файлы, <code>--blender</code> (<code>BLENDER_PATH</code>) выбирает исполняемый файл, <code>--pid</code> ограничивает разговор одним процессом Blender. Сборка README: <code>cargo build --release</code> и <code>cargo test</code>; сквозной тест помечен ignored и требует Blender. Запрос GitHub Releases <code>releases/latest</code> отдал тег v0.2.3, опубликованный 2026-12-05T22:48:23Z, это 06.12.2026, 01:48 МСК. Лицензия в API и в README — Apache-2.0. README добавляет, что проект не связан с Blender Foundation, а Blender — товарный знак Blender Foundation. Язык в API — Rust. В снимке: 243 звезды, создан 03.12.2026, 22:33 МСК, последний push 06.12.2026, 01:45 МСК; репозиторий не архивный. Этот выпуск сервер в Blender не ставил.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает четыре репозитория, созданные с 24 ноября по 5 декабря 2026. MuseLink в описании API соединяет несколько Muse со своими компьютерами. Английский README называет три входа HTTPS — Tailscale Funnel, Tailscale Serve и именованный туннель Cloudflare — и токены, на диске от которых остаётся SHA-256. Команды README включает только на Windows, по умолчанию выключает и сажает в песочницу записи; на Linux и macOS этот путь README закрывает ошибкой. Консоль <code>/approval</code> по умолчанию выключена. Релиз v0.5.4 опубликован 06.12.2026, 17:32 МСК. Лицензия MIT, язык Rust, 539 звёзд, последний push 07.12.2026, 05:41 МСК, homepage — якорь Quick start английского README. MFlashKV в API без описания. README отдаёт ядрам CUDA и Ascend 950 AIV чтение и запись блоков по 4&nbsp;КиБ на NVMe через модуль, который забирает контроллер. Запись README предупреждает: блок может затереть метаданные файловой системы, и возврат штатного драйвера это не отменяет. Релиза latest нет, ответ 404. Лицензия MIT, язык C++, 399 звёзд, последний push 06.12.2026, 18:36 МСК, homepage <code>null</code>. walle в описании API убирает следы Claude Code и Codex на macOS 13 и новее. README ведёт разбор через уже установленные Claude Code или Codex, проверяет кучу раз в 10 минут и перед удалением отсекает занятое, недавно изменённое и ещё не отправленное. Фразу про десятки гигабайт в неделю README не сопровождает методикой. Релиз v0.1.5 вышел 05.12.2026, 00:41 МСК. Лицензия MIT, язык Swift, 322 звезды, последний push в ту же минуту, homepage — пустая строка. rust-blender-mcp в описании API — MCP Blender на Rust, и там же стоит фраза про вызовы в 20 раз быстрее. README считает 26 инструментов, транзакцию на каждое изменение и сторожевой режим Python. Четыре пары времени README приводит в подписи к картинке против mcp-for-blender 2.4.1 на Blender 5.3 и Windows 11; этот выпуск замер не повторял. Релиз v0.2.3 опубликован 06.12.2026, 01:48 МСК. Лицензия Apache-2.0, язык Rust, 243 звезды, последний push 06.12.2026, 01:45 МСК, homepage <code>null</code>. Ни один из четырёх на момент снимка не был архивным. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Данные GitHub API на 07.12.2026 ~06:30 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 07.12.2026 ~06:30 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
