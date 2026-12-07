@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Game-Anything, OpenBoard, How-Agentic и fast-dpdfnet, день 7 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор HKUDS/Game-Anything, igorsyrbu/openboard, datawhalechina/how-agentic и suyash-singh101/fast-dpdfnet. Звёзды, лицензии и дата push сняты с GitHub 7 декабря 2026, ~11:32 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-07-midday-game-anything-openboard-how-agentic-dpdfnet/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-07-midday-game-anything-openboard-how-agentic-dpdfnet/">
+  <meta property="og:title" content="Game-Anything, OpenBoard, How-Agentic и fast-dpdfnet: дневной выпуск 7 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 7 декабря 2026, дневной выпуск: тема как браузерная игра, менеджер проектов на Mac, учебник по агентам и инференс шумоподавителя DPDFNet",
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-07",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-07-midday-game-anything-openboard-how-agentic-dpdfnet/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Game-Anything, OpenBoard, How-Agentic и fast-dpdfnet. Данные GitHub API на 07.12.2026 ~11:32 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 07.12.2026 ~11:32 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "7 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-07-midday-game-anything-openboard-how-agentic-dpdfnet/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">7 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 07.12.2026 ~11:32 МСК</p>
+    <h1>GitHub Radar — 7 декабря 2026, дневной выпуск: тема как браузерная игра, менеджер проектов на Mac, учебник по агентам и инференс шумоподавителя DPDFNet</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/HKUDS/Game-Anything">HKUDS/Game-Anything</a> в описании API — «Game-Anything: Play Games. Learn Anything». <a href="https://github.com/igorsyrbu/openboard">igorsyrbu/openboard</a> в описании API — нативный менеджер проектов для macOS. <a href="https://github.com/datawhalechina/how-agentic">datawhalechina/how-agentic</a> в описании API — «📚 《从零开始设计智能体》». <a href="https://github.com/suyash-singh101/fast-dpdfnet">suyash-singh101/fast-dpdfnet</a> в описании API пишет: «Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement». Проценты и кратность в этой строке — текст описания автора. Этот выпуск их не измерял. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 07.12.2026 ~11:32 МСК.</p>
+
+    <h2>Снимок на 7 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 07.12.2026 ~11:32 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 07.12.2026, ~11:32 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/HKUDS/Game-Anything">HKUDS/Game-Anything</a></td>
+          <td>Тема обучения становится браузерной игрой и средой для агента</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>1293</td>
+          <td>07.12.2026, 10:41 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/igorsyrbu/openboard">igorsyrbu/openboard</a></td>
+          <td>Локальный менеджер проектов: канбан, история, один файл SQLite</td>
+          <td>Swift</td>
+          <td>MIT</td>
+          <td>312</td>
+          <td>07.12.2026, 03:04 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/datawhalechina/how-agentic">datawhalechina/how-agentic</a></td>
+          <td>Учебник по проектированию агентов, продолжение Hello-Agents</td>
+          <td>Python</td>
+          <td>не указана</td>
+          <td>606</td>
+          <td>07.12.2026, 10:03 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/suyash-singh101/fast-dpdfnet">suyash-singh101/fast-dpdfnet</a></td>
+          <td>Оптимизация ONNX-графа и чанковый инференс шумоподавителя DPDFNet</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>274</td>
+          <td>06.12.2026, 15:49 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, homepage. Данные GitHub API на 07.12.2026 ~11:32 МСК. Архивными эти четыре репозитория на момент снимка не были, форками в том же ответе тоже не числились. Лицензии в API: MIT у Game-Anything и openboard, Apache-2.0 у fast-dpdfnet. У how-agentic поле <code>license</code> равно <code>null</code>, лицензия не указана. MIT и Apache-2.0 — разрешительные лицензии: в производной программе сохраняют уведомление об авторстве и текст лицензии. У Apache-2.0 к этому добавляются указание изменений и патентная оговорка. Пустое поле лицензии у how-agentic значит, что API не назвал условий, на которых текст и код можно брать в работу. README и README_EN.md при этом пишут про CC BY-NC-SA 4.0; это строка README, не поле API. Поле homepage: у Game-Anything — <a href="https://agx.cool">https://agx.cool</a>; у openboard — <a href="https://igorsyrbu.github.io/openboard/">https://igorsyrbu.github.io/openboard/</a>; у how-agentic — <a href="http://datawhalechina.github.io/how-agentic/">http://datawhalechina.github.io/how-agentic/</a>; у fast-dpdfnet оно <code>null</code>. Поле <code>created_at</code> в UTC, в МСК (UTC+3): Game-Anything — 2026-12-06T05:12:35Z, это 06.12.2026, 08:12 МСК; openboard — 2026-12-04T00:10:37Z, это 04.12.2026, 03:10 МСК; how-agentic — 2026-12-04T11:00:47Z, это 04.12.2026, 14:00 МСК; fast-dpdfnet — 2026-12-05T13:20:47Z, это 05.12.2026, 16:20 МСК. Поле <code>pushed_at</code> тоже в UTC: Game-Anything — 2026-12-07T07:41:14Z, это 07.12.2026, 10:41 МСК; openboard — 2026-12-07T00:04:28Z, это 07.12.2026, 03:04 МСК; how-agentic — 2026-12-07T07:03:35Z, это 07.12.2026, 10:03 МСК; fast-dpdfnet — 2026-12-06T12:49:47Z, это 06.12.2026, 15:49 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим.</p>
+
+    <h2>Game-Anything: тема обучения как браузерная игра</h2>
+    <p><a href="https://github.com/HKUDS/Game-Anything">HKUDS/Game-Anything</a> в описании API называется «Game-Anything: Play Games. Learn Anything». Подзаголовок README: turn anything you want to learn into an interactive game—with AI. Рядом бейдж платформы <a href="https://agx.cool/">AGX</a>: Agent-native Gaming Platform for Learning. Поле homepage ведёт на <a href="https://agx.cool">https://agx.cool</a>. Бейджи README требуют Node.js 20.10 или новее и Python 3.10 или новее. Язык в API — JavaScript. Лицензия в API и бейдж README — MIT. В снимке: 1293 звезды, создан 06.12.2026, 08:12 МСК, последний push 07.12.2026, 10:41 МСК; репозиторий не архивный и не форк. Запрос GitHub Releases <code>releases/latest</code> вернул 404: опубликованного latest-релиза в этом ответе нет. Строка News в README от 2026-12-06 называет начальным выпуском harness <code>ga</code>, agent API и 16 игр на GameHub.</p>
+    <p>README описывает harness для уже стоящего ИИ-ассистента, а не отдельный сайт-конструктор. Цикл в том же файле: Learn, Build, Play, Reflect, Improve. Человек одной фразой говорит, что учить. Ассистент собирает браузерную игру, правила которой держат эту тему. Скрипт <code>scripts/install.sh</code> README показывает для Codex, Claude Code, WorkBuddy, Gemini CLI, Cursor, OpenCode и GitHub Copilot. Пять слоёв README называет так: навыки в <code>harness/skills/</code>, CLI <code>ga</code>, наборы стилей и шаблонов, agent API и каталог GameHub. У agent API два клиента, JavaScript и Python. Базовые политики README перечисляет как random, greedy, Q-learning и PPO. Команда <code>ga verify</code> гоняет шесть проверок: игра открывается, новичок понимает первый ход, стиль держится, партия остаётся честной, исход решают заявленные правила предметной области, повтор и обучение агента воспроизводятся. Каталог README считает 16 стартовых игр в десяти областях, от сортировки и светофоров до триажа, стехиометрии и денежной политики. Этот выпуск игры не запускал и <code>ga verify</code> не гонял.</p>
+    <p>Тот же README отделяет человека и агента. Человек кликает в браузере. Агент ходит через API по тем же правилам: <code>reset</code> открывает задачу с seed, <code>step</code> принимает допустимое действие и возвращает наблюдение, награду и конец эпизода. Пример README для уже установленного workspace ставит клиент командой pip из <code>./node_modules/game-anything/harness/agent-api/python</code> и вызывает <code>GymEnv</code>. Исходный клиент лежит в <code>harness/agent-api/python</code>. Подпись к графику в разделе AI Practice относится к маленькой рыночной игре-примеру в репозитории, которую README прямо выносит за список 16 стартовых. Там табличный Q-learning после 3 тренировочных партий выигрывает 0% из 64 невиданных уровней, после 1536 — 89%, случайная политика остаётся на 3%. Каждую точку README считает по пяти обучениям. Это цифры подписи README. Этот выпуск кривую не строил. Смотреть имеет смысл тем, кто хочет собрать учебную браузерную игру внутри Codex, Claude Code или Cursor, и тем, кому нужна среда с теми же правилами для политики агента. На что смотреть: язык API — JavaScript, Python в README нужен клиенту среды; GitHub Release latest нет; платформа AGX в тексте README — отдельный сайт по адресу homepage.</p>
+
+    <h2>OpenBoard: канбан одного человека и команда для агента</h2>
+    <p><a href="https://github.com/igorsyrbu/openboard">igorsyrbu/openboard</a> в описании API — нативный менеджер проектов для macOS. README сужает круг: маленький нативный менеджер для одного человека, на Mac, с местом для ИИ-агентов. Первые строки обещают отсутствие аккаунтов, облака и мест. Данные README кладёт в один файл SQLite. Экспорт и импорт — JSON, целиком или одним проектом. Рядом ежедневная JSON-копия. Язык в API — Swift. Лицензия в API и в README — MIT. В снимке: 312 звёзд, создан 04.12.2026, 03:10 МСК, последний push 07.12.2026, 03:04 МСК; репозиторий не архивный и не форк. Поле homepage — <a href="https://igorsyrbu.github.io/openboard/">https://igorsyrbu.github.io/openboard/</a>. Запрос <code>releases/latest</code> отдал тег v0.1.0, имя OpenBoard 0.1.0, опубликованный 2026-12-04T01:33:48Z, это 04.12.2026, 04:33 МСК.</p>
+    <p>Доска README даёт в двух видах, канбан и список. У карточки есть идентификатор вроде <code>WEB-12</code>, тип, приоритет, метки, срок, модуль и заметки. Панель задачи хранит Details и History: каждое изменение отдельной записью, что было и чем стало, со временем. Архив убирает карточку с доски и из поиска и оставляет историю. Команда <code>openboard</code> и её MCP-сервер README отдаёт Claude, Codex или любому агенту: список, добавление, правка, перенос и архив. Удаление README заменяет архивом. Приложение показывает чужую правку в течение секунды, как пишет тот же раздел. Файл на Mac README кладёт в <code>~/Library/Application Support/OpenBoard/OpenBoard.sqlite</code>. Сборка из исходников просит macOS 15 или новее, Xcode Command Line Tools и Rust. <code>./build.sh --open</code> собирает ядро на Rust, генерирует биндинги Swift через UniFFI, ставит приложение в <code>~/Applications/OpenBoard.app</code> и ссылку команды в <code>~/.local/bin/openboard</code>. Сам Xcode README не требует. DMG README помечает как не нотаризованный: первый запуск macOS останавливает, пока в Privacy &amp; Security не нажать Open Anyway. Автоустановку обновлений README откладывает на следующий релиз: пока новый DMG ставят поверх, файл данных остаётся на месте.</p>
+    <p>Тот же README описывает второе окно: то же ядро на Rust и GTK 4 в каталоге <code>linux/</code>, Ubuntu 24.04 или новее, GTK 4.12 или новее. Данные там лежат в <code>~/.local/share/OpenBoard/OpenBoard.sqlite</code>. Таблица размеров — измерение автора, этот выпуск его не повторял. На MacBook Air (M1, 16 ГБ) с пробными данными README пишет 3,6 МБ на приложение вместе с командой агента, 0,03% CPU и 45 МБ памяти через минуту после запуска при открытом окне. На Ubuntu с RTX 5060 и теми же данными, через 20 секунд при открытой доске, README пишет 2,2 МБ, 0,1% CPU и 69 МБ памяти, из них 31 МБ своих. Кому смотреть: одному человеку, которому нужен канбан без аккаунта и команда, которой агент двигает те же карточки. На что смотреть: описание API говорит про macOS и язык Swift, а README рядом собирает Rust-ядро и сборку под Linux. Приложение не нотаризовано. Лицензия MIT, 312 звёзд, последний push 07.12.2026, 03:04 МСК.</p>
+
+    <h2>How-Agentic: учебник по агентам после Hello-Agents</h2>
+    <p><a href="https://github.com/datawhalechina/how-agentic">datawhalechina/how-agentic</a> в описании API — «📚 《从零开始设计智能体》». README называет это учебным руководством и продолжает проект <a href="https://github.com/datawhalechina/hello-agents">datawhalechina/hello-agents</a>. Английский README_EN.md переводит название как Designing an AI Agent from Scratch. Язык в API — Python: так GitHub пометил код. В снимке: 606 звёзд, создан 04.12.2026, 14:00 МСК, последний push 07.12.2026, 10:03 МСК; репозиторий не архивный и не форк. Поле homepage — <a href="http://datawhalechina.github.io/how-agentic/">http://datawhalechina.github.io/how-agentic/</a>, схема в ответе API именно <code>http</code>. Запрос <code>releases/latest</code> вернул 404. Дерево <code>main</code> на момент снимка содержит <code>docs/zh</code> и <code>docs/en</code>: в обеих папках есть предисловие и главы 1–10. Китайский README ведёт онлайн-чтение на <a href="https://datawhalechina.github.io/how-agentic/zh/">datawhalechina.github.io/how-agentic/zh</a>. README_EN.md добавляет английскую страницу <a href="https://datawhalechina.github.io/how-agentic/en/">/en/</a>. Этот выпуск тексты глав между собой не сверял.</p>
+    <p>Верхняя часть README идёт по порядку на одном коде туристического помощника. Глава 1 собирает цикл агента из модели, инструмента и обратной связи. Глава 2 добавляет harness, местные инструменты, MCP и навыки. Глава 3 держит состояние многоходовой задачи, бюджет входа и сжатие контекста. Глава 4 соединяет гибридный RAG и память предпочтений между сессиями. Нижнюю часть README разрешает читать выборочно. Глава 5 — долговременная память личного агента Feya. Глава 6 — несколько агентов, которые вместе делают короткий ролик. Глава 7 — городок, где агенты копят опыт. Глава 8 — Agentic RL: от цикла GRPO на калькуляторе до среды возврата товара. Глава 9 — воплощённый агент, VLA и симуляция двух рук, которые собирают набор. Глава 10 — Agent Infra: песочница с изоляцией, восстановлением с места остановки, очередью и бюджетом. Код глав лежит в <code>code/</code>, каждую README предлагает поднимать отдельно. Для чтения README просит базовый Python, общее представление о больших моделях и привычку читать код с ИИ-инструментом. PDF README помечает как ещё готовящийся: ссылки на скачивание в файле нет, срок в той же врезке — около двух недель, без календарной даты. Китайский README помечает публичный образ AutoDL как 待补充, то есть ссылка ещё не вставлена. Этот выпуск главы не запускал.</p>
+    <p>Лицензия — отдельный пункт. Поле <code>license</code> в API равно <code>null</code>. Запрос <code>/license</code> вернул 404, файла LICENSE в корне дерева нет. Раздел в конце README и README_EN.md пишет, что работа лицензирована Creative Commons Attribution-NonCommercial-ShareAlike 4.0. В переводе на условия это указание авторства, отказ от коммерческого использования и передача производных на тех же условиях. Пока в API лицензии нет, для кода и текста ориентир — эта строка README, и её стоит открыть до того, как класть главы в продукт. Кому смотреть: тем, кто дочитал Hello-Agents и хочет следующий разбор памяти, мультиагентности, Agentic RL и инфраструктуры агента с кодом по главам. На что смотреть: коммерческий запрет в строке CC BY-NC-SA, пустое поле лицензии API, PDF ещё без ссылки. 606 звёзд, язык Python, последний push 07.12.2026, 10:03 МСК.</p>
+
+    <h2>fast-dpdfnet: чанки и батч для шумоподавителя DPDFNet</h2>
+    <p><a href="https://github.com/suyash-singh101/fast-dpdfnet">suyash-singh101/fast-dpdfnet</a> в описании API обещает снизить загрузку CPU до 82%-84% (в тексте описания: 5.6x-6.4x faster) и размер модели на 67% для шумоподавления речи в реальном времени у Ceva-IP/DPDFNet. Эти цифры стоят в поле description. README повторяет их в первой строке и добавляет размер <code>8.4 MB → 2.8 MB</code> и фразу identical audio quality. Этот выпуск бенчмарк не запускал и аудио не сравнивал. Язык в API — Python. Лицензия в API — Apache-2.0, тот же текст стоит в разделе Attribution README. В снимке: 274 звезды, создан 05.12.2026, 16:20 МСК, последний push 06.12.2026, 15:49 МСК; репозиторий не архивный и не форк. Поле homepage — <code>null</code>. Запрос <code>releases/latest</code> вернул 404. <code>pyproject.toml</code> называет пакет <code>fast-dpdfnet</code> версии 0.1.0, Python 3.10 или новее, зависимости <code>numpy</code> и <code>onnxruntime</code>. Описание внутри того же файла короче API: «5x-6x faster CPU inference». Это другая формулировка автора, не замер выпуска.</p>
+    <p>README объясняет, зачем граф трогают. Официальные ONNX-чекпоинты DPDFNet, пишет README, выгружены под встроенные DSP с жёсткими <code>batch=1</code> и одним кадром 10 мс. На серверном и настольном CPU это, по тому же тексту, заставляет заново читать веса 100 раз в секунду. <code>fast-dpdfnet</code> правит граф заранее и считает короткие куски 40–100 мс и пачки потоков. Файл MODIFICATIONS.md, который README просит читать вместе с лицензией, перечисляет правки автора: склейка групп линейных слоёв, свёртка соседних свёрток без активации между ними, сборка развёрнутого GRU в один оператор ONNX, динамические размеры пачки и длины чанка, выравнивание каналов под SIMD и поканальный INT8 только на рекуррентных весах. Тот же файл прямо пишет, что проект — независимый набор, а не продукт Ceva и не имеет одобрения Ceva, Inc. Веса и архитектуру README относит к Ceva, Inc., репозиторий <a href="https://github.com/ceva-ip/DPDFNet">ceva-ip/DPDFNet</a>, поверх DeepFilterNet2. Команды README: <code>fast-dpdfnet optimize</code>, <code>fast-dpdfnet enhance</code> для WAV 8 или 16 кГц, <code>fast-dpdfnet benchmark</code> для замера на своей машине. Отдельный ONNX README предлагает подставлять в <code>sherpa-onnx</code> без смены кода. Установка в README: <code>pip install .</code> для инференса и <code>pip install ".[convert]"</code>, если нужны ещё <code>onnx</code> и <code>torch</code>. Этот выпуск пакет не ставил.</p>
+    <p>Таблица Benchmarks в README — заявление автора, не результат этого выпуска. Подпись относит замер к одному потоку CPU AMD EPYC-Rome и ко всем девяти шумовым сценам набора Ceva-IP/DPDFNet_EvalSet при SNR 0, 5 и 10 дБ. В строках README upstream baseline: модель 8,4 МБ, WB-PESQ 2,87, STOI 0,914, SI-SNR 13,84 дБ. Строка fast-dpdfnet при <code>batch=1</code> и FP32: минус 68% CPU и 3,1×. Строка <code>batch=8</code>, FP32: минус 82% CPU и 5,6×, и в тексте над таблицей для этой строки стоит «100% identical audio output». Строка <code>batch=8</code>, INT8: минус 84% CPU, 6,4× и меньший файл. У INT8 в той же таблице WB-PESQ уже 2,85 при STOI 0,914 и SI-SNR 13,84 дБ. Фраза identical audio quality в шапке README и цифра 2,85 в строке INT8 стоят в одном файле. Пропускная способность 149× real-time для Apple Silicon тоже стоит в пояснении колонки README, без отдельной таблицы машины. Повторить замер README предлагает командой <code>fast-dpdfnet benchmark</code>. Кому смотреть: тем, кто уже гоняет DPDFNet на CPU и хочет авторский граф с чанками и пачкой потоков. На что смотреть: все кратности ускорения — текст автора в описании API и в README; у INT8 в таблице автора WB-PESQ отличается от baseline; лицензия Apache-2.0; homepage пустой; релиза latest нет. 274 звезды, язык Python, последний push 06.12.2026, 15:49 МСК.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, собирает четыре репозитория, созданные с 4 по 6 декабря 2026. Game-Anything в описании API предлагает играть и учиться чему угодно. README собирает из темы браузерную игру внутри ассистента и среду с теми же правилами для агента: Node.js 20.10 или новее, Python 3.10 или новее для клиента, 16 стартовых игр, платформа AGX на homepage. Кривая Q-learning в README относится к одному примеру и этим выпуском не повторялась. Релиза latest нет. Лицензия MIT, язык JavaScript, 1293 звезды, последний push 07.12.2026, 10:41 МСК. OpenBoard в описании API — нативный менеджер проектов для macOS. README держит канбан, историю каждой правки и один файл SQLite, отдаёт команду и MCP агенту и рядом описывает окно GTK на Linux. Релиз v0.1.0 опубликован 04.12.2026, 04:33 МСК. Приложение README называет не нотаризованным. Лицензия MIT, язык Swift, 312 звёзд, последний push 07.12.2026, 03:04 МСК. How-Agentic в описании API носит китайское название учебника и в README продолжает Hello-Agents: цикл агента, память, несколько агентов, Agentic RL, воплощённый агент и Agent Infra, главы 1–10 в <code>docs/zh</code> и <code>docs/en</code>. Поле лицензии API пустое. README называет CC BY-NC-SA 4.0. PDF в README ещё без ссылки. Лицензия в API не указана, язык Python, 606 звёзд, последний push 07.12.2026, 10:03 МСК, homepage со схемой http. fast-dpdfnet в описании API заявляет минус 82%-84% CPU и минус 67% размера модели для DPDFNet. README раскладывает это на строки таблицы и в строке INT8 показывает WB-PESQ 2,85 против 2,87 у baseline. Замер этот выпуск не повторял. Релиза latest нет. Лицензия Apache-2.0, язык Python, 274 звезды, последний push 06.12.2026, 15:49 МСК, homepage <code>null</code>. Ни один из четырёх на момент снимка не был архивным. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Данные GitHub API на 07.12.2026 ~11:32 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 07.12.2026 ~11:32 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
