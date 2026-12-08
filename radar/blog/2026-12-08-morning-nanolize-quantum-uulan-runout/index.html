@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>nanolize, quantum-safe, uulan и runout, утро 8 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор NVlabs/nanolize, DrCintas/quantum-safe, jizizr/uulan и Axial-Compute/runout. Звёзды, лицензии и дата push сняты с GitHub 8 декабря 2026, 06:20 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-08-morning-nanolize-quantum-uulan-runout/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-08-morning-nanolize-quantum-uulan-runout/">
+  <meta property="og:title" content="nanolize, quantum-safe, uulan и runout: утренний выпуск 8 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 8 декабря 2026, утренний выпуск: перепись репозитория для кодинг-агента, навык постквантовой миграции, удалённый стол в локальной сети и проверка зазоров CAD на GPU",
+        "datePublished": "2026-12-08",
+        "dateModified": "2026-12-08",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-08-morning-nanolize-quantum-uulan-runout/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор nanolize, quantum-safe, uulan и runout. Данные GitHub API на 08.12.2026, 06:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 08.12.2026, 06:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "8 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-08-morning-nanolize-quantum-uulan-runout/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">8 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 08.12.2026, 06:20 МСК</p>
+    <h1>GitHub Radar — 8 декабря 2026, утренний выпуск: перепись репозитория для кодинг-агента, навык постквантовой миграции, удалённый стол в локальной сети и проверка зазоров CAD на GPU</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/NVlabs/nanolize">NVlabs/nanolize</a> в описании API переписывает любой репозиторий в nano: половина кода, выбранные поведения сохраняются. В том же поле после нескольких пробелов стоит ссылка Discord <a href="https://discord.com/invite/dfVuTAB4GD">https://discord.com/invite/dfVuTAB4GD</a>. <a href="https://github.com/DrCintas/quantum-safe">DrCintas/quantum-safe</a> в описании API — навык агента, который переводит кодовую базу на постквантовую криптографию (гибридный ML-KEM, ML-DSA, SLH-DSA) без поломки: находит слабую криптографию, правит её, проверяет тестами и проверками TLS. <a href="https://github.com/jizizr/uulan">jizizr/uulan</a> в описании API — удалённый рабочий стол с низкой задержкой для Windows и macOS. <a href="https://github.com/Axial-Compute/runout">Axial-Compute/runout</a> в описании API — проверка зазоров двойной точности на GPU, разборка со сметанием и толщина стенок CAD-сборок, плюс прямой контакт треугольных сеток для MuJoCo Warp. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 08.12.2026, 06:20 МСК.</p>
+
+    <h2>Снимок на 8 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 08.12.2026, 06:20 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 08.12.2026, 06:20 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/NVlabs/nanolize">NVlabs/nanolize</a></td>
+          <td>Перепись репозитория в nano: половина кода, выбранное поведение сохраняется</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>230</td>
+          <td>08.12.2026, 05:18 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/DrCintas/quantum-safe">DrCintas/quantum-safe</a></td>
+          <td>Навык агента: гибридный ML-KEM, ML-DSA и SLH-DSA без поломки кода</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>239</td>
+          <td>07.12.2026, 19:57 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/jizizr/uulan">jizizr/uulan</a></td>
+          <td>Удалённый рабочий стол по локальной сети для Windows и macOS</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>166</td>
+          <td>08.12.2026, 03:34 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Axial-Compute/runout">Axial-Compute/runout</a></td>
+          <td>Зазоры, разборка и толщина стенок CAD-сборок на GPU</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>173</td>
+          <td>08.12.2026, 04:02 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, homepage. Данные GitHub API на 08.12.2026, 06:20 МСК. Архивными эти четыре репозитория на момент снимка не были, форками в том же ответе тоже не числились. Лицензии в API: Apache-2.0 у nanolize и runout, MIT у quantum-safe и uulan. MIT и Apache-2.0 — разрешительные лицензии: в производной программе сохраняют уведомление об авторстве и текст лицензии. У Apache-2.0 к этому добавляются указание изменений и патентная оговорка. Поле homepage: у nanolize — <a href="https://nvlabs.github.io/nanolize/">https://nvlabs.github.io/nanolize/</a>; у quantum-safe, uulan и runout оно <code>null</code>. Поле <code>created_at</code> в UTC, в МСК (UTC+3): nanolize — 2026-12-04T16:03:58Z, это 04.12.2026, 19:03 МСК; quantum-safe — 2026-12-05T04:43:34Z, это 05.12.2026, 07:43 МСК; uulan — 2026-12-05T17:51:35Z, это 05.12.2026, 20:51 МСК; runout — 2026-12-03T15:24:06Z, это 03.12.2026, 18:24 МСК. Поле <code>pushed_at</code> тоже в UTC: nanolize — 2026-12-08T02:18:48Z, это 08.12.2026, 05:18 МСК; quantum-safe — 2026-12-07T16:57:19Z, это 07.12.2026, 19:57 МСК; uulan — 2026-12-08T00:34:40Z, это 08.12.2026, 03:34 МСК; runout — 2026-12-08T01:02:14Z, это 08.12.2026, 04:02 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что делает» — короткий русский пересказ поля description из этого снимка.</p>
+
+    <h2>nanolize: перепись репозитория в отдельном каталоге прогонов</h2>
+    <p><a href="https://github.com/NVlabs/nanolize">NVlabs/nanolize</a> в описании API обещает половину кода и сохранение всех выбранных поведений. TLDR README формулирует ту же задачу иначе: переписать репозиторий с нуля в nano, половина токенов, выбранные поведения сохраняются. Слова half the code стоят в API, слова half the tokens — в TLDR README. Это разные единицы, и выпуск их не склеивает. README ставит Python 3.11 или новее, Git и уже вошедший в систему кодинг-агент. Для раннеров Claude Code и Gemini README дополнительно требует <code>bwrap</code> (bubblewrap). Строка установки через uv в README: <code>uv tool install --python 3.12 git+https://github.com/NVlabs/nanolize.git</code>. Рядом README даёт варианты pipx и обычного venv. Плагин README подключает тремя парами команд: <code>claude plugin marketplace add</code> и <code>claude plugin install nanolize@nanolize</code>, то же для Codex через <code>codex plugin marketplace add</code> и <code>codex plugin add nanolize@nanolize</code>, для Gemini (Antigravity CLI) — <code>agy plugin install</code> с URL репозитория. Для другого MCP-клиента README даёт <code>nanolize serve</code>. Вызов в README: <code>/nanolize:nanolize</code> в Claude Code, <code>$nanolize</code> в Codex, <code>/nanolize</code> в Gemini. Локальная страница выбирает, какие возможности оставить. Дописка <code>scope=all unattended=on</code> в README запускает прогон до конца без вопросов. Рабочий каталог README держит в <code>nanolize-runs/&lt;repository&gt;/</code> на отдельных ветках: свой checkout и свою ветку прогон не трогает, слияний и выгрузок нет, пока их не попросят. <code>nanolize stop</code> гасит оставшиеся фоновые процессы. Поле homepage — <a href="https://nvlabs.github.io/nanolize/">https://nvlabs.github.io/nanolize/</a>. Ссылка Discord в описании API — <a href="https://discord.com/invite/dfVuTAB4GD">discord.com/invite/dfVuTAB4GD</a>; в шапке README тот же код приглашения стоит на домене discord.gg.</p>
+    <p>Таблица примеров README считает токены без тестов, некода и файлов, перенесённых без изменений. Для 9 полных Python-репозиториев README даёт среднее −45,3% по исходникам и конфигу. Для 14 многоязычных репозиториев README даёт среднее −58,8% по токенам исходников. В строках со scope Selected README включает в исходник функции, которые в nano не отбирали. Проверки README сводит так: 1&nbsp;318 из 1&nbsp;318 замороженных проверок по всем 23 репозиториям проходят. Две строки из той же таблицы, чтобы было видно разницу scope. <a href="https://github.com/psf/requests">psf/requests</a>: −40,1%, проверки 101/101, scope All. <a href="https://github.com/ggml-org/llama.cpp">ggml-org/llama.cpp</a>: −94,8%, проверки 104/104, scope Selected. README пишет, что все 23 nano-репозитория лежат в организации <a href="https://github.com/nanolize">github.com/nanolize</a>, а попарные демо — на странице проекта. Этот выпуск ни одну из 1&nbsp;318 проверок не повторял. В благодарностях README называет структуру плагина по мотивам <a href="https://github.com/morluto/rea">morluto/rea</a> и индекс структуры репозитория через <a href="https://github.com/colbymchenry/codegraph">colbymchenry/codegraph</a>. Перед пушем README просит <code>python -m unittest discover -s tests -v</code> и <code>node --test tests/*.test.cjs tests/*.test.mjs</code>. Раздел License README — Apache 2.0, в API — Apache-2.0. Запрос GitHub Releases <code>releases/latest</code> на момент снимка вернул 404: опубликованного latest-релиза в этом ответе нет. Язык в API — Python. В снимке: 230 звёзд, создан 04.12.2026, 19:03 МСК, последний push 08.12.2026, 05:18 МСК; репозиторий не архивный. Запуск <code>nanolize</code> на своей машине в этот выпуск не входит.</p>
+
+    <h2>quantum-safe: инвентаризация и гибридный обмен ключами</h2>
+    <p><a href="https://github.com/DrCintas/quantum-safe">DrCintas/quantum-safe</a> в описании API — навык агента для миграции любой кодовой базы на постквантовую криптографию без поломки. В той же строке названы гибридные ML-KEM, ML-DSA и SLH-DSA, поиск слабой криптографии, правки, тесты и проверки TLS. README адресует навык Claude Code и любому агенту, который читает <a href="https://agentskills.io">Agent Skills</a>, и даёт фразу «make this quantum-safe». Пять шагов README такие. Сканер в комплекте ищет RSA, ECDH, X25519, DH, ECDSA, EdDSA, DSA, устаревшие шифры и хеши, настройки TLS и SSH, которые блокируют постквантовый обмен ключами, криптозависимости и ключевой материал. Секреты README обещает не печатать. Дальше приоритет по тому, сколько данные должны оставаться тайной: сначала схема «собрать сейчас, расшифровать потом». Обмен ключами README переводит на гибрид ML-KEM <code>X25519MLKEM768</code>, данные в покое — на AES-256 с ключами, обёрнутыми постквантовой схемой или KMS, подписи — на ML-DSA или SLH-DSA, всё за одним модулем с идентификаторами алгоритмов. Проверка README — тесты после каждого изменения, тесты обратной совместимости старых данных, живое рукопожатие TLS и проверка пределов размера. Отчёт README пишет в <code>QUANTUM_SAFE.md</code> и добавляет правила в <code>CLAUDE.md</code> или <code>AGENTS.md</code>. Сканер README отделяет от навыка: <code>skills/quantum-safe/scripts/pqc_scan.py</code> на Python 3.9+ и стандартной библиотеке только печатает находки и файлы не меняет; правки делает навык. Команда <code>--fail-on high</code> в README завершается с кодом 1 и годится как порог CI. Исключения README кладёт в <code>.pqcignore</code>. <code>check_tls.sh</code> README запускает против сервера и требует локальный OpenSSL 3.5 или новее; код выхода 0 — рукопожатие прошло, 1 — нет. Навык README просит спрашивать перед крупными или рискованными правками, не трогать живые ключи и секреты, не пушить и не выкатывать, не править облачные ресурсы, пока этого не скажут. Поле homepage — <code>null</code>.</p>
+    <p>Принципы README: свою криптографию не писать, только стандартные и проверенные библиотеки; liboqs и oqs-provider README помечает как прототип, ссылаясь на их собственный README. Сначала гибридный обмен, чтобы уровень не опускался ниже сегодняшнего. Читатели принимают старый и новый формат, писатели переключаются, старые алгоритмы снимают последними. Хеши паролей, HMAC-SHA-256, SHA-256 внутри протоколов, несекретные хеши и AES-128 README не считает квантовой срочностью. То, что постквантовым пока сделать нельзя, README помечает <code>TODO(pqc)</code> на строке и строкой в <code>QUANTUM_SAFE.md</code>. Блок «Facts current as of December 2026» README перечисляет FIPS 203/204/205, NIST IR 8547 (final), RFC 10024, RFC 9964, консультативное сообщение NSA от декабря 2026 Immediate Actions to Push Toward Post-Quantum, OpenSSL 3.5+ и 4.x, Go 1.24–1.27, JDK 24–27, .NET 10, Node 24+, pyca/cryptography 48+ и OpenSSH 10.x. Этот выпуск по каждой позиции сверку с релиз-нотами не делал. Дисклеймер README: навык не сертификация, не аудит и не гарантия; для долгоживущих секретов README просит криптографа, особенно там, где отчёт ставит <code>SECURITY-REVIEW(pqc)</code>. Автора README называет Dr. Alvaro Cintas, аккаунт <a href="https://github.com/DrCintas">@DrCintas</a>. Установка в Claude Code в README: <code>/plugin marketplace add DrCintas/quantum-safe</code> и <code>/plugin install quantum-safe@quantum-safe</code>, либо копирование каталога <code>skills/quantum-safe</code>. Тесты README: <code>python3 -m unittest discover -s tests -v</code>. Лицензия в API и в README — MIT. Запрос <code>releases/latest</code> отдал тег v1.0.0, опубликованный 2026-12-05T04:46:29Z, это 05.12.2026, 07:46 МСК; массив вложений в этом ответе пуст. Язык в API — Python. В снимке: 239 звёзд, создан 05.12.2026, 07:43 МСК, последний push 07.12.2026, 19:57 МСК; репозиторий не архивный. Этот выпуск сканер и навык не запускал.</p>
+
+    <h2>uulan: прямой рабочий стол в локальной сети</h2>
+    <p><a href="https://github.com/jizizr/uulan">jizizr/uulan</a> в описании API — удалённый рабочий стол с низкой задержкой для Windows и macOS. README на китайском сужает контур: только локальная сеть, без сервера и без учётной записи, Windows и macOS управляют друг другом. Один и тот же процесс README называет и управляющим, и управляемым. Обнаружение — UDP-вещание, вход по паролю. README оценивает Windows-файл примерно в 18&nbsp;МБ и пишет, что он зависит только от системных DLL; сборка macOS — это <code>.app</code>. Каталог кода README делит так: <code>crates/core</code> — протокол и сессия на Rust, <code>crates/ui</code> — окно на GPUI, <code>host</code> — сторона macOS на Swift, Windows-захват — DXGI Desktop Duplication, кодирование Windows — NVENC, AMF или QSV через Media Foundation, macOS — ScreenCaptureKit и VideoToolbox. Порты в разделе установки: TCP 47800, UDP 47801 для медиа, UDP 47802 для обнаружения. Звук README задаёт как 48&nbsp;кГц стерео, пакет 5&nbsp;мс. Режим 4:4:4 README включает, когда обе стороны умеют его в железе. Приватный экран README относит к Windows 10 2004 и новее и к macOS: дисплей управляемой машины гаснет, управляющая картинку видит. Поле homepage — <code>null</code>.</p>
+    <p>Цифры задержки README ставит в начало и отсылает к разделу замеров. Условия в том абзаце: три дня обычной работы, сессии по 6 часов, 700 тысяч кадров. Медиана от захвата экрана до завершения показа на другой стороне — 8,3&nbsp;мс для картинки класса 2K при 144&nbsp;fps и 16&nbsp;мс для 4K HEVC. Декодирование на управляющей стороне README называет 0,3&nbsp;мс. Раздел метода определяет эту задержку как время от захвата кадра до завершения показа: часы сторон сводит алгоритм вроде NTP по ping/pong с минимальным RTT, собственная развёртка и отклик монитора в цифру не входят. Отдельный замер «стекло к стеклу» README описывает фотографией двух экранов телефоном со страницей <code>tools/latency-test.html</code>. Машины в том же разделе: Mac mini M4, macOS 27, гигабит и Wi-Fi; ПК Ryzen 9 7845HX и RTX 4060 Laptop, Windows 11, гигабит; между ними один NAT. Этот выпуск замер не повторял. Ограничение 1 README пишет прямо: шифрования нет. Пароль, картинка, ввод и буфер обмена идут открытым текстом. Запомненный пароль README хранит открытым текстом в файле настроек. Проброс портов в интернет README запрещает. Подключившаяся сторона может положить файлы в «Загрузки» и скачать всё, что умеет читать вошедший пользователь. Служба Windows читает <code>config.json</code> этого пользователя: кто может править файл, тот задаёт, включено ли управление и какой пароль, включая экран блокировки. Одновременно README пускает одного управляющего. Буфер обмена — текст и файлы, без картинок и форматированного текста. Без системной службы Windows не показывает экран блокировки, окно входа и UAC: после блокировки другая сторона видит чёрный экран. Приватный экран безопасный рабочий стол не закрывает.</p>
+    <p>Запрос <code>releases/latest</code> отдал тег v0.4.0, опубликованный 2026-12-07T13:53:21Z, это 07.12.2026, 16:53 МСК. Имена вложений в этом ответе: <code>SHA256SUMS</code>, <code>uulan-macos-arm64.pkg</code>, <code>uulan-macos-arm64.zip</code>, <code>uulan-windows-x64-setup.exe</code>, <code>uulan-windows-x64.exe</code>. README относит pkg к Apple silicon и macOS 14 и новее и пишет, что подписи Apple Developer нет: первый запуск останавливает Gatekeeper, пункт «всё равно открыть» лежит в «Конфиденциальность и безопасность». Тот же раздел отличает текущий пакет, подписанный собственным сертификатом uulan, от самой ранней опубликованной сборки 0.4.0 и более ранних, которые README называет ad-hoc. Windows-файлы README называет без подписи кода: SmartScreen показывает предупреждение. Установщик README кладёт программу в <code>C:\Program Files\uulan</code> и по умолчанию предлагает службу для экрана блокировки и UAC. Мобильные сборки README публикует отдельно и не помечает их как Latest: в ответе <code>releases/latest</code> APK и IPA нет. README называет Android 8.0 и новее и неподписанный IPA для iOS и iPadOS 16 и новее. Лицензия в API и в конце README — MIT. Язык в API — Rust. В снимке: 166 звёзд, создан 05.12.2026, 20:51 МСК, последний push 08.12.2026, 03:34 МСК; репозиторий не архивный. Этот выпуск пакет не ставил.</p>
+
+    <h2>runout: зазор и разборка сборки на GPU</h2>
+    <p><a href="https://github.com/Axial-Compute/runout">Axial-Compute/runout</a> в описании API проверяет зазоры двойной точности на GPU, разборку со сметанием и толщину стенок CAD-сборок и даёт прямой контакт треугольных сеток для MuJoCo Warp. README ставит библиотеку на <a href="https://github.com/NVIDIA/warp">NVIDIA Warp</a> и перечисляет пять проверок: статический зазор и объём пересечения, непрерывный вывод детали без проскока тонких стопорных колец, пакет поз без пересборки BVH, толщина стенки лучами по внутренней нормали, контакт MuJoCo Warp без выпуклых оболочек и без запечённого SDF. Вход README — <code>.stl</code>, <code>.obj</code> и <code>.step</code>. Бэкенды README — CUDA, запасной Warp CPU и чистый NumPy. Python README требует 3.10 или новее; экстра <code>runout[mujoco]</code> — 3.11 или новее; экстра <code>runout[step]</code> ставит колёса nanocct на Python 3.12. Команды установки в README: <code>pip install runout</code>, затем отдельные экстры <code>boolean</code>, <code>step</code>, <code>mujoco</code> или все три сразу. CLI README завершает кодом 0 при успехе, 1 при геометрическом отказе и 2 при ошибке вызова. У каждой команды README указывает <code>--json</code>, <code>-q</code>, <code>--device {auto,cuda:0,cpu,numpy}</code> и <code>--precision {draft,standard,fine,metrology}</code>. Имена команд в таблице README: <code>doctor</code>, <code>info</code>, <code>check</code>, <code>pair</code>, <code>swept</code>, <code>sequence</code>, <code>poses</code>, <code>wall</code>, <code>verify</code>, <code>convert</code>. Мост MuJoCo README описывает как узкую фазу без копирования для неизменённого <code>mujoco_warp</code> версии 4.0 и новее, совместимую с <code>wp.ScopedCapture()</code>. Поле homepage — <code>null</code>.</p>
+    <p>Раздел GPU Benchmarks README меряет на NVIDIA RTX PRO 6000 Blackwell (95&nbsp;ГБ, <code>sm_120</code>, CUDA 13.4) и на отдельной NVIDIA RTX 5090 (CUDA 13.4) против Coal 3.0.3 на i7-14700K в один поток и в 28 потоков, Embree 4, OpenCASCADE 8 и GPU SDF MuJoCo Warp 4.1.0. Для вставки точного CAD README берёт шлицевый титановый корпус и вал на 41&nbsp;122 треугольника со стопорным кольцом 0,50&nbsp;мм, на той же RTX PRO 6000. Строка <code>runout.mujoco</code> в этой таблице: подготовка 0,11&nbsp;с, статическая видеопамять 42,2&nbsp;МБ, посадка 16 из 16, медианная осевая ошибка 1,05&nbsp;мкм, медианное пересечение с CAD 2,56&nbsp;мкм, темп шага на 1&nbsp;024 мирах — 206,0&nbsp;тыс./с для смеси RL и 191,2&nbsp;тыс./с в посаженном состоянии. Текст под таблицей на том же GPU сравнивает <code>runout.mujoco</code> с вариантом GPU SDF, который README называет hardened, при <code>d=8</code>: в 2,00 раза быстрее (в 1,86 раза при полной посадке), подготовка в 57,6 раза быстрее, статической видеопамяти в 4,4 раза меньше, осевая ошибка в 71 раз ниже, пересечение с CAD в 64 раза ниже. На 4&nbsp;096 мирах README пишет 372,6&nbsp;тыс. шагов миров в секунду на сборке в 41&nbsp;тыс. треугольников и 1&nbsp;004&nbsp;786 шагов миров в секунду (4,08&nbsp;мс на шаг, 32&nbsp;769 активных контактов) на бенчмарке вставки с фаской. Этот выпуск замер не повторял. Ограничения README: расстояние, заподлицо и непрерывное сметание точны в FP64 на входной треугольной сетке; глубина проникновения внутрь считается выборкой вершин и центроидов плюс подтверждение пересечения рёбер. Точный <code>overlap_mm3</code> требует замкнутой сетки и экстры <code>runout[boolean]</code>; на незамкнутой сетке поле становится <code>nan</code> (<code>null</code> в JSON), а пересечение README закрывает через обобщённое число оборотов и пересечения рёбер. Жёсткое тело и кинематика; напряжение, нагрев и податливые детали README отсылает в МКЭ. Лицензия в API и ссылка README — Apache-2.0. Запрос <code>releases/latest</code> отдал тег v0.1.0, опубликованный 2026-12-03T17:37:50Z, это 03.12.2026, 20:37 МСК; массив вложений в этом ответе пуст. Последний push снимка позже этого тега: 08.12.2026, 04:02 МСК. Язык в API — Python. В снимке: 173 звезды, создан 03.12.2026, 18:24 МСК; репозиторий не архивный. Этот выпуск проверки на GPU не запускал.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает четыре репозитория, созданные с 3 по 5 декабря 2026. nanolize в описании API переписывает репозиторий в nano и говорит о половине кода при сохранении выбранных поведений. TLDR README говорит о половине токенов. Примечание к таблице README меряет токены: среднее −45,3% для 9 полных Python-репозиториев и −58,8% для 14 многоязычных, а строки Selected включают в исходник то, что в nano не отбирали. Проверки README сводит к 1&nbsp;318 из 1&nbsp;318 по 23 репозиториям; этот выпуск их не повторял. Прогон README держит в <code>nanolize-runs/</code> на отдельных ветках. Релиза latest нет, ответ 404. Лицензия Apache-2.0, язык Python, 230 звёзд, последний push 08.12.2026, 05:18 МСК, homepage — <a href="https://nvlabs.github.io/nanolize/">https://nvlabs.github.io/nanolize/</a>. quantum-safe в описании API — навык миграции на гибридный ML-KEM, ML-DSA и SLH-DSA. README отделяет сканер, который файлы не меняет, от навыка, который правит и перед рискованным шагом спрашивает. Список версий «на декабрь 2026» этот выпуск по релиз-нотам не сверял. Релиз v1.0.0 опубликован 05.12.2026, 07:46 МСК, вложений в ответе нет. Лицензия MIT, язык Python, 239 звёзд, последний push 07.12.2026, 19:57 МСК, homepage <code>null</code>. uulan в описании API — удалённый стол для Windows и macOS. README оставляет его в локальной сети без сервера и прямо пишет, что шифрования нет: пароль, картинка, ввод и буфер идут открытым текстом. Медиану 8,3&nbsp;мс и 16&nbsp;мс README приводит для своих трёхдневных сессий и отдельно выносит из цифры развёртку монитора; этот выпуск замер не повторял. Релиз v0.4.0 опубликован 07.12.2026, 16:53 МСК, во вложениях pkg и zip для Apple silicon, установщик и один exe для Windows x64 и <code>SHA256SUMS</code>. Лицензия MIT, язык Rust, 166 звёзд, последний push 08.12.2026, 03:34 МСК, homepage <code>null</code>. runout в описании API проверяет зазоры, разборку и толщину стенок CAD и контакт сеток для MuJoCo Warp. README ставит это на NVIDIA Warp, Python 3.10 или новее и коды выхода CLI 0, 1 и 2. Таблицу против GPU SDF на RTX PRO 6000 этот выпуск не пересчитывал. Релиз v0.1.0 опубликован 03.12.2026, 20:37 МСК, вложений нет, а push снимка позже тега. Лицензия Apache-2.0, язык Python, 173 звезды, последний push 08.12.2026, 04:02 МСК, homepage <code>null</code>. Ни один из четырёх на момент снимка не был архивным. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Данные GitHub API на 08.12.2026, 06:20 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 08.12.2026, 06:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
