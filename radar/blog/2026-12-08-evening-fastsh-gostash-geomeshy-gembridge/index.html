@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>fastsh, gostash, GeoMeshy и GemBridge, вечер 8 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор QwinkleTee/fastsh, egoist/gostash, LucasLuchetta/GeoMeshy и mingzi206-gh/GemBridge. Звёзды, лицензии и дата push сняты с GitHub 8 декабря 2026, 21:36 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-08-evening-fastsh-gostash-geomeshy-gembridge/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-08-evening-fastsh-gostash-geomeshy-gembridge/">
+  <meta property="og:title" content="fastsh, gostash, GeoMeshy и GemBridge: вечерний выпуск 8 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 8 декабря 2026, вечер: раннер команд Windows для агентов, кэш сборки Go, 3D-модели кодом и мост к локальным репозиториям",
+        "datePublished": "2026-12-08",
+        "dateModified": "2026-12-08",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-08-evening-fastsh-gostash-geomeshy-gembridge/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор fastsh, gostash, GeoMeshy и GemBridge. Данные GitHub API на 08.12.2026, 21:36 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 08.12.2026, 21:36 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "8 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-08-evening-fastsh-gostash-geomeshy-gembridge/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">8 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 08.12.2026, 21:36 МСК</p>
+    <h1>GitHub Radar — 8 декабря 2026, вечер: раннер команд Windows для агентов, кэш сборки Go, 3D-модели кодом и мост к локальным репозиториям</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/QwinkleTee/fastsh">QwinkleTee/fastsh</a> в описании API: «Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe». <a href="https://github.com/egoist/gostash">egoist/gostash</a> в описании API: «A self-cleaning, size-capped Go build cache for git worktrees and AI agents». <a href="https://github.com/LucasLuchetta/GeoMeshy">LucasLuchetta/GeoMeshy</a> в описании API: «Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU». <a href="https://github.com/mingzi206-gh/GemBridge">mingzi206-gh/GemBridge</a> в описании API: «Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up». Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 08.12.2026, 21:36 МСК.</p>
+
+    <h2>Снимок на 8 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 08.12.2026, 21:36 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 08.12.2026, 21:36 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/QwinkleTee/fastsh">QwinkleTee/fastsh</a></td>
+          <td>Раннер команд Windows 10/11, сжатие веб-вывода и MCP-сервер в одном exe</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>735</td>
+          <td>08.12.2026, 19:24 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/egoist/gostash">egoist/gostash</a></td>
+          <td>Кэш сборки Go с потолком размера для git worktree и ИИ-агентов</td>
+          <td>Go</td>
+          <td>MIT</td>
+          <td>53</td>
+          <td>07.12.2026, 12:51 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/LucasLuchetta/GeoMeshy">LucasLuchetta/GeoMeshy</a></td>
+          <td>Игровые 3D-модели как код для агентов, без Blender и GPU</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>79</td>
+          <td>08.12.2026, 15:11 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/mingzi206-gh/GemBridge">mingzi206-gh/GemBridge</a></td>
+          <td>Мост Gemini Web и Claude Web к локальным репозиториям по HTTPS, Remote MCP</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>92</td>
+          <td>08.12.2026, 13:18 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, темы, язык, лицензия, число звёзд, дата создания, время push, признак архива, признак fork, домашняя страница. Данные GitHub API на 08.12.2026, 21:36 МСК. Архивными эти четыре репозитория на момент снимка не были. Признак <code>fork</code> у всех четырёх — false. Лицензия у всех четырёх — MIT. MIT — разрешительная лицензия: в производной программе сохраняют уведомление об авторстве и текст лицензии. Даты создания в МСК: fastsh — 06.12.2026, 13:15; gostash — 07.12.2026, 12:50; GeoMeshy — 06.12.2026, 14:59; GemBridge — 06.12.2026, 13:15. Поле <code>pushed_at</code> в снимке указано в UTC, здесь оно переведено в МСК (UTC+3): fastsh — 2026-12-08T16:24:00Z, это 08.12.2026, 19:24 МСК; gostash — 2026-12-07T09:51:07Z, это 07.12.2026, 12:51 МСК; GeoMeshy — 2026-12-08T12:11:56Z, это 08.12.2026, 15:11 МСК; GemBridge — 2026-12-08T10:18:24Z, это 08.12.2026, 13:18 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что делает» — короткий русский пересказ поля description из этого снимка. Список тем у fastsh, gostash и GeoMeshy в снимке пуст. Темы GemBridge: ai-agents, antigravity, developer-tools, gemini, mcp, oauth2, sqlite, tailscale, tailscale-funnel. Домашняя страница в снимке есть у GemBridge: <a href="https://pypi.org/project/gembridge/">pypi.org/project/gembridge</a>. У трёх остальных поле домашней страницы пустое.</p>
+
+    <h2>fastsh: один процесс вместо новой оболочки на каждую команду</h2>
+    <p><a href="https://github.com/QwinkleTee/fastsh">QwinkleTee/fastsh</a> в описании API — быстрый нативный раннер команд для Windows 10/11, «умный» дистиллятор веб-вывода и MCP-сервер в одном самостоятельном exe на Rust. Язык в снимке — Rust. Лицензия MIT. В снимке: 735 звёзд, создан 06.12.2026, 13:15 МСК, последний push 08.12.2026, 19:24 МСК; признак архива — false, признак fork — false. Список тем пуст.</p>
+    <p>README ставит задачу так: агент на Windows на каждую команду открывает новый PowerShell или Git Bash. Вместо этого команды уходят в уже запущенный <code>fastsh</code>. README перечисляет встроенные команды, среди них <code>rg</code>, <code>fd</code>, <code>awk</code>, <code>jq</code>, <code>sed</code>, <code>diff</code>, и три инструмента MCP: <code>run</code>, <code>run_batch</code>, <code>session</code>. Установка в README: скачать <code>fastsh-windows-x86_64.exe</code> из релизов, сверить <code>SHA256SUMS.txt</code>, затем <code>install --dry-run</code> и <code>install --with-rules</code>. Сборка из исходников в том же README: <code>cargo test --locked</code> и <code>cargo build --release --locked</code>. Локальная панель, по README, открывается на <code>127.0.0.1</code> командой <code>fastsh ui</code>. README публикует таблицы сравнения со «stock Windows» и отсылает к <code>BENCHMARKS.md</code>. Подпись к ролику и таблица в README дают разные пары времени для одного сценария с Antigravity. Этот выпуск замеры не повторял и расхождение не сверял.</p>
+
+    <h2>gostash: потолок кэша Go для worktree и агентов</h2>
+    <p><a href="https://github.com/egoist/gostash">egoist/gostash</a> в описании API — самоочищающийся кэш сборки Go с потолком размера для git worktree и ИИ-агентов. Язык в снимке — Go. Лицензия MIT. В снимке: 53 звезды, создан 07.12.2026, 12:50 МСК, последний push 07.12.2026, 12:51 МСК; признак архива — false, признак fork — false. Список тем пуст. Домашней страницы в снимке нет.</p>
+    <p>README описывает подключаемый кэш <code>GOCACHEPROG</code> для Go 1.24 и новее: тулчейн <code>go</code> форкать не нужно. Команда <code>gostash install</code> прописывает <code>GOCACHEPROG</code> и добавляет <code>-trimpath</code> в <code>GOFLAGS</code>, чтобы worktree одного коммита делили скомпилированные пакеты. Потолок по умолчанию в примере конфигурации README — <code>20 GiB</code> и <code>7 days</code>. Там же: если свободно меньше 5% диска, вытеснение усиливается, и порог этого режима ограничен <code>20 GiB</code>; сборка мусора по умолчанию не чаще раза в час и уходит в фоновый процесс на <code>close</code>. README пишет, что проект собран на стандартной библиотеке Go, без внешних зависимостей. Откат — <code>gostash uninstall</code>. Установка из README: <code>go install github.com/egoist/gostash/cmd/gostash@latest</code>. Этот выпуск <code>go build</code> не запускал.</p>
+
+    <h2>GeoMeshy: модель — файл .geo или .rhai</h2>
+    <p><a href="https://github.com/LucasLuchetta/GeoMeshy">LucasLuchetta/GeoMeshy</a> в описании API — игровые 3D-модели, которые ИИ-агенты пишут кодом. В той же строке: без генераторов картинок и 3D, без Blender и без GPU. Язык в снимке — Rust. Лицензия MIT. В снимке: 79 звёзд, создан 06.12.2026, 14:59 МСК, последний push 08.12.2026, 15:11 МСК; признак архива — false, признак fork — false. Список тем пуст.</p>
+    <p>README собирает движок геометрии на Rust, компактный декларативный язык для статичных сборок и Rhai для вычисляемых моделей. Файл <code>.geo</code> — декларация, файл <code>.rhai</code> — скрипт с формулами и повторением. Оба, по README, проходят одну проверку геометрии. Сборка пишет PNG-превью, JSON-проверки, GLB, OBJ, STL и HTML-просмотрщик в каталог <code>out/</code>. Пример из README: <code>cargo run --offline -p geomeshy-cli -- build examples/robot_arm/robot.geo</code>. В списке команд CLI есть <code>geomeshy mcp --workspace &lt;dir&gt; [--allow-build]</code>. README отдельно пишет ограничение Rhai: локальная функция с тем же именем и арностью, что у импортированной, может мешать замыканиям в том модуле. Тесты в README запускаются командой <code>cargo test --offline --workspace</code>. Этот выпуск сборку и тесты не запускал. Сравнение с Forma README относит в <code>benchmarks/migration.md</code> и оговаривает, что подсчёт токенов исходника не включает промпты, повторы и расход API.</p>
+
+    <h2>GemBridge: облачный клиент и локальный репозиторий</h2>
+    <p><a href="https://github.com/mingzi206-gh/GemBridge">mingzi206-gh/GemBridge</a> в описании API соединяет облачные клиенты Gemini Web и Claude Web с локальными репозиториями по HTTPS. В той же строке: нативный Remote MCP (<code>/mcp</code> и OAuth 2.1), локальный MCP Hub, loopback-консоль, автоматические контрольные точки и две зависимости Python. Команда из описания: <code>uvx gembridge up</code>. Темы снимка: ai-agents, antigravity, developer-tools, gemini, mcp, oauth2, sqlite, tailscale, tailscale-funnel. Язык в снимке — Python. Лицензия MIT. В снимке: 92 звезды, создан 06.12.2026, 13:15 МСК, последний push 08.12.2026, 13:18 МСК; признак архива — false, признак fork — false. Домашняя страница снимка — <a href="https://pypi.org/project/gembridge/">pypi.org/project/gembridge</a>.</p>
+    <p>README требует Python 3.11 или новее и называет две зависимости: <code>starlette</code> и <code>uvicorn</code>. Консоль, по README, слушает только loopback, адрес <code>http://127.0.0.1:8787/ui</code>, и на проксированном запросе отвечает 404. Профили в таблице README: <code>power</code> — 22 инструмента, включая shell; <code>standard</code> — 20, без произвольного shell; <code>readonly</code> — 13 инструментов только на чтение. Для облачного клиента README предлагает туннель: Tailscale Funnel или cloudflared. Код сопряжения OAuth в README одноразовый и живёт 2 минуты. Команда <code>gembridge doctor</code> в README запускает локальные проверки. Этот выпуск <code>gembridge up</code> не запускал.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, собирает четыре репозитория. У всех четырёх лицензия MIT, признак архива false, признак fork false. fastsh в описании API — раннер команд Windows 10/11, дистиллятор веб-вывода и MCP-сервер в одном exe. README называет три инструмента MCP: <code>run</code>, <code>run_batch</code>, <code>session</code>. Язык Rust, 735 звёзд, создан 06.12.2026, последний push 08.12.2026, 19:24 МСК. Таблицы скорости в README этот выпуск не повторял. gostash в описании API — кэш сборки Go с потолком размера для worktree и агентов. README вешает его на <code>GOCACHEPROG</code> для Go 1.24+ и ставит в примере потолок <code>20 GiB</code> и <code>7 days</code>. Язык Go, 53 звезды, создан и запушен 07.12.2026, push в 12:51 МСК. GeoMeshy в описании API пишет игровые 3D-модели кодом, без генераторов, Blender и GPU. README отдаёт файлы <code>.geo</code> и <code>.rhai</code>, экспорт GLB, OBJ и STL и команду <code>geomeshy mcp</code>. Язык Rust, 79 звёзд, создан 06.12.2026, последний push 08.12.2026, 15:11 МСК. GemBridge в описании API ведёт Gemini Web и Claude Web к локальным репозиториям по HTTPS через Remote MCP и OAuth 2.1. README называет Python 3.11+, зависимости <code>starlette</code> и <code>uvicorn</code> и профили на 22, 20 и 13 инструментов. Язык Python, 92 звезды, создан 06.12.2026, последний push 08.12.2026, 13:18 МСК. Локально эти четыре репозитория не проверялись. Данные GitHub API на 08.12.2026, 21:36 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 08.12.2026, 21:36 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
