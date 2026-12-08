@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>ohmyrust, persona-loop, unrender и machinas-ugc-studio, день 8 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор agnogad/ohmyrust, Eas00000n/persona-loop, chingswy/unrender и machina-exm/machinas-ugc-studio. Звёзды, лицензии и дата push сняты с GitHub 8 декабря 2026, 11:50 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-08-midday-ohmyrust-persona-unrender-ugc/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-08-midday-ohmyrust-persona-unrender-ugc/">
+  <meta property="og:title" content="ohmyrust, persona-loop, unrender и machinas-ugc-studio: дневной выпуск 8 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 8 декабря 2026, дневной выпуск: навык и CLI для сборки Rust, подбор персоны персонажа, фото в код Blender и локальная студия UGC",
+        "datePublished": "2026-12-08",
+        "dateModified": "2026-12-08",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-08-midday-ohmyrust-persona-unrender-ugc/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор ohmyrust, persona-loop, unrender и machinas-ugc-studio. Данные GitHub API на 08.12.2026, 11:50 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 08.12.2026, 11:50 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "8 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-08-midday-ohmyrust-persona-unrender-ugc/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">8 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 08.12.2026, 11:50 МСК</p>
+    <h1>GitHub Radar — 8 декабря 2026, дневной выпуск: навык и CLI для сборки Rust, подбор персоны персонажа, фото в код Blender и локальная студия UGC</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/agnogad/ohmyrust">agnogad/ohmyrust</a> в описании API: «AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting». <a href="https://github.com/Eas00000n/persona-loop">Eas00000n/persona-loop</a> в описании API: «Tune an AI character's persona until it sounds human». К тому же описанию в данных выпуска приложен ход навыка: сотни сэмплов, слепая оценка агентом, правка персоны, повтор цикла. <a href="https://github.com/chingswy/unrender">chingswy/unrender</a> в описании API: «Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles. No 3D reconstruction, no imported models: every mesh, material and light is code». <a href="https://github.com/machina-exm/machinas-ugc-studio">machina-exm/machinas-ugc-studio</a> в описании API: «Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)». Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 08.12.2026, 11:50 МСК.</p>
+
+    <h2>Снимок на 8 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 08.12.2026, 11:50 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 08.12.2026, 11:50 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/agnogad/ohmyrust">agnogad/ohmyrust</a></td>
+          <td>Навык агента и CLI без зависимостей: кэш сборки Rust, Clippy, GPU-интерфейс rune</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>272</td>
+          <td>06.12.2026, 20:48 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Eas00000n/persona-loop">Eas00000n/persona-loop</a></td>
+          <td>Подбор персоны ИИ-персонажа циклом сэмплов и слепой оценки</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>145</td>
+          <td>07.12.2026, 17:04 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/chingswy/unrender">chingswy/unrender</a></td>
+          <td>Фото в код Blender Python и рендер в Cycles, без импорта моделей</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>119</td>
+          <td>06.12.2026, 18:42 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/machina-exm/machinas-ugc-studio">machina-exm/machinas-ugc-studio</a></td>
+          <td>Локальная студия UGC и четыре навыка агента</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>115</td>
+          <td>07.12.2026, 19:15 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. В этот выпуск вошли поля снимка: описание, темы, язык, лицензия, число звёзд, дата создания, время push, признак архива. Данные GitHub API на 08.12.2026, 11:50 МСК. Архивными эти четыре репозитория на момент снимка не были. Лицензия у всех четырёх — MIT. MIT — разрешительная лицензия: в производной программе сохраняют уведомление об авторстве и текст лицензии. Даты создания: ohmyrust — 05.12.2026, persona-loop — 06.12.2026, unrender — 06.12.2026, machinas-ugc-studio — 07.12.2026. Время последнего push в МСК: ohmyrust — 06.12.2026, 20:48; persona-loop — 07.12.2026, 17:04; unrender — 06.12.2026, 18:42; machinas-ugc-studio — 07.12.2026, 19:15. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что делает» — короткий русский пересказ поля description из этого снимка. Темы ohmyrust: agent-skill, antigravity, cargo, claude-code, clippy, codex, cursor, developer-tools, rust. Темы persona-loop: agent-skills, claude-code, codex, evals, persona, prompt-engineering. Темы machinas-ugc-studio: ai-agents, ai-ugc, antigravity, claude-code. Для unrender список тем в переданных полях снимка не приведён.</p>
+
+    <h2>ohmyrust: навык агента и CLI для сборки Rust</h2>
+    <p><a href="https://github.com/agnogad/ohmyrust">agnogad/ohmyrust</a> в описании API — навык ИИ-кодинг-агента и CLI-набор без зависимостей. В той же строке перечислены кэш сборки Rust, быстрые итерации, строгие линты Clippy, GPU-интерфейс (rune) и проверенное портирование. Английская формулировка: «AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting». Темы снимка: agent-skill, antigravity, cargo, claude-code, clippy, codex, cursor, developer-tools, rust. Язык в снимке — JavaScript. Лицензия MIT. В снимке: 272 звезды, создан 05.12.2026, последний push 06.12.2026, 20:48 МСК; признак архива — false.</p>
+    <p>Кому смотреть: тому, кто ведёт Rust через кодинг-агента. Темы cargo, clippy и rust называют предмет. Темы claude-code, codex, cursor и antigravity — имена сред в списке тем. Тема agent-skill совпадает с первым форматом из описания, тема developer-tools — с ролью CLI. На что смотреть до запуска. Описание сразу называет два формата, skill и CLI, и в этой строке нет команды установки. Поле языка — JavaScript, а описание и темы cargo, clippy, rust говорят о Rust: это два поля одного снимка. Имя интерфейса в скобках описания — rune; состав этого GUI строка не раскрывает. Слова zero-dep, fast iteration и verified porting стоят в описании. Снимок не содержит замера скорости, списка зависимостей и шагов проверки портирования.</p>
+
+    <h2>persona-loop: цикл слепой оценки персоны</h2>
+    <p><a href="https://github.com/Eas00000n/persona-loop">Eas00000n/persona-loop</a> в описании API: «Tune an AI character's persona until it sounds human» — подстройка персоны ИИ-персонажа до тех пор, пока она не зазвучит по-человечески. Формулировка until it sounds human — цель в тексте описания. В данных выпуска к навыку приложен ход: генерирует сотни сэмплов, агент вслепую оценивает, правит персону, цикл повторяется. Слово «сотни» относится к этому ходу. Темы снимка: agent-skills, claude-code, codex, evals, persona, prompt-engineering. Язык в снимке — Python. Лицензия MIT. В снимке: 145 звёзд, создан 06.12.2026, последний push 07.12.2026, 17:04 МСК; признак архива — false.</p>
+    <p>Кому смотреть: тому, кто правит персону ИИ-персонажа и замыкает правку на оценку. Тема persona называет объект, prompt-engineering — род правки, evals — оценку, agent-skills — формат навыка. Имена claude-code и codex стоят в списке тем. На что смотреть до запуска. Ход навыка задаёт слепую оценку: агент оценивает сэмплы вслепую, затем персону правят по этой оценке, затем цикл начинается снова. Описание не называет рубрику, которой измеряется «по-человечески», и не называет модель, которая оценивает. Этих полей в снимке нет.</p>
+
+    <h2>unrender: фото становится кодом Blender</h2>
+    <p><a href="https://github.com/chingswy/unrender">chingswy/unrender</a> в описании API — навык агента, который превращает фото в код Blender на Python и затем рендерит его в Cycles. Вторая фраза описания: «No 3D reconstruction, no imported models: every mesh, material and light is code» — без 3D-реконструкции и без импортированных моделей, каждая сетка, каждый материал и каждый свет записаны кодом. Слово photorealistically стоит в первой фразе описания. Язык в снимке — Python. Лицензия MIT. В снимке: 119 звёзд, создан 06.12.2026, последний push 06.12.2026, 18:42 МСК; признак архива — false. Список тем в переданных полях этого снимка не приведён.</p>
+    <p>Кому смотреть: тому, кто хочет получить из фото скрипт Blender, а не импортированную модель. На что смотреть до запуска. Описание фиксирует контур: фото, код на Python для Blender, рендер в Cycles. Импорт моделей и 3D-реконструкция в той же строке исключены: сетка, материал и свет должны появиться как код. Версии Blender и команды запуска в описании нет. Слово photorealistically — формулировка описания.</p>
+
+    <h2>machinas-ugc-studio: локальная студия и четыре навыка</h2>
+    <p><a href="https://github.com/machina-exm/machinas-ugc-studio">machina-exm/machinas-ugc-studio</a> в описании API — Machina's UGC Studio, открытая локальная студия производства UGC на ИИ и четыре навыка агента. UGC здесь — пользовательский контент, как в самой строке описания. Имена навыков в скобках: teardown, ref-to-prompt, scriptwriter, montage. Английская строка: «Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)». Темы снимка: ai-agents, ai-ugc, antigravity, claude-code. Язык в снимке — TypeScript. Лицензия MIT. В снимке: 115 звёзд, создан 07.12.2026, последний push 07.12.2026, 19:15 МСК; признак архива — false.</p>
+    <p>Кому смотреть: тому, кто собирает пользовательский контент локально и раскладывает производство на навыки агента. Тема ai-ugc совпадает с предметом студии, ai-agents — с форматом навыков. Имена antigravity и claude-code стоят в списке тем. На что смотреть до запуска. В описании студия названа local и open-source: локальность — слово описания, лицензия снимка — MIT. Четыре навыка названы по именам и одной строкой не раскрыты: teardown, ref-to-prompt, scriptwriter, montage. Число навыков в описании — 4, и скобки называют ровно эти четыре имени.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, собирает четыре репозитория, созданные с 5 по 7 декабря 2026. У всех четырёх лицензия MIT, признак архива false. ohmyrust в описании API — навык кодинг-агента и CLI без зависимостей для кэша сборки Rust, строгих линтов Clippy, GPU-интерфейса rune и проверенного портирования. Темы включают rust, cargo, clippy, agent-skill, claude-code, codex, cursor, antigravity и developer-tools. Язык снимка — JavaScript. 272 звезды, создан 05.12.2026, последний push 06.12.2026, 20:48 МСК. persona-loop в описании API подстраивает персону ИИ-персонажа, пока она не зазвучит по-человечески. Ход навыка в данных выпуска: сотни сэмплов, слепая оценка, правка персоны, цикл. Темы: agent-skills, claude-code, codex, evals, persona, prompt-engineering. Язык Python, 145 звёзд, создан 06.12.2026, последний push 07.12.2026, 17:04 МСК. unrender в описании API переводит фото в код Blender на Python и рендерит его в Cycles; 3D-реконструкция и импорт моделей в той же строке исключены, сетка, материал и свет — код. Язык Python, 119 звёзд, создан 06.12.2026, последний push 06.12.2026, 18:42 МСК. machinas-ugc-studio в описании API — локальная открытая студия UGC и четыре навыка: teardown, ref-to-prompt, scriptwriter, montage. Темы: ai-agents, ai-ugc, antigravity, claude-code. Язык TypeScript, 115 звёзд, создан 07.12.2026, последний push 07.12.2026, 19:15 МСК. Локально эти четыре репозитория не проверялись. Данные GitHub API на 08.12.2026, 11:50 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 08.12.2026, 11:50 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
