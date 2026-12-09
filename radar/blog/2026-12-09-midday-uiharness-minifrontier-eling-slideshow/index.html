@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>ui-harness, Mini-Frontier-Lab, eling и open-slideshow, день 9 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор browser-use/ui-harness, facebookresearch/Mini-Frontier-Lab, withabdul/eling и appeeky/open-slideshow. Звёзды, лицензии и дата push сняты с GitHub 9 декабря 2026, 11:26 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-09-midday-uiharness-minifrontier-eling-slideshow/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-09-midday-uiharness-minifrontier-eling-slideshow/">
+  <meta property="og:title" content="ui-harness, Mini-Frontier-Lab, eling и open-slideshow: дневной выпуск 9 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 9 декабря 2026, дневной выпуск: Chrome и Mac агенту по MCP, бенчмарк обучения моделей, локальная память на SQLite и слайд-шоу от агента",
+        "datePublished": "2026-12-09",
+        "dateModified": "2026-12-09",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-09-midday-uiharness-minifrontier-eling-slideshow/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор ui-harness, Mini-Frontier-Lab, eling и open-slideshow. Данные GitHub API на 09.12.2026, 11:26 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 09.12.2026, 11:26 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "9 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-09-midday-uiharness-minifrontier-eling-slideshow/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">9 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 09.12.2026, 11:26 МСК</p>
+    <h1>GitHub Radar — 9 декабря 2026, дневной выпуск: Chrome и Mac агенту по MCP, бенчмарк обучения моделей, локальная память на SQLite и слайд-шоу от агента</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/browser-use/ui-harness">browser-use/ui-harness</a> в описании API: «Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.» <a href="https://github.com/facebookresearch/Mini-Frontier-Lab">facebookresearch/Mini-Frontier-Lab</a> в описании API: «Can agents automate AI research and train language models from scratch?» <a href="https://github.com/withabdul/eling">withabdul/eling</a> в описании API: «Local-first, high-recall long-term memory engine for AI coding agents (Antigravity, Codex CLI, Cursor, OpenCode, and any MCP client) — built in Rust as a single SQLite-backed binary.» <a href="https://github.com/appeeky/open-slideshow">appeeky/open-slideshow</a> в описании API: «TikTok photo slideshows and Instagram carousels your coding agent writes». Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 09.12.2026, 11:26 МСК.</p>
+
+    <h2>Снимок на 9 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 09.12.2026, 11:26 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 09.12.2026, 11:26 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/browser-use/ui-harness">browser-use/ui-harness</a></td>
+          <td>Chrome и нативные приложения Mac агенту по MCP; наследник browser-harness на Go</td>
+          <td>Go</td>
+          <td>MIT</td>
+          <td>54</td>
+          <td>09.12.2026, 09:26 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/facebookresearch/Mini-Frontier-Lab">facebookresearch/Mini-Frontier-Lab</a></td>
+          <td>Вопрос описания: могут ли агенты автоматизировать исследования ИИ и обучать языковые модели с нуля</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>77</td>
+          <td>06.12.2026, 16:58 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/withabdul/eling">withabdul/eling</a></td>
+          <td>Локальная долговременная память для кодинг-агентов: один бинарник на SQLite</td>
+          <td>Rust</td>
+          <td>NOASSERTION</td>
+          <td>60</td>
+          <td>09.12.2026, 06:56 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/appeeky/open-slideshow">appeeky/open-slideshow</a></td>
+          <td>Слайд-шоу TikTok и карусели Instagram, которые пишет кодинг-агент</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>83</td>
+          <td>06.12.2026, 20:30 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата создания, дата push, признак архива, признак форка, homepage, темы. Данные GitHub API на 09.12.2026, 11:26 МСК. Архивными эти четыре репозитория на момент снимка не были, форками в том же ответе тоже не числились. SPDX в API: MIT у ui-harness, Mini-Frontier-Lab и open-slideshow; у eling — NOASSERTION (<code>key</code> other, <code>name</code> Other, <code>url</code> null). MIT — разрешительная лицензия: в производной программе сохраняют уведомление об авторстве и текст лицензии. Файл LICENSE у eling в этом выпуске прочитан отдельно: это текст Apache License Version 2.0 от января 2004, в приложении строка «Copyright 2026 withabdul» и оговорка «Licensed under the Apache License, Version 2.0». Бейдж README eling подписан Apache-2.0 и ссылается на этот файл. Снимок не говорит, почему API не выставил SPDX. Поле homepage: у ui-harness — null; у Mini-Frontier-Lab — <a href="https://mini-frontier-lab.ai/">https://mini-frontier-lab.ai/</a>; у eling — пустая строка; у open-slideshow — <code>appeeky.com/?product=open-slideshow</code>, без схемы. Поле <code>created_at</code> в UTC, в МСК (UTC+3): ui-harness — 2026-12-08T17:47:54Z, это 08.12.2026, 20:47 МСК; Mini-Frontier-Lab — 2026-12-06T03:13:06Z, это 06.12.2026, 06:13 МСК; eling — 2026-12-06T08:30:13Z, это 06.12.2026, 11:30 МСК; open-slideshow — 2026-12-06T10:52:31Z, это 06.12.2026, 13:52 МСК. Поле <code>pushed_at</code> тоже в UTC: ui-harness — 2026-12-09T06:26:12Z, это 09.12.2026, 09:26 МСК; Mini-Frontier-Lab — 2026-12-06T13:58:11Z, это 06.12.2026, 16:58 МСК; eling — 2026-12-09T03:56:53Z, это 09.12.2026, 06:56 МСК; open-slideshow — 2026-12-06T17:30:29Z, это 06.12.2026, 20:30 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что делает» — короткий русский пересказ поля description из этого снимка. Темы снимка: ui-harness — ai-agents, browser-automation, claude-code, codex, computer-use, golang, macos, mcp; Mini-Frontier-Lab — список пуст; eling — agent-memory, agent-memory-mcp, agent-memory-system, ai-memory, coding-agents, fts5, hybrid-search, llm-memory, local-first, local-rag, long-term-memory, long-term-memory-llm, longmemeval, mcp, mcp-server, rag, rust, sqlite; open-slideshow — instagram, reels, social-media, tiktok, tiktok-slideshow.</p>
+
+    <h2>ui-harness: Chrome и приложения Mac по MCP</h2>
+    <p><a href="https://github.com/browser-use/ui-harness">browser-use/ui-harness</a> в README даёт агенту уже залогиненный Chrome и нативные приложения Mac, вплоть до разблокировки Apple Passwords и подтверждения passkey: это наследник <a href="https://github.com/browser-use/browser-harness">browser-harness</a>, переписанный на Go и отданный по MCP. Смотреть тем, кто подключает агента к своему Mac: таблица README называет клиентов Claude Code, Codex CLI и приложение Codex, Cursor.</p>
+    <p>До запуска README просит для приложений Mac собрать <code>desktop/macos/build.sh</code>, прописать <code>BH_COMPUTER_USE_COMMAND</code> и выдать «UI Harness Mac Tools» права Accessibility и Screen Recording, а в Chrome включить «Allow remote debugging» на <code>chrome://inspect/#remote-debugging</code>; пароли README предлагает отдавать скрытой вставкой с маленького клиента на Mac, чтобы они не проходили через модель. В снимке язык Go, лицензия MIT, 54 звезды, создан 08.12.2026, 20:47 МСК, последний push 09.12.2026, 09:26 МСК, archived false, fork false, homepage null; этот выпуск ui-harness не запускал.</p>
+
+    <h2>Mini-Frontier-Lab: бенчмарк обучения моделей</h2>
+    <p><a href="https://github.com/facebookresearch/Mini-Frontier-Lab">facebookresearch/Mini-Frontier-Lab</a> README называет репозиторий бенчмарком работ по обучению языковых моделей: агент берёт одну из 29 задач от предобучения до обслуживания или проводит одну модель через пять стадий, а грейдер сравнивает результат с Frontier level эталонного рецепта. Смотреть тем, кто запускает агента на таких задачах: быстрый старт README — <code>uv sync</code> и <code>uv run mfl run smoke-hello --env daytona --agent oracle</code>, и README пишет, что эта малая задача обходится без GPU и занимает около минуты.</p>
+    <p>Каждая задача в README — задача <a href="https://github.com/harbor-framework/harbor">Harbor</a>, песочницы — Daytona с <code>DAYTONA_API_KEY</code> или Modal; в таблице 29 задач у строк указаны GPU и часы, в прочитанной таблице это 8×H100, 8×H200 или оба варианта. В снимке язык Python, лицензия MIT, 77 звёзд, создан 06.12.2026, 06:13 МСК, последний push 06.12.2026, 16:58 МСК, archived false, fork false, тем нет, homepage — <a href="https://mini-frontier-lab.ai/">https://mini-frontier-lab.ai/</a>; этот выпуск бенчмарк не запускал.</p>
+
+    <h2>eling: локальная память на SQLite</h2>
+    <p><a href="https://github.com/withabdul/eling">withabdul/eling</a> в README и в описании API — локальный движок долговременной памяти для кодинг-агентов (Antigravity, Codex CLI, Cursor, OpenCode и любой MCP-клиент): один бинарник на Rust и база SQLite. Смотреть тем, кто держит память агента на своей машине: README ставит бинарник скриптом <code>install.sh</code> или <code>install.ps1</code> и пишет, что запись хода идёт в локальный SQLite без вызова LLM на пути записи.</p>
+    <p>В API лицензия — NOASSERTION (<code>key</code> other, <code>name</code> Other, <code>url</code> null); файл LICENSE в корне — текст Apache License Version 2.0 от января 2004, в приложении строка «Copyright 2026 withabdul» и оговорка «Licensed under the Apache License, Version 2.0», бейдж README подписан Apache-2.0 и ведёт на этот файл, а README при этом помечает <code>eling mcp</code> как устаревший и по умолчанию больше не входящий в поставку: для Antigravity, Codex, Cursor и OpenCode указаны хуки, общий MCP оставлен клиентам без оболочки. В снимке язык Rust, 60 звёзд, создан 06.12.2026, 11:30 МСК, последний push 09.12.2026, 06:56 МСК, archived false, fork false, homepage — пустая строка; этот выпуск eling не запускал.</p>
+
+    <h2>open-slideshow: слайд-шоу, которые пишет агент</h2>
+    <p><a href="https://github.com/appeeky/open-slideshow">appeeky/open-slideshow</a> в README устроен так: агент пишет текст, а программа на своей машине собирает фото-слайд-шоу TikTok и карусели Instagram, проверяет их и может отдать на телефон или в аккаунты; README добавляет, что сам инструмент модель не вызывает, аккаунт не требует и за запуск ничего не берёт. Смотреть тем, кто уже пишет в Claude Code, Codex или Cursor: README ставит навык через <code>npx skills add appeeky/open-slideshow</code> или <code>npx @appeeky/open-slideshow agent</code> с именем клиента и MCP <code>npx -y @appeeky/open-slideshow mcp</code>.</p>
+    <p>Публикацию и расписание в TikTok и Instagram README связывает с ключом Appeeky или Postiz, поиск чужих слайд-шоу в таблице README — с ключом Appeeky и пометкой $0.01 за поиск, а выгрузку картинок в папку та же таблица оставляет без ключа; лицензия кода в API и в конце README — MIT, отдельно названы шрифты TikTok Sans, Inter, Anton, Instrument Serif и Noto Sans (SIL Open Font License), эмодзи Twemoji (CC BY 4.0) и HarfBuzz (MIT), поле homepage — строка <code>appeeky.com/?product=open-slideshow</code> без схемы. В снимке язык TypeScript, 83 звезды, создан 06.12.2026, 13:52 МСК, последний push 06.12.2026, 20:30 МСК, archived false, fork false; этот выпуск open-slideshow не запускал.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, собирает четыре репозитория. Ни один на момент снимка не был архивным и ни один не числился форком. ui-harness — Go, MIT, 54 звезды, push 09.12.2026, 09:26 МСК: Chrome и приложения Mac по MCP, в README перед работой нужны Accessibility, Screen Recording и «Allow remote debugging» в Chrome. Mini-Frontier-Lab — Python, MIT, 77 звёзд, push 06.12.2026, 16:58 МСК: бенчмарк из 29 задач Harbor; малый smoke-hello README описывает без GPU и в эту таблицу не входит, в таблице 29 задач у строк стоят 8×H100 или 8×H200, homepage — <a href="https://mini-frontier-lab.ai/">https://mini-frontier-lab.ai/</a>. eling — Rust, 60 звёзд, push 09.12.2026, 06:56 МСК: один бинарник и SQLite; SPDX в API — NOASSERTION, файл LICENSE — текст Apache License 2.0, README помечает <code>eling mcp</code> устаревшим. open-slideshow — TypeScript, MIT, 83 звезды, push 06.12.2026, 20:30 МСК: рендер слайд-шоу на своей машине, публикация в аккаунты и поиск чужих слайд-шоу в README завязаны на ключ Appeeky или Postiz. Локально эти четыре репозитория не проверялись. Данные GitHub API на 09.12.2026, 11:26 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 09.12.2026, 11:26 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
