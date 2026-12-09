@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>relate, muxflow, DiffCode и minimal, утро 9 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор relatedb/relate, gal064/muxflow, ihou/DiffCode и gominimal/minimal. Звёзды, лицензии и дата push сняты с GitHub 9 декабря 2026, 06:27 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-09-morning-relate-muxflow-diffcode-minimal/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-09-morning-relate-muxflow-diffcode-minimal/">
+  <meta property="og:title" content="relate, muxflow, DiffCode и minimal: утренний выпуск 9 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 9 декабря 2026, утренний выпуск: встроенный граф Cypher для агента, tmux-среда с телефона, diff без IDE и изолированный бокс на своей машине",
+        "datePublished": "2026-12-09",
+        "dateModified": "2026-12-09",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-09-morning-relate-muxflow-diffcode-minimal/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор relate, muxflow, DiffCode и minimal. Данные GitHub API на 09.12.2026, 06:27 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 09.12.2026, 06:27 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "9 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-09-morning-relate-muxflow-diffcode-minimal/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">9 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 09.12.2026, 06:27 МСК</p>
+    <h1>GitHub Radar — 9 декабря 2026, утренний выпуск: встроенный граф Cypher для агента, tmux-среда с телефона, diff без IDE и изолированный бокс на своей машине</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/relatedb/relate">relatedb/relate</a> в описании API — встроенная локальная графовая база под агентов с Cypher 25, написанная на Rust: память или транзакционная файловая система. <a href="https://github.com/gal064/muxflow">gal064/muxflow</a> в описании API — удалённая tmux-среда для кодинг-агентов: уведомления на стол и на телефон, голосовые ответы, вставка скриншота по SSH, несколько хостов, порты, файлы и Git. <a href="https://github.com/ihou/DiffCode">ihou/DiffCode</a> в описании API — Git-diff уровня IDE без самой IDE. В том же поле это лёгкое нативное приложение для Mac, Windows и Linux, about 5 MB на скачивание и 30–50 MB памяти, чтобы смотреть свои правки, правки команды или кодинг-агента и коммитить ровно то, что имелось в виду. <a href="https://github.com/gominimal/minimal">gominimal/minimal</a> в описании API запускает агента в боксе Minimal и собирает и запускает программы с изоляцией на своём компьютере. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 09.12.2026, 06:27 МСК.</p>
+
+    <h2>Снимок на 9 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 09.12.2026, 06:27 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 09.12.2026, 06:27 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/relatedb/relate">relatedb/relate</a></td>
+          <td>Встроенная графовая база под агентов: Cypher 25, память или транзакционная файловая система</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>778</td>
+          <td>09.12.2026, 06:21 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/gal064/muxflow">gal064/muxflow</a></td>
+          <td>Удалённая tmux-среда для кодинг-агентов: уведомления, голос, вставка по SSH</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>127</td>
+          <td>09.12.2026, 06:22 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/ihou/DiffCode">ihou/DiffCode</a></td>
+          <td>Нативный Git-diff без IDE: ревью своих правок и правок агента</td>
+          <td>Rust</td>
+          <td>GPL-3.0</td>
+          <td>223</td>
+          <td>09.12.2026, 06:23 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/gominimal/minimal">gominimal/minimal</a></td>
+          <td>Изолированный бокс для агента на своём компьютере</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>248</td>
+          <td>09.12.2026, 06:26 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, homepage. Данные GitHub API на 09.12.2026, 06:27 МСК. Архивными эти четыре репозитория на момент снимка не были, форками в том же ответе тоже не числились. Лицензии в API: Apache-2.0 у relate и minimal, MIT у muxflow, GPL-3.0 у DiffCode. MIT и Apache-2.0 — разрешительные лицензии: в производной программе сохраняют уведомление об авторстве и текст лицензии. У Apache-2.0 к этому добавляются указание изменений и патентная оговорка. GPL-3.0 в ответе API — отдельное поле SPDX; README DiffCode называет текст GNU General Public License v3.0 и просит у изменённой распространяемой сборки другое имя и другую иконку. Поле homepage: у relate — <a href="https://relatedb.ai">https://relatedb.ai</a>; у muxflow — <a href="https://gal064.github.io/muxflow/">https://gal064.github.io/muxflow/</a>; у DiffCode — <a href="https://ihou.github.io/DiffCode/">https://ihou.github.io/DiffCode/</a>; у minimal — <a href="https://minimal.dev">https://minimal.dev</a>. Поле <code>created_at</code> в UTC, в МСК (UTC+3): relate — 2026-11-04T15:55:34Z, это 04.11.2026, 18:55 МСК; muxflow — 2026-09-17T01:01:08Z, это 17.09.2026, 04:01 МСК; DiffCode — 2026-11-14T15:09:46Z, это 14.11.2026, 18:09 МСК; minimal — 2025-08-13T18:52:15Z, это 13.08.2025, 21:52 МСК. Поле <code>pushed_at</code> тоже в UTC: relate — 2026-12-09T03:21:46Z, это 09.12.2026, 06:21 МСК; muxflow — 2026-12-09T03:22:36Z, это 09.12.2026, 06:22 МСК; DiffCode — 2026-12-09T03:23:34Z, это 09.12.2026, 06:23 МСК; minimal — 2026-12-09T03:26:22Z, это 09.12.2026, 06:26 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что делает» — короткий русский пересказ поля description из этого снимка.</p>
+
+    <h2>relate: один процесс, Cypher и файл графа</h2>
+    <p><a href="https://github.com/relatedb/relate">relatedb/relate</a> в описании API — встроенная локальная графовая база под агентов, Cypher 25, Rust, память или транзакционная файловая система. README формулирует тот же контур иначе: графовая база в одном бинарнике, запрос на Cypher, встраивание куда угодно, ничего отдельно не разворачивать. Дальше README называет движок встроенным in-memory property-graph на Rust с CLI. Граф там — один файл <code>.rl</code>, папка markdown или чистая память; прочность README относит к fsync у журнала упреждающей записи и к контрольным точкам Parquet. Тот же движок README отдаёт в CLI, пакет Python, npm-пакеты Node.js и браузера на WASM, крейт Rust и необязательный сервер одного процесса: Bolt, HTTP и MCP. Ссылку на честный список того, чего Relate не делает, README ставит на <code>docs/limitations.md</code> и сразу пересказывает три границы как сознательный объём, а не дыры: рабочий набор помещается в память, один граф на хранилище, один пользователь или агент на процесс. README прямо пишет, что это не склад больше памяти, не аналитический движок и не многопользовательский сервер. Поле homepage — <a href="https://relatedb.ai">https://relatedb.ai</a>. Документацию README открывает там же.</p>
+    <p>Установка CLI в README для macOS и Linux: <code>curl -sSfL https://relatedb.ai/install.sh | bash</code>, затем необязательное <code>relate skill install</code>. Для Windows README даёт <code>irm https://relatedb.ai/install.ps1 | iex</code> и ту же команду навыка. Навык README обещает положить флаги CLI, диалект Cypher и оговорки каждому найденному агенту; в скобках названы Claude Code, Cursor, Codex, Gemini CLI, Copilot. Рядом README даёт Homebrew: <code>brew install relatedb/tap/relate</code>. Python в README — <code>pip install relate-db</code>, импорт <code>import relate</code>. Node — <code>npm install @relate/relate</code> при Node 18 и новее; браузер — <code>npm install @relate/relate-wasm</code>. Rust — <code>cargo add --git https://github.com/relatedb/relate relate</code>. Сервер README поднимает одной командой: <code>relate serve --database ./friends --bolt 7687 --http 7474 --mcp 7475</code>. Один процесс, одно хранилище, один токен, который печатается при старте; привязка по умолчанию — loopback, процесс живёт до SIGINT или SIGTERM. Для агентов и скриптов README описывает коды выхода: 2 — вызов, 6 — отвергнутый запрос, 5 — конфликт записи или запертое хранилище, 1 — прочий сбой. Под обнаруженной обвязкой агента или с явным <code>--agent-mode</code> README печатает не больше 100 строк и говорит об этом в самом ответе. Телеметрию README включает по умолчанию только у отдельного CLI: формы команд, флаги, анонимный id установки и грубая метка среды; текст запроса, пути и данные README обещает не слать. Выключение — <code>relate telemetry off</code>, либо <code>DO_NOT_TRACK=1</code>, либо <code>RELATE_TELEMETRY=0</code>. Встроенные API Rust и Python README из сбора исключает. В разделе Docker README пишет, что <code>serve</code> только plaintext и для шифрованного Bolt нужен TLS-прокси спереди; <code>RELATE_AUTH=none</code> там отключает вход, и README просит публиковать порты только в доверенной сети. Разработка README требует Rust с MSRV 1.99, закреплённым в <code>rust-toolchain.toml</code>. Этот выпуск файл закрепления не открывал. Вклад README принимает только как сообщения в трекере: pull request не берёт. Пример JBang в README закрепляет зависимость <code>ai.relatedb:relate:1.6.1</code>. Запрос <code>releases/latest</code> отдал другой номер: тег v1.6.0, имя v1.6.0, опубликован 2026-12-08T11:37:23Z, это 08.12.2026, 14:37 МСК, prerelease в ответе false. Вложений в этом ответе 44: <code>assets.json</code>, <code>install.ps1</code>, <code>install.sh</code>, <code>relate-1.6.0-linux-aarch_64.jar</code>, <code>relate-1.6.0-linux-x86_64.jar</code>, <code>relate-1.6.0-osx-aarch_64.jar</code>, <code>relate-1.6.0-osx-x86_64.jar</code>, <code>relate-1.6.0-windows-x86_64.jar</code>, <code>relate-1.6.0.jar</code>, <code>relate-apt-repo-amd64.tar.gz</code>, <code>relate-apt-repo-arm64.tar.gz</code>, <code>relate-darwin-amd64</code>, <code>relate-darwin-arm64</code>, <code>relate-ffi-aarch64-apple-darwin.tar.gz</code>, <code>relate-ffi-aarch64-linux-android.tar.gz</code>, <code>relate-ffi-aarch64-unknown-linux-gnu.tar.gz</code>, <code>relate-ffi-x86_64-apple-darwin.tar.gz</code>, <code>relate-ffi-x86_64-linux-android.tar.gz</code>, <code>relate-ffi-x86_64-pc-windows-msvc.tar.gz</code>, <code>relate-ffi-x86_64-unknown-linux-gnu.tar.gz</code>, <code>relate-linux-amd64</code>, <code>relate-linux-arm64</code>, <code>relate-relate-1.6.0.tgz</code>, <code>relate-relate-darwin-arm64-1.6.0.tgz</code>, <code>relate-relate-darwin-x64-1.6.0.tgz</code>, <code>relate-relate-linux-arm64-1.6.0.tgz</code>, <code>relate-relate-linux-x64-1.6.0.tgz</code>, <code>relate-relate-wasm-1.6.0.tgz</code>, <code>relate-relate-win32-x64-1.6.0.tgz</code>, <code>relate-rpm-repo.tar.gz</code>, <code>relate-windows-amd64.exe</code>, <code>Relate.Net.1.6.0.nupkg</code>, <code>Relate.Net.1.6.0.snupkg</code>, <code>RelateFFI.xcframework.zip</code>, <code>relate_db-1.6.0-cp39-abi3-macosx_10_12_x86_64.whl</code>, <code>relate_db-1.6.0-cp39-abi3-macosx_11_0_arm64.whl</code>, <code>relate_db-1.6.0-cp39-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl</code>, <code>relate_db-1.6.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl</code>, <code>relate_db-1.6.0-cp39-abi3-win_amd64.whl</code>, <code>relate_db-1.6.0.tar.gz</code>, <code>releases.json</code>, <code>SHA256SUMS</code>, <code>SHA256SUMS.sig</code>, <code>THIRDPARTY-NOTICES.md</code>. Лицензия в API и в конце README — Apache-2.0. Язык в API — Rust. В снимке: 778 звёзд, создан 04.11.2026, 18:55 МСК, последний push 09.12.2026, 06:21 МСК; репозиторий не архивный. Этот выпуск <code>relate</code> не запускал.</p>
+
+    <h2>muxflow: сессии tmux, стол и телефон</h2>
+    <p><a href="https://github.com/gal064/muxflow">gal064/muxflow</a> в описании API — удалённая tmux-среда для кодинг-агентов. В той же строке: уведомления на стол и телефон, голосовые ответы, вставка скриншота по SSH, несколько хостов, порты, файлы и Git. Подзаголовок README повторяет первую фразу описания, следующий абзац README повторяет остаток той же строки. Сессии README оставляет на хосте: закрытое приложение, перезагрузка ноутбука или другая машина не забирают окна, панели и процессы. Сессии README называет рабочими пространствами, окна — вкладками. Подключение к Linux или macOS README описывает через уже настроенный OpenSSH: помощник говорит по SSH и по приватному сокету Unix, не по TCP-порту. Несколько хостов README показывает рядом. Вставка README грузит скриншот или файл по тому же SSH и кладёт путь в терминал, чтобы Codex или Claude Code увидели картинку как локальную. Уведомления README вешает на хуки агента: Codex, Claude Code или pi застрял на вопросе или закончил. Голос README описывает с телефона: удержал кнопку, ответ приходит голосовым сообщением. Раздел платформ README называет macOS, Linux и Android и пишет, что iOS ещё впереди. Раздел поддерживаемых агентов README даёт адаптеры жизненного цикла Codex, Claude Code и <a href="https://pi.dev">pi</a>. Любой другой CLI-агент README пускает обычным окном tmux без слежения за вниманием. Поле homepage — <a href="https://gal064.github.io/muxflow/">https://gal064.github.io/muxflow/</a>.</p>
+    <p>Установка в README: <code>curl -fsSL https://github.com/gal064/muxflow/releases/latest/download/install.sh | bash</code>. На своей машине и на каждой машине, к которой подключаются, README требует tmux. Для удалённой машины README поднимает порог до tmux 3.3 или новее и до команды <code>ssh &lt;host&gt;</code> без лишних флагов: Muxflow берёт конфиг OpenSSH, ключи и агент. Помощник README кладёт в <code>~/.local/bin</code> без root. Навык установщика README адресует Claude Code, Codex и OpenCode: стартовать, читать и писать агентам и настраивать автоматизации. Флаг <code>--skill</code> README относит к релизу новее 0.1.39: более старый установщик флаг игнорирует и ставит приложение. Сборка из исходников README требует Rust 1.97.1, Node.js 24, pnpm 11 и tmux 3.3 и новее. Отдельно README объясняет статус «unknown» у Codex: Codex 0.157 и новее держит общий фоновый сервер, который прячет, из какой панели пришло событие. Muxflow новые панели tmux без него и не трогает уже заданный <code>CODEX_EXEC_SERVER_URL</code>. Заметки <code>releases/latest</code> расходятся с разделом агентов README в одну сторону: имя релиза Muxflow 0.1.51, а текст пишет, что сессии OpenCode теперь смотрятся как Claude Code и Codex — видно, работает ли сессия, ждёт ли человека или закончила, есть уведомление на телефон, запуск, продолжение и ветка. Тот же текст начинает с того, что чаты Codex выполняют <code>/compact</code>, <code>/review</code> и <code>/init</code>. Тег этого ответа — <code>v0.1.51-ios</code>, опубликован 2026-12-08T06:52:32Z, это 08.12.2026, 09:52 МСК, prerelease false. Имена вложений: <code>helpers.json</code>, <code>install.sh</code>, <code>latest.json</code>, <code>muxflow-0.1.51-android.apk</code>, <code>muxflow-0.1.51-linux-aarch64.tar.gz</code>, <code>muxflow-0.1.51-linux-x86_64.tar.gz</code>, <code>muxflow-host-0.1.51-linux-aarch64.gz</code>, <code>muxflow-host-0.1.51-linux-x86_64.gz</code>, <code>muxflow-host-0.1.51-macos-aarch64.gz</code>, <code>muxflow-SKILL.md</code>, <code>Muxflow_0.1.51_aarch64.dmg</code>, <code>SHA256SUMS</code>, <code>THIRD-PARTY-LICENSES</code>. Файла с iOS в этих именах нет, при том что тег заканчивается на <code>-ios</code>, а README пишет, что iOS ещё впереди. APK Android в списке есть. Лицензия исходников в API и в конце README — MIT. README отдельно оставляет лицензии вложенных шрифтов JetBrains Mono и Inter и пишет, что необязательная речевая модель скачивается отдельно. Язык в API — Rust. В снимке: 127 звёзд, создан 17.09.2026, 04:01 МСК, последний push 09.12.2026, 06:22 МСК; репозиторий не архивный. Этот выпуск приложение не ставил.</p>
+
+    <h2>DiffCode: diff и терминал агента без индекса IDE</h2>
+    <p><a href="https://github.com/ihou/DiffCode">ihou/DiffCode</a> в описании API — Git-diff уровня IDE без IDE. В том же поле: лёгкое нативное приложение для Mac, Windows и Linux, about 5 MB на скачивание и 30–50 MB памяти, ревью своих правок, правок товарищей по команде или кодинг-агента и коммит ровно того, что имелось в виду. README повторяет память как типичные 30–50 MB и добавляет замер, которого в описании API нет: diff на 30&nbsp;000 строк с 800 изменениями открывается примерно за 40&nbsp;мс и листается за долю кадра. Этот выпуск замер не повторял. README держит приложение только для чтения, пока человек сам не попросит запись: обновление, diff и поиск не пишут в репозиторий и не берут <code>index.lock</code>. Встроенный терминал README отдаёт Claude Code, Codex или любому другому CLI-агенту, а правки показывает в diff по ходу работы. Язык в API — Rust. Бейджи README делят это иначе: Mac — Swift и AppKit, Windows — Rust и Win32. Сборку Linux README ведёт через <code>cargo build --release -p diffcode</code> при Rust 1.85 или новее, pkg-config и заголовках GTK 3. Сборку Mac из исходников README проверяет Swift 6.4. Поле homepage — <a href="https://ihou.github.io/DiffCode/">https://ihou.github.io/DiffCode/</a>.</p>
+    <p>Платформы README такие. Mac — macOS 14 Sonoma или новее; загрузка <code>DiffCode.pkg</code> для Apple silicon, <code>DiffCode-Intel.pkg</code> для Intel. README называет загружаемое издание подписанным и нотаризованным Apple; этот выпуск подпись не проверял. Сборка из исходников README помечает как ad hoc и без проверки обновлений. Windows — 64-бит Windows 10 (1809) или Windows 11 и Git for Windows. Установщик README называет без подписи кода: первый запуск может остановить SmartScreen, пункт More info, затем Run anyway. Linux — GTK 3 и glibc 2.35 или новее, X11 или Wayland, нужен Git; автоматического обновления README там нет. Приватность README: нет аккаунта, нет телеметрии, нет аналитики. В сеть приложение ходит, когда человек сам делает fetch, pull или push через свой git, к машинам репозиториев, добавленных по SSH, через свой ssh, и, в скачиваемых изданиях, чтобы проверить обновление. Терминал README запускает оболочку входа с правами своей учётной записи: программы оттуда, включая кодинг-агентов, могут то же, что может эта учётная запись. Кнопка сообщения коммита README отдаёт внешнему инструменту ровно то, что сейчас уйдёт в коммит. В списке команд README называет <code>claude -p</code>, <code>codex exec -</code>, <code>dsh headless -</code>, <code>gemini</code>, <code>llm</code>. Ключи README говорит не хранить и сам ни к какому сервису не обращаться. Запрос <code>releases/latest</code> отдал тег v0.22.0, имя DiffCode 0.22.0, опубликованный 2026-12-09T03:18:44Z, это 09.12.2026, 06:18 МСК, prerelease false. Имена вложений: <code>DiffCode-Intel.pkg</code>, <code>DiffCode-Intel.zip</code>, <code>DiffCode-linux-aarch64.tar.gz</code>, <code>DiffCode-linux-x86_64.tar.gz</code>, <code>DiffCode.pkg</code>, <code>DiffCode.zip</code>, <code>SHA256SUMS-linux.txt</code>, <code>SHA256SUMS.txt</code>. Ссылок README на <code>DiffCode-Setup-x64.exe</code>, <code>DiffCode-windows-x64.zip</code> и <code>SHA256SUMS-windows.txt</code> в этом списке нет. <code>pushed_at</code> снимка позже публикации тега: 2026-12-09T03:23:34Z, это 09.12.2026, 06:23 МСК. Список коммитов ветки по умолчанию, снятый в том же утре до снимка звёзд, начинается с <code>1837671</code> от 2026-12-09T03:23:23Z, это 09.12.2026, 06:23:23 МСК, сообщение «Prepare 0.22.1 (61)». Тега 0.22.1 запрос <code>releases/latest</code> не отдал. Лицензия в API — GPL-3.0, в конце README — GNU GPL v3.0. Язык в API — Rust. В снимке: 223 звезды, создан 14.11.2026, 18:09 МСК; репозиторий не архивный. Этот выпуск приложение не ставил.</p>
+
+    <h2>minimal: бокс на своей машине, не на чужом сервере</h2>
+    <p><a href="https://github.com/gominimal/minimal">gominimal/minimal</a> в описании API запускает агента в боксе Minimal и собирает и запускает программы с изоляцией на своём компьютере. README сужает это до кодинг-агента в изолированном боксе на своей машине: агент без присмотра трогает только то, к чему ему открыли доступ — проекты, файлы, учётные данные или конфигурации. Состав бокса README кладёт в <code>minimal.toml</code>. На Linux бокс по умолчанию — непривилегированное пользовательское пространство имён (<code>local-minimald</code>), а с <code>--provider local-minvmd</code> — микроВМ libkrun. На macOS README всегда ставит микроВМ libkrun. Платформы README: macOS на ARM64, то есть Apple silicon; Ubuntu и Debian на ARM64 и x86_64 при ядре Linux 5.10 или новее. Для режима без ВМ README требует, чтобы создание пользовательского пространства имён без root было включено. Агенты, которые реестр пакует сегодня, README перечисляет так: claude, codex, opencode и pi. Пакеты README адресует содержимым, а не подвижным тегом версии, и сборки называет герметичными: один чертёж даёт одну среду на разных машинах. Поле homepage — <a href="https://minimal.dev">https://minimal.dev</a>. Документацию README открывает на <a href="https://minimal.dev/docs">https://minimal.dev/docs</a>. В шапке README стоит значок Discord <a href="https://discord.com/invite/qgX8sm6X7G">https://discord.com/invite/qgX8sm6X7G</a>.</p>
+    <p>Команда установки в README: <code>curl --proto "=https" --tlsv1.2 -fsSL 'https://go.minimal.dev/stable/gh' | sh</code>. Она ставит стабильный канал, добавляет <code>min</code> в PATH и дополнения bash, fish и zsh. Три команды старта из корня репозитория без <code>minimal.toml</code> README даёт так: та же установка, затем <code>min init</code> и <code>min session start</code>. README пишет, что для этих трёх не нужны GitHub PAT, запись в связке ключей и аккаунт. <code>min dash</code> открывает терминальный список сессий. <code>min box show --network &lt;box&gt;</code> печатает действующую сетевую политику. На Ubuntu 24.04 и новее README описывает блок: <code>kernel.apparmor_restrict_unprivileged_userns=1</code>, сессия умирает на <code>uid_map</code> с <code>Operation not permitted</code>. Профиль AppArmor README ставит через <code>sudo scripts/install-apparmor-profile.sh</code>, а у установки через curl предлагает доделать шаг и позже вызывает <code>min finalize-install</code>. Стек README — клиент, демон и менеджер ВМ на Rust; ВМ — <a href="https://github.com/libkrun/libkrun">libkrun</a>, своё ядро Linux и корневая файловая система Alpine. Сборку всего реестра пакетов README называет тяжёлой и рекомендует 8 ядер и не меньше 16&nbsp;ГБ памяти. Это рекомендация сборки реестра, не цифра запуска бокса. Перед первым pull request README требует индивидуальный CLA. Уязвимости README просит слать на security@minimal.dev, не в публичный issue. Запрос <code>releases/latest</code> отдал тег <code>release-e1f8a391</code>, имя <code>minimal 0.9.0-dev.886.ge1f8a391</code>, опубликованный 2026-12-08T10:58:12Z, это 08.12.2026, 13:58 МСК. Поле prerelease в этом ответе false, хотя в имени есть <code>dev</code>. Вложений 35: <code>bep-linux-amd64</code>, <code>bep-linux-arm64</code>, <code>bep-macos-arm64</code>, <code>bep-macos-arm64-CodeSignature</code>, <code>bep-macos-arm64-Info.plist</code>, <code>bep-macos-arm64-profile</code>, <code>bep-macos-arm64-ticket</code>, <code>completions.tar.gz</code>, <code>gvproxy-darwin-arm64</code>, <code>gvproxy-linux-amd64</code>, <code>gvproxy-linux-arm64</code>, <code>initramfs-amd64.cpio</code>, <code>initramfs-arm64.cpio</code>, <code>libkrun-macos-arm64.dylib</code>, <code>minimal-linux-amd64</code>, <code>minimal-linux-arm64</code>, <code>minimal-macos-arm64</code>, <code>minimald-linux-amd64</code>, <code>minimald-linux-arm64</code>, <code>minvmd-linux-amd64</code>, <code>minvmd-linux-arm64</code>, <code>minvmd-macos-arm64</code>, <code>minzoned-linux-amd64</code>, <code>minzoned-linux-arm64</code>, <code>minzoned-macos-arm64</code>, <code>minzoned-macos-arm64-AppIcon.icns</code>, <code>minzoned-macos-arm64-CodeSignature</code>, <code>minzoned-macos-arm64-Info.plist</code>, <code>minzoned-macos-arm64-ticket</code>, <code>mip-linux-amd64</code>, <code>mip-linux-arm64</code>, <code>rootfs-amd64.img</code>, <code>rootfs-arm64.img</code>, <code>vmlinuz-amd64</code>, <code>vmlinuz-arm64</code>. Отдельного установщика с именем из команды curl в этом списке нет: README качает стабильный канал с <code>go.minimal.dev</code>, а ответ GitHub — набор бинарников и образов. Лицензия в API и в конце README — Apache-2.0. Язык в API — Rust. В снимке: 248 звёзд, создан 13.08.2025, 21:52 МСК, последний push 09.12.2026, 06:26 МСК; репозиторий не архивный. Этот выпуск <code>min</code> не запускал.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает четыре репозитория на Rust в поле языка API. Ни один на момент снимка не был архивным и ни один не числился форком. relate в описании API — встроенный граф Cypher 25, память или транзакционная файловая система. README сужает объём: рабочий набор в памяти, один граф на хранилище, один пользователь или агент на процесс, а сервер Bolt, HTTP и MCP — один процесс на loopback. Пример JBang в README закрепляет <code>ai.relatedb:relate:1.6.1</code>, а <code>releases/latest</code> отдал v1.6.0 от 08.12.2026, 14:37 МСК, 44 вложения. Телеметрия CLI по README включена по умолчанию, встроенные API Rust и Python из неё выключены. Лицензия Apache-2.0, 778 звёзд, последний push 09.12.2026, 06:21 МСК, homepage — <a href="https://relatedb.ai">https://relatedb.ai</a>. muxflow в описании API — tmux-среда для агентов с уведомлениями, голосом и вставкой по SSH. README требует tmux, для удалённой машины — 3.3 или новее, и пускает помощника по SSH и сокету Unix, не по TCP. Адаптеры жизненного цикла README называет у Codex, Claude Code и pi, а заметки релиза Muxflow 0.1.51 добавляют слежение за OpenCode. Тег ответа — <code>v0.1.51-ios</code> от 08.12.2026, 09:52 МСК; среди 13 имён вложений есть APK Android и dmg для Apple silicon, файла iOS нет, README пишет, что iOS ещё впереди. Лицензия MIT, 127 звёзд, последний push 09.12.2026, 06:22 МСК, homepage — <a href="https://gal064.github.io/muxflow/">https://gal064.github.io/muxflow/</a>. DiffCode в описании API уже содержит about 5 MB и 30–50 MB. Замер README про 30&nbsp;000 строк, 800 изменений и около 40&nbsp;мс этот выпуск не повторял. Язык API — Rust; Mac README собирает на Swift, Windows называет приложением Win32 на Rust. Релиз v0.22.0 опубликован 09.12.2026, 06:18 МСК, во вложениях pkg и zip для Mac, два архива Linux и два файла сумм. Windows-файлов, на которые ссылается README, в этом ответе нет. Push снимка позже тега, 09.12.2026, 06:23 МСК. Лицензия в API — GPL-3.0, 223 звезды, homepage — <a href="https://ihou.github.io/DiffCode/">https://ihou.github.io/DiffCode/</a>. minimal в описании API — бокс для агента на своём компьютере. README ограничивает платформы Apple silicon и Ubuntu или Debian на ARM64 и x86_64 при ядре 5.10 или новее, а на Linux по умолчанию берёт непривилегированное пространство имён. Реестровые агенты README на день текста: claude, codex, opencode, pi. <code>releases/latest</code> отдал тег <code>release-e1f8a391</code> с именем <code>minimal 0.9.0-dev.886.ge1f8a391</code> от 08.12.2026, 13:58 МСК, prerelease false, 35 вложений-бинарников и образов. Лицензия Apache-2.0, 248 звёзд, последний push 09.12.2026, 06:26 МСК, homepage — <a href="https://minimal.dev">https://minimal.dev</a>. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Данные GitHub API на 09.12.2026, 06:27 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 09.12.2026, 06:27 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
