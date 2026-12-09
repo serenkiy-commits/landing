@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>walzer, Mirabase, pcb-router и mekiki, вечер 9 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор DominikScholz/walzer, mirabase/mirabase, embeddedci-com/pcb-router и sahenjp/mekiki. Звёзды, лицензии и дата push сняты с GitHub 9 декабря 2026, 21:23 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-09-evening-walzer-mirabase-pcbrouter-mekiki/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-09-evening-walzer-mirabase-pcbrouter-mekiki/">
+  <meta property="og:title" content="walzer, Mirabase, pcb-router и mekiki: вечерний выпуск 9 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 9 декабря 2026, вечерний выпуск: песни в несколько строк JavaScript, файлы и память агентов в одном месте, разводка KiCad с DRC и проверка пакетов до установки",
+        "datePublished": "2026-12-09",
+        "dateModified": "2026-12-09",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-09-evening-walzer-mirabase-pcbrouter-mekiki/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор walzer, Mirabase, pcb-router и mekiki. Данные GitHub API на 09.12.2026, 21:23 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 09.12.2026, 21:23 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "9 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-09-evening-walzer-mirabase-pcbrouter-mekiki/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">9 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 09.12.2026, 21:23 МСК</p>
+    <h1>GitHub Radar — 9 декабря 2026, вечерний выпуск: песни в несколько строк JavaScript, файлы и память агентов в одном месте, разводка KiCad с DRC и проверка пакетов до установки</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/DominikScholz/walzer">DominikScholz/walzer</a> в описании API: «The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.» <a href="https://github.com/mirabase/mirabase">mirabase/mirabase</a> в описании API: «Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.» <a href="https://github.com/embeddedci-com/pcb-router">embeddedci-com/pcb-router</a> в описании API: «Agent-driven layout loop for KiCad: BGA escapes, FPGA pin swaps, buses, checked by KiCad DRC». <a href="https://github.com/sahenjp/mekiki">sahenjp/mekiki</a> в описании API: «Read-only OSS discovery, comparison, inspection, and anti-slopsquatting verification MCP server, CLI, and Agent Skill». Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 09.12.2026, 21:23 МСК.</p>
+
+    <h2>Снимок на 9 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 09.12.2026, 21:23 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 09.12.2026, 21:23 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/DominikScholz/walzer">DominikScholz/walzer</a></td>
+          <td>Песни в несколько строк JavaScript в живом редакторе, воспроизведение движком на Rust и WASM</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>621</td>
+          <td>08.12.2026, 21:13 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/mirabase/mirabase">mirabase/mirabase</a></td>
+          <td>Общее место для файлов, знаний и памяти людей и агентов, каждому агенту — свой контекст</td>
+          <td>TypeScript</td>
+          <td>Apache-2.0</td>
+          <td>63</td>
+          <td>09.12.2026, 17:33 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/embeddedci-com/pcb-router">embeddedci-com/pcb-router</a></td>
+          <td>Цикл разводки KiCad агентом: выходы из BGA, перестановка выводов FPGA, шины, проверка DRC KiCad</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>49</td>
+          <td>09.12.2026, 21:11 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/sahenjp/mekiki">sahenjp/mekiki</a></td>
+          <td>Поиск, сравнение и проверка открытых пакетов только на чтение, в том числе против slopsquatting: MCP, CLI и навык агента</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>114</td>
+          <td>09.12.2026, 12:53 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата создания, дата push, признак архива, признак форка, homepage, темы. Данные GitHub API на 09.12.2026, 21:23 МСК. Архивными эти четыре репозитория на момент снимка не были, форками в том же ответе тоже не числились. SPDX в API: MIT у walzer и mekiki (<code>name</code> MIT License); Apache-2.0 у mirabase и pcb-router (<code>name</code> Apache License 2.0). MIT — разрешительная лицензия: в производной программе сохраняют уведомление об авторстве и текст лицензии. Apache-2.0 в ответе API названа Apache License 2.0. Поле homepage: у walzer — <a href="https://dominikscholz.github.io/walzer/">https://dominikscholz.github.io/walzer/</a>; у mirabase — <a href="https://mirabase.io">https://mirabase.io</a>; у pcb-router — null; у mekiki — null. Поле <code>created_at</code> в UTC, в МСК (UTC+3): walzer — 2026-12-07T22:52:50Z, это 08.12.2026, 01:52 МСК; mirabase — 2026-12-07T09:34:39Z, это 07.12.2026, 12:34 МСК; pcb-router — 2026-12-07T02:44:27Z, это 07.12.2026, 05:44 МСК; mekiki — 2026-12-04T17:18:46Z, это 04.12.2026, 20:18 МСК. Поле <code>pushed_at</code> тоже в UTC: walzer — 2026-12-08T18:13:32Z, это 08.12.2026, 21:13 МСК; mirabase — 2026-12-09T14:33:31Z, это 09.12.2026, 17:33 МСК; pcb-router — 2026-12-09T18:11:56Z, это 09.12.2026, 21:11 МСК; mekiki — 2026-12-09T09:53:49Z, это 09.12.2026, 12:53 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что делает» — короткий русский пересказ поля description из этого снимка. Темы снимка: walzer — ai, audio, game-audio, live-coding, music, rust, typescript, wasm, web-audio; mirabase — agent-memory, agentic-ai, ai-agents, ai-memory, claude-code, context-engineering, filesystem, knowledge-base, langchain, llm, llm-memory, long-term-memory, mcp, mcp-server, model-context-protocol, postgresql, rag, self-hosted, token-optimization, versioning; pcb-router — autorouter, fpga, kicad, mcp, pcb; mekiki — agent-skills, github, mcp, oss, rust, security, slopsquatting.</p>
+
+    <h2>walzer: песни в несколько строк JavaScript</h2>
+    <p><a href="https://github.com/DominikScholz/walzer">DominikScholz/walzer</a> README называет проект «the three.js of audio» и делит его на две части: живой редактор в браузере, где песню пишет человек или агент и слышит правку сразу, и библиотека, которая играет готовую песню в приложении — в браузере как WASM, нативно как крейт Rust или библиотека C. Смотреть тем, кто хочет музыку коротким текстом: песня — несколько строк JavaScript, пакет в README называется <code>walzerjs</code>, редактор открывается по homepage.</p>
+    <p>README пишет, что проект на ранней стадии и язык — функции, параметры и запись внутри строк — ещё может меняться; агентам там же советуют сверяться с <code>docs/API.md</code> той версии, которая стоит. Команда из README <code>npm run render -- song.music.js --wasm</code> собирает WAV из командной строки; чтобы открыть редактор локально, README просит Node.js 22.12 или новее, затем <code>npm ci</code> и <code>npm run dev</code>, адрес <code>http://127.0.0.1:4173</code>. Запись внутри строк README связывает со знаками Tidal Cycles, а сам разбор, функции и движок называет своими: код других сред в Walzer не исполняется. Свой код, примеры песен и звуки README относит к MIT, сторонние код и звуки — к их лицензиям, со ссылкой на <code>docs/LICENSING.md</code> и <code>THIRD_PARTY_NOTICES.txt</code>. В снимке язык TypeScript, лицензия MIT, 621 звезда, создан 08.12.2026, 01:52 МСК, последний push 08.12.2026, 21:13 МСК, archived false, fork false, homepage — <a href="https://dominikscholz.github.io/walzer/">https://dominikscholz.github.io/walzer/</a>; этот выпуск walzer не запускал.</p>
+
+    <h2>Mirabase: файлы, знания и память агентов</h2>
+    <p><a href="https://github.com/mirabase/mirabase">mirabase/mirabase</a> README называет проект открытым «agentic Dropbox»: один движок даёт агентам файловую систему, базу знаний и долговременную память. Агенты пишут файлы и переписки по REST или MCP; README пишет, что каждая запись получает версию и попадает в поиск, а извлечённая память ссылается на версию файла и предложение и следует за файлом, когда тот меняется. Смотреть тем, кто держит контекст агента у себя или без своего сервера: README предлагает локальный старт через Docker (<code>scripts/install.sh</code> или <code>compose.quickstart.yml</code>) и хостинг Mirabase Cloud, homepage снимка — <a href="https://mirabase.io">https://mirabase.io</a>.</p>
+    <p>README помечает API как pre-1.0: между минорными версиями он может меняться. Поиск в стартовом наборе README описывает без отдельного ключа языковой модели; ответы и извлечение памяти — после настройки модели, ключ провайдера или Ollama. Стартовый набор README прямо называет пробным, не для настоящих данных: пароли базы фиксированы, протокол — обычный HTTP, держать его на <code>127.0.0.1</code>. Клиенты в README: MCP (<code>npx @mirabase/mcp install</code>), SDK для TypeScript, Python и Go, CLI. Под капотом README описывает один процесс движка на Node.js (<code>apps/mirabase-engine</code>) и PostgreSQL для состояния и очереди задач. Раздел Benchmarks в README есть; цифры оттуда в этот выпуск не входят. Лицензия в README — Apache License 2.0, рядом файл NOTICE; имя и логотип README выносит в <code>TRADEMARKS.md</code>. В снимке язык TypeScript, лицензия Apache-2.0, 63 звезды, создан 07.12.2026, 12:34 МСК, последний push 09.12.2026, 17:33 МСК, archived false, fork false; этот выпуск Mirabase не запускал.</p>
+
+    <h2>pcb-router: разводка KiCad, которую проверяет DRC</h2>
+    <p><a href="https://github.com/embeddedci-com/pcb-router">embeddedci-com/pcb-router</a> README описывает цикл разводки платы KiCad: агент (Claude Code или любой MCP-клиент) вместе с человеком задаёт намерение, запускает роутер, читает, почему сеть ещё не разведена, меняет конфиг или плату и запускает снова, пока DRC самого KiCad не сообщит, что неподключённого не осталось или остаток требует решения человека. README отдельно пишет, что LLM для этого не обязателен: тот же цикл идёт из командной строки. Конфиг — один JSON, <code>route.json</code>. Исходный файл платы README не перезаписывает: результат — новая плата в выходной папке, отчёт и новая карта выводов.</p>
+    <p>README помечает статус alpha и просит относиться к результату как к черновику: новую медь проверяют зазором и командой <code>kicad-cli pcb drc</code> на записанной плате, карту выводов — ограничениями FPGA и схемой, свой DRC — до заказа платы. Нужны KiCad 10 на том же компьютере и Python 3.10 или новее. Три входа в README ведут в один роутер: плагин Claude Code, MCP-сервер <code>pcb-router mcp</code> по stdio с <code>--root</code> и команды CLI, среди них <code>detect</code>, <code>plan</code> и <code>run</code>. Перестановки выводов и сдвиги деталей README называет изменением проекта: список — в конце прогона и в начале <code>report.md</code>, а <code>assign.json</code> нужно вернуть в ограничения FPGA и в схему. В снимке язык Python, лицензия Apache-2.0, 49 звёзд, создан 07.12.2026, 05:44 МСК, последний push 09.12.2026, 21:11 МСК, archived false, fork false, homepage null; этот выпуск pcb-router не запускал.</p>
+
+    <h2>mekiki: проверка пакетов до установки</h2>
+    <p><a href="https://github.com/sahenjp/mekiki">sahenjp/mekiki</a> в описании API — MCP-сервер, CLI и навык агента только на чтение: поиск, сравнение, осмотр и проверка открытых пакетов против slopsquatting. Английский README формулирует задачу со стороны установки: поймать поддельные и рискованные пакеты до того, как их поставит агент, и проверить пакет вживую перед установкой. Смотреть тем, кто ставит зависимости из Claude Code, Codex или Cursor: README даёт установку <code>cargo binstall mekiki</code> или, если она не прошла, <code>cargo install mekiki</code>, затем <code>mekiki doctor</code> и <code>mekiki setup</code>.</p>
+    <p>В README показаны три команды: <code>echo 'npm install lodahs' | mekiki hook</code> с пометкой блокировать поддельные пакеты, <code>mekiki compare tokio-rs/tokio BurntSushi/rust-csv</code> для сравнения кандидатов и <code>mekiki audit Cargo.lock</code> для проверки файла зависимостей. Промпт установки в README просит убедиться, что первая команда блокируется с кодом выхода 2; этот выпуск команду не запускал и код выхода не измерял. Поле description говорит «Read-only», а хук в README описан как остановка команды установки. README пишет, что проверка идёт без утечки секретов; это заявление README, выпуск его не проверял. Идею README относит к StudioYebisu, лицензию — к MIT, бейдж ведёт на страницу крейта <a href="https://crates.io/crates/mekiki">crates.io/crates/mekiki</a>. В снимке язык Rust, лицензия MIT, 114 звёзд, создан 04.12.2026, 20:18 МСК, последний push 09.12.2026, 12:53 МСК, archived false, fork false, homepage null; этот выпуск mekiki не запускал.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, собирает четыре репозитория. Ни один на момент снимка не был архивным и ни один не числился форком. walzer — TypeScript, MIT, 621 звезда, push 08.12.2026, 21:13 МСК: редактор в браузере и движок на Rust и WASM, песня — короткий JavaScript, README помечает язык как ранний, homepage — <a href="https://dominikscholz.github.io/walzer/">https://dominikscholz.github.io/walzer/</a>. Mirabase — TypeScript, Apache-2.0, 63 звезды, push 09.12.2026, 17:33 МСК: файлы с версиями, знания и память по REST и MCP, API в README — pre-1.0, цифры из раздела Benchmarks в выпуск не вошли, homepage — <a href="https://mirabase.io">https://mirabase.io</a>. pcb-router — Python, Apache-2.0, 49 звёзд, push 09.12.2026, 21:11 МСК: цикл разводки KiCad, исходную плату README не перезаписывает, статус в README — alpha, нужны KiCad 10 и Python 3.10 или новее. mekiki — Rust, MIT, 114 звёзд, push 09.12.2026, 12:53 МСК: описание API говорит о проверке пакетов только на чтение, README показывает хук, который должен останавливать установку. Локально эти четыре репозитория не проверялись. Данные GitHub API на 09.12.2026, 21:23 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 09.12.2026, 21:23 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
