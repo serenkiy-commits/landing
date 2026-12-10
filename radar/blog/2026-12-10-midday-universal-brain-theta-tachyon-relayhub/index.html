@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>universal-brain, theta, tachyon и relay-hub, день 10 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор facebookresearch/universal-brain, weightspacelabs/theta, marselnenaj/tachyon и mocasus/relay-hub. Звёзды, лицензии и дата push сняты с GitHub 10 декабря 2026, 11:25 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-10-midday-universal-brain-theta-tachyon-relayhub/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-10-midday-universal-brain-theta-tachyon-relayhub/">
+  <meta property="og:title" content="universal-brain, theta, tachyon и relay-hub: дневной выпуск 10 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 10 декабря 2026, дневной выпуск: одна модель для записей мозга, модель весов сетей, геокодер мира в одном бинарнике и свой хаб автопостинга",
+        "datePublished": "2026-12-10",
+        "dateModified": "2026-12-10",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-10-midday-universal-brain-theta-tachyon-relayhub/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор universal-brain, theta, tachyon и relay-hub. Данные GitHub API на 10.12.2026, 11:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 10.12.2026, 11:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "10 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-10-midday-universal-brain-theta-tachyon-relayhub/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">10 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 10.12.2026, 11:25 МСК</p>
+    <h1>GitHub Radar — 10 декабря 2026, дневной выпуск: одна модель для записей мозга, модель весов сетей, геокодер мира в одном бинарнике и свой хаб автопостинга</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/facebookresearch/universal-brain">facebookresearch/universal-brain</a> в описании API — единая базовая модель для EEG, MEG, iEEG, fMRI и fNIRS. <a href="https://github.com/weightspacelabs/theta">weightspacelabs/theta</a> в описании API — базовая модель нейронных сетей. <a href="https://github.com/marselnenaj/tachyon">marselnenaj/tachyon</a> в описании API — геокодер мира в одном бинарнике на Rust с API Photon; цифры размера и скорости в этом описании — заявления автора. <a href="https://github.com/mocasus/relay-hub">mocasus/relay-hub</a> в описании API — свой хаб, который ведёт посты из X и RSS в каналы WhatsApp, Telegram и Discord. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 10.12.2026, 11:25 МСК.</p>
+
+    <h2>Снимок на 10 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 10.12.2026, 11:25 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 10.12.2026, 11:25 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/facebookresearch/universal-brain">facebookresearch/universal-brain</a></td>
+          <td>Единая базовая модель для EEG, MEG, iEEG, fMRI и fNIRS</td>
+          <td>Jupyter Notebook</td>
+          <td>MIT</td>
+          <td>727</td>
+          <td>09.12.2026, 17:21 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/weightspacelabs/theta">weightspacelabs/theta</a></td>
+          <td>Базовая модель нейронных сетей</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>530</td>
+          <td>09.12.2026, 17:03 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/marselnenaj/tachyon">marselnenaj/tachyon</a></td>
+          <td>Геокодер мира в одном бинарнике Rust, совместимый с API Photon</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>275</td>
+          <td>10.12.2026, 11:17 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/mocasus/relay-hub">mocasus/relay-hub</a></td>
+          <td>Свой хаб автопостинга: X и RSS в каналы WhatsApp, Telegram и Discord</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>343</td>
+          <td>08.12.2026, 20:54 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, дата создания, темы и homepage. Данные GitHub API на 10.12.2026, 11:25 МСК. Архивными эти четыре репозитория на момент снимка не были. Лицензия в API у всех четырёх — MIT. MIT — разрешительная лицензия: в производной программе сохраняют уведомление об авторстве и текст лицензии. Поле homepage: у universal-brain, tachyon и relay-hub — null; у theta — <code>weightspacelabs.ai/theta</code>, без схемы. Поле <code>created_at</code> в UTC, в МСК (UTC+3): universal-brain — 2026-12-09T09:17:43Z, это 09.12.2026, 12:17 МСК; theta — 2026-12-08T11:59:52Z, это 08.12.2026, 14:59 МСК; tachyon — 2026-12-09T12:31:06Z, это 09.12.2026, 15:31 МСК; relay-hub — 2026-12-06T13:46:05Z, это 06.12.2026, 16:46 МСК. Поле <code>pushed_at</code> тоже в UTC: universal-brain — 2026-12-09T14:21:23Z, это 09.12.2026, 17:21 МСК; theta — 2026-12-09T14:03:07Z, это 09.12.2026, 17:03 МСК; tachyon — 2026-12-10T08:17:32Z, это 10.12.2026, 11:17 МСК; relay-hub — 2026-12-08T17:54:52Z, это 08.12.2026, 20:54 МСК. Темы в снимке: у universal-brain список пуст; у theta — hugginface, latent-space, transformers, weight-space-learning, weight-space-programming; у tachyon — autocomplete, geocoder, geocoding, gis, openstreetmap, photon, rust, search, self-hosted; у relay-hub — auto-post, automation, baileys, content-curation, discord, nodejs, react, rss, rss-feed, self-hosted, sqlite, tailwindcss, telegram, twitter, typescript, waha, whatsapp, whatsapp-bot, whatsapp-channel, x-api. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что делает» — короткий русский пересказ поля description из этого снимка.</p>
+
+    <h2>universal-brain: одна модель для записей мозга</h2>
+    <p><a href="https://github.com/facebookresearch/universal-brain">facebookresearch/universal-brain</a> в описании API — единая базовая модель для записей EEG, MEG, iEEG, fMRI и fNIRS. README добавляет установку <code>pip install universal-brain</code>, веса с Hugging Face и разделение лицензий: код — MIT, веса — CC BY-NC 4.0, то есть некоммерческое использование; в снимке API у репозитория лицензия MIT. Это исследовательская модель: место на бенчмарке и объём предобучения в README — заявления авторов, этот выпуск их не проверял. Полезно тем, кто работает с такими записями и смотрит общий энкодер; язык в снимке — Jupyter Notebook, 727 звёзд, модель в этом выпуске не запускалась.</p>
+
+    <h2>theta: модель весов нейронных сетей</h2>
+    <p><a href="https://github.com/weightspacelabs/theta">weightspacelabs/theta</a> в описании API — Theta, базовая модель нейронных сетей. README описывает кодирование весов сети в компактное латентное пространство и обратное декодирование в сеть; код ставится через <code>pip install wsl-theta</code>, лицензия кода — MIT, условия чекпоинтов README относит к карточкам моделей. Это исследовательская модель: цифры точности и ускорения в README — заявления авторов, этот выпуск их не проверял. Полезно тем, кто изучает обучение в пространстве весов; язык Python, 530 звёзд, homepage в снимке — строка <code>weightspacelabs.ai/theta</code> без схемы.</p>
+
+    <h2>tachyon: геокодер мира в одном бинарнике</h2>
+    <p><a href="https://github.com/marselnenaj/tachyon">marselnenaj/tachyon</a> в описании API — геокодер мира в одном бинарнике на Rust и совместимая замена API Photon. По данным автора, планета занимает 9.57 GiB, а скорость — 3 250 запросов в секунду на 8 ГБ ОЗУ и 625 запросов в секунду на 2 ГБ ОЗУ; README добавляет, что индекс страны — один файл, а ответы сервера идут в формате Photon. Полезно тем, кто хочет свой геокодер без отдельной поисковой базы рядом с бинарником. Лицензия кода в снимке — MIT, язык Rust, 275 звёзд; данные OpenStreetMap README относит к ODbL, этот выпуск программу не собирал.</p>
+
+    <h2>relay-hub: свой хаб автопостинга</h2>
+    <p><a href="https://github.com/mocasus/relay-hub">mocasus/relay-hub</a> в описании API — свой хаб автопостинга: маршруты из X и RSS в каналы WhatsApp, Telegram и Discord. README описывает панель на React, хранилище SQLite и запуск на Node.js без обязательных PostgreSQL и Redis; список площадок в README шире описания API и включает другие источники и назначения, в том числе группы WhatsApp. Полезно тем, кто разводит свои ленты по нескольким каналам на своей машине. Лицензия MIT, язык TypeScript, 343 звезды; этот выпуск хаб не запускал.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, собирает четыре репозитория под MIT, ни один на момент снимка не был архивным. universal-brain — Jupyter Notebook, 727 звёзд, push 09.12.2026, 17:21 МСК: исследовательская модель записей мозга пяти типов; в README код MIT, веса CC BY-NC 4.0, homepage в снимке null. theta — Python, 530 звёзд, push 09.12.2026, 17:03 МСК: исследовательская модель весов сетей, homepage в снимке без схемы — <code>weightspacelabs.ai/theta</code>. tachyon — Rust, 275 звёзд, push 10.12.2026, 11:17 МСК: геокодер в одном бинарнике, цифры скорости и размера планеты в описании — заявления автора, homepage null. relay-hub — TypeScript, 343 звезды, push 08.12.2026, 20:54 МСК: свой хаб из лент в мессенджеры, homepage null. Локально эти четыре репозитория не проверялись. Данные GitHub API на 10.12.2026, 11:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 10.12.2026, 11:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
