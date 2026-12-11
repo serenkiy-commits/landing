@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>VLX-Decide, MRNote, DSP for Vibecoders и AnywhereAI, день 11 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор om-ai-lab/VLX-Decide, mrnote-ai/MRNote, georgi/dsp-for-vibecoders и Fanzy27/AnywhereAI. Звёзды, лицензии и дата push сняты с GitHub 11 декабря 2026, ~11:27 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-11-midday-vlxdecide-mrnote-dsp-anywhereai/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-11-midday-vlxdecide-mrnote-dsp-anywhereai/">
+  <meta property="og:title" content="VLX-Decide, MRNote, DSP for Vibecoders и AnywhereAI: дневной выпуск 11 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 11 декабря 2026, дневной выпуск: модель выбора для мультимодальных агентов, рабочее пространство с офисными файлами, руководство по звуку в реальном времени и свой хаб кодинг-агентов",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-11",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-11-midday-vlxdecide-mrnote-dsp-anywhereai/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор VLX-Decide, MRNote, DSP for Vibecoders и AnywhereAI. Данные GitHub API на 11.12.2026, ~11:27 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 11.12.2026, ~11:27 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "11 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-11-midday-vlxdecide-mrnote-dsp-anywhereai/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">11 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 11.12.2026, ~11:27 МСК</p>
+    <h1>GitHub Radar — 11 декабря 2026, дневной выпуск: модель выбора для мультимодальных агентов, рабочее пространство с офисными файлами, руководство по звуку в реальном времени и свой хаб кодинг-агентов</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/om-ai-lab/VLX-Decide">om-ai-lab/VLX-Decide</a> в описании API — модель решений для мультимодальных агентов с MoR. <a href="https://github.com/mrnote-ai/MRNote">mrnote-ai/MRNote</a> в описании API — рабочее пространство, где вместе письмо, рисунок, планирование и правка файлов Word, Excel, PowerPoint и PDF; фраза про звёзды MR Office в этом описании есть, число выпуск не проверял. <a href="https://github.com/georgi/dsp-for-vibecoders">georgi/dsp-for-vibecoders</a> в описании API — руководство по программам обработки звука в реальном времени с кодинг-агентами, PDF, LaTeX и Markdown; «44 страницы» в описании — формулировка автора. <a href="https://github.com/Fanzy27/AnywhereAI">Fanzy27/AnywhereAI</a> в описании API — свой хаб для Claude Code, Codex и локальных или SSH-агентов, хранилище Markdown и входящие на компьютере, в браузере и на телефоне; «28+» в описании — формулировка автора. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 11.12.2026, ~11:27 МСК.</p>
+
+    <h2>Снимок на 11 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 11.12.2026, ~11:27 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 11.12.2026, ~11:27 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/om-ai-lab/VLX-Decide">om-ai-lab/VLX-Decide</a></td>
+          <td>Модель решений для мультимодальных агентов: выбор среди заданных кандидатов, в описании — с MoR</td>
+          <td>Python</td>
+          <td>не определена GitHub (см. репозиторий)</td>
+          <td>201</td>
+          <td>10.12.2026, 09:54 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/mrnote-ai/MRNote">mrnote-ai/MRNote</a></td>
+          <td>Рабочее пространство: текст, рисунок, планирование и правка файлов Word, Excel, PowerPoint и PDF</td>
+          <td>TypeScript</td>
+          <td>AGPL-3.0</td>
+          <td>1238</td>
+          <td>10.12.2026, 01:02 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/georgi/dsp-for-vibecoders">georgi/dsp-for-vibecoders</a></td>
+          <td>Руководство по программам обработки звука в реальном времени с кодинг-агентами: PDF, LaTeX и Markdown</td>
+          <td>TeX</td>
+          <td>MIT</td>
+          <td>143</td>
+          <td>08.12.2026, 00:24 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Fanzy27/AnywhereAI">Fanzy27/AnywhereAI</a></td>
+          <td>Свой хаб для Claude Code, Codex и локальных или SSH-агентов, хранилище Markdown и входящие на компьютере, в браузере и на телефоне</td>
+          <td>TypeScript</td>
+          <td>Apache-2.0</td>
+          <td>81</td>
+          <td>10.12.2026, 19:17 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, признак форка. Данные GitHub API на 11.12.2026, ~11:27 МСК. Архивными эти четыре репозитория на момент снимка не были. Форками в том же снимке они тоже не были. Лицензия в снимке: VLX-Decide — NOASSERTION, имя поля «Other», в таблице «не определена GitHub (см. репозиторий)»; MRNote — AGPL-3.0; dsp-for-vibecoders — MIT; AnywhereAI — Apache-2.0. AGPL-3.0 — копилефт, включая сетевое использование: если изменённую программу отдают пользователям по сети, исходный код этой версии нужно предлагать им. MIT — разрешительная лицензия: в производной программе сохраняют уведомление об авторстве и текст лицензии. Apache-2.0 — разрешительная лицензия: сохраняют уведомление об авторстве, изменённые файлы помечают, в тексте лицензии есть патентная оговорка. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): VLX-Decide — 2026-12-10T06:54:25Z, это 10.12.2026, 09:54 МСК; MRNote — 2026-12-09T22:02:40Z, это 10.12.2026, 01:02 МСК; dsp-for-vibecoders — 2026-12-07T21:24:55Z, это 08.12.2026, 00:24 МСК; AnywhereAI — 2026-12-10T16:17:48Z, это 10.12.2026, 19:17 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что делает» — короткий русский пересказ поля description.</p>
+
+    <h2>VLX-Decide: выбор среди кандидатов за один проход</h2>
+    <p><a href="https://github.com/om-ai-lab/VLX-Decide">om-ai-lab/VLX-Decide</a> в описании API — модель решений для мультимодальных агентов с MoR. README описывает вход как контекст (текст, JSON, изображения или видео), инструкцию и набор кандидатов, а выход — распределение вероятностей по этим кандидатам за один проход, без свободного текста. MoR в README — Mixture of Readouts: два способа прочитать ответ смешивает обученный гейт. README называет три типа вопроса: <code>choice</code> (выбор из списка), <code>noul</code> (да или нет) и <code>score</code> (оценка по уровням). Там же указаны два чекпоинта на Hugging Face, VLX-Decide-1.0-2B и VLX-Decide-1.0-27B, и ссылка на препринт arXiv:2612.11416; числа параметров и кривая самоулучшения в README — заявления авторов, этот выпуск их не проверял. Инструкция установки README — клон репозитория, окружение Python 3.12 с CUDA и <code>requirements.txt</code>. Полезно тем, кто строит агента и хочет выбирать элемент интерфейса, объект или интервал видео из заданного списка. В снимке язык Python, 201 звезда, push 10.12.2026, 09:54 МСК, homepage — строка <code>platform.om-ai.com</code> без схемы, репозиторий не архивный и не форк; модель не запускалась. Лицензия GitHub — NOASSERTION, имя поля «Other», в таблице «не определена GitHub (см. репозиторий)». README относит проект и модели к OmAI Model License v1.0, файл LICENSE так и озаглавлен. В определениях этого файла Work — веса, чекпоинты и связанные файлы конфигурации. Раздел 5 разрешает коммерческое использование, пока годовая выручка ниже 10&nbsp;000&nbsp;000 долларов США, а на этом пороге и выше требует отдельную письменную лицензию OmAI; некоммерческие исследования текст разрешает независимо от выручки. Это пересказ формулировок файла, не юридическое заключение.</p>
+
+    <h2>MRNote: заметки, холст и офисные файлы</h2>
+    <p><a href="https://github.com/mrnote-ai/MRNote">mrnote-ai/MRNote</a> в описании API — рабочее пространство, где вместе письмо, рисунок, планирование и правка файлов Word, Excel, PowerPoint и PDF, на открытых редакторах. Фразу «5k+ stars» про MR Office это описание содержит; число звёзд того репозитория выпуск не проверял и как факт не повторяет. README пишет, что в репозитории исходники редакторов и фронтенда: пакеты в <code>packages/</code>, фронтенд в <code>workspace/web</code>, оболочка Electron в <code>apps/desktop</code>, MCP-сервер в <code>apps/mcp</code>. Команды <code>npm install</code>, <code>npm run fonts</code>, <code>npm run build</code> и <code>npm run preview</code> README относит к адресу <code>localhost:5178</code>. Там же сказано, что этот preview открывает свои форматы, CSV, HTML, Markdown и PDF, а файлы Word, Excel и PowerPoint — через бесплатный компонент настольного приложения и hosted-встраивание. Полезно тем, кто собирает заметки, холст и офисные файлы в одном месте и заранее смотрит лицензию на встраивание. В снимке язык TypeScript, лицензия AGPL-3.0, имя в API — «GNU Affero General Public License v3.0», 1238 звёзд, push 10.12.2026, 01:02 МСК, homepage <a href="https://mr-note.com">https://mr-note.com</a>, репозиторий не архивный и не форк; локально не собирался. AGPL-3.0 — копилефт, включая сетевое использование: если изменённую программу отдают пользователям по сети, исходный код этой версии нужно предлагать им. README добавляет условия из NOTICE.md: сохранять атрибуцию «MRNote» и ссылку на https://mr-note.com; имена и логотипы MRNote и MR Office README называет нелицензированными, коммерческую лицензию — доступной у support@mr-note.com. Про hosted-встраивание README пишет, что оно не накладывает обязательств AGPL на приложение заказчика. Это пересказ README, не юридическое заключение.</p>
+
+    <h2>DSP for Vibecoders: руководство по звуку в реальном времени</h2>
+    <p><a href="https://github.com/georgi/dsp-for-vibecoders">georgi/dsp-for-vibecoders</a> в описании API — руководство по инженерии программ обработки звука в реальном времени с кодинг-агентами: PDF, LaTeX и Markdown. И в описании, и в шапке README стоит «44 pages»; страницы PDF этот выпуск не считал. README адресует текст инженерам, авторам аудиоплагинов и тем, кто ведёт DSP вместе с агентом; область в шапке — ядра на C++20 и оболочки хоста VST3, AU и CLAP. Оглавление идёт от дискретного времени и ограничений <code>processBlock()</code> до фильтров, задержки, динамики, синтеза, спектра, MIDI и проверки, которую агент не должен обходить своей метрикой. Предисловие разбирает чужой плагин; этот выпуск тот разбор не проверял и не пересказывает. Полезно тому, кто ставит агенту задачу написать аудиоплагин и хочет заранее записанные инварианты реального времени. В снимке язык TeX, лицензия MIT, 143 звезды, push 08.12.2026, 00:24 МСК, homepage пустой, репозиторий не архивный и не форк; PDF локально не открывался.</p>
+
+    <h2>AnywhereAI: свой хаб для кодинг-агентов</h2>
+    <p><a href="https://github.com/Fanzy27/AnywhereAI">Fanzy27/AnywhereAI</a> в описании API — свой персональный хаб: координация Claude Code, Codex и локальных или SSH-агентов, хранилище Markdown и входящие на компьютере, в браузере и на телефоне. Число «28+» стоит в этом описании. Раздел README про агентов называет шесть проверенных: Claude Code, OpenAI Codex, Cursor, Antigravity, DeepSeek Harness (DSH) и CodeBuddy, а прочие CLI по протоколу ACP — совместимыми в теории и не проверенными по одному. README делит систему на сервер (Chief, боты проектов, слежение за выбранными источниками, хранилище Markdown), настольные клиенты macOS, Windows и Linux и мобильные клиенты. Готовые файлы README указывает в GitHub Releases: dmg, exe, AppImage и apk; iOS там назван сборкой TestFlight. Заметки README описывает как обычные файлы Markdown, а Postgres и pgvector — как индексы поиска и синхронизации. Полезно тем, кто держит несколько кодинг-агентов на своих машинах и хочет один свой сервер, чтобы отдать задачу и разобрать результат. В снимке язык TypeScript, лицензия Apache-2.0, 81 звезда, push 10.12.2026, 19:17 МСК, homepage пустой, репозиторий не архивный и не форк; локально не запускался.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, собирает четыре репозитория, ни один на момент снимка не был архивным и не был форком. VLX-Decide — Python, лицензия не определена GitHub, 201 звезда, push 10.12.2026, 09:54 МСК: по README выбор кандидата за один проход, файл LICENSE — OmAI Model License v1.0 с порогом выручки. MRNote — TypeScript, AGPL-3.0, 1238 звёзд, push 10.12.2026, 01:02 МСК: редакторы, холст и оболочка рабочего пространства, копилефт, включая сеть. dsp-for-vibecoders — TeX, MIT, 143 звезды, push 08.12.2026, 00:24 МСК: руководство по звуку в реальном времени для работы с кодинг-агентом, число страниц в описании выпуск не считал. AnywhereAI — TypeScript, Apache-2.0, 81 звезда, push 10.12.2026, 19:17 МСК: свой сервер и клиенты для нескольких кодинг-агентов; «28+» в описании API список из шести проверенных в README не подтверждает. Локально эти четыре репозитория не проверялись. Данные GitHub API на 11.12.2026, ~11:27 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 11.12.2026, ~11:27 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
