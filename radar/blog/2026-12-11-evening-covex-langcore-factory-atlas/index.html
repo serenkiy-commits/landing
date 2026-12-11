@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>covex-neuron, LangCore Live2D, Open Factory Spec и Atlas, вечер 11 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор Covex-Code/covex-neuron, Misakago/langcore-live2d-studio, warpdotdev/open-factory-spec и papapitufo/atlas. Звёзды, лицензии и дата push сняты с GitHub 11 декабря 2026, ~21:29 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-11-evening-covex-langcore-factory-atlas/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-11-evening-covex-langcore-factory-atlas/">
+  <meta property="og:title" content="covex-neuron, LangCore, Open Factory Spec и Atlas: вечерний выпуск 11 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 11 декабря 2026, вечерний выпуск: инференс LLM на Trainium, студия Live2D без Cubism SDK, спецификация программных фабрик и карта репозитория для Claude Code",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-11",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-11-evening-covex-langcore-factory-atlas/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор covex-neuron, LangCore Live2D Studio, Open Factory Spec и Atlas. Данные GitHub API на 11.12.2026, ~21:29 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 11.12.2026, ~21:29 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "11 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-11-evening-covex-langcore-factory-atlas/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">11 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 11.12.2026, ~21:29 МСК</p>
+    <h1>GitHub Radar — 11 декабря 2026, вечерний выпуск: инференс LLM на Trainium, студия Live2D без Cubism SDK, спецификация программных фабрик и карта репозитория для Claude Code</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/Covex-Code/covex-neuron">Covex-Code/covex-neuron</a> в описании API — движок инференса LLM для AWS Trainium на базе vLLM и стек ядер NKI. <a href="https://github.com/Misakago/langcore-live2d-studio">Misakago/langcore-live2d-studio</a> в описании API — студия Live2D на WebGL2 без SDK: риг Nano Banana 3, Physics3, локальный трекинг лица, интерфейс на нескольких языках и навык агента; «47-part», «ARKit 52» и «5-language» в этом описании — формулировки автора. <a href="https://github.com/warpdotdev/open-factory-spec">warpdotdev/open-factory-spec</a> в описании API — открытая декларативная спецификация программных фабрик. <a href="https://github.com/papapitufo/atlas">papapitufo/atlas</a> в описании API — плагин Claude Code: репозиторий как вложенные блоки и что в них изменилось. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 11.12.2026, ~21:29 МСК.</p>
+
+    <h2>Снимок на 11 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 11.12.2026, ~21:29 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 11.12.2026, ~21:29 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/Covex-Code/covex-neuron">Covex-Code/covex-neuron</a></td>
+          <td>Движок инференса LLM для AWS Trainium на базе vLLM и стек ядер NKI</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>3364</td>
+          <td>11.12.2026, 20:18 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Misakago/langcore-live2d-studio">Misakago/langcore-live2d-studio</a></td>
+          <td>Студия Live2D на WebGL2 без SDK: риг, физика, локальный трекинг лица и навык агента</td>
+          <td>TypeScript</td>
+          <td>AGPL-3.0</td>
+          <td>2559</td>
+          <td>11.12.2026, 12:28 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/warpdotdev/open-factory-spec">warpdotdev/open-factory-spec</a></td>
+          <td>Открытая декларативная спецификация программных фабрик</td>
+          <td>—</td>
+          <td>MIT</td>
+          <td>563</td>
+          <td>10.12.2026, 20:17 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/papapitufo/atlas">papapitufo/atlas</a></td>
+          <td>Плагин Claude Code: репозиторий как вложенные блоки и что в них изменилось</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>511</td>
+          <td>11.12.2026, 17:35 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. Данные GitHub API на 11.12.2026, ~21:29 МСК. Архивными эти четыре репозитория на момент снимка не были. Лицензия в снимке: covex-neuron — Apache-2.0; langcore-live2d-studio — AGPL-3.0; open-factory-spec — MIT; atlas — MIT. Apache-2.0 — разрешительная лицензия: в производной программе сохраняют уведомление об авторстве и текст лицензии, в лицензии есть патентная оговорка. AGPL-3.0 — копилефт: при распространении изменённой программы её исходный код отдают под той же лицензией, в том числе когда изменённая версия доступна по сети. MIT — разрешительная лицензия: в производной программе сохраняют уведомление об авторстве и текст лицензии. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): covex-neuron — 2026-12-11T17:18:56Z, это 11.12.2026, 20:18 МСК; langcore-live2d-studio — 2026-12-11T09:28:44Z, это 11.12.2026, 12:28 МСК; open-factory-spec — 2026-12-10T17:17:47Z, это 10.12.2026, 20:17 МСК; atlas — 2026-12-11T14:35:06Z, это 11.12.2026, 17:35 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что делает» — короткий русский пересказ поля description. У open-factory-spec GitHub не определил основной язык, в таблице «—».</p>
+
+    <h2>covex-neuron: инференс LLM на AWS Trainium</h2>
+    <p><a href="https://github.com/Covex-Code/covex-neuron">Covex-Code/covex-neuron</a> в описании API — движок инференса LLM для AWS Trainium, собранный на vLLM, и стек ядер NKI. README описывает открытый движок для Trainium и запуск модели смеси экспертов Amazon Ergo на инстансе Trainium2: пакет ставится через pip с дополнительным индексом Neuron, сервер поднимают командой <code>vllm serve</code>. Журнал в репозитории ведёт изменения относительно upstream <a href="https://github.com/vllm-project/vllm-neuron">vllm-project/vllm-neuron</a>. README содержит таблицу замеров; этот выпуск замеры не повторял и цифры из README не переносит. Смотреть тем, кто уже гоняет инференс vLLM на Trainium и хочет отдельный рецепт под Ergo. В снимке язык Python, лицензия Apache-2.0, 3364 звезды, push 11.12.2026, 20:18 МСК, репозиторий не архивный; локально проект не собирался.</p>
+
+    <h2>LangCore Live2D Studio: персонаж в браузере без Cubism SDK</h2>
+    <p><a href="https://github.com/Misakago/langcore-live2d-studio">Misakago/langcore-live2d-studio</a> в описании API — студия Live2D на WebGL2 без закрытого SDK, с ригом, физикой, локальным трекингом лица и навыком агента. README относит движок к каталогу <code>src/engine</code> и пишет, что зависимости от Cubism SDK нет: деформация поверхностей, физика маятников и локальный трекинг лица через MediaPipe. Режим приватности, по README, включён по умолчанию и скрывает сырое видео с камеры. Навык <code>nb3-live2d-studio</code> лежит в <code>.agents/skills</code>; README предлагает отдать его Antigravity, Claude Code или Cursor, чтобы повторить сборку персонажа с листа. Быстрый старт в README — <code>npm install</code> и <code>npm run dev</code>. Число частей рига, список языков и частота обновления в описании и README — формулировки автора, студия этот выпуск не открывалась. Лицензия в API — AGPL-3.0. README делит её на области: код под AGPL-3.0, рисунки персонажей под CC BY-NC-ND 4.0, файлы MediaPipe под Apache-2.0; текст CC BY-NC-ND здесь не сверялся. В снимке язык TypeScript, 2559 звёзд, push 11.12.2026, 12:28 МСК, репозиторий не архивный.</p>
+
+    <h2>Open Factory Spec: фабрика агентов как файлы</h2>
+    <p><a href="https://github.com/warpdotdev/open-factory-spec">warpdotdev/open-factory-spec</a> в описании API — открытая декларативная спецификация программных фабрик. README описывает набор файлов, а не готовую программу: <code>factory.yaml</code>, промпты стадий, воркеры агентов, раннеры-песочницы под Linux, macOS и Windows, автоматизации, навыки, оценщики и бенчмарки. Спецификация отделяет состав фабрики от инфраструктуры, которая её запускает. README указывает версию v0.1, нормативный текст в <code>SPEC.md</code>, схемы в <code>schemas/</code> и примеры в отдельном репозитории <a href="https://github.com/warpdotdev/warp-factory-examples">warpdotdev/warp-factory-examples</a>. Реализацией README называет Warp Factories. Смотреть команде, которой нужен один набор файлов на агентов, этапы и проверки, а не настройка на каждой машине. В снимке основной язык GitHub не определил (в таблице «—»), лицензия MIT, 563 звезды, push 10.12.2026, 20:17 МСК, репозиторий не архивный; схемы этот выпуск не прогонял через валидатор.</p>
+
+    <h2>Atlas: карта репозитория для Claude Code</h2>
+    <p><a href="https://github.com/papapitufo/atlas">papapitufo/atlas</a> в описании API — плагин Claude Code: репозиторий как вложенные блоки и что в них изменилось. README: в репозитории запускают <code>/atlas</code>, Claude группирует код по тому, что он делает, а сборщик добавляет импорты, таблицы базы, внешние сервисы и историю git. Страница открывает блоки на месте. Таблицы README собирает из Drizzle, JPA <code>@Entity</code>, SQL <code>CREATE TABLE</code> и Prisma. Внизу страницы — шкала коммитов; ходы Claude, которые меняли код, README помещает на вторую шкалу, а тексты запросов кладёт в <code>.git/atlas/</code>, чтобы они не попали в коммит. Смотреть тому, кто в Claude Code разбирает чужой репозиторий и хочет видеть, какие блоки задел коммит или ход агента. В снимке язык JavaScript, лицензия MIT, 511 звёзд, push 11.12.2026, 17:35 МСК, репозиторий не архивный; плагин локально не ставился.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, собирает четыре репозитория, ни один на момент снимка не был архивным. covex-neuron — Python, Apache-2.0, 3364 звезды, push 11.12.2026, 20:18 МСК: по README движок инференса на vLLM для AWS Trainium, с рецептом модели Amazon Ergo. langcore-live2d-studio — TypeScript, AGPL-3.0, 2559 звёзд, push 11.12.2026, 12:28 МСК: студия Live2D в браузере без Cubism SDK и навык агента для нового персонажа; рисунки README относит к отдельной лицензии. open-factory-spec — язык в снимке не определён, MIT, 563 звезды, push 10.12.2026, 20:17 МСК: спецификация v0.1, файлы фабрики агентов, а не рантайм. atlas — JavaScript, MIT, 511 звёзд, push 11.12.2026, 17:35 МСК: плагин Claude Code с картой репозитория и шкалой изменений. Локально эти четыре репозитория не проверялись. Данные GitHub API на 11.12.2026, ~21:29 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 11.12.2026, ~21:29 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
