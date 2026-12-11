@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>tear, sketch-svg-match, Vidu S3 и PixelPerch, утро 11 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор anomalyco/tear, antfu/sketch-svg-match, shengshu-ai/Vidu-S3 и Rover1218/PixelPerch. Звёзды, лицензии и дата push сняты с GitHub 11 декабря 2026, ~06:24 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-11-morning-tear-svgmatch-vidus3-pixelperch/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-11-morning-tear-svgmatch-vidus3-pixelperch/">
+  <meta property="og:title" content="tear, sketch-svg-match, Vidu S3 и PixelPerch: утренний выпуск 11 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 11 декабря 2026, утренний выпуск: детерминированные тесты кода, поиск иконок по наброску, аватар и монтаж Vidu S3 и остров с доком на Windows",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-11",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-11-morning-tear-svgmatch-vidus3-pixelperch/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор tear, sketch-svg-match, Vidu S3 и PixelPerch. Данные GitHub API на 11.12.2026, ~06:24 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 11.12.2026, ~06:24 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "11 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-11-morning-tear-svgmatch-vidus3-pixelperch/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">11 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 11.12.2026, ~06:24 МСК</p>
+    <h1>GitHub Radar — 11 декабря 2026, утренний выпуск: детерминированные тесты кода, поиск иконок по наброску, аватар и монтаж Vidu S3 и остров с доком на Windows</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/anomalyco/tear">anomalyco/tear</a> в описании API — детерминированная симуляция и тестирование по модели: «Verify your code». <a href="https://github.com/antfu/sketch-svg-match">antfu/sketch-svg-match</a> в описании API — движок сопоставления свободного наброска и визуального сходства для SVG-иконок. <a href="https://github.com/shengshu-ai/Vidu-S3">shengshu-ai/Vidu-S3</a> в описании API — открытый репозиторий Vidu S3: взаимодействие в реальном времени, редактирование и игры, управляемые кодом. <a href="https://github.com/Rover1218/PixelPerch">Rover1218/PixelPerch</a> в описании API — Dynamic Island и стеклянный док, замена панели задач, для Windows 11: музыка, календарь, полка файлов, буфер обмена и другое; один небольшой файл на Rust. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 11.12.2026, ~06:24 МСК.</p>
+
+    <h2>Снимок на 11 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 11.12.2026, ~06:24 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 11.12.2026, ~06:24 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/anomalyco/tear">anomalyco/tear</a></td>
+          <td>Детерминированная симуляция и тесты по модели: проверка кода</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>868</td>
+          <td>11.12.2026, 02:13 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/antfu/sketch-svg-match">antfu/sketch-svg-match</a></td>
+          <td>Сопоставление наброска от руки и визуального сходства для SVG-иконок</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>190</td>
+          <td>10.12.2026, 04:20 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/shengshu-ai/Vidu-S3">shengshu-ai/Vidu-S3</a></td>
+          <td>Открытый репозиторий Vidu S3: взаимодействие в реальном времени, редактирование и игры на коде</td>
+          <td>Python</td>
+          <td>не определена GitHub (см. репозиторий)</td>
+          <td>1270</td>
+          <td>10.12.2026, 09:09 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Rover1218/PixelPerch">Rover1218/PixelPerch</a></td>
+          <td>Остров и стеклянный док для Windows 11: музыка, календарь, файлы и буфер. Один файл на Rust</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>292</td>
+          <td>10.12.2026, 19:51 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. Данные GitHub API на 11.12.2026, ~06:24 МСК. Архивными эти четыре репозитория на момент снимка не были. Лицензия в снимке: tear, sketch-svg-match и PixelPerch — MIT; Vidu-S3 — NOASSERTION, имя поля «Other», в таблице «не определена GitHub (см. репозиторий)». MIT — разрешительная лицензия: в производной программе сохраняют уведомление об авторстве и текст лицензии. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): tear — 2026-12-10T23:13:54Z, это 11.12.2026, 02:13 МСК; sketch-svg-match — 2026-12-10T01:20:58Z, это 10.12.2026, 04:20 МСК; Vidu-S3 — 2026-12-10T06:09:27Z, это 10.12.2026, 09:09 МСК; PixelPerch — 2026-12-10T16:51:35Z, это 10.12.2026, 19:51 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что делает» — короткий русский пересказ поля description.</p>
+
+    <h2>tear: детерминированные тесты кода</h2>
+    <p><a href="https://github.com/anomalyco/tear">anomalyco/tear</a> в описании API — «Deterministic simulation and model-based testing. Verify your code.» README описывает набор, который ищет ошибки конкурентности, состояния и протокола: действия гоняют настоящий код в разных порядках, а property-based тесты на TypeScript, Rust и Swift сидят на одном движке. В README есть сжатие упавшего сценария, токен повтора, просмотр записи командой <code>tear view</code> и навык, который кодинг-агенту предлагают прочитать и по нему писать модели. Пакет в инструкции установки — <code>@anomaly/tear</code>. Цифры прогонов из README этот выпуск не проверял и не переносит. В снимке язык TypeScript, лицензия MIT, 868 звёзд, push 11.12.2026, 02:13 МСК, репозиторий не архивный; локально тесты не запускались.</p>
+
+    <h2>sketch-svg-match: иконки по наброску</h2>
+    <p><a href="https://github.com/antfu/sketch-svg-match">antfu/sketch-svg-match</a> в описании API — движок сопоставления свободного наброска и визуального сходства для SVG-иконок. README пишет, что это вынесено из <a href="https://icones.js.org/">Icônes</a>: чистый ESM без зависимостей, один и тот же код в браузере, Web Worker и Node.js, без Canvas, DOM и нативных привязок; внутри — растеризатор SVG на TypeScript и сопоставление штрихов наброска с набором иконок. Установка в README — <code>pnpm add sketch-svg-match</code>. Замеры скорости и размера индекса из README этот выпуск не гонял и не повторяет. В снимке язык TypeScript, лицензия MIT, 190 звёзд, push 10.12.2026, 04:20 МСК, репозиторий не архивный; пакет локально не собирался.</p>
+
+    <h2>Vidu S3: аватар и монтаж в реальном времени</h2>
+    <p><a href="https://github.com/shengshu-ai/Vidu-S3">shengshu-ai/Vidu-S3</a> в описании API — открытый репозиторий Vidu S3: взаимодействие в реальном времени, редактирование и игры, управляемые кодом. Фраза «Code-Driven Gaming» есть в этом описании и в заголовке библиографической ссылки README; разделы README, которые читал выпуск, описывают Avatar и Editing. Avatar в README анимирует портрет: синхронизация губ и движение тела, речь или текст и по желанию опорные изображения. Editing в README меняет живую камеру или готовое видео по тексту, опорным изображениям или тому и другому. Репозиторий README делит на S3-Director, S3-Engine и браузерный S3-Studio; веса скачиваются отдельно, в инструкции установки — окружение Python 3.14 и <code>requirements.txt</code>. Требования к GPU и объёму диска из README этот выпуск не проверял и не повторяет. В снимке язык Python, 1270 звёзд, push 10.12.2026, 09:09 МСК, репозиторий не архивный; модель не запускалась. Лицензия GitHub — NOASSERTION, в таблице «не определена GitHub (см. репозиторий)». Файл LICENSE озаглавлен «Vidu S3 Community Model License Agreement». В определениях этого файла исключённые территории — Европейский союз, Великобритания, США и Республика Корея, а порог годовой выручки записан как превышение 1&nbsp;000&nbsp;000 долларов США. Это пересказ формулировок файла, не юридическое заключение.</p>
+
+    <h2>PixelPerch: остров и док на Windows 11</h2>
+    <p><a href="https://github.com/Rover1218/PixelPerch">Rover1218/PixelPerch</a> в описании API — Dynamic Island и стеклянный док, замена панели задач, для Windows 11: музыка, календарь, полка файлов, буфер обмена и другое; один небольшой файл на Rust. README уточняет состав острова: время в свёрнутом виде, по наведению — музыка, поиск, история буфера, заметки, напоминания и быстрые настройки; док со стеклом подключается по желанию и заменяет панель задач. Поле homepage в API ведёт на страницу Microsoft Store <a href="https://apps.microsoft.com/detail/9P2959VB9726">9P2959VB9726</a>, README дополнительно даёт установщик с релиза. Цифры размера загрузки и памяти из README этот выпуск не проверял и не повторяет. В снимке язык Rust, лицензия MIT, 292 звезды, push 10.12.2026, 19:51 МСК, репозиторий не архивный; локально проект не собирался.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает четыре репозитория, ни один на момент снимка не был архивным. tear — TypeScript, MIT, 868 звёзд, push 11.12.2026, 02:13 МСК: по README детерминированные тесты настоящего кода и навык для агента. sketch-svg-match — TypeScript, MIT, 190 звёзд, push 10.12.2026, 04:20 МСК: движок поиска SVG-иконок по наброску, без зависимостей, по тексту README вынесен из Icônes. Vidu-S3 — Python, лицензия не определена GitHub, 1270 звёзд, push 10.12.2026, 09:09 МСК: README описывает аватар и монтаж в реальном времени, файл LICENSE — отдельное соглашение с территорией и порогом выручки. PixelPerch — Rust, MIT, 292 звезды, push 10.12.2026, 19:51 МСК: остров и стеклянный док для Windows 11. Локально эти четыре репозитория не проверялись. Данные GitHub API на 11.12.2026, ~06:24 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 11.12.2026, ~06:24 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
