@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>go-linux, Tokedex, spock и Cove, день 12 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор goccy/go-linux, ArtificialAnalysis/Tokedex, leostera/spock и murongg/cove. Звёзды, лицензии и дата push сняты с GitHub 12 декабря 2026, ~11:26 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-12-midday-golinux-tokedex-spock-cove/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-12-midday-golinux-tokedex-spock-cove/">
+  <meta property="og:title" content="go-linux, Tokedex, spock и Cove: дневной выпуск 12 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 12 декабря 2026, дневной выпуск: Linux внутри процесса Go, шлюз учёта токенов, формальная спецификация для агента и стол для нескольких кодинг-агентов",
+        "datePublished": "2026-12-12",
+        "dateModified": "2026-12-12",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-12-midday-golinux-tokedex-spock-cove/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор go-linux, Tokedex, spock и Cove. Данные GitHub API на 12.12.2026, ~11:26 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 12.12.2026, ~11:26 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "12 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-12-midday-golinux-tokedex-spock-cove/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">12 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 12.12.2026, ~11:26 МСК</p>
+    <h1>GitHub Radar — 12 декабря 2026, дневной выпуск: Linux внутри процесса Go, шлюз учёта токенов, формальная спецификация для агента и стол для нескольких кодинг-агентов</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/goccy/go-linux">goccy/go-linux</a> в описании API — машина Linux внутри процесса Go: настоящее ядро, переведённое на Go, запускает программы Linux и образы OCI, без демона, root, гипервизора и cgo. <a href="https://github.com/ArtificialAnalysis/Tokedex">ArtificialAnalysis/Tokedex</a> в описании API — открытый маршрутизатор и шлюз управления токенами. <a href="https://github.com/leostera/spock">leostera/spock</a> в описании API — современный язык сквозных формальных спецификаций для агентной разработки. <a href="https://github.com/murongg/cove">murongg/cove</a> в описании API — лёгкое настольное рабочее место на чистом Go, чтобы параллельно вести несколько ИИ-кодинг-агентов в изолированных Git worktree, с нативной синхронизацией iOS и Android. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 12.12.2026, ~11:26 МСК.</p>
+
+    <h2>Снимок на 12 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 12.12.2026, ~11:26 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 12.12.2026, ~11:26 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/goccy/go-linux">goccy/go-linux</a></td>
+          <td>Linux внутри процесса Go: ядро на Go запускает программы Linux и образы OCI без демона, root, гипервизора и cgo</td>
+          <td>Go</td>
+          <td>MIT</td>
+          <td>464</td>
+          <td>12.12.2026, 10:57 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/ArtificialAnalysis/Tokedex">ArtificialAnalysis/Tokedex</a></td>
+          <td>Открытый маршрутизатор моделей и шлюз учёта токенов</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>223</td>
+          <td>12.12.2026, 11:12 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/leostera/spock">leostera/spock</a></td>
+          <td>Язык сквозных формальных спецификаций для агентной разработки</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>138</td>
+          <td>12.12.2026, 05:23 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/murongg/cove">murongg/cove</a></td>
+          <td>Настольное место на чистом Go: несколько кодинг-агентов параллельно, у каждого свой Git worktree, синхронизация с iOS и Android</td>
+          <td>Go</td>
+          <td>MIT</td>
+          <td>84</td>
+          <td>12.12.2026, 08:47 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива, признак форка. Данные GitHub API на 12.12.2026, ~11:26 МСК. Архивными эти четыре репозитория на момент снимка не были. Форками в том же снимке они тоже не были. Лицензия в снимке у всех четырёх — MIT, имя поля «MIT License». MIT — разрешительная лицензия: в производной программе сохраняют уведомление об авторстве и текст лицензии. У go-linux README отдельно описывает лицензию переведённого ядра; это разобрано ниже и в колонку снимка не подставлено. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): go-linux — 2026-12-12T07:57:49Z, это 12.12.2026, 10:57 МСК; Tokedex — 2026-12-12T08:12:55Z, это 12.12.2026, 11:12 МСК; spock — 2026-12-12T02:23:03Z, это 12.12.2026, 05:23 МСК; cove — 2026-12-12T05:47:15Z, это 12.12.2026, 08:47 МСК. Дата создания в том же снимке: go-linux — 2026-11-30T09:36:10Z, это 30.11.2026, 12:36 МСК; Tokedex — 2026-12-02T20:50:23Z, это 02.12.2026, 23:50 МСК; spock — 2026-11-30T11:10:26Z, это 30.11.2026, 14:10 МСК; cove — 2026-12-04T15:19:27Z, это 04.12.2026, 18:19 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что делает» — короткий русский пересказ поля description. Поле homepage: у Tokedex — <a href="https://tokedex.artificialanalysis.ai/">tokedex.artificialanalysis.ai</a>, у spock — <a href="https://spock.leostera.dev">spock.leostera.dev</a>, у go-linux и cove в снимке пустое.</p>
+
+    <h2>go-linux: Linux внутри процесса Go</h2>
+    <p><a href="https://github.com/goccy/go-linux">goccy/go-linux</a> в описании API — машина Linux внутри процесса Go: настоящее ядро, переведённое на Go, запускает программы Linux и образы OCI без демона, root, гипервизора и cgo. README называет источник ядра: это ядро <a href="https://github.com/pithings/unkernel">pithings/unkernel</a> (Linux с эмулируемым 64-битным процессором ARM, как WebAssembly), переведённое на Go инструментом wasm2go. Гостевые программы — обычные программы Linux для arm64. Вызов библиотеки, по README, поднимает машину на macOS и Linux: без cgo, демона, root и KVM. У машины свои ядро, процессы, файловые системы и сетевой стек. Нулевой <code>Config</code> README описывает как машину, которая сама ничего на хосте не достаёт: каталоги, сетевые правила, программы хоста и лимиты задаёт код на Go. Сеть по умолчанию закрыта. У <code>golinux run</code> без <code>--allow</code> гость никуда не ходит, а опубликованный порт слушает 127.0.0.1, если флаг не называет другой адрес. Образ должен иметь вариант linux/arm64, иначе README называет отказ <code>oci.ErrPlatform</code>. Сборки образа в духе <code>docker build</code> README не обещает. Команда <code>golinux dockerd</code> отдаёт Docker Engine API в том же процессе, чтобы клиент <code>docker</code> и библиотеки вроде testcontainers-go запускали контейнеры как такие машины. README перечисляет, что этот API покрывает: образы, контейнеры, exec, копирование файлов и сети, где контейнеры находят друг друга по имени. Сборки образов, томов и событий в этом списке нет. Релизы README указывает для macOS, Linux и Windows на amd64 и arm64; рядом команда <code>go install github.com/goccy/go-linux/cmd/golinux@latest</code>. Требование README — Go 1.25.12 или новее. macOS и Linux на amd64 и arm64 README называет полной поддержкой. Windows на тех же архитектурах — частичной: тесты там проходят, память гостя лежит в куче Go и доступ ядра за её пределы ничто не ловит, память машины выделяется сразу, у смонтированного каталога хоста нет прав Linux, JIT на Windows нет. Раздел Speed в README приводит замеры на названной машине. Этот выпуск их не повторяет и не проверял. README сам пишет, что старт быстрый, а счёт идёт на эмулируемом процессоре. Поле homepage в снимке пустое. В снимке язык Go, лицензия MIT, 464 звезды, push 12.12.2026, 10:57 МСК, репозиторий не архивный и не форк; локально не запускался.</p>
+    <p>Поле лицензии в снимке — MIT, и README относит к MIT собственный код go-linux, файл LICENSE. Тот же README пишет, что каталог переведённого ядра — работа на основе Linux и BusyBox под GPL-2.0-only, перевод на другой язык лицензию не меняет, и каждый бинарник, собранный с go-linux, это ядро содержит. README относит условия GPL-2.0 к распространению программы и отдельно говорит, что у GPL-2.0 нет пункта про использование по сети. В конце раздела README прямо пишет, что это объяснение, а не юридическая консультация, и решают тексты лицензий. Этот выпуск лицензии не толкует.</p>
+
+    <h2>Tokedex: шлюз моделей и токенов</h2>
+    <p><a href="https://github.com/ArtificialAnalysis/Tokedex">ArtificialAnalysis/Tokedex</a> в описании API — открытый маршрутизатор и шлюз управления токенами. README называет автора, Artificial Analysis, и пишет, что шлюз собран из опыта бенчмарков моделей и провайдеров инференса, чтобы измерять расход токенов и подбирать модель. В списке README: один интерфейс — OpenAI Chat Completions, OpenAI Responses или Anthropic Messages — для разных моделей, в том числе из Claude Code и своего агента; маршрутизация по бенчмаркам intelligence, speed и cost; трассировки запросов, про которые README пишет, что данные третьей стороне не уходят; бюджеты, оповещения, область действия ключей API, SSO и рабочие пространства; повторы и запасные модели; SDK для Python, TypeScript и Rust, плюс обычный HTTP. Имена моделей в примерах README и пороги индексов этот выпуск не проверял и в текст не переносит. Быстрый старт README для агента — глобальная установка <code>@tokedex/cli</code> и фраза, которая просит сначала выполнить <code>tdx guide</code>. Там же написано, что мастер-ключ человек читает в логе сам, вход в панель подтверждает в браузере сам, и агент не видит ни мастер-ключ, ни ключ провайдера. Свой запуск README описывает клоном репозитория и <code>docker compose up --no-build</code> либо <code>npm install</code> и <code>npm start</code>. Шлюз печатает мастер-ключ в лог, панель открывается на <code>http://127.0.0.1:4000</code>. README пишет, что панель готовит настройку для Claude Code, Codex, Cursor и других кодинг-агентов. Раздел Contributing отсылает к CONTRIBUTING.md: баги, предложения и правки документации принимают как issues, внешние pull request не принимают. Поле homepage — <a href="https://tokedex.artificialanalysis.ai/">https://tokedex.artificialanalysis.ai/</a>. В снимке язык TypeScript, лицензия MIT, 223 звезды, push 12.12.2026, 11:12 МСК, репозиторий не архивный и не форк; локально шлюз не поднимался.</p>
+
+    <h2>spock: спецификация, которую сверяет агент</h2>
+    <p><a href="https://github.com/leostera/spock">leostera/spock</a> в описании API — современный язык сквозных формальных спецификаций для агентной разработки. README описывает язык, который читается как небольшой Rust, и цикл из четырёх шагов. Проверка обходит состояния, которых спецификация может достичь, и печатает кратчайший прогон, ломающий свойство. По имени поведения spock ищет кратчайшую последовательность действий, которая к нему приходит. Журнал реального запуска — одна строка JSON на шаг — команда <code>spock trace</code> сверяет со спецификацией и указывает первую строку, где код разошёлся. Сохранённые входы README предлагает гонять снова как регрессию. Ответ, по README, машинно читаемый: код выхода, <code>--json</code> с кратчайшим падающим прогоном, первая расходящаяся строка и действия или поля, которые прогон не задел. Команда <code>spock skill</code> пишет <code>SKILL.md</code> для агента: как составлять, проверять и сверять спецификации. Семантику ядра и временные операторы README относит к формализации на Lean 4 в <code>formal/TypedTLA</code> и прямо отделяет эту метатеорию от проверки самого проверяльщика на Rust и от каждой более новой возможности языка. Установка в README закреплена на версии 0.16.0: <code>cargo install --locked spock-cli --version 0.16.0</code> или <code>npm install -D spock-cli@0.16.0</code>. Ниже README описывает поведение 0.14.0, в том числе то, что <code>spock test</code> убран, и отсылает к <code>docs/migration.md</code>. Этот выпуск версии между собой не сверял и команды не запускал. Поле homepage — <a href="https://spock.leostera.dev">https://spock.leostera.dev</a>. В снимке язык Rust, лицензия MIT, 138 звёзд, push 12.12.2026, 05:23 МСК, репозиторий не архивный и не форк; локально не собирался.</p>
+
+    <h2>Cove: несколько агентов, у каждого свой worktree</h2>
+    <p><a href="https://github.com/murongg/cove">murongg/cove</a> в описании API — лёгкое настольное рабочее место на чистом Go для параллельного запуска нескольких ИИ-кодинг-агентов в изолированных Git worktree, с нативной синхронизацией iOS и Android. README ставит интерфейс на <a href="https://github.com/egoist/mygo">MyGo</a>: без WebView, без Electron, сборка с <code>CGO_ENABLED=0</code>. Задаче README даёт свой worktree и свою ветку. Изменения смотрят во встроенном diff, коммит, push и pull request идут через <code>git</code> и <code>gh</code>. Таблица CLI в README называет одиннадцать строк: <code>claude</code>, <code>codex</code>, <code>agy</code>, <code>opencode</code>, <code>mimo</code>, <code>hermes</code>, <code>zcode</code>, <code>pi</code>, <code>grok</code>, <code>omp</code> и <code>codebuddy</code>. Ключи и подписки README оставляет у человека: Cove оборачивает уже установленные CLI. Комментарий к каталогу <code>internal/agent</code> в том же README пишет «8 local CLI agents», а строк в таблице больше. Выпуск программы не запускал и расхождение не разбирал. Мобильные клиенты README описывает отдельно: SwiftUI для iOS 18 и новее и Kotlin Jetpack Compose для Android 8.0 и новее. Связка — QR-код в локальной сети, адрес Tailscale, свой внешний адрес проброса порта или свой релей <code>cove-serve relay</code>. Headless-режим — <code>cove serve</code> на машине без окна; скрипты установки README приводит для macOS, Linux и Windows. Сборка рабочего стола из исходников в README — <code>CGO_ENABLED=0 go run .</code> или <code>CGO_ENABLED=0 go build -o cove .</code>, нужны Go по <code>go.mod</code>, <code>git</code> и хотя бы один CLI из таблицы. Релизы рабочего стола и мобильных приложений README версионирует отдельно и пишет, что совместимость они согласуют при запуске. Интерфейс README локализует на английский, упрощённый и традиционный китайский, японский, корейский, испанский, французский и немецкий. Поле homepage в снимке пустое. В снимке язык Go, лицензия MIT, 84 звезды, push 12.12.2026, 08:47 МСК, репозиторий не архивный и не форк; локально не собирался. README добавляет, что сторонние компоненты сохраняют свои лицензии.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, собирает четыре репозитория. В снимке ни один не архивный и не форк, поле лицензии у всех четырёх — MIT. go-linux — Go, 464 звезды, push 12.12.2026, 10:57 МСК: библиотека поднимает Linux и образы OCI внутри процесса Go; README относит собственный код к MIT, а переведённое ядро — к GPL-2.0-only, и бинарник с go-linux это ядро содержит. Tokedex — TypeScript, 223 звезды, push 12.12.2026, 11:12 МСК: свой шлюз к моделям с учётом токенов; мастер-ключ и ключ провайдера README оставляет человеку, внешние pull request не принимает. spock — Rust, 138 звёзд, push 12.12.2026, 05:23 МСК: спецификация и сверка журнала реального запуска, команда установки в README закреплена на 0.16.0, а соседний раздел описывает 0.14.0. cove — Go, 84 звезды, push 12.12.2026, 08:47 МСК: стол для уже установленных CLI-агентов, у задачи свой Git worktree, телефон подключается к своему компьютеру. Локально эти четыре репозитория не проверялись. Данные GitHub API на 12.12.2026, ~11:26 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 12.12.2026, ~11:26 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
