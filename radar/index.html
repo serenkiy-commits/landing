@@ -977,6 +977,17 @@
       line-height: 1.62;
     }
 
+    .journal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .journal-actions .cta-ghost {
+      min-height: 58px;
+    }
+
     .filters {
       display: flex;
       gap: 8px;
@@ -1710,6 +1721,11 @@
         min-height: 60px;
       }
 
+      .journal-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
       .trust {
         text-align: center;
       }
@@ -2243,7 +2259,10 @@
         <h2>Выпуск <span class="cyan">12 декабря 2026, день</span></h2>
         <p class="section-intro">GitHub Radar — 12 декабря 2026, дневной выпуск: Linux внутри процесса Go, шлюз учёта токенов, формальная спецификация для агента и стол для нескольких кодинг-агентов. Звёзды — данные GitHub API на 12.12.2026, ~11:26 МСК.</p>
       </div>
-      <a class="cta" href="/radar/blog/2026-12-12-midday-golinux-tokedex-spock-cove/">Читать выпуск</a>
+      <nav class="journal-actions" aria-label="Выпуски">
+        <a class="cta" href="/radar/blog/2026-12-12-midday-golinux-tokedex-spock-cove/">Читать выпуск</a>
+        <a class="cta-ghost" href="/radar/blog/">Все выпуски</a>
+      </nav>
     </section>
 
     <section class="section process-section">
