@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Театральная студия для детей 4–17 лет в Москве — бесплатное пробное занятие</title>
+  <meta name="description" content="Подберите возрастную группу и удобный филиал в Москве. Актёрское мастерство, сценическая речь и движение. Первое пробное занятие бесплатно.">
+  <style>
+    :root {
+      --bg: #faf8f3;
+      --card: #ffffff;
+      --ink: #241e20;
+      --muted: #5d5256;
+      --accent: #9a3412;
+      --accent-hover: #7c2d12;
+      --border: #e5ddd5;
+      --soft: #f5ede6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: clamp(20px, 5vw, 44px) 18px 56px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(28px, 5vw, 40px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 16.5px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 6px 24px rgba(36, 30, 32, 0.05);
+      margin-bottom: 20px;
+    }
+    .step-title {
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+    .ages {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .age-btn {
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      border-radius: 10px;
+      padding: 12px 10px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color .15s, background .15s;
+    }
+    .age-btn[aria-pressed="true"] {
+      border-color: var(--accent);
+      background: var(--soft);
+      color: var(--accent);
+    }
+    .cta {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      font-size: 17px;
+      font-weight: 700;
+      padding: 16px 20px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      transition: background .15s, transform .08s;
+    }
+    .cta:hover { background: var(--accent-hover); }
+    .cta:active { transform: translateY(1px); }
+    .note {
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+      margin: 10px 0 0;
+    }
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+    }
+    .fact {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .fact b { display: block; font-size: 15px; margin-bottom: 4px; }
+    .fact span { font-size: 13.5px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div id="filialy" class="badge">Москва и МО · 30 филиалов рядом с метро</div>
+    <h1 id="promo">Детская театральная студия от 4 до 17 лет</h1>
+    <p class="lead">
+      Помогаем ребёнку стать увереннее, развить чёткую речь и раскрепоститься на сцене.
+      Выберите возрастную группу и запишитесь на <strong>бесплатное пробное занятие</strong> в ближайшем филиале.
+    </p>
+
+    <section id="zapis" class="card" aria-label="Выбор группы и запись">
+      <div class="step-title">1. Возраст ребёнка</div>
+      <div class="ages" role="group" aria-label="Возрастные группы">
+        <button id="gruppy-4-8" type="button" class="age-btn" data-age="4-5" aria-pressed="false">4–5 лет</button>
+        <button type="button" class="age-btn" data-age="6-8" aria-pressed="true">6–8 лет</button>
+        <button id="gruppy-9-16" type="button" class="age-btn" data-age="9-12" aria-pressed="false">9–12 лет</button>
+        <button type="button" class="age-btn" data-age="13-16" aria-pressed="false">13–17 лет</button>
+      </div>
+
+      <a id="go-offer" class="cta" href="#" rel="nofollow noopener">
+        Выбрать филиал и записаться бесплатно →
+      </a>
+      <p class="note">Переход на официальную страницу расписания и записи студии в Москве. Без предоплаты.</p>
+    </section>
+
+    <section class="facts" aria-label="Что входит в обучение">
+      <div id="akterskoe" class="fact">
+        <b>Актёрское мастерство</b>
+        <span>Игровые этюды, снятие зажимов, работа в команде и уверенность перед аудиторией.</span>
+      </div>
+      <div id="rech" class="fact">
+        <b>Сценическая речь и дикция</b>
+        <span>Развитие чёткой речи, голоса и выразительности для детей и подростков от 4 лет.</span>
+      </div>
+      <div id="dvizhenie" class="fact">
+        <b>Сценическое движение</b>
+        <span>Пластика, осанка, координация и свобода движений с действующими педагогами.</span>
+      </div>
+      <div id="pokazy" class="fact">
+        <b>Настоящие отчётные показы</b>
+        <span>Регулярные выступления на сцене перед родителями и зрителями. Работаем с 2012 года.</span>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      'use strict';
+
+      // Выделенный счётчик Метрики для snezhko.ru/theatre-moscow/ (см. docs/roster.md)
+      const METRIKA_ID = 114452284;
+
+      // Базовая длинная ссылка САЛИД 41827 (s=3, l=1, доп. метки ВКЛ; короткая игнорирует query sub1..5!)
+      const SALID_OFFER_BASE = 'https://kursy-tut.ru/?o=41827&w=525318&s=3&l=1';
+
+      // 1. Сохраняем yclid и UTM-метки в sessionStorage (на случай повторного клика)
+      const qs = new URLSearchParams(location.search);
+      const yclid = qs.get('yclid') || sessionStorage.getItem('yclid') || '';
+      if (yclid) sessionStorage.setItem('yclid', yclid);
+
+      function getYmUidCookie() {
+        const m = document.cookie.match(/(?:^|;\s*)_ym_uid=(\d+)/);
+        return m ? m[1] : '';
+      }
+
+      const utmSource = qs.get('utm_source') || 'yandex';
+      const utmCampaign = qs.get('utm_campaign') || 'poisk_transit';
+      let ymClientId = getYmUidCookie();
+      let selectedAge = '6-8';
+
+      // 2. Инициализация Яндекс.Метрики (фиксируем визит + yclid на домене snezhko.ru)
+      window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); };
+      window.ym.l = Date.now();
+      const s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://mc.yandex.ru/metrika/tag.js?id=' + METRIKA_ID;
+      document.head.appendChild(s);
+
+      window.ym(METRIKA_ID, 'init', {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true,
+        webvisor: false
+      });
+
+      window.ym(METRIKA_ID, 'getClientID', (cid) => {
+        if (cid) {
+          ymClientId = String(cid);
+          updateOfferHref();
+        }
+      });
+
+      function buildOfferUrl() {
+        if (!SALID_OFFER_BASE || SALID_OFFER_BASE.startsWith('__')) {
+          return 'https://irbis-studio.ru/';
+        }
+        const u = new URL(SALID_OFFER_BASE);
+        u.searchParams.set('sub1', utmSource);
+        u.searchParams.set('sub2', 'transit_' + selectedAge);
+        u.searchParams.set('sub3', utmCampaign);
+        if (ymClientId) u.searchParams.set('sub4', ymClientId);
+        if (yclid) u.searchParams.set('sub5', yclid);
+        return u.toString();
+      }
+
+      const btn = document.getElementById('go-offer');
+      function updateOfferHref() {
+        btn.href = buildOfferUrl();
+      }
+
+      document.querySelectorAll('.age-btn').forEach((el) => {
+        el.addEventListener('click', () => {
+          document.querySelectorAll('.age-btn').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+          el.setAttribute('aria-pressed', 'true');
+          selectedAge = el.dataset.age || '6-8';
+          updateOfferHref();
+        });
+      });
+
+      btn.addEventListener('click', (e) => {
+        const targetUrl = buildOfferUrl();
+        btn.href = targetUrl;
+        // Фиксируем промежуточный клик перехода на оффер в Метрике до ухода со страницы
+        if (typeof window.ym === 'function') {
+          e.preventDefault();
+          let navigated = false;
+          const go = () => {
+            if (navigated) return;
+            navigated = true;
+            location.href = targetUrl;
+          };
+          try {
+            window.ym(METRIKA_ID, 'reachGoal', 'irbis_go_offer', { age: selectedAge }, go);
+          } catch (_) {
+            go();
+          }
+          setTimeout(go, 350);
+        }
+      });
+
+      updateOfferHref();
+    })();
+  </script>
+</body>
+</html>
