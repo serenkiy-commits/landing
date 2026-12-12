@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>TailRemote, hi harness, ConnectChats и oi, утро 12 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор LewisOrton/tailremote, hi-harness/hi-harness, ConnectChats/ConnectChats и egoist/oi. Звёзды, лицензии и дата push сняты с GitHub 12 декабря 2026, ~06:27 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-12-morning-tailremote-hiharness-connectchats-oi/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-12-morning-tailremote-hiharness-connectchats-oi/">
+  <meta property="og:title" content="TailRemote, hi harness, ConnectChats и oi: утренний выпуск 12 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 12 декабря 2026, утренний выпуск: удалённый стол на Tailscale, личный агент поверх Codex, свои чаты по MCP и кодинг-агент одним бинарником",
+        "datePublished": "2026-12-12",
+        "dateModified": "2026-12-12",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-12-morning-tailremote-hiharness-connectchats-oi/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор TailRemote, hi harness, ConnectChats и oi. Данные GitHub API на 12.12.2026, ~06:27 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 12.12.2026, ~06:27 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "12 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-12-morning-tailremote-hiharness-connectchats-oi/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">12 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 12.12.2026, ~06:27 МСК</p>
+    <h1>GitHub Radar — 12 декабря 2026, утренний выпуск: удалённый стол на Tailscale, личный агент поверх Codex, свои чаты по MCP и кодинг-агент одним бинарником</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/LewisOrton/tailremote">LewisOrton/tailremote</a> в описании API — нативный удалённый рабочий стол 0.4 МБ для Windows и macOS с низкой задержкой, на Tailscale. <a href="https://github.com/hi-harness/hi-harness">hi-harness/hi-harness</a> в описании API превращает Codex, Pi или OpenClaw в личного агента, который помнит план и сам возвращается к нему. <a href="https://github.com/ConnectChats/ConnectChats">ConnectChats/ConnectChats</a> в описании API — MCP-сервер с открытым кодом, чтобы подключить WhatsApp, Telegram, Signal, Slack и другие чаты к Claude, ChatGPT и Gemini. <a href="https://github.com/egoist/oi">egoist/oi</a> в описании API — «oi coding agent». Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 12.12.2026, ~06:27 МСК.</p>
+
+    <h2>Снимок на 12 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 12.12.2026, ~06:27 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что делает</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 12.12.2026, ~06:27 МСК</th><th>Последний push в МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/LewisOrton/tailremote">LewisOrton/tailremote</a></td>
+          <td>Нативный удалённый стол 0,4 МБ для Windows и macOS на Tailscale</td>
+          <td>C</td>
+          <td>AGPL-3.0</td>
+          <td>654</td>
+          <td>12.12.2026, 05:26 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/hi-harness/hi-harness">hi-harness/hi-harness</a></td>
+          <td>Codex, Pi или OpenClaw как личный агент: помнит план и сам к нему возвращается</td>
+          <td>TypeScript</td>
+          <td>Apache-2.0</td>
+          <td>296</td>
+          <td>12.12.2026, 05:26 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/ConnectChats/ConnectChats">ConnectChats/ConnectChats</a></td>
+          <td>MCP-сервер: WhatsApp, Telegram, Signal, Slack и другие чаты для Claude, ChatGPT и Gemini</td>
+          <td>Go</td>
+          <td>MIT</td>
+          <td>197</td>
+          <td>12.12.2026, 00:34 МСК</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/egoist/oi">egoist/oi</a></td>
+          <td>Кодинг-агент oi</td>
+          <td>Zig</td>
+          <td>MIT</td>
+          <td>179</td>
+          <td>09.12.2026, 18:34 МСК</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. Данные GitHub API на 12.12.2026, ~06:27 МСК. Архивными эти четыре репозитория на момент снимка не были. Лицензия в снимке: tailremote — AGPL-3.0; hi-harness — Apache-2.0; ConnectChats и oi — MIT. AGPL-3.0 — копилефт: при распространении изменённой программы её исходный код отдают под той же лицензией, в том числе когда изменённая версия доступна по сети. Apache-2.0 — разрешительная лицензия: в производной программе сохраняют уведомление об авторстве и текст лицензии, в лицензии есть патентная оговорка. MIT — разрешительная лицензия: в производной программе сохраняют уведомление об авторстве и текст лицензии. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): tailremote — 2026-12-12T02:26:31Z, это 12.12.2026, 05:26 МСК; hi-harness — 2026-12-12T02:26:54Z, это 12.12.2026, 05:26 МСК; ConnectChats — 2026-12-11T21:34:36Z, это 12.12.2026, 00:34 МСК; oi — 2026-12-09T15:34:39Z, это 09.12.2026, 18:34 МСК. Дата создания в том же снимке: tailremote — 2026-12-02T11:33:28Z, это 02.12.2026, 14:33 МСК; hi-harness — 2026-11-30T13:47:11Z, это 30.11.2026, 16:47 МСК; ConnectChats — 2026-12-03T03:36:27Z, это 03.12.2026, 06:36 МСК; oi — 2026-11-29T17:20:04Z, это 29.11.2026, 20:20 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что делает» — короткий русский пересказ поля description.</p>
+
+    <h2>TailRemote: удалённый стол в браузере</h2>
+    <p><a href="https://github.com/LewisOrton/tailremote">LewisOrton/tailremote</a> в описании API — «0.4 MB native remote desktop (win+mac), ultra-low-latency, butter smooth, built on Tailscale.» README добавляет третью платформу хоста: Omarchy, то есть Arch Linux с Hyprland. Экран открывается в браузере по ссылке или QR-коду, отдельное приложение-клиент README не требует. Транспорт в README — свой стек TailRTC на C поверх Tailscale либо локальной сети и VPN (Headscale, NetBird, ZeroTier или свой WireGuard); облачный аккаунт вендора README не закладывает. CLI <code>tailremote</code> печатает обычный текст: <code>tailremote start</code> поднимает хост и показывает адрес, <code>tailremote status</code> — адрес, экраны и сессии. Рядом лежит <code>SKILL.md</code>: README предлагает отдать его агенту фразой про установку на этой машине. Виртуальный дисплей и удалённая разблокировка экрана тоже описаны в README. Замеры задержки, кадровой частоты и размера установщика этот выпуск не проводил и цифры из README не переносит. Поле homepage ведёт на <a href="https://tailremote.com">tailremote.com</a>. README пишет, что внешние патчи не принимаются: pull request закрываются, баги просят оформлять issue. В снимке язык C, лицензия AGPL-3.0, 654 звезды, push 12.12.2026, 05:26 МСК, репозиторий не архивный; локально хост не запускался.</p>
+
+    <h2>hi harness: агент возвращается к цели</h2>
+    <p><a href="https://github.com/hi-harness/hi-harness">hi-harness/hi-harness</a> в описании API — «Turn Codex, Pi, or OpenClaw into a personal agent that remembers the plan and follows up for you.» README описывает слой поверх уже установленного харнесса. Codex, Pi, OpenClaw и OpenCode сохраняют свои инструменты и разрешения. Отдельная модель решений смотрит входящее событие и может начать работу, подождать или только записать его. Цель (Goal) хранит разговор, задачи, ограничения и прогресс между запусками: сообщение, внешнее событие или расписание возвращают цель в работу. Память README держит отдельно от исходных разговоров: перед запуском в контекст попадают подходящие записи, их можно посмотреть, поправить или удалить, и они остаются при смене харнесса. Уведомления идут другим путём: проверяются на повтор и на то, не закрыт ли уже вопрос, затем учитываются тихие часы и лимит. Каналы в README — Feishu, DingTalk и уведомления рабочего стола; Gmail и другие приложения подключаются через Composio. Десктоп и Runtime Service можно держать вместе или разнести. Из исходников README указывает Node.js 22.19+ и pnpm 10.32.1, затем <code>pnpm install --frozen-lockfile</code>. Сборка сервиса для той же ОС и архитектуры — <code>pnpm build:runtime ./runtime-bundle</code>. Поле homepage — <a href="https://hi-harness.com/">hi-harness.com</a>. В снимке язык TypeScript, лицензия Apache-2.0, 296 звёзд, push 12.12.2026, 05:26 МСК, репозиторий не архивный; локально проект не собирался.</p>
+
+    <h2>ConnectChats: чаты в MCP</h2>
+    <p><a href="https://github.com/ConnectChats/ConnectChats">ConnectChats/ConnectChats</a> в описании API — открытый MCP-сервер, который подключает WhatsApp, Telegram, Signal, Slack и другие чаты к Claude, ChatGPT и Gemini. README делит репозиторий на две лицензии. Ядро шифрования хранимых сообщений, всё вне каталога <code>selfhost/</code>, — MIT, и это же значение стоит в поле лицензии снимка. Каталог <code>selfhost/</code> README относит к AGPL-3.0: там дашборд, MCP и мосты, а мосты связывают коннекторы mautrix под AGPL-3.0. Self-hosted вариант README поднимает кнопками деплоя или <code>docker compose up</code>, с Postgres. В этом варианте README перечисляет WhatsApp по QR, Telegram со своего аккаунта, Slack, а через мосты mautrix — Discord, Signal, Instagram, Messenger, X, Bluesky, Google Messages, LinkedIn и LINE. Ассистент читает и ищет сообщения по MCP. README прямо пишет, что это не сквозное шифрование: текст есть в памяти бэкенда, пока сообщение не запечатано, а на время сессии сервер может открыть ключ данных. Имена чатов, контакты и время сообщений README называет незапечатанными. Хостинг <a href="https://connectchats.com">connectchats.com</a> README отделяет от этого репозитория: часть сервиса остаётся в закрытом коде, а открытый репозиторий — ядро и self-hosted сборка. В снимке язык Go, лицензия MIT, 197 звёзд, push 12.12.2026, 00:34 МСК, репозиторий не архивный; локально сервис не поднимался.</p>
+
+    <h2>oi: кодинг-агент одним бинарником</h2>
+    <p><a href="https://github.com/egoist/oi">egoist/oi</a> в описании API — «oi coding agent». README уточняет состав: один нативный бинарник, любая модель, просмотр рискованных действий до запуска и откат изменений, включая файлы. Установка в README — скрипт <code>https://oi.egoist.dev/install.sh</code>, на Windows — <code>install.ps1</code> с того же хоста, либо <code>mise use -g github:egoist/oi</code>. Команды из README: <code>oi</code> открывает терминальный интерфейс, <code>oi -p</code> отвечает одним проходом в stdout, <code>oi serve --web</code> поднимает веб-интерфейс и HTTP API на <code>127.0.0.1:4096</code>. Провайдеры в README — Anthropic, OpenAI, Gemini, DeepSeek, OpenRouter, Ollama, LM Studio и каталог models.dev; отдельно есть вход по подписке ChatGPT или Grok, <code>oi login codex</code> и <code>oi login grok</code>. Песочница в README — Landlock на Linux и Seatbelt на macOS, плюс правила разрешений, откат к точке сессии, субагенты, MCP, скиллы и плагины на JavaScript. Сборка из исходников в README — <code>zig build -Doptimize=small</code>, указан Zig 0.17.1. Поле homepage в API — <code>oi.egoist.dev</code>. В снимке язык Zig, лицензия MIT, 179 звёзд, push 09.12.2026, 18:34 МСК, репозиторий не архивный; бинарник локально не запускался.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает четыре репозитория, ни один на момент снимка не был архивным. tailremote — C, AGPL-3.0, 654 звезды, push 12.12.2026, 05:26 МСК: по README хост удалённого стола в браузер, на Tailscale или в своей сети, с CLI для агента. hi-harness — TypeScript, Apache-2.0, 296 звёзд, push 12.12.2026, 05:26 МСК: слой целей, памяти и уведомлений поверх Codex, Pi, OpenClaw и OpenCode. ConnectChats — Go, в снимке MIT, 197 звёзд, push 12.12.2026, 00:34 МСК: свои чаты по MCP; README относит <code>selfhost/</code> к AGPL-3.0 и отдельно описывает, где текст всё же читается. oi — Zig, MIT, 179 звёзд, push 09.12.2026, 18:34 МСК: кодинг-агент одним бинарником, с подтверждением действий и откатом. Локально эти четыре репозитория не проверялись. Данные GitHub API на 12.12.2026, ~06:27 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 12.12.2026, ~06:27 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
