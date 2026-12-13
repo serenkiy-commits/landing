@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Baku, C++ 3D Styles, Three.js Cinematic и Just Add Z, день 13 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор anomalyco/baku, petergpt/cpp-3d-styles, michaelheina/threejs-cinematic-skill-for-agents и lurkar/just-add-z. Звёзды, лицензии и дата push сняты с GitHub 13 декабря 2026, ~11:17 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-13-midday-baku-cpp3dstyles-threejscinematic-justaddz/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-13-midday-baku-cpp3dstyles-threejscinematic-justaddz/">
+  <meta property="og:title" content="Baku, C++ 3D Styles, Three.js Cinematic и Just Add Z: дневной выпуск 13 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 13 декабря 2026, дневной выпуск: headless Blender для агентов, 630 стилей 3D-анимации на C++, скилл кинематографичных three.js-сцен и 3D-воркспейс для Claude Code",
+        "datePublished": "2026-12-13",
+        "dateModified": "2026-12-13",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-13-midday-baku-cpp3dstyles-threejscinematic-justaddz/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Baku, C++ 3D Styles, Three.js Cinematic и Just Add Z. Данные GitHub API на 13.12.2026, ~11:17 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 13.12.2026, ~11:17 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "13 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-13-midday-baku-cpp3dstyles-threejscinematic-justaddz/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">13 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 13.12.2026, ~11:17 МСК</p>
+    <h1>GitHub Radar — 13 декабря 2026, дневной выпуск: headless Blender для агентов, 630 стилей 3D-анимации на C++, скилл кинематографичных three.js-сцен и 3D-воркспейс для Claude Code</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория про агентов и 3D. <a href="https://github.com/anomalyco/baku">anomalyco/baku</a> в описании API — headless Blender для агентов: тёплый демон, CLI и MCP, API bpy на JavaScript (Psychoscript, без Python). <a href="https://github.com/petergpt/cpp-3d-styles">petergpt/cpp-3d-styles</a> в описании API — 630 стилей анимации и 15 более длинных фильмов: найти вид, разобрать кадр и перенести C++ на новую сцену. <a href="https://github.com/michaelheina/threejs-cinematic-skill-for-agents">michaelheina/threejs-cinematic-skill-for-agents</a> в описании API — скилл для Claude, Codex и других кодинг-агентов: по картинке получить кинематографичную сцену three.js в реальном времени, плюс два примера-трейлера, Last Autumn on Earth и Last Harbor. <a href="https://github.com/lurkar/just-add-z">lurkar/just-add-z</a> в описании API — 3D-воркспейс, которым Claude управляет из чата: модели по картинкам, кости, анимации, эффекты умений и экспорт, готовый для игры, без Blender. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 13.12.2026, ~11:17 МСК.</p>
+
+    <h2>Снимок на 13 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 13.12.2026, ~11:17 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 13.12.2026, ~11:17 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 13.12.2026, ~11:17 МСК</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/anomalyco/baku">anomalyco/baku</a></td>
+          <td>Headless Blender для агентов: тёплый демон, CLI и MCP, API bpy на JavaScript (Psychoscript, без Python)</td>
+          <td>Rust</td>
+          <td>не определена API (Other)</td>
+          <td>322</td>
+          <td>13.12.2026, 08:20 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/petergpt/cpp-3d-styles">petergpt/cpp-3d-styles</a></td>
+          <td>630 стилей анимации и 15 более длинных фильмов на C++: найти вид, разобрать кадр и перенести код на новую сцену</td>
+          <td>C++</td>
+          <td>MIT</td>
+          <td>749</td>
+          <td>13.12.2026, 02:04 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/michaelheina/threejs-cinematic-skill-for-agents">michaelheina/threejs-cinematic-skill-for-agents</a></td>
+          <td>Скилл для Claude, Codex и других агентов: по картинке собрать кинематографичную сцену three.js; примеры Last Autumn on Earth и Last Harbor</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>284</td>
+          <td>10.12.2026, 19:16 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/lurkar/just-add-z">lurkar/just-add-z</a></td>
+          <td>3D-воркспейс, которым Claude управляет из чата: модели по картинкам, кости, анимации, эффекты умений и экспорт для игры, без Blender</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>232</td>
+          <td>10.12.2026, 08:59 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. Данные GitHub API на 13.12.2026, ~11:17 МСК. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: у baku поле <code>license.spdx_id</code> — NOASSERTION, поле <code>license.name</code> — Other, в таблице это «не определена API (Other)»; cpp-3d-styles, threejs-cinematic-skill-for-agents и just-add-z — MIT. MIT — разрешительная лицензия: в производной программе сохраняют уведомление об авторстве и текст лицензии. Что написано в файле LICENSE репозитория baku, ниже в его разделе: снимок API эту лицензию не назвал. Поле <code>language</code>: baku — Rust, cpp-3d-styles — C++, threejs-cinematic-skill-for-agents и just-add-z — JavaScript. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): baku — 2026-12-13T05:20:54Z, это 13.12.2026, 08:20 МСК; cpp-3d-styles — 2026-12-12T23:04:18Z, это 13.12.2026, 02:04 МСК; threejs-cinematic-skill-for-agents — 2026-12-10T16:16:14Z, это 10.12.2026, 19:16 МСК; just-add-z — 2026-12-10T05:59:50Z, это 10.12.2026, 08:59 МСК. Дата создания в том же снимке: baku — 2026-12-08T14:52:28Z, это 08.12.2026, 17:52 МСК; cpp-3d-styles — 2026-12-11T16:31:45Z, это 11.12.2026, 19:31 МСК; threejs-cinematic-skill-for-agents — 2026-12-04T14:33:25Z, это 04.12.2026, 17:33 МСК; just-add-z — 2026-12-07T07:06:32Z, это 07.12.2026, 10:06 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ поля description. Поле homepage: у baku — null; у cpp-3d-styles — <a href="https://cpp-3d-styles.petergostev.chatgpt.site/">cpp-3d-styles.petergostev.chatgpt.site</a>; у threejs-cinematic-skill-for-agents — <a href="https://www.michaelheina.com/lab/last-autumn-on-earth/">страница Last Autumn on Earth</a>; у just-add-z — <a href="https://justaddz.com">justaddz.com</a>.</p>
+
+    <h2>Baku: headless Blender для агентов</h2>
+    <p><a href="https://github.com/anomalyco/baku">anomalyco/baku</a> в описании API — агентский headless Blender: тёплый демон, CLI и MCP, API bpy на JavaScript (Psychoscript, без Python). README пишет, что агенты пишут Psychoscript, а Blender делает остальное: без аддона и без произвольного Python, с ограниченным языком, точным откатом и снимками состояния, в headless-Blender, который остаётся прогретым. Платформы в README: Linux x86_64 и macOS на Apple silicon. Для Windows x64 README отсылает к сборке из исходников, файл <code>tools/windows.md</code>. Установка в README: <code>curl -fsSL https://anoma.ly/release/baku/cli/stable/install | sh</code>. Если в песочнице нельзя писать в <code>~/.baku</code>, README предлагает запускать <code>ba</code> с <code>BAKU_RUNTIME_DIR=/tmp/baku</code>. Поле homepage в снимке — null. Корень ветки dev, которую API репозитория на момент чтения отдаёт как ветку по умолчанию, содержит <code>Cargo.toml</code>, <code>Cargo.lock</code>, каталоги <code>crates</code>, <code>tools</code> и <code>site</code>, а также <code>LICENSE</code> и <code>README.md</code>. Поле <code>language</code> в снимке — Rust.</p>
+    <p>README даёт текст, который просит вставить агенту. Шаги в этом тексте: поставить CLI той же командой, скопировать скилл из <code>~/.local/share/baku/current/skills/baku</code> в папку скиллов и подключиться через CLI <code>ba</code> или MCP-сервер командой <code>ba mcp --session …</code>. В примере сессия называется <code>film7-shot04</code>; README просит подставить уникальное имя. Без <code>--session</code> или <code>BAKU_SESSION</code> старые клиенты делят сессию <code>default</code>. Для OpenCode README приводит глобальную запись <code>mcp.servers.baku</code>: <code>type</code> local, команда <code>ba mcp</code>, <code>cwd</code> «~», <code>pool</code> true, чтобы один процесс был общим для папок, а сессии Blender оставались независимыми. У stateless MCP сессии по умолчанию нет: README описывает <code>session_open</code> и <code>session_reset</code>. Переданное имя создаёт или заменяет сцену, без имени выдаётся новый id. Анонимный сброс на переднем плане README относит к истечению через 10 минут простоя. Id передают инструментам Blender; переподключение README описывает через <code>session_list</code>, а не повторным открытием. Пути README просит абсолютные. На исходный open или reset задают уникальный <code>request_key</code> и повторяют его при повторах в течение 24 часов. Для прямых инструментов флаг <code>--no-output-schema</code> уменьшает каталог; схемы вывода README предлагает оставлять для code mode. Проверка в том же тексте: <code>ba --session setup session.ping</code>, затем <code>ba --session setup session.shutdown</code>. Справка: <code>ba guide</code>, <code>ba --help</code>, <code>ba describe</code> с именем команды. По MCP один раздел гида берётся вызовом <code>ba_describe</code>; пример темы в README — «bpy to JS».</p>
+    <p>Про правку и рендер README пишет, что у каждого документа свой процесс Blender только на CPU: открытие, скрипты, сохранение и восстановление сцен не занимают ёмкость GPU. EEVEE, Workbench, GPU Cycles и GPU-запекание изображений README относит к отдельным render worker: первый GPU-вызов поднимает worker, следующий может переиспользовать загруженную сцену. Cycles на CPU выполняется в редакторе. Значение <code>device: "CPU"</code> обходит допуск к GPU. Две политики хоста README задаёт независимо: <code>gpu_slots</code> по умолчанию 2 одновременных GPU-рендера и <code>max_gpu_sessions</code> по умолчанию 3 тёплых GPU-процесса. <code>render.frame</code> README описывает без лимита времени выполнения. <code>script.run</code> имеет свой бюджет работы, в который не входят ожидания допуска к GPU; величину бюджета README в этом месте не называет. GPU-работа, по README, отклоняется для незапечённых cloth, soft body, particles, dynamic paint и rigid body и для зон симуляции, чьё запекание нельзя проверить. В скриптах README указывает <code>await ba.render.frame(...)</code> и <code>await ba.render.sequence(...)</code>; сырые <code>render.render</code> и <code>render.opengl</code> в сессиях с включённым GPU отклоняются. По простою GPU-сессия паркует подходящую сцену и завершается. <code>ba-daemon --park-on-idle</code> включает такое поведение для сессии только на CPU. <code>idle_shutdown_secs: 0</code> выключает таймер. Несохранённые изменения, которые нельзя запарковать, README прямо относит к потере. Чекпоинты README помещает в <code>&lt;runtime&gt;/sessions/logical/&lt;id&gt;/</code>. <code>parked_ttl_secs</code> по умолчанию 86400, ноль отключает истечение. <code>max_parked_bytes</code> по умолчанию 4294967296. Файл <code>LICENSE</code> в корне ветки dev — короткое уведомление, не полный текст GNU GPL. В нём написано, что Baku напрямую линкуется с Blender 5.3 внутри процесса через <code>libbaku.so</code> и что, со ссылкой на условия лицензии Blender, весь код Baku лицензирован под GNU GPL версии 3 или, по выбору, любой более поздней; в скобках файл указывает GPL-3.0-or-later. Дальше идут абзацы о праве распространять и изменять программу, об отсутствии гарантии и о том, что полный текст GPL должен прилагаться, со ссылкой на <a href="https://www.gnu.org/licenses/">gnu.org/licenses</a>. Снимок API при этом отдаёт NOASSERTION и имя Other. В снимке 322 звезды, push 13.12.2026, 08:20 МСК, репозиторий не архивный. Локально установщик не запускался, CLI и MCP не вызывались.</p>
+
+    <h2>C++ 3D Styles: 630 коротких стилей и 15 длинных фильмов</h2>
+    <p><a href="https://github.com/petergpt/cpp-3d-styles">petergpt/cpp-3d-styles</a> в описании API — 630 стилей анимации и 15 более длинных фильмов: найти вид, разобрать кадр и перенести C++ на новую сцену. README пишет, что у каждого стиля есть шестисекундный фильм, короткий рецепт вида и C++, которым он сделан, и что сцену можно менять в коде. <code>films/README.md</code> называет 630 стилевых этюдов шестисекундными, а у 15 более длинных фильмов свой монтаж, свои камеры и инструкции сборки. В таблице там три проекта: Night Shift из 13 коротких, Twelve Steps from the Sea и Parkour. Корневой README пишет, что Night Shift идёт 23 минуты 44 секунды, что у Twelve Steps from the Sea 20 планов и ночной рынок со звуком README предлагает собрать на Mac или Linux, а Parkour — пять планов по последовательности из WWDC24: картинка переходит от полного цвета к глине и архитектурной линии, пока камера движется. Необязательное сравнение в 4K README связывает с локальной копией исходного ролика. README также ссылается на 20-секундное демо, файл релиза <code>v1.0.0/demo.mp4</code>. Поле homepage ведёт на <a href="https://cpp-3d-styles.petergostev.chatgpt.site/">просмотрщик стилей</a>.</p>
+    <p>Для нового фильма README просит открыть репозиторий, прочитать <code>AGENTS.md</code> и следовать скиллу Code to Video (C++). Шаги, которые README перечисляет для агента: предложить несколько стилей, собрать сцену по выбранному коду, проверить трудный момент в движении, собрать MP4 и отдать код. Уже известный вид README предлагает взять в просмотрщике кнопкой Copy recipe. <code>AGENTS.md</code> отделяет нумерацию 630 стилей от длинных фильмов и для поиска стиля с корня репозитория указывает Python 3.9 или новее: <code>python3 styles.py show 503</code> по номеру, имени или ссылке просмотрщика, <code>python3 styles.py find</code> по визуальным признакам, <code>python3 styles.py code 503</code> чтобы найти функции и <code>python3 styles.py extract 503 ./study-503</code> чтобы получить редактируемую копию. Для Night Shift <code>AGENTS.md</code> указывает каталог <code>films/night-shift</code> и <code>python3 tools/studio.py</code>, для Twelve Steps from the Sea — <code>python3 tools/preview.py --list</code>, для Parkour — <code>python3 tools/print.py --list</code>. Скилл лежит в <code>skills/code-to-video-cpp/SKILL.md</code>. README подписывает скачиваемый архив скилла с релиза v1.0.0 как 33 MB, а офлайн-библиотеку фильмов, скилла и исходников как 1.1 GB. Этот выпуск эти архивы не скачивал и перечисленные команды не запускал.</p>
+    <p>Раздел лицензии README относит к MIT код, просмотрщик, скилл, рецепты, примеры, документацию и оригинальные фильмы, кадры и саундтреки, и просит сохранять уведомление об авторском праве и разрешении при распространении копий или существенных частей. Сторонние материалы, включая кадры и звук Apple, README из этого гранта исключает. <code>films/README.md</code> уточняет состав гранта: 13 фильмов Night Shift с изображениями, партитурами и эффектами, полный Twelve Steps from the Sea, C++-картинка Parkour вместе с разбором в глине и линии и инструментами сравнения, а также все 630 стилевых фильмов, 16 альтернативных дублей, учебные клипы и демо просмотрщика с релиза v1.0.0. Тот же файл пишет, что лицензия не даёт прав на сторонние материалы, товарные знаки и изображение человека. README отдельно пишет, что прежний грант MIT-0 остаётся доступен для материала, который раньше выходил под ним, и даёт ссылку на <a href="https://github.com/petergpt/cpp-3d-styles/blob/eaf95cbd064ae80239eb92606503886857b27d9c/LICENSE">LICENSE этого коммита</a>. Содержимое того файла этот выпуск не пересказывает: открыт был текущий README. В снимке язык C++, лицензия MIT, 749 звёзд, push 13.12.2026, 02:04 МСК, репозиторий не архивный. <code>AGENTS.md</code> отдельно описывает утилиты на Python. Локально проект не собирался и не рендерился.</p>
+
+    <h2>Three.js Cinematic: скилл сцены по картинке</h2>
+    <p><a href="https://github.com/michaelheina/threejs-cinematic-skill-for-agents">michaelheina/threejs-cinematic-skill-for-agents</a> в описании API — скилл для Claude, Codex и других кодинг-агентов: по картинке получить кинематографичную сцену three.js в реальном времени, плюс два полных примера-трейлера, Last Autumn on Earth и Last Harbor. README формулирует цель как кадр, который читается как снятый кинообъективом. Первый пример README описывает как живой трейлер на 64 секунды в браузере и как исходник в <code>example/last-autumn-on-earth/</code>: 12 планов, около 4500 строк three.js r187 и GLSL. Отдельный ролик README подписывает как 1080p MP4 на 71 секунду с конечной карточкой: та же страница, снятая офлайн покадрово в 4K, 8 подкадров на кадр, и закодированная ffmpeg. Второй пример, Last Harbor, README описывает как 10 ночных планов по одному референсу, около 3600 строк, в каталоге <code>example/last-harbor/</code>, и пишет, что совпадение с референсом шло зонами за пятнадцать кругов проверки. Живая страница — <a href="https://www.michaelheina.com/lab/last-harbor/">michaelheina.com/lab/last-harbor</a>, ролик README подписывает как 1080p MP4 на 56 секунд. <code>skills/threejs-cinematic-scenes/SKILL.md</code> повторяет 64 и 56 секунд, 12 и 10 планов и three.js r187. Поле homepage в снимке — <a href="https://www.michaelheina.com/lab/last-autumn-on-earth/">живая страница Last Autumn on Earth</a>.</p>
+    <p>Установка скилла в README: для Claude Code клонировать репозиторий и скопировать <code>skills/threejs-cinematic-scenes</code> в <code>~/.claude/skills/</code>; для claude.ai заархивировать эту папку и загрузить в Settings, Capabilities, Skills; для Codex, Cursor и других агентов положить папку в проект и добавить в <code>AGENTS.md</code> строку, что кинематографичная работа на three.js следует <code>skills/threejs-cinematic-scenes/SKILL.md</code> и его references. Дальше README описывает запрос с приложенной картинкой. Шаги агента в README: прочитать референс и прислать короткий look brief, собрать проект сразу с полным киношным post chain, выставить мир от камеры героя, снимать проверочные кадры после каждого шага и сравнивать с референсом, по желанию просить модели картинок переписать кадры как живые кинокадры и перенести отличия, затем планы, музыку, звук и интерфейс, проверить движение пошаговыми последовательностями и опубликовать. README просит заранее назвать соотношение сторон, неподвижный кадр, движение камеры или трейлер, длину, музыку и железо, на котором сцена должна идти. Запуск примеров в README: <code>npm install</code>, <code>npm run build</code>, <code>npx serve dist</code> и адрес <code>http://localhost:3000</code>. Каталог <code>skills/threejs-cinematic-scenes/references/</code> README перечисляет отдельными файлами: post chain, облака, рельеф, материалы, технику и живое, трейлер и звук, тесты, цикл с моделью картинок, офлайн-рендер и каталог багов. README пишет, что числа в скилле подобраны на этих двух работах за много кругов с режиссёром и что начинать надо с них, а не с значений three.js по умолчанию. Таблицу этих чисел из <code>SKILL.md</code> этот выпуск не переносит.</p>
+    <p>README подписывает автора как Michael Heina и называет Claude Fable 5.2 и Claude Opus 5.5. Музыку Last Autumn on Earth README относит к ElevenLabs, звук — к Pixabay; музыку и звук Last Harbor — к ElevenLabs. Приёмы README отмечает как взятые с указанием в коде: gokayfem/glsl-studies (MIT), сцена «Galata Tower» на three.js автора nolarth, генератор деревьев ez-tree (Daniel Greenheck, MIT), текстура коры Poly Haven (CC0). Лицензия репозитория в README и в снимке — MIT; README просит сохранять уведомление об авторском праве. Звуковые эффекты Pixabay README прямо выносит из репозитория. В снимке язык JavaScript, 284 звезды, push 10.12.2026, 19:16 МСК, репозиторий не архивный. Локально скилл не копировался, <code>npm install</code> и сборка примеров не запускались.</p>
+
+    <h2>Just Add Z: 3D-воркспейс для Claude Code</h2>
+    <p><a href="https://github.com/lurkar/just-add-z">lurkar/just-add-z</a> в описании API — 3D-воркспейс, которым Claude управляет из чата: модели по картинкам, кости, анимации, эффекты умений и экспорт, готовый для игры, без Blender. README называет это плагином Claude Code: команда <code>/3d</code> открывает локальную студию в отдельном окне. README пишет, что проект независимый и не связан с Anthropic и не одобрен Anthropic. В списке возможностей README: модель по одной картинке или по видам спереди, сбоку и сзади через бесплатные Pixal3D или TRELLIS.2 либо через платный Tripo; кости SkinTokens для тела с двумя руками и двумя ногами и с именами костей Mixamo; анимация из Mixamo <code>.fbx</code>, захвата движения <code>.bvh</code> или фразы через NVIDIA Kimodo, с подгонкой к телу; для многоногих существ — походка, покой, укус и плевок, собранные кодом; эффекты умений из 18 пресетов листов-флипбуков, с необязательным коротким видео через Wan 2.2; экспорт GLB, FBX или USDZ с уменьшением полигонов и текстур и со снятым root motion. Демо в браузере README даёт по адресу <a href="https://justaddz.com/studio/?demo">justaddz.com/studio/?demo</a>: студия с роботом Cubi, свои <code>.glb</code>, <code>.fbx</code> и <code>.obj</code>, анимации Mixamo, эффекты и экспорт остаются в браузере. Движки моделей по картинкам, костей и движений по словам README в это демо не включает: они ставятся на свой компьютер. Поле homepage — <a href="https://justaddz.com">justaddz.com</a>.</p>
+    <p>Требования README: Windows 10 или 11 и Claude Code для полного набора бесплатных движков; Python 3 как <code>python</code> или <code>py -3</code>, на Mac как <code>python3</code>; окно студии в Chrome или Microsoft Edge. Саму студию README относит к любой видеокарте, NVIDIA, AMD или Intel. Для бесплатных движков README указывает видеокарту NVIDIA и оценивает диск примерно в 86 ГБ на все сразу или меньше, если брать части. Костям README в этом разделе задаёт 16 ГБ видеопамяти или больше. Llama 3, который читает слова для движений, README оценивает примерно в 17 ГБ видеопамяти либо медленнее на процессоре, если памяти меньше. На Mac README помечает студию как бету без бесплатных движков: свои файлы, Mixamo, движения существ, проверка движения, пресеты эффектов и экспорт; проверка, по README, была на облачном Mac с чипом Apple в Chrome, а не на машинах читателей. Linux README называет не проверенным. В вопросах и ответах README пишет, что Blender, Unity или другая 3D-программа не нужны. В таблице движков README отдельно называет «Blender as a Python module», лицензия GPL-3.0, пакет bpy с PyPI: это часть загрузки костей, в репозиторий плагина README её не включает. Установка: <code>/plugin install just-add-z --marketplace lurkar/just-add-z</code> внутри Claude Code либо <code>claude plugin install just-add-z --marketplace lurkar/just-add-z</code> из терминала. README пишет, что установка качает только плагин, около 10 МБ, а в вопросах и ответах — что сам плагин меньше 10 МБ. Движки README относит к отдельному шагу: размер и лицензия показываются до согласия, без согласия загрузка не начинается. Платный Tripo тоже необязателен. Сервер студии README описывает как слушающий только этот компьютер, <code>127.0.0.1:8765</code>. Каталог движков по умолчанию — <code>C:\3DStudio</code>, его меняет переменная <code>STUDIO_ENGINES_DIR</code>. В разделе замеров README пишет, что в тесте 8 декабря 2026 SkinTokens держал меньше 5 ГБ на персонаже из 200 000 треугольников и что совет про 16 ГБ оставлен, пока его не подтвердят на реальной меньшей карте; колонки 8, 12 и 16 ГБ README называет подменой свободной памяти на RTX 4090, а не замером на картах такого объёма. Таблицу времени и объёма памяти из этого раздела выпуск не переносит.</p>
+    <p>Лицензия собственного кода плагина в README и в снимке — MIT. Движки README описывает как чужие проекты со своими лицензиями: их скачивают с официальных страниц только после согласия, в репозиторий они не входят. Дату чтения этих лицензий README ставит 3 декабря 2026 и пишет, что условия могут измениться. Tripo README описывает как платный облачный сервис с двумя разными балансами: коннектор тратит кредиты Tripo Studio, ключ API — отдельный баланс платформы разработчика. Цену шага README относит к показу до запуска. Команды, которые README перечисляет: <code>/3d</code>, <code>/3d setup</code>, <code>/3d pane</code>, <code>/3d stop</code>, <code>/3d watch on</code> и <code>/3d watch off</code>. Рядом со студией README называет два скилла: <code>setup</code> для проверки компьютера и <code>check-work</code>, который просит Claude измерить кадры движения до показа, экспорта или съёмки. В снимке язык JavaScript, 232 звезды, push 10.12.2026, 08:59 МСК, репозиторий не архивный. README при этом описывает студию в окне браузера и движки, которые приносят свой Python. Локально плагин не устанавливался, студия не запускалась.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, собирает четыре репозитория про агентов и 3D или видео, ни один на момент снимка не был архивным. baku — Rust, лицензия в API не определена (Other, NOASSERTION), 322 звезды, push 13.12.2026, 08:20 МСК: описание говорит о headless Blender с CLI и MCP и API bpy на JavaScript, README описывает установку CLI, скилл и сессии, а файл LICENSE на ветке dev называет GPL-3.0-or-later из-за линковки с Blender 5.3. cpp-3d-styles — C++, MIT, 749 звёзд, push 13.12.2026, 02:04 МСК: README и <code>films/README.md</code> описывают 630 шестисекундных стилей и 15 более длинных фильмов в трёх проектах, скилл Code to Video (C++) и утилиты на Python 3.9+. threejs-cinematic-skill-for-agents — JavaScript, MIT, 284 звезды, push 10.12.2026, 19:16 МСК: скилл кинематографичных сцен three.js и два примера, Last Autumn on Earth и Last Harbor, с живыми страницами и исходниками в репозитории. just-add-z — JavaScript, MIT, 232 звезды, push 10.12.2026, 08:59 МСК: плагин Claude Code со студией по команде <code>/3d</code>; бесплатные движки README относит к Windows с NVIDIA, Mac помечает как бету без них, Blender как отдельную программу README не требует, а пакет bpy называет загрузкой для костей. Локально эти четыре репозитория не устанавливались и не запускались. Данные GitHub API на 13.12.2026, ~11:17 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 13.12.2026, ~11:17 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
