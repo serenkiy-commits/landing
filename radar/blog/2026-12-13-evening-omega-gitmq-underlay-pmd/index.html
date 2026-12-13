@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Omega, git-mq, Underlay и Portable Markdown, вечер 13 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор future-agi/omega, stefanpenner/git-mq, seg6/underlay и portable-markdown/pmd-rs. Звёзды, лицензии и дата push сняты с GitHub 13 декабря 2026, ~21:27 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-13-evening-omega-gitmq-underlay-pmd/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-13-evening-omega-gitmq-underlay-pmd/">
+  <meta property="og:title" content="Omega, git-mq, Underlay и Portable Markdown: вечерний выпуск 13 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 13 декабря 2026, вечерний выпуск: фреймворк долгих агентов, очередь слияния Git, Arch Linux на Mac и Portable Markdown",
+        "datePublished": "2026-12-13",
+        "dateModified": "2026-12-13",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-13-evening-omega-gitmq-underlay-pmd/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Omega, git-mq, Underlay и Portable Markdown. Данные GitHub API на 13.12.2026, ~21:27 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 13.12.2026, ~21:27 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "13 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-13-evening-omega-gitmq-underlay-pmd/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">13 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 13.12.2026, ~21:27 МСК</p>
+    <h1>GitHub Radar — 13 декабря 2026, вечерний выпуск: фреймворк долгих агентов, очередь слияния Git, Arch Linux на Mac и Portable Markdown</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/future-agi/omega">future-agi/omega</a> в описании API — открытый фреймворк следующего поколения для долгих самоулучшающихся автономных ИИ-агентов и команд агентов. <a href="https://github.com/stefanpenner/git-mq">stefanpenner/git-mq</a> в описании API — локальные pull request, стеки worktree и очередь слияния в ссылках Git для кодинг-агентов. <a href="https://github.com/seg6/underlay">seg6/underlay</a> в описании API — Linux на Mac одним приложением: стоковый Arch Linux ARM на весь экран, на Apple silicon. <a href="https://github.com/portable-markdown/pmd-rs">portable-markdown/pmd-rs</a> в описании API — эталонная реализация Portable Markdown на Rust. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 13.12.2026, ~21:27 МСК.</p>
+
+    <h2>Снимок на 13 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 13.12.2026, ~21:27 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 13.12.2026, ~21:27 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 13.12.2026, ~21:27 МСК</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/future-agi/omega">future-agi/omega</a></td>
+          <td>Открытый фреймворк для долгих самоулучшающихся автономных ИИ-агентов и команд агентов</td>
+          <td>TypeScript</td>
+          <td>Apache-2.0</td>
+          <td>112</td>
+          <td>13.12.2026, 21:27 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/stefanpenner/git-mq">stefanpenner/git-mq</a></td>
+          <td>Локальные pull request, стеки worktree и очередь слияния в ссылках Git для кодинг-агентов</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>115</td>
+          <td>13.12.2026, 09:38 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/seg6/underlay">seg6/underlay</a></td>
+          <td>Linux на Mac одним приложением: стоковый Arch Linux ARM на весь экран, на Apple silicon</td>
+          <td>Rust</td>
+          <td>GPL-3.0</td>
+          <td>158</td>
+          <td>13.12.2026, 19:52 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/portable-markdown/pmd-rs">portable-markdown/pmd-rs</a></td>
+          <td>Эталонная реализация Portable Markdown (PMD) на Rust</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>214</td>
+          <td>12.12.2026, 13:52 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. Данные GitHub API на 13.12.2026, ~21:27 МСК. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». В поле <code>fork</code> у всех четырёх стоит false. Лицензия в снимке: omega — Apache-2.0, имя Apache License 2.0; git-mq и pmd-rs — MIT; underlay — GPL-3.0, имя GNU General Public License v3.0. Apache-2.0 и MIT — разрешительные лицензии: в производной программе сохраняют уведомление об авторстве и текст лицензии. В Apache-2.0 есть патентная оговорка. GPL-3.0 — копилефт: при распространении изменённой программы её исходный код отдают под GPL-3.0. Поле <code>language</code>: omega — TypeScript, git-mq, underlay и pmd-rs — Rust. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): omega — 2026-12-13T18:27:24Z, это 13.12.2026, 21:27 МСК; git-mq — 2026-12-13T06:38:06Z, это 13.12.2026, 09:38 МСК; underlay — 2026-12-13T16:52:22Z, это 13.12.2026, 19:52 МСК; pmd-rs — 2026-12-12T10:52:59Z, это 12.12.2026, 13:52 МСК. Дата создания в том же снимке: omega — 2026-12-10T07:24:56Z, это 10.12.2026, 10:24 МСК; git-mq — 2026-12-08T17:32:37Z, это 08.12.2026, 20:32 МСК; underlay — 2026-12-11T01:59:24Z, это 11.12.2026, 04:59 МСК; pmd-rs — 2026-12-11T18:45:28Z, это 11.12.2026, 21:45 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ поля description. Поле homepage: у omega — <a href="https://futureagi.com">futureagi.com</a>; у git-mq — пустая строка; у underlay — <a href="https://seg6.space/underlay/">seg6.space/underlay</a>; у pmd-rs — null.</p>
+
+    <h2>Omega: фреймворк для долгих агентов</h2>
+    <p><a href="https://github.com/future-agi/omega">future-agi/omega</a> в описании API — открытый фреймворк следующего поколения для долгих самоулучшающихся автономных ИИ-агентов и команд агентов. В той же строке описания названа лицензия Apache-2.0; поле <code>license.spdx_id</code> снимка совпадает с этим именем. README описывает процесс, который держит цель, инструменты и память, действует по расписанию и событиям и продолжает работу после сбоя. README указывает Node.js 22.18.0 и новее. Установка в README: <code>npm i -g @future-agi/omega</code>, формула <code>brew install future-agi/tap/omega</code>, клиент Python <code>pip install omega-client</code>, образы <code>ghcr.io/future-agi/omega-*</code> и скрипт <code>scripts/install-remote.sh</code>. Для Docker README даёт клон и <code>docker compose up --build -d --wait</code>: сервер на порту 4100 и Studio на порту 4110, оба адреса на <code>127.0.0.1</code>. Команды старта в README — <code>omega setup</code> и <code>omega chat</code>. Поле homepage — <a href="https://futureagi.com">futureagi.com</a>.</p>
+    <p>README отделяет этот репозиторий от платформы Future AGI. Репозиторий README называет полным фреймворком под Apache-2.0 без зависимости от закрытых сервисов. Платформу README описывает отдельно: хостовая консоль, роли, биллинг и организация. Трассировку Future AGI README включает только если заданы оба ключа <code>FI_API_KEY</code> и <code>FI_SECRET_KEY</code>; выключить её README предлагает переменной <code>OMEGA_FI_TRACING=off</code>. README пишет, что в каталоге <code>packages/</code> лежит 33 workspace-пакета. Список этого каталога через API contents в этот вечер содержит 33 имени. Каталог <code>sdks/python</code> README описывает как клиент без зависимостей к серверу <code>omega serve</code>. Числа коннекторов, хранилищ памяти и внутренние проценты оценок из README этот выпуск не переносит. В снимке язык TypeScript, лицензия Apache-2.0, 112 звёзд, push 13.12.2026, 21:27 МСК, репозиторий не архивный. Локально npm, Homebrew и Docker не запускались.</p>
+
+    <h2>git-mq: очередь слияния для кодинг-агентов</h2>
+    <p><a href="https://github.com/stefanpenner/git-mq">stefanpenner/git-mq</a> в описании API — локальные pull request, стеки worktree и очередь слияния в ссылках Git для кодинг-агентов. README предлагает ставить CLI из git: <code>cargo install --git https://github.com/stefanpenner/git-mq</code>. Комментарий в той же строке README говорит, что <code>--no-default-features</code> пропускает TUI. Дальше README даёт <code>git mq init</code>, который пишет <code>.mq.toml</code>, и <code>git mq hook install</code>, который по тексту README блокирует прямые push в main. Из worktree или ветки README перечисляет <code>git mq submit --wait</code>, <code>git mq drain --once --push</code> и <code>git mq ui</code>. Поле homepage в снимке — пустая строка.</p>
+    <p>Локальный запуск README называет режимом по умолчанию. Изоляцию сборки в одноразовых microVM Firecracker README относит к необязательной настройке <code>[executor] kind = "cmd"</code> и к каталогу <code>examples/firecracker-kvm/</code>. Мост к кнопкам GitHub Approve и Enable auto-merge README помечает как <code>[wip]</code> и выносит в <code>examples/github-bridge/</code>. В таблице документации README есть гид по агентам и worktree: шаблон <code>AGENTS.md</code>, MCP-команда <code>git mq mcp</code> и стеки <code>git mq wt</code>. Формальную проверку README относит к каталогу <code>formal/</code> и скрипту <code>./formal/verify.sh</code>. Список этого каталога через API contents в этот вечер: <code>lean</code>, <code>tla</code>, <code>verify.sh</code>. Оценки пропускной способности и задержек из README этот выпуск не переносит. В снимке язык Rust, лицензия MIT, 115 звёзд, push 13.12.2026, 09:38 МСК, репозиторий не архивный. Локально <code>cargo install</code> не запускался.</p>
+
+    <h2>Underlay: Arch Linux на Mac одним приложением</h2>
+    <p><a href="https://github.com/seg6/underlay">seg6/underlay</a> в описании API — Linux на Mac одним приложением: стоковый Arch Linux ARM на весь экран, на Apple silicon. README пишет, что гость — виртуальная машина, Linux рисует на GPU Mac с частотой панели, а macOS остаётся снизу и даёт драйверы, GPU и питание. На первом запуске README описывает запрос учётной записи Linux и рабочего стола, скачивание Arch Linux ARM с зеркал и сборку диска. Требования README: Mac с Apple silicon, macOS 26 или новее и сеть на первый запуск. Объём первой загрузки README оценивает от 1 до 3 ГБ в зависимости от выбранного стола. Установка в README: скачать <code>Underlay.dmg</code> с последнего релиза, перенести приложение в Программы и снять карантин командой <code>xattr -dr com.apple.quarantine /Applications/Underlay.app</code> либо разрешить запуск в настройках системы. Сочетания README вешает на Control-Option-Command: переход в macOS, настройки, сон, перезапуск и выключение. Команду <code>underlay</code> из терминала Mac README описывает как запуск оболочки или одной команды в Linux. Поле homepage — <a href="https://seg6.space/underlay/">seg6.space/underlay</a>.</p>
+    <p>Ограничения, которые README называет прямо: камеры в Linux нет, аппаратного декодирования видео нет, Touch ID не снимает экранную блокировку Linux. Сборку из исходников README связывает с инструментами командной строки Xcode, Rust, пакетами Homebrew и отдельной машиной Arch Linux ARM для ядра и пакетов гостя. Скрипты в README: <code>vendor/build.sh</code> и <code>dist/dev-build.sh</code>. README пишет, что проект независимый и не связан с Arch Linux, Arch Linux ARM и Apple. Лицензия репозитория в снимке — GPL-3.0. README отдельно оставляет патчам их лицензии: <code>patches/libkrun</code> — Apache-2.0, <code>patches/mesa</code> и <code>patches/virglrenderer</code> — MIT, патчи ядра в <code>guest/kernel</code> — GPL-2.0. В снимке язык Rust, 158 звёзд, push 13.12.2026, 19:52 МСК, репозиторий не архивный. Локально образ не скачивался и проект не собирался.</p>
+
+    <h2>pmd-rs: эталон Portable Markdown</h2>
+    <p><a href="https://github.com/portable-markdown/pmd-rs">portable-markdown/pmd-rs</a> в описании API — эталонная реализация Portable Markdown на Rust. README описывает парсер и проверку, правила вёрстки, экспорт в PDF и SVG и компилятор из Markdown. Крейты в README: <code>pmd-parser</code> без зависимостей, <code>pmd-style</code>, <code>pmd-layout</code>, <code>pmd-compile</code>, команда <code>pmd</code> в <code>pmd-cli</code> и <code>pmd-web</code> как модуль WebAssembly, который ничего не импортирует. Спецификацию и примеры README помещает в каталог <code>spec</code>. Файл <code>.gitmodules</code> на ветке main называет подмодуль <code>spec</code> с путём <code>spec</code> и адресом <code>../spec.git</code>. README просит клонировать репозиторий с <code>--recurse-submodules</code>. Команды README: <code>check</code>, <code>json</code>, <code>layout</code>, <code>record</code>, <code>pdf</code>, <code>svg</code>, <code>recalc</code>, <code>fill</code> и <code>compile</code>. Пример <code>pmd compile notes.md notes.pmd</code> README описывает как перевод CommonMark с таблицами из вертикальных черт и со сносками в более строгий синтаксис PMD. Сборку модуля для веба README даёт так: <code>cargo build -p pmd-web --target wasm32-unknown-unknown --release</code>. Сайт portablemarkdown.com README относит к отдельному репозиторию portable-markdown/site. Поле homepage в снимке — null.</p>
+    <p>Тесты README запускает командой <code>cargo test</code>. Повторную запись вёрстки примеров README связывает с переменной <code>PMD_BLESS=1</code> и пакетом <code>pmd-layout</code>. В снимке язык Rust, лицензия MIT, 214 звезды, push 12.12.2026, 13:52 МСК, репозиторий не архивный. Локально клон с подмодулем, <code>cargo test</code> и сборка wasm не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, собирает четыре репозитория. На момент снимка ни один не был архивным, и поле <code>fork</code> у всех четырёх было false. omega — TypeScript, Apache-2.0, 112 звёзд, push 13.12.2026, 21:27 МСК: описание говорит о фреймворке долгих агентов, README описывает установку CLI и Docker и отделяет репозиторий от хостовой платформы Future AGI. git-mq — Rust, MIT, 115 звёзд, push 13.12.2026, 09:38 МСК: очередь слияния и worktree для кодинг-агентов, локальный режим по умолчанию, мост к GitHub в README помечен как незавершённый. underlay — Rust, GPL-3.0, 158 звёзд, push 13.12.2026, 19:52 МСК: приложение macOS с гостевым Arch Linux ARM на Apple silicon, у патчей в README названы свои лицензии. pmd-rs — Rust, MIT, 214 звезды, push 12.12.2026, 13:52 МСК: парсер, вёрстка, PDF, SVG и компилятор Markdown в PMD, спецификация в подмодуле <code>spec</code>. Локально эти четыре репозитория не устанавливались и не запускались. Данные GitHub API на 13.12.2026, ~21:27 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 13.12.2026, ~21:27 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
