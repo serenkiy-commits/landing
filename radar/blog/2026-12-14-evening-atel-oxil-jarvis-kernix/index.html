@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>atel, OXIL, Jarvis и Kernix, вечер 14 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор grahamhelton/atel, zach0028/oxil, sunnyhuihui/jarvis и AlexHash847/kernix. Звёзды, лицензии и дата push сняты с GitHub 14 декабря 2026, ~21:28 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-14-evening-atel-oxil-jarvis-kernix/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-14-evening-atel-oxil-jarvis-kernix/">
+  <meta property="og:title" content="atel, OXIL, Jarvis и Kernix: вечерний выпуск 14 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 14 декабря 2026, вечерний выпуск: телеметрия агента в папке проекта, инференс LLM на Apple Silicon, локальная память заметок и консоль Linux-сервера",
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-14-evening-atel-oxil-jarvis-kernix/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор atel, OXIL, Jarvis и Kernix. Данные GitHub API на 14.12.2026, ~21:28 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 14.12.2026, ~21:28 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "14 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-14-evening-atel-oxil-jarvis-kernix/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">14 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 14.12.2026, ~21:28 МСК</p>
+    <h1>GitHub Radar — 14 декабря 2026, вечерний выпуск: телеметрия агента в папке проекта, инференс LLM на Apple Silicon, локальная память заметок и консоль Linux-сервера</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/grahamhelton/atel">grahamhelton/atel</a> в описании API — телеметрия агентов в папке проекта, в SQLite. <a href="https://github.com/zach0028/oxil">zach0028/oxil</a> в описании API — низкоуровневый движок инференса LLM и VLM на Rust и своём Metal для Apple Silicon. <a href="https://github.com/sunnyhuihui/jarvis">sunnyhuihui/jarvis</a> в описании API — локальная память в Markdown для человека и ИИ-агентов: граф знаний, ответ со ссылкой на заметку и общий контекст для Codex, Claude и WorkBuddy через MCP. <a href="https://github.com/AlexHash847/kernix">AlexHash847/kernix</a> в описании API — своя веб-консоль Linux-сервера: живой обзор хоста и операции systemd, Docker и параметров ядра через предпросмотр, корневой агент с подписью Ed25519 и журнал с цепочкой хешей. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 14.12.2026, ~21:28 МСК.</p>
+
+    <h2>Снимок на 14 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 14.12.2026, ~21:28 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 14.12.2026, ~21:28 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 14.12.2026, ~21:28 МСК</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/grahamhelton/atel">grahamhelton/atel</a></td>
+          <td>Телеметрия агентов в папке проекта, в SQLite</td>
+          <td>Go</td>
+          <td>MIT</td>
+          <td>74</td>
+          <td>14.12.2026, 16:51 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/zach0028/oxil">zach0028/oxil</a></td>
+          <td>Низкоуровневый движок инференса LLM и VLM на Rust и своём Metal для Apple Silicon</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>37</td>
+          <td>14.12.2026, 21:16 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/sunnyhuihui/jarvis">sunnyhuihui/jarvis</a></td>
+          <td>Локальная память в Markdown для человека и ИИ-агентов, с графом и MCP</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>53</td>
+          <td>13.12.2026, 17:16 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/AlexHash847/kernix">AlexHash847/kernix</a></td>
+          <td>Своя веб-консоль Linux-сервера: обзор хоста, systemd, Docker и параметры ядра через предпросмотр и журнал</td>
+          <td>Go</td>
+          <td>Apache-2.0</td>
+          <td>87</td>
+          <td>13.12.2026, 08:55 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. Данные GitHub API на 14.12.2026, ~21:28 МСК. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». В поле <code>fork</code> у всех четырёх стоит false. Лицензия в снимке: atel и jarvis — MIT, имя MIT License; oxil и kernix — Apache-2.0, имя Apache License 2.0. MIT и Apache-2.0 — разрешительные лицензии: в производной программе сохраняют уведомление об авторстве и текст лицензии. В Apache-2.0 есть патентная оговорка, изменённые файлы помечают. Поле <code>language</code>: atel — Go, oxil — Rust, jarvis — Python, kernix — Go. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): atel — 2026-12-14T13:51:06Z, это 14.12.2026, 16:51 МСК; oxil — 2026-12-14T18:16:30Z, это 14.12.2026, 21:16 МСК; jarvis — 2026-12-13T14:16:01Z, это 13.12.2026, 17:16 МСК; kernix — 2026-12-13T05:55:58Z, это 13.12.2026, 08:55 МСК. Дата создания в том же снимке: atel — 2026-12-12T18:04:37Z, это 12.12.2026, 21:04 МСК; oxil — 2026-12-12T19:01:30Z, это 12.12.2026, 22:01 МСК; jarvis — 2026-12-13T13:38:25Z, это 13.12.2026, 16:38 МСК; kernix — 2026-12-13T05:46:44Z, это 13.12.2026, 08:46 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ поля description. У jarvis в том же поле после английской фразы стоит китайская: «本地知识库与跨助手长期记忆。». Поле homepage: у atel и jarvis — пустая строка; у oxil и kernix — null.</p>
+
+    <h2>atel: журнал сессии рядом с кодом</h2>
+    <p><a href="https://github.com/grahamhelton/atel">grahamhelton/atel</a> в описании API хранит телеметрию агентов в папке проекта, в SQLite. README кладёт события, которые сообщают Pi, omp и Codex, в <code>.atel/events.sqlite</code>. Установка README на macOS и Linux: Go 1.25.8 или новее, из корня репозитория <code>go install ./cmd/atel</code>, затем <code>atel version</code>. В каталоге проекта <code>atel init</code> дописывает <code>.atel/</code> в <code>.gitignore</code>, ставит проектный скилл, который читает <code>atel skill</code>, и настраивает запись для поддерживаемых агентов, если они есть в <code>PATH</code>. Флаг <code>--storage-only</code> README оставляет только базу. Дальше README просит запустить Pi, omp или Codex из этой папки. У Pi проектное расширение должно быть доверенным. В Codex README просит доверить проект и через <code>/hooks</code> просмотреть хуки. Команды обзора: <code>atel sessions</code>, <code>atel summary</code>, <code>atel timeline --session</code>, <code>atel actions</code>. Команда <code>atel scope create</code> README описывает как фиксированный набор сессий и отсечку, чтобы следующий разбор агента в этот набор уже не попал. Codex README пишет и через хуки, и через поток JSONL: <code>atel run -- codex exec --json</code>. Pi и omp README подключает расширениями. Поле homepage в снимке — пустая строка.</p>
+    <p>README прямо пишет, что записи остаются на машине и могут содержать промпты, исходный код и учётные данные. Редактуры секретов и удаления старых записей README у atel нет. Сгенерированные расширения и хуки README просит смотреть до коммита: в них лежат пути этой машины. Переменные <code>ATEL_PI_PROMPTS=0</code>, <code>ATEL_PI_USAGE=0</code> и <code>ATEL_PI_TOOLS=0</code>, а также команда <code>/atel off</code>, README относит только к Pi: omp и Codex они не выключают. omp README пишет как запись тел родных событий, включая готовые сообщения и запросы с ответами провайдера. Codex README пишет как полезная нагрузка выбранных хуков или потока JSONL. Если агент запустил скрипт, atel README видит команду и её вывод и не видит каждый прочитанный скриптом файл и каждый сетевой запрос. Сам инструмент по записанным вызовам README не собирает и не запускает: это остаётся задачей человека или следующего агента. Настроенный адаптер README отдельно не считает доказательством, что запись уже шла. В корне через API contents есть <code>cmd/atel</code>, <code>internal/</code>, <code>go.mod</code>, <code>justfile</code>, <code>LICENSE</code> и <code>README.md</code>. В снимке язык Go, лицензия MIT, 74 звезды, push 14.12.2026, 16:51 МСК, репозиторий не архивный. Локально <code>go install</code> и <code>atel</code> не запускались.</p>
+
+    <h2>OXIL: Qwen4 на своём Metal</h2>
+    <p><a href="https://github.com/zach0028/oxil">zach0028/oxil</a> в описании API — низкоуровневый движок инференса языковых и визуально-языковых моделей на Rust и рукописном Metal для Apple Silicon. README уточняет стек: Rust и C++20 поверх <code>libmlx</code>, свои ядра Metal. Текущий объём README помечает как <code>v0.1</code> и собирает его вокруг гибридной архитектуры <code>Qwen4-35B-A3B</code>, с одним потоком на GPU и пулом горячих сессий <code>HotSessionPool</code>. В разделе архитектуры README связывает число слотов этого пула с объёмом общей памяти Mac. Поддержку других архитектур, в списке README это Qwen3, Llama и DeepSeek MLA, и непрерывный батчинг README относит к дорожной карте. Установка README даёт тремя путями: <code>brew install zach0028/oxil/oxil</code>, однострочный <code>install.sh</code> с проверкой SHA-256 архива релиза, либо сборка из исходников после <code>brew install mlx</code> командой <code>make install</code>. Rust 1.88 или новее README просит только для сборки из исходников. Система README — macOS 14 или новее на Apple Silicon. Для видео README указывает необязательный <code>ffmpeg</code>. Команды README: <code>oxil doctor</code>, <code>oxil setup</code>, <code>oxil models pull</code>, <code>oxil launch claude</code>, <code>oxil code</code>, <code>oxil ask</code>, <code>oxil-server</code>. В примере сервер слушает <code>127.0.0.1:8080</code> и отдаёт маршруты OpenAI и Anthropic, включая вызовы инструментов и картинку или видео. Поле homepage в снимке — null.</p>
+    <p>README публикует таблицы скорости, памяти и HumanEval для одной машины, Apple M1 Max 2021 года с 64 ГБ общей памяти. Этот выпуск эти цифры не переносит и скрипты <code>oxil bench</code>, <code>scripts/verify_quality.py</code> и <code>scripts/bench_thermal_soak.py</code> не запускал. Профили по объёму памяти README делит от 24 ГБ и выше. Для Mac меньше 24 ГБ README пишет, что модели 4B–14B запланированы на <code>v0.2</code>. Формат GGUF README в этом тексте не поддерживает. Сервер README описывает как процесс без исходящих вызовов. Проверка обновлений CLI по умолчанию README оставляет выключенной: её включает <code>oxil upgrade</code> или <code>oxil config set check_updates true</code>, и снова выключает <code>OXIL_NO_UPDATE_CHECK=1</code>, <code>DO_NOT_TRACK=1</code> или переменная <code>CI</code>. Локальные пути к картинке и видео README разрешает только с петлевого адреса, пока не передан <code>--allow-local-media</code>. В корне через API contents есть <code>Cargo.toml</code>, <code>crates/</code> с семью крейтами <code>oxil-backend</code>, <code>oxil-bench</code>, <code>oxil-cli</code>, <code>oxil-engine</code>, <code>oxil-kv</code>, <code>oxil-models</code> и <code>oxil-server</code>, а также <code>docs/</code>, <code>scripts/</code>, <code>Makefile</code>, <code>LICENSE</code> и <code>README.md</code>. Файл лицензии в снимке — Apache-2.0, это совпадает с ссылкой README на Apache-2.0. В снимке язык Rust, 37 звёзд, push 14.12.2026, 21:16 МСК, репозиторий не архивный. Локально <code>brew</code>, <code>make install</code> и <code>oxil-server</code> не запускались.</p>
+
+    <h2>Jarvis: одна заметка для нескольких ассистентов</h2>
+    <p><a href="https://github.com/sunnyhuihui/jarvis">sunnyhuihui/jarvis</a> в описании API — локальная память в Markdown для человека и его ИИ-агентов: граф знаний, ответ с выходом на исходную заметку и общий контекст для Codex, Claude и WorkBuddy по MCP. README описывает программу как локальную базу заметок с интерфейсом на упрощённом китайском, для macOS и Linux. Поиск, граф и ответ с цитатой README относит к работе без регистрации, без ключа API и без загрузки модели. Для установки README просит Python 3.11 или новее и wheel релиза <code>v0.7.4</code> с дополнительными наборами <code>mcp</code> и <code>crypto</code>. Отдельный запрос к API релизов GitHub в этот же вечер показал тег <code>v0.7.4</code>, опубликованный 2026-12-13T13:56:03Z, это 13.12.2026, 16:56 МСК, и два актива: <code>jarvis_local_kb-0.7.4-py3-none-any.whl</code> и <code>SHA256SUMS</code>. Команда <code>jarvis demo --open</code> README открывает <code>127.0.0.1:7731</code>. Свой каталог README запускает как <code>jarvis --vault "$HOME/Jarvis" serve --open</code>. Команды заметки: <code>remember</code>, <code>recall</code>, <code>import</code>. Подключение MCP README печатает командой <code>jarvis mcp --config</code> и само конфиг ассистента не переписывает. В таблице клиентов README: Codex, Claude Code, WorkBuddy и Claude Desktop. Права README делит на <code>read</code> по умолчанию, <code>suggest</code> для черновика на проверку и <code>capture</code> для прямой записи доверенным ассистентом. Сборку из исходников README связывает с uv, Node.js 24 и npm, потому что архив исходников не содержит собранную страницу. Поле homepage в снимке — пустая строка.</p>
+    <p>README пишет, что у локальной страницы нет входа по учётной записи, и просит не пробрасывать порт и не выставлять её в интернет. Markdown, обычный ZIP и история вопросов записываемой библиотеки README называет открытым текстом. Историю вопросов README хранит вне каталога библиотеки. Когда для ответа выбрана внешняя модель, вопрос и отобранные фрагменты README относит к данным, которые могут уйти с устройства, и отсылает к <code>SECURITY.md</code>. Поле <code>scope</code> README описывает как фильтр проекта: даже в режиме только чтения ассистент может снова и снова читать уже разрешённые заметки. Общие материалы README советует держать в отдельной библиотеке. Демонстрационные данные README очищает вместе с остановкой процесса по Ctrl+C. Предпросмотр приложения macOS README помечает как сборку из исходников без нотариального заверения Apple. В корне через API contents есть <code>jarvis/</code>, <code>web/</code>, <code>skills/</code>, <code>tests/</code>, <code>docs/</code>, <code>macos/</code>, <code>pyproject.toml</code>, <code>README.md</code>, <code>README.en.md</code> и <code>LICENSE</code>. Файл лицензии README называет MIT, это совпадает с полем снимка. В снимке язык Python, 53 звезды, push 13.12.2026, 17:16 МСК, репозиторий не архивный. Локально <code>pip</code>, <code>jarvis demo</code> и MCP не запускались.</p>
+
+    <h2>Kernix: панель Linux с предпросмотром операции</h2>
+    <p><a href="https://github.com/AlexHash847/kernix">AlexHash847/kernix</a> в описании API — своя веб-консоль Linux-сервера. В том же поле: живой обзор хоста и операции systemd, Docker и параметров ядра, которые проходят предпросмотр, корневой агент с подписью Ed25519 и журнал с цепочкой хешей. README рисует две части без кластера: браузер по HTTPS к плоскости управления на Go и SQLite, дальше подписанный конверт к агенту на Go с правами root, и уже агент говорит с Linux. README относит панель к владельцу VPS или домашнего сервера и к небольшой команде с несколькими машинами. Установщик README указывает для одного хоста на Ubuntu 24.04 или 26.04: <code>sudo ./deploy/install.sh</code>. Скрипт README описывает как сборку, установку юнитов, старт обеих служб и однократный показ пароля администратора. Страница после этого — <code>https://&lt;host&gt;:8080</code>, сертификат установщика README называет самоподписанным и просит свой сертификат, если панель смотрит наружу. Чужую машину README подключает командой <code>kernix-agent enroll</code>: агент слушает <code>:9443</code> со своим сертификатом, плоскость управления запоминает отпечаток SPKI и ключ Ed25519. В каталоге <code>deploy/</code> через API contents лежат <code>install.sh</code>, <code>install-agent.sh</code> и два файла юнитов systemd. Список того, что README считает уже работающим: обзор CPU, памяти, диска, сети, нагрузки, uptime и температуры, если её отдаёт оборудование; несколько серверов; старт, остановка и перезапуск юнитов systemd и их журнал; контейнеры Docker и проекты Docker Compose; история метрик от 15 минут до 7 суток; журнал операций; пароль, TOTP и три роли. Поле homepage в снимке — null.</p>
+    <p>Цепочку операции README описывает так: агент читает текущее состояние, строит предпросмотр и хеш, после подтверждения пересчитывает предпросмотр и при расхождении отказывается применять изменение, затем сверяет результат и пишет запись в журнал с цепочкой хешей. Откат README оставляет там, где он технически определён: старт и остановка юнита, включение и выключение автозапуска, старт и остановка контейнера, возврат прежнего параметра ядра. Перезапуск службы README из отката выводит: предыдущего процесса, к которому можно вернуться, уже нет. Веб-процесс README отделяет от shell: команды выполняет только агент и только для операций из фиксированного каталога с типизированными параметрами. Запрос к агенту README описывает как конверт Ed25519 с nonce и меткой времени. Сессии README называет cookie HttpOnly и SameSite=Strict, пароли — Argon2id. Этот выпуск <code>install.sh</code>, <code>make test</code> и <code>docker compose</code> не запускал и модель угроз из <code>docs/SECURITY-MODEL.md</code> не проверял. В статусе README версию 1.0 называет MVP на настоящих хостах и перечисляет пробелы: светлая тема ещё без интерфейса, сеть, диски и пользователи с группами только на чтение или их ещё нет, сводки по нескольким серверам, мониторинг GPU и SDK плагинов нет, хранилище — SQLite, переход на PostgreSQL README оставляет без адаптера. В корне через API contents есть <code>cmd/</code>, <code>internal/</code>, <code>web/</code>, <code>deploy/</code>, <code>docs/</code>, <code>Dockerfile</code>, <code>docker-compose.yml</code>, <code>Makefile</code>, <code>LICENSE</code> и <code>README.md</code>. Лицензия README — Apache-2.0, это совпадает с полем снимка. В снимке язык Go, 87 звёзд, push 13.12.2026, 08:55 МСК, репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, собирает четыре репозитория. На момент снимка ни один не был архивным, и поле <code>fork</code> у всех четырёх было false. atel — Go, MIT, 74 звезды, push 14.12.2026, 16:51 МСК: события Pi, omp и Codex в <code>.atel/events.sqlite</code> рядом с проектом, без редактуры секретов и с выключателями записи, которые README ограничивает Pi. OXIL — Rust, Apache-2.0, 37 звёзд, push 14.12.2026, 21:16 МСК: локальный сервер Qwen4 на Apple Silicon через libmlx и Metal, GGUF в README нет, другие архитектуры README относит к дорожной карте, таблицы скорости этот выпуск не переносит. Jarvis — Python, MIT, 53 звезды, push 13.12.2026, 17:16 МСК: заметки Markdown на macOS и Linux, MCP для Codex, Claude Code, WorkBuddy и Claude Desktop, локальная страница без входа. Kernix — Go, Apache-2.0, 87 звёзд, push 13.12.2026, 08:55 МСК: панель одного или нескольких Linux-хостов с предпросмотром операции и журналом, установщик README указывает Ubuntu 24.04 или 26.04, светлая тема и PostgreSQL в статусе README ещё впереди. Локально эти четыре репозитория не устанавливались и не запускались. Данные GitHub API на 14.12.2026, ~21:28 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 14.12.2026, ~21:28 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
