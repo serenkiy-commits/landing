@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Lumo Code, DroidPod, RustXNG и irodori-cpu, утро 14.12.2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор ProtonLumo/lumo-code, HyunSeob/droidpod, sahenjp/RustXNG и nyosegawa/irodori-cpu. Звёзды, лицензии и дата push сняты с GitHub 14 декабря 2026, ~06:26 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-14-morning-lumocode-droidpod-rustxng-irodori/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-14-morning-lumocode-droidpod-rustxng-irodori/">
+  <meta property="og:title" content="Lumo Code, DroidPod, RustXNG и irodori-cpu: утренний выпуск 14 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — утро 14.12.2026: приватный кодинг-агент, телефон как MCP-сервер, метапоиск для агентов и синтез речи на CPU",
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-14-morning-lumocode-droidpod-rustxng-irodori/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Lumo Code, DroidPod, RustXNG и irodori-cpu. Данные GitHub API на 14.12.2026, ~06:26 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 14.12.2026, ~06:26 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "14 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-14-morning-lumocode-droidpod-rustxng-irodori/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">14 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 14.12.2026, ~06:26 МСК</p>
+    <h1>GitHub Radar — утро 14.12.2026: приватный кодинг-агент, телефон как MCP-сервер, метапоиск для агентов и синтез речи на CPU</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/ProtonLumo/lumo-code">ProtonLumo/lumo-code</a> в описании API — Lumo Code, приватная среда для написания кода. <a href="https://github.com/HyunSeob/droidpod">HyunSeob/droidpod</a> в описании API отдаёт ИИ-агенту настоящий телефон: запасной Android становится удалённым MCP-сервером, один APK, без компьютера и без root. <a href="https://github.com/sahenjp/RustXNG">sahenjp/RustXNG</a> в описании API — свой метапоиск и подготовка опоры для ИИ-агентов, на основе SearXNG. <a href="https://github.com/nyosegawa/irodori-cpu">nyosegawa/irodori-cpu</a> в описании API — быстрый рантайм Irodori-TTS, который работает только на CPU и подходит для Muse. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 14.12.2026, ~06:26 МСК.</p>
+
+    <h2>Снимок на 14 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 14.12.2026, ~06:26 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 14.12.2026, ~06:26 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 14.12.2026, ~06:26 МСК</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/ProtonLumo/lumo-code">ProtonLumo/lumo-code</a></td>
+          <td>Приватная среда для написания кода</td>
+          <td>Rust</td>
+          <td>GPL-3.0</td>
+          <td>212</td>
+          <td>13.12.2026, 22:19 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/HyunSeob/droidpod">HyunSeob/droidpod</a></td>
+          <td>Запасной Android как удалённый MCP-сервер для агента: один APK, без компьютера и без root</td>
+          <td>Java</td>
+          <td>MIT</td>
+          <td>182</td>
+          <td>14.12.2026, 03:35 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/sahenjp/RustXNG">sahenjp/RustXNG</a></td>
+          <td>Свой метапоиск и подготовка опоры для ИИ-агентов, на основе SearXNG</td>
+          <td>Rust</td>
+          <td>AGPL-3.0</td>
+          <td>174</td>
+          <td>13.12.2026, 22:53 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/nyosegawa/irodori-cpu">nyosegawa/irodori-cpu</a></td>
+          <td>Быстрый рантайм Irodori-TTS только на CPU, в том числе для Muse</td>
+          <td>C++</td>
+          <td>Apache-2.0</td>
+          <td>157</td>
+          <td>13.12.2026, 21:38 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. Данные GitHub API на 14.12.2026, ~06:26 МСК. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». В поле <code>fork</code> у всех четырёх стоит false. Лицензия в снимке: lumo-code — GPL-3.0, имя GNU General Public License v3.0; droidpod — MIT, имя MIT License; RustXNG — AGPL-3.0, имя GNU Affero General Public License v3.0; irodori-cpu — Apache-2.0, имя Apache License 2.0. GPL-3.0 и AGPL-3.0 — копилефт: при распространении изменённой программы её исходный код отдают под той же лицензией. У AGPL-3.0 это относится и к тем, кто пользуется программой по сети. MIT и Apache-2.0 — разрешительные лицензии: в производной программе сохраняют уведомление об авторстве и текст лицензии. В Apache-2.0 есть патентная оговорка. Поле <code>language</code>: lumo-code и RustXNG — Rust, droidpod — Java, irodori-cpu — C++. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): lumo-code — 2026-12-13T19:19:02Z, это 13.12.2026, 22:19 МСК; droidpod — 2026-12-14T00:35:01Z, это 14.12.2026, 03:35 МСК; RustXNG — 2026-12-13T19:53:05Z, это 13.12.2026, 22:53 МСК; irodori-cpu — 2026-12-13T18:38:39Z, это 13.12.2026, 21:38 МСК. Дата создания в том же снимке: lumo-code — 2026-12-10T10:27:51Z, это 10.12.2026, 13:27 МСК; droidpod — 2026-12-10T03:10:12Z, это 10.12.2026, 06:10 МСК; RustXNG — 2026-12-13T09:01:28Z, это 13.12.2026, 12:01 МСК; irodori-cpu — 2026-12-12T05:28:48Z, это 12.12.2026, 08:28 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ поля description. Поле homepage: у lumo-code — пустая строка; у droidpod — <a href="https://hyunseob.github.io/droidpod/">hyunseob.github.io/droidpod</a>; у RustXNG и irodori-cpu — null.</p>
+
+    <h2>Lumo Code: приватный кодинг-агент в терминале</h2>
+    <p><a href="https://github.com/ProtonLumo/lumo-code">ProtonLumo/lumo-code</a> в описании API — Lumo Code, приватная среда для написания кода. README называет его кодинг-агентом для терминала на Proton Lumo: он читает код, правит файлы и запускает команды, а рискованное действие сначала спрашивает. README пишет, что запросы шифруются на машине для серверов инференса Lumo, эти серверы не ведут журналов, а <code>lumo login</code> сохраняет сессию в аккаунт Lumo с шифрованием нулевого доступа. Команда <code>/privacy on</code> в README подменяет почту, телефоны, карты, ключи и заданные слова заглушками до того, как запрос уйдёт с компьютера. Сочетание ctrl+r README отводит под разбор правок сессии. Команда <code>lumo verify</code> проверяет цепочку хешей и подпись сессии. README также описывает MCP-серверы, скиллы, хуки и плагины и работу с любым эндпоинтом, совместимым с OpenAI. Установка в README: скрипт с <code>lumo.protondownload.com</code> для macOS и Linux, формула <code>brew install protonlumo/tap/lumo</code> и PowerShell-скрипт для Windows. README отдельно пишет, что короткое имя <code>lumo</code> в Homebrew — это cask настольного приложения. Обновление в README — <code>lumo update</code>. Первый запуск <code>lumo</code> входит через аккаунт Proton в браузере. Для скриптов README даёт ключ <code>lumo keys create</code> и переменную <code>LUMO_API_KEY</code>. Агент в README читает и пишет только внутри каталога проекта: запуск из корня или флаг <code>-C</code>. Поле homepage в снимке — пустая строка.</p>
+    <p>Сборку из этого репозитория README в разделе Building from source называет пока невозможной: нужны крейты внутреннего реестра Proton (<code>spedri</code>, <code>proton-foundation-search</code> и криптокрейты Proton), до которых снаружи не достучаться. До их публикации README оставляет установку готового релиза. Список каталога <code>crates/</code> через API contents в это утро: <code>lumo-account</code>, <code>lumo-auth</code>, <code>lumo-cli</code>, <code>lumo-connectors</code>, <code>lumo-core</code>, <code>lumo-crypto</code>, <code>lumo-llm</code>, <code>lumo-mcp</code>, <code>lumo-telemetry</code>, <code>lumo-tools</code>, <code>lumo-trace</code>, <code>lumo-tui</code>. В корне того же списка есть <code>Cargo.toml</code>, <code>install.sh</code>, <code>install.ps1</code>, <code>flake.nix</code> и каталог <code>docs/</code>. В снимке язык Rust, лицензия GPL-3.0, 212 звёзд, push 13.12.2026, 22:19 МСК, репозиторий не архивный. Локально установщик и <code>lumo</code> не запускались.</p>
+
+    <h2>DroidPod: запасной Android как MCP-сервер</h2>
+    <p><a href="https://github.com/HyunSeob/droidpod">HyunSeob/droidpod</a> в описании API отдаёт ИИ-агенту настоящий телефон: запасной Android становится удалённым MCP-сервером, один APK, без компьютера и без root. README уточняет: агент открывает обычные приложения, читает экран и отвечает на уведомления. Сервер MCP README помещает на сам телефон, чтобы компьютер можно было выключить, а телефон оставить в Wi-Fi. Схема в README: клиент ходит по HTTPS с OAuth 2.0 через Public Funnel или Tailnet Only, на телефоне встроенный сервер на Go принимает Tailscale, TLS, OAuth и MCP, а службы Android читают экран, нажимают, печатают и смотрят уведомления. Быстрый старт README: запасной телефон arm64 с Android 9 или новее, аккаунт Tailscale и клиент удалённого MCP по Streamable HTTP с OAuth. APK README предлагает снять с последнего релиза или со страницы установки. Дальше README просит выдать уведомления, Accessibility и доступ к уведомлениям, исключить приложение из оптимизации батареи, войти в Tailscale и дождаться статуса LIVE. Код сопряжения из шести цифр README просит вводить только на странице согласия DroidPod по тому же HTTPS-хосту, что и MCP URL, и не вставлять его в чат. Проверку связи README сводит к вызову <code>phone_status</code>. Поле homepage — <a href="https://hyunseob.github.io/droidpod/">hyunseob.github.io/droidpod</a>.</p>
+    <p>README помечает выпуск как ранний и пишет, что проверка на устройстве пока покрывает один POCO X3 Pro с Android 17. В том же разделе безопасности README советует отдельный телефон: агент с правом управления читает сообщения, работает в приложениях и отправляет ответы. Read-only в README включает экраны и уведомления, control добавляет нажатия, ввод и отправку. Public Funnel README называет режимом по умолчанию и открытым в интернет адресом. Tailnet Only ограничивает доступ тейлнетом. Оба режима README оставляют за OAuth. Кнопки Pause и Revoke All README описывает как остановку запросов и отзыв клиентов. Sensitive App Guard README по умолчанию закрывает известные банковские приложения, приложения входа и менеджеры паролей и прямо пишет, что банковский сайт в браузере он не узнает. Таблица документации README отсылает к <code>docs/tools.md</code> и называет там 13 инструментов. Этот выпуск файл не пересчитывал. Ограничения README: телефон сам DroidPod не разблокирует, скриншоты просят Android 11 или новее, версии ниже 17 не проверены, повторной доставки вебхука нет. В корне через API contents есть <code>android-app/</code>, <code>tsfunnel/</code>, <code>SKILL.md</code>, <code>server.json</code> и <code>LICENSE</code>. README пишет, что внутри лежит Tailscale под BSD-3-Clause и что проект не связан с Tailscale. В снимке язык Java, лицензия MIT, 182 звезды, push 14.12.2026, 03:35 МСК, репозиторий не архивный. Локально APK не ставился.</p>
+
+    <h2>RustXNG: метапоиск и выжимка страниц для агентов</h2>
+    <p><a href="https://github.com/sahenjp/RustXNG">sahenjp/RustXNG</a> в описании API — свой метапоиск и подготовка опоры для ИИ-агентов, на основе SearXNG. README описывает один бинарник на Rust: он склеивает ответы независимых поисковых провайдеров в один список, затем скачивает страницу и отдаёт её структурированным текстом. Внешний индекс для старта README не требует. Локальный индекс выбранных сайтов — по желанию, на Tantivy, плюс импорт дампа Википедии. HTTP-пути в README: <code>/search</code>, <code>/scrape</code>, <code>/crawl</code>, <code>/map</code>, <code>/extract</code>, <code>/healthz</code>, <code>/readyz</code>, <code>/stats</code>, <code>/metrics</code> и <code>POST /mcp</code>. Инструменты MCP README называет только для чтения: <code>search</code>, <code>read_page</code> и <code>scrape_page</code>, по stdio (<code>rustxng mcp</code>) или по Streamable HTTP. README пишет, что MCP не читает произвольный адрес: страница должна прийти из поиска той же сессии, а текст страницы надо считать чужими данными. Запросы к непубличным адресам и учёт robots.txt README относит к каждой загрузке и каждому редиректу. Профили в README: <code>standard</code> по умолчанию, <code>clean</code> только по локальным индексам, <code>full</code> с дополнительными HTML-провайдерами и Exa Search, если задан <code>EXA_API_KEY</code>. Сборку из исходников README связывает с Rust 1.89 или новее и компилятором C. Строка Cargo в README ставит тег <code>v0.40.1</code> из <code>https://github.com/sahenjp/rustxng.git</code>. Запрос API <code>repos/sahenjp/rustxng</code> в это утро вернул тот же <code>full_name</code>, что и снимок: <code>sahenjp/RustXNG</code>. Контейнер README запускает так: <code>docker run --rm -p 127.0.0.1:29483:29483 -e SEARXNG_PORT=29483 ghcr.io/sahenjp/rustxng:latest --bind 0.0.0.0 --port 29483</code>. По умолчанию README связывает сервис с loopback. Поле homepage в снимке — null.</p>
+    <p>Файл лицензии README называет AGPL-3.0-or-later. Поле <code>license.spdx_id</code> снимка — AGPL-3.0. README пишет, что лицензия кода не даёт права собирать и раздавать данные внешних поисковых провайдеров, а профиль full не отменяет условия этих провайдеров. Цифры качества поиска README относит к записи одного сопровождающего на одной машине и одной сети и просит воспроизвести их по <code>docs/BENCHMARK.md</code> до того, как на них опираться. Этот выпуск эти цифры не переносит. В корне через API contents есть <code>src/</code>, <code>tests/</code>, <code>fuzz/</code>, <code>bench/</code>, <code>Dockerfile</code>, <code>settings.toml</code>, <code>NOTICE</code> и <code>LICENSE</code>. В снимке язык Rust, 174 звезды, push 13.12.2026, 22:53 МСК, репозиторий не архивный. Локально <code>cargo install</code>, контейнер и поиск не запускались.</p>
+
+    <h2>irodori-cpu: синтез японской речи на CPU</h2>
+    <p><a href="https://github.com/nyosegawa/irodori-cpu">nyosegawa/irodori-cpu</a> в описании API — быстрый рантайм Irodori-TTS, который работает только на CPU и подходит для Muse. Английский README уточняет модели: v5-Small и v5-Small-MF проекта Irodori-TTS, японский синтез речи на компьютере без GPU. Голос README берёт из опорной записи или, для v5-Small, из словесного описания голоса и манеры. Команды README: <code>pull</code>, <code>voice</code>, <code>say</code>, <code>worker</code> и <code>update</code>. Пример <code>irodori-cpu pull irodori-tts-v5-mf</code> README помечает загрузкой модели около 1,7 ГБ. <code>voice</code> собирает файл <code>.voice.gguf</code> из WAVE. <code>say</code> пишет WAVE. <code>worker</code> говорит JSON Lines в том же виде, что <code>speech worker</code> у speech.cpp, и делит с ним файлы голосов. Продолжения предыдущей фразы и потоковой отдачи README не обещает: один запрос делает до 60 секунд звука, длинный текст скилл <code>read-aloud.py</code> читает по предложениям в один файл. Установка README для x86-64 Linux с glibc 2.34 или новее — скрипт <code>install.sh</code> из этого репозитория, бинарник оказывается в <code>~/.local/bin/irodori-cpu</code>. README пишет, что релизы подписаны и <code>irodori-cpu update</code> меняет установленную копию только если подпись сходится. Сборка из исходников в README: <code>cmake -B build &amp;&amp; cmake --build build -j</code>, CMake и компилятор C++17. Поле homepage в снимке — null.</p>
+    <p>Для Muse README предлагает отдать агенту адрес репозитория и текст. Готовые голоса и звук README кладёт в <code>/home/hatch/irodori/</code>, чтобы замена виртуальной машины их не стёрла. Таблица моделей в английском README: <code>irodori-tts-v5-mf</code> без словесного описания голоса и <code>irodori-tts-v5</code> с ним. Имя без суффикса берёт файл Q8_0, суффикс <code>:f16</code> берёт F16. Раздел точности и скорости README датирует свои замеры 11 и 13 декабря 2026 и сравнивает точности <code>f32</code>, <code>bf16</code> и <code>int8</code>. Этот выпуск замеры не повторял. Список каталога <code>skills/</code> через API contents в это утро: <code>docs</code>, <code>irodori-cpu</code>, <code>release</code>, <code>speed-up</code>. README просит агента читать <code>skills/irodori-cpu/SKILL.md</code>. Код README отдаёт под Apache-2.0, это совпадает с полем лицензии снимка. Файлы моделей README описывает как конвертации speech.cpp и относит веса Irodori-TTS и кодека к MIT. Там же README переносит ограничение карточек моделей: чужой голос без согласия и речь, чтобы ввести в заблуждение, запрещены. В снимке язык C++, 157 звёзд, push 13.12.2026, 21:38 МСК, репозиторий не архивный. Локально <code>install.sh</code>, <code>cmake</code> и синтез не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает четыре репозитория. На момент снимка ни один не был архивным, и поле <code>fork</code> у всех четырёх было false. lumo-code — Rust, GPL-3.0, 212 звёзд, push 13.12.2026, 22:19 МСК: описание говорит о приватной среде для кода, README описывает терминального агента, установку релиза и прямо пишет, что собрать проект из этого репозитория пока нельзя. droidpod — Java, MIT, 182 звезды, push 14.12.2026, 03:35 МСК: запасной Android как MCP-сервер без root, сопряжение через Tailscale и OAuth, в README отдельно разобраны Pause, Revoke All и границы Sensitive App Guard. RustXNG — Rust, AGPL-3.0, 174 звезды, push 13.12.2026, 22:53 МСК: один бинарник метапоиска, выжимки страниц и MCP только на чтение, README просит не принимать цифры качества поиска без повторения бенчмарка. irodori-cpu — C++, Apache-2.0, 157 звёзд, push 13.12.2026, 21:38 МСК: синтез японской речи Irodori-TTS v5 на CPU одним бинарником, со скиллом для агента и ограничениями карточек моделей. Локально эти четыре репозитория не устанавливались и не запускались. Данные GitHub API на 14.12.2026, ~06:26 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 14.12.2026, ~06:26 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
