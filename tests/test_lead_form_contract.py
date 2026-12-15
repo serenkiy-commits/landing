@@ -7,14 +7,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = (ROOT / "index.html").read_text(encoding="utf-8")
 CLUSTER_JS = (ROOT / "uslugi" / "assets" / "cluster.js").read_text(encoding="utf-8")
+RKO_INDEX = (ROOT / "rko" / "index.html").read_text(encoding="utf-8")
 SERVICE_PAGES = sorted((ROOT / "uslugi").glob("*/index.html"))
 
 
 class LeadFormContractTests(unittest.TestCase):
     def test_primary_and_fallback_endpoints_are_configured(self) -> None:
-        for source in (INDEX, CLUSTER_JS):
-            self.assertIn("https://n8n.82-38-69-40.sslip.io/webhook/lead-form", source)
-            self.assertIn("https://n8n.snezhko.store/webhook/lead-form", source)
+        for source in (INDEX, CLUSTER_JS, RKO_INDEX):
+            self.assertIn("https://wb.snezhko.ru/webhook/lead-form", source)
+            self.assertNotIn("https://n8n.82-38-69-40.sslip.io/webhook/lead-form", source)
+            self.assertNotIn("https://n8n.snezhko.store/webhook/lead-form", source)
 
     def test_success_requires_telegram_confirmation(self) -> None:
         for source in (INDEX, CLUSTER_JS):

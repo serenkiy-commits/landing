@@ -10,8 +10,7 @@ addEventListener('scroll',updateScroll,{passive:true});
 updateScroll();
 if(topButton) topButton.addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
 const LEAD_ENDPOINTS=[
-  'https://n8n.82-38-69-40.sslip.io/webhook/lead-form',
-  'https://n8n.snezhko.store/webhook/lead-form'
+  'https://wb.snezhko.ru/webhook/lead-form'
 ];
 const sendLead=async payload=>{
   let lastError;
