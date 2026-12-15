@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Cloud Lab, Opensky, charbaby и Fish Realtime, утро 15.12.2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор lovisdotio/cloud-lab, saadkamal/opensky, directed-games/charbaby и fishaudio/fish-realtime. Звёзды, лицензии и дата push сняты с GitHub 15 декабря 2026, ~06:28 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-15-morning-cloudlab-opensky-charbaby-fishrealtime/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-15-morning-cloudlab-opensky-charbaby-fishrealtime/">
+  <meta property="og:title" content="Cloud Lab, Opensky, charbaby и Fish Realtime: утренний выпуск 15 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — утро 15.12.2026: объёмные облака в WebGL 2, управление столом голосом, локальный 3D-персонаж по фото и открытый речевой агент",
+        "datePublished": "2026-12-15",
+        "dateModified": "2026-12-15",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-15-morning-cloudlab-opensky-charbaby-fishrealtime/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Cloud Lab, Opensky, charbaby и Fish Realtime. Данные GitHub API на 15.12.2026, ~06:28 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 15.12.2026, ~06:28 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "15 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-15-morning-cloudlab-opensky-charbaby-fishrealtime/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">15 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 15.12.2026, ~06:28 МСК</p>
+    <h1>GitHub Radar — утро 15.12.2026: объёмные облака в WebGL 2, управление столом голосом, локальный 3D-персонаж по фото и открытый речевой агент</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/lovisdotio/cloud-lab">lovisdotio/cloud-lab</a> в описании API — объёмные облака в WebGL 2: форма по seed, анимация воздушного потока и освещение в реальном времени. <a href="https://github.com/saadkamal/opensky">saadkamal/opensky</a> в описании API — экспериментальная открытая альтернатива OpenAI Skydive для macOS, Windows и Linux: рабочий стол управляется голосом или текстом, автор пишет, что собрал Opensky с GPT-6.3 Astra в Codex. <a href="https://github.com/directed-games/charbaby">directed-games/charbaby</a> в описании API — локальный headless-движок, который по фото собирает реалистичного 3D-персонажа для Three.js/WebGPU, Blender и Unreal. <a href="https://github.com/fishaudio/fish-realtime">fishaudio/fish-realtime</a> в описании API — открытый speech-to-speech, в поле description стоит формулировка SOTA Open Source S2S. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 15.12.2026, ~06:28 МСК.</p>
+
+    <h2>Снимок на 15 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 15.12.2026, ~06:28 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 15.12.2026, ~06:28 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 15.12.2026, ~06:28 МСК</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/lovisdotio/cloud-lab">lovisdotio/cloud-lab</a></td>
+          <td>Объёмные облака в WebGL 2: форма по seed, анимация потока и освещение в реальном времени</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>682</td>
+          <td>14.12.2026, 22:06 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/saadkamal/opensky">saadkamal/opensky</a></td>
+          <td>Эксперимент: управление рабочим столом голосом или текстом на macOS, Windows и Linux</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>74</td>
+          <td>15.12.2026, 06:16 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/directed-games/charbaby">directed-games/charbaby</a></td>
+          <td>Локальный headless-движок: фото в ригованного 3D-персонажа для Three.js, Blender и Unreal</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>62</td>
+          <td>14.12.2026, 22:02 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/fishaudio/fish-realtime">fishaudio/fish-realtime</a></td>
+          <td>Открытый speech-to-speech; в описании API — SOTA Open Source S2S</td>
+          <td>Python</td>
+          <td>NOASSERTION</td>
+          <td>58</td>
+          <td>14.12.2026, 23:19 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. Данные GitHub API на 15.12.2026, ~06:28 МСК. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». В поле <code>fork</code> у всех четырёх стоит false. Лицензия в снимке: cloud-lab, opensky и charbaby — MIT, имя MIT License; fish-realtime — <code>license.spdx_id</code> NOASSERTION, <code>license.name</code> Other, <code>license.key</code> other. MIT — разрешительная лицензия: в производной программе сохраняют уведомление об авторстве и текст лицензии. У fish-realtime SPDX в API не задан: текст условий лежит в файле LICENSE репозитория, это Fish Audio Community License, Version 1.1. Поле <code>language</code>: cloud-lab и opensky — JavaScript, charbaby и fish-realtime — Python. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): cloud-lab — 2026-12-14T19:06:23Z, это 14.12.2026, 22:06 МСК; opensky — 2026-12-15T03:16:56Z, это 15.12.2026, 06:16 МСК; charbaby — 2026-12-14T19:02:00Z, это 14.12.2026, 22:02 МСК; fish-realtime — 2026-12-14T20:19:39Z, это 14.12.2026, 23:19 МСК. Дата создания в том же снимке: cloud-lab — 2026-12-12T17:49:42Z, это 12.12.2026, 20:49 МСК; opensky — 2026-12-14T22:23:08Z, это 15.12.2026, 01:23 МСК; charbaby — 2026-12-14T19:01:49Z, это 14.12.2026, 22:01 МСК; fish-realtime — 2026-12-14T05:59:25Z, это 14.12.2026, 08:59 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ поля description. Поле homepage: у cloud-lab — <a href="https://cloud-lab-lovis.vercel.app">cloud-lab-lovis.vercel.app</a>; у opensky — <a href="https://saadkamal.github.io/opensky/">saadkamal.github.io/opensky</a>; у charbaby и fish-realtime — null.</p>
+
+    <h2>Cloud Lab: объёмные облака в WebGL 2</h2>
+    <p><a href="https://github.com/lovisdotio/cloud-lab">lovisdotio/cloud-lab</a> в описании API рисует объёмные облака в WebGL 2: форма задаётся seed, воздушный поток анимирован, освещение считается в реальном времени. README предлагает скопировать каталог <code>engine/</code> в статический сайт и раздавать его по HTTP: отдельной сборки и пакетов на запуске README не требует. Пример на странице импортирует <code>createCloudRenderer</code>, <code>scene</code> и <code>frame</code> из <code>./engine/index.mjs</code>, собирает сцену <code>scene({ cloud: 'cumulus', lighting: 'gold', seed: 18 })</code> и в каждом кадре вызывает <code>renderer.draw</code> со временем в секундах. README пишет, что контекст холста принадлежит рендереру, а время и камера — вызывающему коду, и просит вызвать <code>renderer.dispose()</code>, когда сцена больше не нужна. Для чужого рендера README советует отдать отдельный холст как текстуру: на выходе уже есть tone mapping. Облака README описывает как движущиеся и при неподвижной камере: в <code>renderer.draw</code> передают время и настраивают <code>wind</code>, <code>shear</code>, <code>lift</code> и <code>swirl</code>. README говорит о восьми семействах формы и семи схемах света и пишет, что форма не зависит от света. Поле homepage — <a href="https://cloud-lab-lovis.vercel.app">cloud-lab-lovis.vercel.app</a>. Ссылки README на полёт и ролик ведут на тот же хост с параметрами <code>experience=tide&amp;cinema=1</code> и <code>film=1</code>.</p>
+    <p>Файл <code>engine/library.mjs</code>, прочитанный через API contents в это утро, задаёт восемь ключей облаков: <code>cumulus</code>, <code>cumulonimbus</code>, <code>cirrus</code>, <code>lenticular</code>, <code>mammatus</code>, <code>stratocumulus</code>, <code>supercell</code>, <code>sea</code> (отображаемое имя Sea of clouds). Семь схем света в том же файле: <code>alpine</code> (High altitude), <code>silver</code> (Silver lining), <code>dawn</code> (Pastel dawn), <code>gold</code> (Golden hour), <code>ember</code> (Afterglow), <code>storm</code> (Storm light), <code>moon</code> (Moonlight). Комментарий в начале файла пишет, что расстояния заданы в километрах. Объект <code>defaults</code> совпадает с примером README: облако <code>cumulus</code>, свет <code>gold</code>, seed 18. <code>engine/index.mjs</code> реэкспортирует <code>clouds</code>, <code>lighting</code>, <code>scene</code>, <code>frame</code>, <code>direction</code>, <code>orbit</code> и <code>defaults</code> и объявляет <code>export async function createCloudRenderer(canvas)</code>. Таблица кадра в README называет пять стадий: каркас из эллипсоидов по seed в поле 112 × 80 × 112, эрозия семейством функций и тайловым 3D-шумом в объёме 160 × 112 × 160, кэш видимости 96 × 72 × 96, марш луча с локальным ослаблением, рассеянием вперёд и диффузным светом, затем воздушные лучи, накопление по времени, tone mapping, bloom и зерно. Константа <code>grid</code> в <code>engine/forms.mjs</code> равна <code>[112, 80, 112]</code>, это размер каркаса из README. README пишет, что решателя жидкости нет: движение — это поле координат, которое меняется со временем. Разрезы README включает флагами <code>sky.pass</code> и <code>sky.slice</code>. Локальный просмотр примера README сводит к <code>python3 -m http.server 8765 --bind 127.0.0.1</code> и адресу <code>http://127.0.0.1:8765/examples/</code>. Проверку геометрии и камеры README отдаёт команде <code>node --test tests/*.test.mjs</code>. Список <code>engine/</code> через API contents: <code>README.md</code>, <code>bake.glsl</code>, <code>cells.dat</code>, <code>forms.mjs</code>, <code>index.mjs</code>, <code>library.mjs</code>, <code>noise.mjs</code>, <code>samples.mjs</code>, <code>trace.glsl</code>, <code>volume.glsl</code>. В <code>examples/</code> — <code>camera.mjs</code>, <code>experiences.mjs</code>, <code>index.html</code>. В <code>tests/</code> — <code>engine.test.mjs</code>, <code>stability.html</code>, <code>stability.mjs</code>. <code>package.json</code> называет пакет <code>cloud-lab</code> версии 1.0.0, лицензия MIT, <code>private: true</code>, <code>type: module</code>, экспорт <code>./engine/index.mjs</code>, скрипт <code>test</code> совпадает с командой из README. В снимке язык JavaScript, лицензия MIT, 682 звезды, push 14.12.2026, 22:06 МСК, репозиторий не архивный. Локально сервер, тесты и страница на Vercel не запускались.</p>
+
+    <h2>Opensky: рабочий стол голосом или текстом</h2>
+    <p><a href="https://github.com/saadkamal/opensky">saadkamal/opensky</a> в описании API — экспериментальная открытая альтернатива OpenAI Skydive для macOS, Windows и Linux. Управление столом идёт голосом или текстом. Та же строка description говорит, что автор собрал Opensky с GPT-6.3 Astra в Codex. README уточняет действия: открыть приложение, нажать, напечатать, работать через окна. Раздел Download указывает выпуск 0.6.0 и отдельные файлы для macOS Apple Silicon, Windows x64 и Linux x64. Запрос API <code>repos/saadkamal/opensky/releases</code> в это утро вернул тег <code>v0.6.0</code>: не черновик и не prerelease, <code>published_at</code> — 2026-12-15T01:12:57Z, это 15.12.2026, 04:12 МСК. В списке ассетов этого тега: <code>Opensky-0.6.0-mac-arm64.dmg</code>, <code>Opensky-0.6.0-mac-arm64.zip</code>, <code>Opensky-0.6.0-win-x64-Setup.exe</code>, <code>Opensky-0.6.0-win-x64.zip</code>, <code>Opensky-0.6.0-linux-x64.tar.gz</code> и <code>SHA256SUMS</code>. Тот же ответ содержит более ранние теги <code>v0.5.0</code> (2026-12-14T23:52:50Z, это 15.12.2026, 02:52 МСК) и <code>v0.4.0</code> (2026-12-14T23:25:39Z, это 15.12.2026, 02:25 МСК). README пишет, что сборки Mac и Windows подписаны, а приложение и образ диска для Mac прошли нотаризацию Apple. Этот выпуск подписи не проверял. Быстрый старт README без ключа: выбрать Skip for now, набрать <code>label Hello</code> и нажать Enter. Для голоса и вопросов про экран README ведёт в Connection: по умолчанию Gemini 4 Live, если есть ключ Google AI Studio, либо уже настроенный провайдер, либо вход ChatGPT через Codex. Сочетание показа панели в README — Ctrl+Space. Блок SECURITY в README прямо пишет: Gemini Live и MiniCPM Live передают микрофон и основной экран, даже когда человек молчит; MiniCPM обрабатывает их локально. Поле homepage — <a href="https://saadkamal.github.io/opensky/">saadkamal.github.io/opensky</a>.</p>
+    <p>Локальные команды README вводит в ту же панель, без модели: <code>open calculator</code>, <code>scroll down</code>, <code>click</code>, <code>type Hello</code>, <code>press primary+a</code>, <code>label</code>, <code>screenshot</code>, <code>record 3</code>. Сборку из исходников README связывает с Node.js 24 и npm: <code>npm ci</code>, затем <code>npm start</code>. В <code>package.json</code>, прочитанном через API, имя <code>opensky</code>, версия 0.6.0, скрипт <code>start</code> запускает <code>node scripts/start.js</code>, <code>check</code> гоняет Prettier и <code>node --test</code>, <code>smoke</code> поднимает изолированный графический прогон, <code>pack</code> и <code>dist</code> вызывают <code>electron-builder</code>. Замеры скорости README относит к своим прогонам и просит повторить их по <code>docs/latency.md</code>. Среди цифр README: медиана 0,83 с до соединения и 1,31 с от конца речи до первого запроса действия у Gemini 4 Live через Google AI Studio; 369 мс и повтор 309 мс на команду Scroll down у локальной модели на M3 Max с 48 ГБ; медиана 7,7 мс у команды <code>label</code> по 20 запускам на Apple Silicon при уже открытой панели. Таблицу стоимости README считает при допущении 30 шестисекундных голосовых команд в час и отсылает к <code>docs/costs.md</code>. Этот выпуск замеры и суммы не повторял. В корне через API contents есть <code>app/</code>, <code>test/</code>, <code>scripts/</code>, <code>packaging/</code>, <code>docs/</code>, <code>demo/</code>, <code>SECURITY.md</code>, <code>CONTRIBUTING.md</code> и <code>package-lock.json</code>. В снимке язык JavaScript, лицензия MIT, 74 звезды, push 15.12.2026, 06:16 МСК, репозиторий не архивный. Локально установщик, <code>npm start</code> и <code>npm run check</code> не запускались.</p>
+
+    <h2>charbaby: фото в локального 3D-персонажа</h2>
+    <p><a href="https://github.com/directed-games/charbaby">directed-games/charbaby</a> в описании API — локальный headless-движок: набор фото становится ригованным текстурированным 3D-персонажем для Three.js/WebGPU, Blender/Cycles, Unreal и Directed Workbench. README в абзаце Where it stands называет проект незаконченным: большая часть стадий дописана как инженерная работа, независимой человеческой визуальной приёмки ещё не было, а история до текущего снимка дерева не опубликована. Требования README: Python 3.12 или новее, Blender, против которого шла разработка, — 5.3, NVIDIA GPU с CUDA для подгонки лица и Marigold, по желанию Rust-тулчейн для <code>charbaby_core</code>. Без Rust README оставляет запасной путь на NumPy. Команды установки в README даны для PowerShell на Windows 11: <code>python -m venv .venv</code>, затем <code>python -m pip install -e ".[dev,gpu]"</code>. Файл <code>pyproject.toml</code>, прочитанный через API, подтверждает имя <code>charbaby</code>, версию 0.1.0, <code>requires-python = "&gt;=3.12"</code>, лицензию MIT и точки входа <code>charbaby = charbaby.cli:app</code> и <code>charbaby-mcp = charbaby.mcp_server:main</code>. Зависимость <code>mcp&gt;=1.0</code> стоит в основных, PyTorch и MediaPipe — в extra <code>gpu</code>, pytest и Ruff — в extra <code>dev</code>. Проверка машины в README — <code>charbaby doctor</code>, JSON-отчёт. Первый персонаж README собирает так: <code>charbaby init out/demo path/to/refs --name demo</code>, <code>charbaby build out/demo --from ingest --to eval --pipe deterministic</code>, <code>charbaby deliver out/demo</code>. Имена файлов видов README просит задавать явно: <code>front.png</code>, <code>three_quarter_left.png</code>, <code>profile_left.png</code>, <code>back.png</code>. Труба <code>deterministic</code> включает <code>torch.use_deterministic_algorithms</code>. Труба <code>standard</code> в README — незасеянная CUDA-оптимизация, у повторной сборки README указывает разброс до ~2,6 мм. Для агента README описывает MCP-сервер <code>charbaby-mcp</code> и скилл <code>skills/charbaby-director/SKILL.md</code>: три контрольные точки (лицо, кожа и глаза, волосы), каждую закрывает человек. Поле homepage в снимке — null.</p>
+    <p>Стадии README нумерует с нуля. <code>ingest</code> снимает ориентиры MediaPipe (478 точек, лицензию MediaPipe README относит к Apache-2.0), сегментацию и карты Marigold. <code>base</code> держит квадовую топологию, скелет на 53 кости и 67 лицевых морфов (52 ARKit и 15 визем). В комплекте адаптеры <code>mpfb2_hd_v1</code> и <code>vitruvian_cc0_v1</code>; ассеты Vitruvian README кладёт в <code>.cache/vitruvian_cc0/</code> и пишет, что этой папки в репозитории нет. <code>fit_face</code> — дифференцируемая подгонка PyTorch и перенос деформации Sumner и Popović на все 67 морфов. <code>skin</code> печёт PBR в 4K. <code>hair</code> описывает 2 048 направляющих B-spline и до 125 тысяч прядей в кодеке <code>.cbhair</code> v3. <code>deliver</code> пишет GLB, FBX и USD. Раздел Licence README отдаёт собственный код под MIT и отдельно пишет, что Blender, MPFB2, MediaPipe, Marigold и базовые меши сохраняют свои лицензии в <code>LICENSES.md</code>. Часть записей README помечает как «confirm upstream». Четыре куска волос в репозиторий не вошли: prior rectified-flow для скальпа, экспортёр groom Alembic для Unreal, CUDA-ядро тайлового растеризатора и старые шаблоны скальпа. Вызов удержанного кода README связывает с исключением <code>WithheldFromPublicRelease</code>. Проверки README: <code>python -m pytest tests/unit/ -m "not gpu"</code>, <code>python eval/check_thresholds.py</code>, <code>ruff check src tests</code>. Список <code>skills/</code> через API contents: каталог <code>charbaby-director</code>. В корне того же списка есть <code>src/</code>, <code>rust/</code>, <code>blender/</code>, <code>web/</code>, <code>tests/</code>, <code>eval/</code>, <code>assets/</code>, <code>pyproject.toml</code>, <code>LICENSES.md</code> и <code>docs/</code>. Среди файлов <code>docs/</code> — <code>ROADMAP.md</code> и <code>hair_license_provenance.md</code>. В снимке язык Python, лицензия MIT, 62 звезды, push 14.12.2026, 22:02 МСК, на 11 секунд позже <code>created_at</code> 14.12.2026, 22:01 МСК. Репозиторий не архивный. Локально venv, Blender, <code>charbaby doctor</code> и сборка персонажа не запускались.</p>
+
+    <h2>Fish Realtime: открытые модели речевого агента</h2>
+    <p><a href="https://github.com/fishaudio/fish-realtime">fishaudio/fish-realtime</a> в описании API — строка SOTA Open Source S2S. README называет репозиторий открытыми весами Fish Audio для речевого агента в реальном времени: рассуждение по звуку, потоковое определение конца реплики и технические отчёты. Таблица моделей в README: Realtime1-Mini — речь на входе, текст на выходе, размер 35B-A3B при 3B активных параметров и каузальный энкодер, веса в коллекции Hugging Face; Realtime1-Mini-ATD — многоязычное определение хода каждые 320 мс, основа 4B и каузальный энкодер 0,6B. README пишет, что день выхода поддержан в vLLM-Omni и SGLang-Omni. Каталог <code>realtime/</code> README описывает как небольшой сервер: открытый детектор хода, Thinker и S2-Pro говорят по протоколу OpenAI Realtime. README отдельно предупреждает, что размещённый API на fish.ai и fish.audio этот сервер не использует: там слой речи — Fish Audio Live 3, а не обычный TTS. Для своего сервера README отсылает к Fish Speech. Поле homepage в снимке — null. Ссылки на сайт, демо и карточки Hugging Face в README есть, в поле homepage API их нет. Список <code>docs/</code> через API contents: <code>Fish_Audio_Realtime1_Mini_Technical_Report.pdf</code> и <code>Fish_Audio_ATD_Technical_Report.pdf</code>. Этот выпуск PDF не разбирал. Свёрнутый блок бенчмарков в README датирует сводку Artificial Analysis Speech-to-Speech v2.1 11 декабря 2026 и рядом приводит самооценку Thinker. Эти цифры выпуск не переносит.</p>
+    <p>Поле <code>license.spdx_id</code> снимка — NOASSERTION, имя — Other. Файл LICENSE озаглавлен Fish Audio Community License Agreement, Version 1.1, в шапке дата December 14, 2026. Раздел II даёт неисключительную отзывную лицензию на исследования и некоммерческое использование. Раздел III(a) даёт коммерческое использование, пока годовая выручка лицензиата и аффилированных лиц ниже 500 000 долларов США. Раздел III(c) не даёт по этому тексту лицензию на hosted service: когда третьи лица сами подают аудио, речь или текст и получают речь, текст, вызовы инструментов или сигналы смены хода через API, SDK, WebSocket или сайт, чья основная задача — синтез, распознавание, speech-to-speech или определение хода. Для такого сервиса LICENSE просит отдельное письменное соглашение Fish Audio. При распространении копий раздел IV(a) требует приложить текст соглашения, сохранить в Notice строку про Fish Audio Community License, Version 1.1 и copyright 39 AI, INC., и показать пометку Built with Fish Audio. Раздел IV(b) запрещает имитацию голоса узнаваемого человека без согласия, обучение новой фундаментальной или речевой модели на этих материалах и снятие водяного знака. README каталога <code>realtime/</code> помечает сервер как эталон, а не как продакшен: у открытого ATD шаг 320 мс, у размещённого сервиса README называет другую версию детектора на 160 мс. Тот же README раскладывает запуск на два GPU. Веса агента README оценивает в 66 ГБ и просит карту от 96 ГБ; детектор — 10 ГБ и 0,7 ГБ на звонок; речь — 8 ГБ весов. Раскладку README относит к своим прогонам на B200, до 12 одновременных звонков. Команды README: <code>python -m atd_server.server --model fishaudio/realtime1-mini-atd --port 9300</code>, <code>vllm serve fishaudio/realtime1-mini-thinker --omni</code> на порту 8000, <code>sgl-omni serve --model-path fishaudio/s2-pro</code> на порту 8091 и <code>python -m fish_duplex.server</code> с адресами этих трёх. Снаружи README указывает <code>ws://127.0.0.1:8795/v1/realtime</code>. Список <code>realtime/</code> через API contents: <code>atd_server/</code>, <code>fish_duplex/</code>, <code>tests/</code>, <code>voices/</code>, <code>requirements.txt</code>, <code>README.md</code>. В <code>requirements.txt</code> среди зависимостей — <code>torch</code> и <code>transformers&gt;=5.14,&lt;5.20</code>. Список <code>evals/</code>: <code>audio_understanding</code>, <code>duplex_interaction</code>, <code>tau_voice</code>. В снимке язык Python, 58 звёзд, push 14.12.2026, 23:19 МСК, репозиторий не архивный. Локально <code>pip install</code>, vLLM, SGLang и сервер не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает четыре репозитория. На момент снимка ни один не был архивным, и поле <code>fork</code> у всех четырёх было false. cloud-lab — JavaScript, MIT, 682 звезды, push 14.12.2026, 22:06 МСК: рендерер объёмных облаков в WebGL 2 без шага сборки, восемь семейств и семь схем света лежат в <code>engine/library.mjs</code>, README просит гонять тесты через <code>node --test</code>. opensky — JavaScript, MIT, 74 звезды, push 15.12.2026, 06:16 МСК: голос и текст для рабочего стола на трёх ОС, тег <code>v0.6.0</code> опубликован 15.12.2026, 04:12 МСК, README отдельно описывает, что Gemini Live и MiniCPM Live держат микрофон и основной экран, пока сессия не остановлена. charbaby — Python, MIT, 62 звезды, push 14.12.2026, 22:02 МСК: локальная сборка 3D-персонажа по фото, точки входа <code>charbaby</code> и <code>charbaby-mcp</code> в <code>pyproject.toml</code>, README прямо пишет, что независимой визуальной приёмки ещё не было и что четыре куска волос в репозиторий не вошли. fish-realtime — Python, в API лицензия NOASSERTION, 58 звёзд, push 14.12.2026, 23:19 МСК: открытые веса речевого агента и эталонный сервер полного дуплекса, условия — Fish Audio Community License 1.1 с порогом коммерческого использования и отдельным режимом для hosted service. Локально эти четыре репозитория не устанавливались и не запускались. Данные GitHub API на 15.12.2026, ~06:28 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 15.12.2026, ~06:28 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
