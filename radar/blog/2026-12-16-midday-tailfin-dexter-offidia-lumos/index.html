@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Tailfin, Dexter-1, Offidia и Lumos AR, день 16 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор felixpy/tailfin, Steelman-Labs/dexter, cr545l/offidia и ardov/lumos-ar. Звёзды, лицензии и дата push сняты с GitHub 16 декабря 2026, ~11:26 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-16-midday-tailfin-dexter-offidia-lumos/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-16-midday-tailfin-dexter-offidia-lumos/">
+  <meta property="og:title" content="Tailfin, Dexter-1, Offidia и Lumos AR: дневной выпуск 16 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 16 декабря 2026, дневной выпуск: WebGPU-авиасимулятор в браузере, VLA-модель для computer use, заметки в одном HTML-файле и перенос света между лампами на Quest 3",
+        "datePublished": "2026-12-16",
+        "dateModified": "2026-12-16",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-16-midday-tailfin-dexter-offidia-lumos/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Tailfin, Dexter-1, Offidia и Lumos AR. Данные GitHub API на 16.12.2026, ~11:26 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 16.12.2026, ~11:26 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "16 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-16-midday-tailfin-dexter-offidia-lumos/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">16 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 16.12.2026, ~11:26 МСК</p>
+    <h1>GitHub Radar — 16 декабря 2026, дневной выпуск: WebGPU-авиасимулятор в браузере, VLA-модель для computer use, заметки в одном HTML-файле и перенос света между лампами на Quest 3</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/felixpy/tailfin">felixpy/tailfin</a> в описании API — авиасимулятор на WebGPU в браузере: обещает исследовать Землю, менять погоду и делиться любимыми полётами. <a href="https://github.com/Steelman-Labs/dexter">Steelman-Labs/dexter</a> в описании API — Dexter-1 от Steelman Labs: визуально-языко-действующая модель для computer use. <a href="https://github.com/cr545l/offidia">cr545l/offidia</a> в описании API — полноценное приложение для заметок в одном HTML-файле: без сервера, установки, аккаунта и подписки. <a href="https://github.com/ardov/lumos-ar">ardov/lumos-ar</a> в описании API — перенос света между лампами руками на Meta Quest 3, собрано на OpenXR, C++ и Java, в комплекте симулированные лампы и интерфейс провайдера для систем умного дома. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 16.12.2026, ~11:26 МСК.</p>
+
+    <h2>Снимок на 16 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 16.12.2026, ~11:26 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 16.12.2026, ~11:26 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 16.12.2026, ~11:26 МСК</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/felixpy/tailfin">felixpy/tailfin</a></td>
+          <td>Авиасимулятор на WebGPU в браузере: Земля, погода и обмен полётами</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>232</td>
+          <td>16.12.2026, 06:30 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Steelman-Labs/dexter">Steelman-Labs/dexter</a></td>
+          <td>Dexter-1: визуально-языко-действующая модель для computer use</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>257</td>
+          <td>16.12.2026, 00:59 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/cr545l/offidia">cr545l/offidia</a></td>
+          <td>Полноценное приложение для заметок в одном HTML-файле: без сервера, установки, аккаунта и подписки</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>278</td>
+          <td>16.12.2026, 03:05 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/ardov/lumos-ar">ardov/lumos-ar</a></td>
+          <td>Перенос света между лампами руками на Meta Quest 3; OpenXR, C++ и Java, симулированные лампы и интерфейс провайдера</td>
+          <td>C++</td>
+          <td>MIT</td>
+          <td>290</td>
+          <td>14.12.2026, 05:46 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. Данные GitHub API на 16.12.2026, ~11:26 МСК. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». В поле <code>fork</code> у всех четырёх стоит false. Лицензия в снимке: tailfin, offidia и lumos-ar — MIT, имя MIT License, ключ <code>mit</code>; dexter — Apache-2.0, имя Apache License 2.0, ключ <code>apache-2.0</code>. MIT и Apache-2.0 — разрешительные лицензии: в производной программе сохраняют уведомления и текст лицензии. В Apache-2.0 есть ещё явное предоставление патентных прав, изменённые файлы помечают. Поле <code>language</code>: tailfin — TypeScript, dexter — Python, offidia — JavaScript, lumos-ar — C++. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): tailfin — 2026-12-16T03:30:17Z, это 16.12.2026, 06:30 МСК; dexter — 2026-12-15T21:59:41Z, это 16.12.2026, 00:59 МСК; offidia — 2026-12-16T00:05:16Z, это 16.12.2026, 03:05 МСК; lumos-ar — 2026-12-14T02:46:27Z, это 14.12.2026, 05:46 МСК. Дата создания в том же снимке: tailfin — 2026-12-13T13:28:57Z, это 13.12.2026, 16:28 МСК; dexter — 2026-12-10T18:44:38Z, это 10.12.2026, 21:44 МСК; offidia — 2026-12-12T06:29:31Z, это 12.12.2026, 09:29 МСК; lumos-ar — 2026-12-14T02:36:55Z, это 14.12.2026, 05:36 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ поля description. Поле homepage: у tailfin и lumos-ar — null; у dexter — <a href="https://steelmanlabs.com">steelmanlabs.com</a>; у offidia — <a href="https://cr545l.github.io/offidia">cr545l.github.io/offidia</a>. Ветка по умолчанию — <code>main</code> у всех четырёх.</p>
+
+    <h2>Tailfin: авиасимулятор на WebGPU в браузере</h2>
+    <p><a href="https://github.com/felixpy/tailfin">felixpy/tailfin</a> в описании API обещает полёт над Землёй, смену погоды и обмен полётами. README называет это симулятором на WebGPU для браузера и приводит пример маршрутов: гребень в Швейцарских Альпах, круг над горячим источником в Йеллоустоуне и Манхэттен в сумерках. Там же — число направлений 322, семь камер и возможность снимать фотографии. Карты README описывает как потоковые по сети во время полёта, самолёты и звуки — как уже вложенные в сборку. Быстрый старт README требует Chrome для рабочего стола с WebGPU и аппаратным ускорением, Node.js версии 22.22 или новее либо 24, и pnpm 12.21.0. Команды: <code>git clone</code>, <code>cd tailfin</code>, <code>pnpm install --frozen-lockfile</code>, <code>pnpm dev</code>, затем открыть <code>localhost:5173</code>. README пишет, что при открытии автопилот уже ведёт самолёт над Юнгфрау; клавиша <kbd>2</kbd> включает кабину, <kbd>K</kbd> — снимок. Поле homepage в снимке — null.</p>
+    <p>Файл <code>package.json</code>, прочитанный через API, называет пакет <code>tailfin</code> версии <code>0.1.0</code>, лицензию MIT, <code>type: module</code>, <code>packageManager: pnpm@12.21.0</code> и <code>engines.node: &gt;=22</code>. Скрипты: <code>dev</code> — <code>vite</code>, <code>build</code> — <code>pnpm run typecheck &amp;&amp; vite build</code>, <code>typecheck</code> — <code>tsc --noEmit</code>, <code>test</code> — <code>vitest run</code>. Среди зависимостей <code>three ^0.187.0</code>, <code>react ^19.3.1</code>, <code>react-dom ^19.3.1</code>, <code>@mapbox/vector-tile ^3.0.0</code>, <code>@ui-sdk/core 0.1.0-beta.24</code>, <code>i18next ^27.2.12</code>, <code>react-i18next ^18.0.3</code> и <code>lucide-react ^0.511.0</code>. devDependencies содержит 27 записей. Запрос <code>repos/felixpy/tailfin/releases</code> в этот выпуск вернул пустой список. Файл <code>CHANGELOG.md</code>, прочитанный через API, содержит пустой блок <code>&lt;!-- commits:start --&gt;</code> и раздел <code>Initial build</code>, который ссылается на README и документы <code>docs/sharing.md</code>, <code>docs/assets.md</code>, <code>docs/architecture.md</code> и <code>docs/recording.md</code>. Каталог <code>public/assets/atlas/</code> через API contents содержит семь директорий по континентам: <code>africa</code>, <code>antarctica</code>, <code>asia</code>, <code>europe</code>, <code>north-america</code>, <code>oceania</code>, <code>south-america</code>. В корне через API contents есть <code>src/</code>, <code>studio/</code>, <code>docs/</code>, <code>tests/</code>, <code>examples/</code>, <code>scripts/</code>, <code>public/</code>, <code>index.html</code>, <code>vite.config.ts</code>, <code>tsconfig.json</code>, <code>pyproject.toml</code>, <code>pnpm-lock.yaml</code>, <code>pnpm-workspace.yaml</code>, <code>README.md</code>, <code>README.zh-CN.md</code>, <code>AGENTS.md</code>, <code>CONTRIBUTING.md</code>, <code>CODE_OF_CONDUCT.md</code>, <code>SECURITY.md</code>, <code>LICENSE</code> и <code>CHANGELOG.md</code>. README в конце пишет: «только для развлечения, рельеф, погода и приборы — приближения, никогда не пользуйтесь Tailfin для настоящей навигации». Источники данных README перечисляет так: OpenFreeMap, OpenMapTiles и OpenStreetMap, снимки Esri и EOX, рельеф Terrain Tiles на AWS, ночные огни NASA GIBS. В снимке язык TypeScript, лицензия MIT, 232 звезды, push 16.12.2026, 06:30 МСК, репозиторий не архивный, создан 13.12.2026, 16:28 МСК. Локально <code>pnpm install</code>, <code>pnpm dev</code> и браузерный клиент не запускались.</p>
+
+    <h2>Dexter-1: VLA-модель для computer use</h2>
+    <p><a href="https://github.com/Steelman-Labs/dexter">Steelman-Labs/dexter</a> в описании API называет себя визуально-языко-действующей моделью для computer use. README уточняет: Dexter-1 — модель на 0.8B параметров, которая по команде делает простые действия мышью в любом графическом интерфейсе: перемещение курсора, левый и правый клик, двойной клик, drag-and-drop и прокрутку. Автор отдельно пишет, что модели нужен клиент, который присылает поток кадров и состояний мыши, и сервер, который считает предсказания. Веса README кладёт на Hugging Face в репозиторий <code>SteelmanLabs/Dexter-1-0.8B</code>. Поле homepage в снимке — <a href="https://steelmanlabs.com">steelmanlabs.com</a>. Релиз README связывает со страницей <code>steelmanlabs.com/blog/dexter-1-08b</code>, этот выпуск её не разбирал.</p>
+    <p>Файл <code>pyproject.toml</code>, прочитанный через API, называет пакет <code>dexter-workspace</code> версии 0.1.2, <code>requires-python = "&gt;=3.11"</code>, пустой список <code>dependencies</code> и группу <code>dev</code>, в которой перечислены локальные пакеты <code>dexter-client</code>, <code>dexter-interfaces</code>, <code>dexter-mcp</code>, <code>dexter-setup</code>, <code>dexter-adapter-mac</code>, <code>dexter-adapter-windows</code> и <code>dexter-adapter-linux</code>. Блок <code>tool.uv.workspace</code> называет те же пакеты участниками воркспейса в <code>src/interfaces</code>, <code>src/client</code>, <code>src/adapters/*</code>, <code>src/setup</code>, <code>src/mcp</code> и <code>src/server</code>. Каталог <code>plugins/</code> через API contents содержит <code>dexter</code> и <code>dexter-windows</code>. README разводит установку: для macOS и Linux ставится плагин <code>dexter</code>, для Windows — <code>dexter-windows</code>; оба регистрируют MCP-сервер с именем <code>dexter</code>, и ставить их вместе нельзя. Варианты клиентов README называет для Claude Code (<code>claude plugin install dexter@dexter</code>), Codex (<code>codex plugin add dexter@dexter</code>) и Pi. Для рабочего стола под Wayland README просит <code>xdg-desktop-portal</code> с порталами RemoteDesktop и ScreenCast и PipeWire; протестирован GNOME 46; на Wayland Dexter печатает только печатаемые ASCII-символы, потому что портал не даёт доступ к раскладке клавиатуры. На Linux x86_64 и aarch64 README требует glibc 2.39 или новее. Для своего агента README даёт пакет <code>dexter-client</code>: планировщик читает скриншот и решает шаги, Dexter проигрывает их на настоящем экране. Запрос релизов вернул последний тег <code>v0.1.2</code>: не черновик и не prerelease, <code>published_at</code> — 2026-12-15T19:07:22Z, это 15.12.2026, 22:07 МСК. Запуск сервера локально README описывает через <code>uv run dexter-server serve</code>; на Mac Apple silicon через MLX README отдельно пишет про задержку свыше 700 мс и что модель к такой задержке не приучена, поэтому часть жестов может не срабатывать. В корне через API contents есть <code>src/</code>, <code>plugins/</code>, <code>tests/</code>, <code>.claude-plugin/</code>, <code>pyproject.toml</code>, <code>package.json</code>, <code>uv.lock</code>, <code>LICENSE</code> и <code>README.md</code>. В снимке язык Python, лицензия Apache-2.0, 257 звёзд, push 16.12.2026, 00:59 МСК, репозиторий не архивный, создан 10.12.2026, 21:44 МСК. Локально <code>uv sync</code>, <code>dexter-server</code> и плагин не запускались.</p>
+
+    <h2>Offidia: заметки в одном HTML-файле</h2>
+    <p><a href="https://github.com/cr545l/offidia">cr545l/offidia</a> в описании API — приложение для заметок, которое целиком помещается в один HTML-файл: без сервера, установки, аккаунта и подписки. README уточняет: файл <code>offidia.html</code> держит в себе редактор и документ, и тот, кто его открыл, получает и заметки, и программу, которая их правит. В Chrome и Edge README описывает режим записи: кнопка <code>✏️ Edit</code>, один раз указать тот же файл, после чего каждая правка пишется обратно в файл, перезаписывается только блок документа, а код приложения остаётся байт в байт. Документ README хранит как JSON в блоке <code>&lt;script type="application/offidia+json"&gt;</code>: к нему могут обращаться текстовый редактор, скрипт или ИИ-агент, а открытый редактор заметит изменение и перечитает файл. Firefox и Safari File System Access API не поддерживают, и там README предлагает сохранять скачиванием копии через <code>Ctrl+S</code>. Поле homepage — <a href="https://cr545l.github.io/offidia">cr545l.github.io/offidia</a>. Интерфейс README называет на четырёх языках: английский, корейский, упрощённый китайский и японский.</p>
+    <p>Запрос релизов вернул последний тег <code>v1.4.153</code> с именем «offidia 1.4.153»: не черновик и не prerelease, <code>published_at</code> — 2026-12-16T00:05:20Z, это 16.12.2026, 03:05 МСК. В ассетах этого тега — один файл <code>offidia.html</code> размером 4 368 441 байт. Соседние теги в ответе: <code>v1.4.151</code>, опубликован 2026-12-15T14:45:04Z, это 15.12.2026, 17:45 МСК; <code>v1.4.120</code>, опубликован 2026-12-14T23:06:10Z, это 15.12.2026, 02:06 МСК. Список <code>src/</code> через API contents: <code>css/</code>, <code>js/</code>, <code>doc.json</code>, <code>index.html</code>. Список <code>tools/</code>: <code>assemble.mjs</code>, <code>build.mjs</code>, <code>i18n.mjs</code>, <code>icons.mjs</code>, <code>release-notes.mjs</code>, <code>release.mjs</code>, <code>split-map.mjs</code>, <code>split.mjs</code>, <code>test.mjs</code>, <code>twemoji.mjs</code>. README пишет, что <code>offidia.html</code> — это результат сборки и в репозитории не хранится: правки идут по файлам в <code>src/</code> и собираются командой <code>node tools/build.mjs</code>, которой нужен только Node.js без внешних пакетов. Для тестов README отдельно указывает <code>playwright-core</code>, который ставится вне репозитория. Блоки и свойства баз данных README описывает подробно: таблица, доска, календарь, таймлайн, диаграмма и форма; свойства — текст, число, select, status, дата и диапазоны, формула, relation, rollup и кнопка. Импорт README принимает экспорт Notion в виде zip и прямое чтение Notion через ключ интеграции, хранилище Obsidian и другую записную книжку offidia. ИИ-чат README помечает как опциональный: ключ OpenAI или OpenRouter остаётся в браузере и в файл не пишется, перед каждой правкой нужно явное <code>Allow</code>, есть режим <code>Read only</code>. Облачное сохранение README связывает с Dropbox, Google Drive и WebDAV: для WebDAV README описывает <code>PUT</code> с <code>If-Match</code>, чтобы правка извне не затёрлась молча. В корне через API contents есть <code>src/</code>, <code>tools/</code>, <code>docs/</code>, <code>mobile/</code>, <code>tests/</code>, <code>.hecaton/</code>, <code>LICENSE</code> и <code>README.md</code>. В снимке язык JavaScript, лицензия MIT, 278 звёзд, push 16.12.2026, 03:05 МСК, репозиторий не архивный, создан 12.12.2026, 09:29 МСК. Локально <code>node tools/build.mjs</code> и <code>offidia.html</code> не запускались.</p>
+
+    <h2>Lumos AR: перенос света между лампами на Quest 3</h2>
+    <p><a href="https://github.com/ardov/lumos-ar">ardov/lumos-ar</a> в описании API предлагает двигать свет между лампами руками на Meta Quest 3, собрано на OpenXR, C++ и Java, в комплекте симулированные лампы и интерфейс провайдера для систем умного дома. README коротко излагает сценарий: поставить маркер на каждую лампу, зачерпнуть свет в ладонь и отправить в другую лампу. Демо под роликом в README помечено так: ролик снят с настоящими лампами, а сборка из репозитория по умолчанию работает офлайн с тремя симулированными лампами; чтобы управлять своими, нужен отдельный <a href="https://github.com/ardov/lumos-ar#connect-your-own-lights">провайдер света</a>. Поле homepage в снимке — null.</p>
+    <p>Сборку README описывает для macOS и Linux: JDK 17 или 21, Android SDK Platform 35, Build Tools 35.0.0, Platform Tools, Android NDK 27.3.13750724 и CMake 3.22.1; нужно задать <code>JAVA_HOME</code> и <code>ANDROID_HOME</code>, добавить <code>adb</code> в <code>PATH</code>; на Quest 3 — включить режим разработчика, отслеживание рук и отладку по USB. Команды: <code>./install.sh</code> собирает, ставит и запускает приложение; альтернативно — <code>./build.sh</code>, <code>adb -d install -r app/build/outputs/apk/debug/app-debug.apk</code> и <code>adb -d shell am start -n dev.ardov.lumosar/.MainActivity</code>. Приложение README открывает в <code>Library → Unknown Sources → Lumos AR</code>, пишет про passthrough и boundaryless-режим и просит ровное хорошо освещённое пространство. Файл <code>app/build.gradle</code>, прочитанный через API, называет <code>namespace 'dev.ardov.lumosar'</code>, <code>compileSdk 35</code>, <code>minSdk 29</code>, <code>targetSdk 34</code>, <code>versionCode 1</code>, <code>versionName '0.1'</code>, ABI <code>arm64-v8a</code>, <code>ndkVersion '27.3.13750724'</code>, зависимость <code>org.khronos.openxr:openxr_loader_for_android:1.1.65</code>. Файл <code>native/config.h</code> задаёт <code>dominantHand = HandSide::Right</code>, <code>stretchDistance = 0.48</code> м, <code>paletteScale = 1.0</code>, <code>aimTolerance = 1.0</code>, <code>soundEnabled = true</code> и палитру из девяти RGB-цветов. Каталог <code>native/</code> через API contents содержит <code>CMakeLists.txt</code>, <code>lumos_ar.cpp</code>, <code>anchors.h</code>, <code>config.h</code>, <code>draw.h</code>, <code>editor.h</code>, <code>fireflies.h</code>, <code>gesture.h</code>, <code>hand_mask.h</code>, <code>orb.h</code>, <code>spatial.h</code>, <code>stretch.h</code>, <code>stretch_audio.h</code>. Код Java README кладёт в <code>app/src/main/java/dev/ardov/lumosar</code>, через API contents там видны <code>MainActivity.java</code>, <code>Home.java</code>, <code>LightProvider.java</code> и <code>DemoLights.java</code>. Свой провайдер README предлагает собрать как реализацию <code>LightProvider</code> с методами <code>discover()</code>, <code>read(id)</code> и <code>apply(ids, rgb)</code>; как пример предлагается REST Home Assistant с <code>GET /api/states</code>, <code>GET /api/states/&lt;entity_id&gt;</code>, <code>POST /api/services/light/turn_on</code> и <code>POST /api/services/light/turn_off</code>; README тут же напоминает про разрешение <code>INTERNET</code>, HTTPS, таймауты и то, что учётные данные в исходниках держать нельзя. Запрос релизов вернул пустой список. В корне через API contents есть <code>app/</code>, <code>native/</code>, <code>docs/</code>, <code>tests/</code>, <code>gradle/</code>, <code>build.gradle</code>, <code>settings.gradle</code>, <code>gradle.properties</code>, <code>gradlew</code>, <code>build.sh</code>, <code>install.sh</code>, <code>.clang-format</code>, <code>LICENSE</code> и <code>README.md</code>. В снимке язык C++, лицензия MIT, 290 звёзд, push 14.12.2026, 05:46 МСК, репозиторий не архивный, создан 14.12.2026, 05:36 МСК. Локально <code>./install.sh</code>, <code>./build.sh</code>, <code>./tests/check.sh</code> и сборка на устройстве не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, собирает четыре репозитория. На момент снимка ни один не был архивным, и поле <code>fork</code> у всех четырёх было false. tailfin — TypeScript, MIT, 232 звезды, push 16.12.2026, 06:30 МСК: пакет <code>tailfin</code> версии 0.1.0, pnpm 12.21.0, peer <code>three ^0.187.0</code>, <code>react ^19.3.1</code>; релизов в API ещё нет, README в конце прямо пишет, что рельеф и погода — приближения и для настоящей навигации не годятся. dexter — Python, Apache-2.0, 257 звёзд, push 16.12.2026, 00:59 МСК: воркспейс uv на семь пакетов, последний тег <code>v0.1.2</code> опубликован 15.12.2026, 22:07 МСК, веса модели лежат на Hugging Face, на Wayland README допускает только печатаемые ASCII из-за ограничений портала. offidia — JavaScript, MIT, 278 звёзд, push 16.12.2026, 03:05 МСК: последний релиз <code>v1.4.153</code> опубликован 16.12.2026, 03:05 МСК и приложен одним файлом <code>offidia.html</code> на 4 368 441 байт; запись в файл работает только в Chrome и Edge через File System Access API. lumos-ar — C++, MIT, 290 звёзд, push 14.12.2026, 05:46 МСК: Android-проект с <code>minSdk 29</code>, <code>ndkVersion 27.3.13750724</code>, <code>openxr_loader_for_android 1.1.65</code>, <code>versionName '0.1'</code>, сборка из репозитория по умолчанию офлайн с тремя симулированными лампами, свой провайдер нужно добавить отдельно. Локально эти четыре репозитория не устанавливались и не запускались. Данные GitHub API на 16.12.2026, ~11:26 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 16.12.2026, ~11:26 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
