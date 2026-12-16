@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>DeskDive, бесплатные AI API, портфель и GPT-6.3 Astra, вечер 16 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор lymvista/DeskDive, RitOnchain/awesome-free-ai-apis, bharinosha/portfolio-analysis и flowith-ai/awesome-gpt-6.3-astra. Звёзды, лицензии и дата push сняты с GitHub 16 декабря 2026, ~21:25 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-16-evening-deskdive-freeapis-portfolio-astra/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-16-evening-deskdive-freeapis-portfolio-astra/">
+  <meta property="og:title" content="DeskDive, бесплатные AI API, портфель и GPT-6.3 Astra: вечерний выпуск 16 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 16 декабря 2026, вечерний выпуск: локальный computer-use на Rust, список бесплатных AI API, разбор портфеля акций США и каталог работ на GPT-6.3 Astra",
+        "datePublished": "2026-12-16",
+        "dateModified": "2026-12-16",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-16-evening-deskdive-freeapis-portfolio-astra/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор DeskDive, awesome-free-ai-apis, portfolio-analysis и awesome-gpt-6.3-astra. Данные GitHub API на 16.12.2026, ~21:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 16.12.2026, ~21:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "16 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-16-evening-deskdive-freeapis-portfolio-astra/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">16 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 16.12.2026, ~21:25 МСК</p>
+    <h1>GitHub Radar — 16 декабря 2026, вечерний выпуск: локальный computer-use на Rust, список бесплатных AI API, разбор портфеля акций США и каталог работ на GPT-6.3 Astra</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/lymvista/DeskDive">lymvista/DeskDive</a> в описании API — открытая альтернатива OpenAI Skydive на Rust размером 16 МБ для Linux, Windows и macOS: захват меньше 6 мс, модели DeepSeek, Gemini Live, Ollama или любая другая, плюс MCP по stdio. <a href="https://github.com/RitOnchain/awesome-free-ai-apis">RitOnchain/awesome-free-ai-apis</a> в описании API — подборка бесплатных AI API. По данным описания: 89 провайдеров, которых текст называет проверенными, 458 бесплатных моделей и до 200&nbsp;000 бесплатных запросов в месяц. <a href="https://github.com/bharinosha/portfolio-analysis">bharinosha/portfolio-analysis</a> в описании API — разбор портфеля акций США: CAGR, Sharpe, Sortino, max drawdown, Calmar, эффективная граница, портфели max Sharpe и min-vol, Monte Carlo, risk parity и ребалансировка. Интерфейс — CLI и Python, живые цены Yahoo Finance, без API-ключа. <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra">flowith-ai/awesome-gpt-6.3-astra</a> в описании API — 2&nbsp;908 работ, которые люди сделали с GPT-6.3 Astra в X, с обложками, MP4 и тем, как их сделали, плюс 46 материалов. Каталог пополняется по мере появления работ, есть skill для поиска агентами. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Числа из описаний и README этот выпуск не пересчитывал. Данные GitHub API на 16.12.2026, ~21:25 МСК.</p>
+
+    <h2>Снимок на 16 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 16.12.2026, ~21:25 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 16.12.2026, ~21:25 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 16.12.2026, ~21:25 МСК</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/lymvista/DeskDive">lymvista/DeskDive</a></td>
+          <td>Открытая Rust-альтернатива OpenAI Skydive для Linux, Windows и macOS: локальные клики, голос и MCP</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>810</td>
+          <td>16.12.2026, 21:11 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/RitOnchain/awesome-free-ai-apis">RitOnchain/awesome-free-ai-apis</a></td>
+          <td>Подборка бесплатных LLM API с настройками для Claude Code</td>
+          <td>Python</td>
+          <td>не указана / нестандартная</td>
+          <td>3033</td>
+          <td>11.12.2026, 00:54 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/bharinosha/portfolio-analysis">bharinosha/portfolio-analysis</a></td>
+          <td>Анализ портфеля акций США: риск, доходность, эффективная граница, Monte Carlo. CLI и Python, цены Yahoo Finance</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>485</td>
+          <td>15.12.2026, 03:02 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra">flowith-ai/awesome-gpt-6.3-astra</a></td>
+          <td>Каталог работ на GPT-6.3 Astra: обложки, MP4, как сделано, и skill для поиска агентами</td>
+          <td>JavaScript</td>
+          <td>CC0-1.0</td>
+          <td>493</td>
+          <td>14.12.2026, 12:13 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. Данные GitHub API на 16.12.2026, ~21:25 МСК. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: DeskDive — Apache-2.0; awesome-free-ai-apis — NOASSERTION, в таблице это «не указана / нестандартная»; portfolio-analysis — MIT; awesome-gpt-6.3-astra — CC0-1.0. Apache-2.0 и MIT — разрешительные лицензии: в производной программе сохраняют уведомления и текст лицензии. В Apache-2.0 есть ещё явное предоставление патентных прав, изменённые файлы помечают. CC0-1.0 в снимке — лицензия репозитория awesome-gpt-6.3-astra. NOASSERTION значит, что API не сопоставил лицензию со стандартным идентификатором SPDX. Поле <code>language</code>: DeskDive — Rust; awesome-free-ai-apis и portfolio-analysis — Python; awesome-gpt-6.3-astra — JavaScript. Поле <code>pushed_at</code> передано в UTC, в таблице оно в МСК (UTC+3): DeskDive — 2026-12-16 18:11 UTC, это 16.12.2026, 21:11 МСК; awesome-free-ai-apis — 2026-12-10 21:54 UTC, это 11.12.2026, 00:54 МСК; portfolio-analysis — 2026-12-15 00:02 UTC, это 15.12.2026, 03:02 МСК; awesome-gpt-6.3-astra — 2026-12-14 09:13 UTC, это 14.12.2026, 12:13 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ поля description. Темы, переданные со снимком: у DeskDive — computer-use agent, desktop automation, voice control, MCP; у awesome-gpt-6.3-astra — ai-video, threejs, blender, code-video.</p>
+
+    <h2>DeskDive: локальный computer-use на Rust</h2>
+    <p><a href="https://github.com/lymvista/DeskDive">lymvista/DeskDive</a> в описании API — открытый computer-use агент на Rust и альтернатива OpenAI Skydive. Платформы в описании: Linux, Windows и macOS. Размер в описании — 16 МБ. Захват в описании — меньше 6 мс. Модели в описании: DeepSeek, Gemini Live, Ollama или любая другая, плюс MCP по stdio. README, переданный вместе со снимком, формулирует это так: «16.3 MB native Rust open-source alternative to OpenAI Skydive. Millisecond local clicks with any model». Там же назван релиз v0.2.0. Темы репозитория: computer-use agent, desktop automation, voice control, MCP.</p>
+    <p>Смотреть тем, кто собирает управление рабочим столом через свою модель, в том числе локальную через Ollama, и хочет отдать инструменты агенту по stdio MCP. На что обратить внимание: 16 МБ стоят в описании API, 16,3 МБ — в приведённой фразе README. Бинарник этот выпуск не взвешивал. «Меньше 6 мс» в описании относится к захвату, «millisecond local clicks» в README — к локальным кликам. Задержку этот выпуск не измерял. Сравнение с OpenAI Skydive — формулировка авторов. Релиз v0.2.0 назван в переданных материалах README. Агент по описанию кликает по локальному столу и снимает экран: перед запуском стоит прочитать в репозитории, какие права он просит и куда уходит картинка. Этот текст права и сетевые вызовы не разбирал. В снимке язык Rust, лицензия Apache-2.0, 810 звёзд на момент выпуска, push 16.12.2026, 21:11 МСК. Репозиторий не архивный.</p>
+
+    <h2>awesome-free-ai-apis: список бесплатных LLM API</h2>
+    <p><a href="https://github.com/RitOnchain/awesome-free-ai-apis">RitOnchain/awesome-free-ai-apis</a> в описании API — курируемая подборка бесплатных AI API. По данным README и описания: 89 провайдеров, которых текст называет проверенными, 458 бесплатных моделей и до 200&nbsp;000 бесплатных запросов в месяц. По переданным данным это awesome-список бесплатных LLM API с настройками для Claude Code. В снимке язык Python.</p>
+    <p>Смотреть тем, кто ищет в одном списке бесплатные LLM API и готовые настройки под Claude Code. На что обратить внимание: 89, 458 и потолок в 200&nbsp;000 запросов в месяц — заявление авторов. Этот выпуск провайдеров не пересчитывал и условия бесплатных тарифов не открывал. Бесплатный лимит у провайдера зависит от его правил. Из описания не следует, что лимит действует без регистрации и без срока. Лицензия в API — NOASSERTION. В таблице это «не указана / нестандартная»: стандартное имя SPDX снимок не дал, текст условий надо читать в репозитории. Последний push в снимке — 11.12.2026, 00:54 МСК. Звёзды на момент выпуска — 3033. Репозиторий не архивный.</p>
+
+    <h2>portfolio-analysis: метрики портфеля акций США</h2>
+    <p><a href="https://github.com/bharinosha/portfolio-analysis">bharinosha/portfolio-analysis</a> в описании API считает метрики портфеля акций США: CAGR, Sharpe, Sortino, max drawdown, Calmar, эффективную границу, портфели max Sharpe и min-vol, Monte Carlo, risk parity и ребалансировку. Считалка описана как CLI и как Python. Цены описание называет живыми и берёт их с Yahoo Finance, API-ключ не нужен. Демо автор выложил на GitHub Pages: <a href="https://bharinosha.github.io/portfolio-analysis/">bharinosha.github.io/portfolio-analysis</a>.</p>
+    <p>Смотреть тем, кто хочет посчитать эти метрики по акциям США из командной строки или из Python и обойтись без ключа к данным. Это не инвестиционный совет и не рекомендация покупать или продавать бумаги. CAGR, Sharpe, просадка и Monte Carlo в описании — расчёт по ценам, а не обещание будущей доходности. Качество, задержку и полноту котировок Yahoo Finance этот выпуск не проверял. Демо по ссылке выше этот выпуск не прогонял. В снимке язык Python, лицензия MIT, 485 звёзд на момент выпуска, push 15.12.2026, 03:02 МСК. Репозиторий не архивный.</p>
+
+    <h2>awesome-gpt-6.3-astra: каталог работ на GPT-6.3 Astra</h2>
+    <p><a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra">flowith-ai/awesome-gpt-6.3-astra</a> в описании API собирает 2&nbsp;908 работ, которые люди сделали с GPT-6.3 Astra в X. У записей в описании есть обложки, MP4 и то, как их сделали. Рядом описание ставит 46 материалов. Каталог, по описанию, обновляется по мере появления работ. Для поиска агентами в описании есть skill. Темы репозитория: ai-video, threejs, blender, code-video.</p>
+    <p>Смотреть тем, кто ищет примеры видео, сцен three.js, Blender и code-video на GPT-6.3 Astra или хочет отдать поиск по каталогу агенту через skill. На что обратить внимание: 2&nbsp;908 и 46 — числа из описания. Записи этот выпуск не пересчитывал. Работы — публикации людей в X. Лицензия репозитория в снимке — CC0-1.0. Права на отдельные обложки и MP4 этот выпуск не проверял. Последний push в снимке — 14.12.2026, 12:13 МСК. В снимке язык JavaScript, 493 звезды на момент выпуска. Репозиторий не архивный.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, собирает четыре репозитория. На момент снимка ни один не был архивным. DeskDive — Rust, Apache-2.0, 810 звёзд, push 16.12.2026, 21:11 МСК: описание говорит о 16 МБ и захвате меньше 6 мс, приведённая фраза README — о 16,3 МБ и миллисекундных локальных кликах, релиз в этих материалах — v0.2.0. awesome-free-ai-apis — Python, лицензия в API NOASSERTION («не указана / нестандартная»), 3033 звезды, push 11.12.2026, 00:54 МСК: 89 провайдеров, 458 моделей и до 200&nbsp;000 запросов в месяц — заявление авторов в описании. portfolio-analysis — Python, MIT, 485 звёзд, push 15.12.2026, 03:02 МСК: метрики портфеля акций США, цены Yahoo Finance без API-ключа, демо на GitHub Pages. Это не инвестиционный совет. awesome-gpt-6.3-astra — JavaScript, CC0-1.0, 493 звезды, push 14.12.2026, 12:13 МСК: в описании 2&nbsp;908 работ и 46 материалов, каталог пополняется, есть skill для агентов. Локально эти четыре репозитория не устанавливались и не запускались. Звёзды — на момент выпуска. Данные GitHub API на 16.12.2026, ~21:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 16.12.2026, ~21:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
