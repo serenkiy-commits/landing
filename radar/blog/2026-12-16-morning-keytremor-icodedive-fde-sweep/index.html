@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>keytremor, iCode Dive, FDE Cookbook и Sweep, утро 16.12.2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор ds-kimi/keytremor, icodehq/icode-dive, priyankavergadia/fde-cookbook и Lunarion31/Sweep. Звёзды, лицензии и дата push сняты с GitHub 16 декабря 2026, ~06:22 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-16-morning-keytremor-icodedive-fde-sweep/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-16-morning-keytremor-icodedive-fde-sweep/">
+  <meta property="og:title" content="keytremor, iCode Dive, FDE Cookbook и Sweep: утренний выпуск 16 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — утро 16.12.2026: нажатия с датчика движения MacBook, local-first computer-use, рецепты для FDE и очиститель диска для Mac",
+        "datePublished": "2026-12-16",
+        "dateModified": "2026-12-16",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-16-morning-keytremor-icodedive-fde-sweep/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор keytremor, iCode Dive, FDE Cookbook и Sweep. Данные GitHub API на 16.12.2026, ~06:22 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 16.12.2026, ~06:22 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "16 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-16-morning-keytremor-icodedive-fde-sweep/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">16 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 16.12.2026, ~06:22 МСК</p>
+    <h1>GitHub Radar — утро 16.12.2026: нажатия с датчика движения MacBook, local-first computer-use, рецепты для FDE и очиститель диска для Mac</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/ds-kimi/keytremor">ds-kimi/keytremor</a> в описании API читает нажатия клавиш MacBook со встроенного датчика движения, акселерометра и гироскопа: рядом браузерная игра, оценка и защиты. <a href="https://github.com/icodehq/icode-dive">icodehq/icode-dive</a> в описании API — открытая local-first кроссплатформенная среда computer-use на ранней стадии, альтернатива OpenAI Skydive. <a href="https://github.com/priyankavergadia/fde-cookbook">priyankavergadia/fde-cookbook</a> в описании API — 30 рецептов проектирования ИИ-систем для Forward Deployed Engineer с запускаемыми приложениями, по одному в день с 1 по 30 декабря, и навыки работы с заказчиком, которым не учит код. <a href="https://github.com/Lunarion31/Sweep">Lunarion31/Sweep</a> в описании API — бесплатный очиститель и монитор хранилища для Mac. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Данные GitHub API на 16.12.2026, ~06:22 МСК.</p>
+
+    <h2>Снимок на 16 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 16.12.2026, ~06:22 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 16.12.2026, ~06:22 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 16.12.2026, ~06:22 МСК</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/ds-kimi/keytremor">ds-kimi/keytremor</a></td>
+          <td>Чтение нажатий клавиш MacBook со встроенного датчика движения: игра, оценка и защиты</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>528</td>
+          <td>16.12.2026, 04:40 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/icodehq/icode-dive">icodehq/icode-dive</a></td>
+          <td>Открытая local-first среда computer-use для нескольких ОС, ранняя стадия; в описании — альтернатива OpenAI Skydive</td>
+          <td>Go</td>
+          <td>Apache-2.0</td>
+          <td>365</td>
+          <td>16.12.2026, 05:23 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/priyankavergadia/fde-cookbook">priyankavergadia/fde-cookbook</a></td>
+          <td>30 рецептов проектирования ИИ-систем для Forward Deployed Engineer с запускаемыми приложениями</td>
+          <td>Python</td>
+          <td>не указана</td>
+          <td>301</td>
+          <td>15.12.2026, 17:50 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Lunarion31/Sweep">Lunarion31/Sweep</a></td>
+          <td>Бесплатный очиститель и монитор хранилища для Mac</td>
+          <td>Swift</td>
+          <td>GPL-3.0</td>
+          <td>399</td>
+          <td>15.12.2026, 08:29 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. Данные GitHub API на 16.12.2026, ~06:22 МСК. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». В поле <code>fork</code> у всех четырёх стоит false. Лицензия в снимке: keytremor — MIT, имя MIT License, ключ mit; icode-dive — Apache-2.0, имя Apache License 2.0, ключ apache-2.0; fde-cookbook — поле <code>license</code> равно null; Sweep — <code>license.spdx_id</code> GPL-3.0, имя GNU General Public License v3.0, ключ gpl-3.0. MIT и Apache-2.0 — разрешительные лицензии: в производной программе сохраняют уведомления и текст лицензии, у Apache-2.0 в тексте есть ещё явное предоставление патентных прав. GPL-3.0 — копилефт: распространяемая производная программа идёт под той же лицензией. У fde-cookbook запрос contents на <code>LICENSE</code>, <code>LICENSE.md</code> и <code>COPYING</code> вернул 404, в корневом списке файла лицензии нет. Это не вывод, что код можно брать без условий: текста лицензии в снимке нет. Поле <code>language</code>: keytremor и fde-cookbook — Python, icode-dive — Go, Sweep — Swift. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): keytremor — 2026-12-16T01:40:59Z, это 16.12.2026, 04:40 МСК; icode-dive — 2026-12-16T02:23:47Z, это 16.12.2026, 05:23 МСК; fde-cookbook — 2026-12-15T14:50:39Z, это 15.12.2026, 17:50 МСК; Sweep — 2026-12-15T05:29:05Z, это 15.12.2026, 08:29 МСК. Дата создания в том же снимке: keytremor — 2026-12-14T05:09:41Z, это 14.12.2026, 08:09 МСК; icode-dive — 2026-12-15T07:17:07Z, это 15.12.2026, 10:17 МСК; fde-cookbook — 2026-12-11T06:53:10Z, это 11.12.2026, 09:53 МСК; Sweep — 2026-12-13T07:41:12Z, это 13.12.2026, 10:41 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ поля description. Поле homepage: у keytremor и Sweep — null; у icode-dive — <a href="https://icodehq.github.io/icode-dive/">icodehq.github.io/icode-dive</a>; у fde-cookbook — <a href="https://priyankavergadia.substack.com">priyankavergadia.substack.com</a>. Ветки по умолчанию: у icode-dive — <code>master</code>, у трёх остальных — <code>main</code>.</p>
+
+    <h2>keytremor: нажатия клавиш с датчика движения</h2>
+    <p><a href="https://github.com/ds-kimi/keytremor">ds-kimi/keytremor</a> в описании API читает нажатия с датчика движения MacBook и кладёт рядом браузерную игру, полную оценку и защиты. README описывает репозиторий как исследование уже известного побочного канала: автор ссылается на работу BRUTUS (в тексте README — arXiv:2609.21569) и пишет, что хотел измерить риск на своём ноутбуке и проверить, замечается ли чтение и можно ли ему помешать. Там же прямая рамка: это проверка концепции, один человек и один ноутбук, а не готовый регистратор клавиатуры. Автор отдельно пишет, что обучение на печати того же человека — ограничение этого демо, а не защита, и что общую модель на многих людях и машинах он не строил и не измерял. <code>DISCLAIMER.md</code> ограничивает допустимое применение своей печатью или явным согласием и своим либо разрешённым оборудованием и пишет, что проект не предназначен для наблюдения за другим человеком. README повторяет: чужую печать без согласия читать нельзя. Этот выпуск шаги запуска и устройство чтения датчика не пересказывает.</p>
+    <p>Цифры README — измерения автора, этот выпуск их не повторял. На сессиях, которые модель не видела при обучении, таблица README называет 67,9% верной клавиши с первой попытки и 87,9% символов после языковой модели в публикации релиза. Строка от 16 декабря 2026 с расширенным списком слов и адаптацией на сессии без новых записей называет 70,2% с первой попытки и 93,0% символов. Автор тут же сужает рамку: один набор текста, один MacBook Air M5, окна в оценке режутся по времени реального нажатия с клавиатуры, сквозной замер без этого времени ещё не сделан, все сессии записаны за одну посадку. <code>pyproject.toml</code> называет пакет <code>keytremor</code> версии 1.0.0, лицензия MIT, <code>requires-python = "&gt;=3.11"</code>, точка входа <code>keytremor = keytremor.cli:main</code>, зависимости numpy, scipy, scikit-learn, torch и matplotlib. Запрос релизов вернул тег <code>v1.0.0</code>: не черновик и не prerelease, <code>published_at</code> — 2026-12-14T05:17:04Z, это 14.12.2026, 08:17 МСК. В ассетах этого тега — <code>demo.mp4</code> и <code>social.png</code>, установочного пакета в списке нет. В корне через API contents есть <code>pyproject.toml</code>, <code>LICENSE</code>, <code>DISCLAIMER.md</code>, <code>keytremor/</code>, <code>swift/</code>, <code>tests/</code>, <code>reports/</code> и <code>docs/</code>. Поле homepage — null. В снимке язык Python, лицензия MIT, 528 звёзд, push 16.12.2026, 04:40 МСК, репозиторий не архивный. Локально репозиторий не запускался.</p>
+
+    <h2>iCode Dive: local-first computer-use</h2>
+    <p><a href="https://github.com/icodehq/icode-dive">icodehq/icode-dive</a> в описании API — открытая альтернатива OpenAI Skydive: local-first среда computer-use для нескольких ОС, ранняя разработка. README называет продукт harness, а не ассистентом: плавающая Dive Bar, окно Console, прозрачный Overlay на цели и Confirm Pill у цели, всё это ведёт один sidecar на Go. Текст или голос задают цель, sidecar смотрит активное окно, спрашивает модель с картинкой, сверяет действие с политикой и пишет шаги. Режимы политики в README — <code>dry-run</code>, <code>review</code> и <code>auto</code>. Свои окна README исключает из снимков модели по умолчанию. Строка статуса в README — Phase 3C, pre-1.0, а бейдж в разделе установки говорит, что релизы ещё впереди. Снимок API с этим расходится: <code>desktop/package.json</code> называет пакет <code>icode-dive-desktop</code> версии <code>0.1.0-phase3d</code>, лицензия Apache-2.0. Запрос релизов вернул два prerelease, оба не черновики: <code>v0.1.0-phase3d</code>, <code>published_at</code> 2026-12-15T19:49:22Z, это 15.12.2026, 22:49 МСК, и <code>v0.1.0-phase3c</code>, 2026-12-15T19:19:34Z, это 15.12.2026, 22:19 МСК. У <code>v0.1.0-phase3d</code> в ассетах <code>iCode-Dive-0.1.0-phase3d-win-x64-setup.exe</code>, его <code>.blockmap</code> и <code>smoke-bar.png</code>. Подпись README под демо-роликом говорит, что ролик снят на офлайн-модели и mock-мосте рабочего стола. Поле homepage — <a href="https://icodehq.github.io/icode-dive/">icodehq.github.io/icode-dive</a>. Ветка по умолчанию — <code>master</code>.</p>
+    <p>Сборка из исходников в README требует Go 1.26 или новее, Node.js 24 или новее и Git. Файл <code>sidecar/go.mod</code> начинается с модуля <code>github.com/icodehq/icode-dive/sidecar</code> и строки <code>go 1.26</code>. Файл <code>.nvmrc</code> содержит <code>24</code>. Команды README для sidecar — <code>go test ./...</code> и сборка <code>./cmd/sidecar</code>; для оболочки — <code>npm install</code>, <code>npm run typecheck</code>, <code>npm run build</code> и <code>npm start</code> в каталоге <code>desktop/</code>. Скрипт <code>package</code> в <code>package.json</code> вызывает <code>node scripts/package.mjs</code>. Проверки перед правкой README сводит к <code>gofmt -l .</code>, <code>go vet ./...</code>, <code>go test -race ./...</code> и тем же <code>npm run typecheck</code> с <code>npm run build</code>. README пишет, что телеметрии, аккаунта и своего облака нет: ключ модели шифруется хранилищем ОС и в <code>settings.json</code> не пишется. Речь по умолчанию README отдаёт локальному whisper.cpp, сочетание удержания — Ctrl+Shift+Space, аварийная остановка — Esc дважды. Ограничения README перечисляет прямо: одна задача за раз, снимок на шаг, а не видеопоток, опубликованной оценки OSWorld 2.1 нет, схема настроек до 1.0 может измениться. Сравнительную таблицу с OpenAI Skydive, Freefall и Opensky README приводит от себя; строки про чужие продукты этот выпуск не перепроверял. В корне через API contents есть <code>sidecar/</code>, <code>desktop/</code>, <code>docs/</code>, <code>tests/</code>, <code>assets/</code>, <code>LICENSE</code> и <code>SECURITY.md</code>. В снимке язык Go, лицензия Apache-2.0, 365 звёзд, push 16.12.2026, 05:23 МСК, репозиторий не архивный. Локально Go, npm и установщик не запускались.</p>
+
+    <h2>FDE Cookbook: рецепты проектирования ИИ-систем</h2>
+    <p><a href="https://github.com/priyankavergadia/fde-cookbook">priyankavergadia/fde-cookbook</a> в описании API обещает 30 рецептов проектирования ИИ-систем для Forward Deployed Engineer, по приложению на рецепт, плюс навыки работы с заказчиком. Формулировку «верхний 1%» README ставит в заголовок: это слова автора, не измерение этого выпуска. README пишет, что автор собирала функцию forward deployed engineering для GitHub Copilot и вела заказные команды в Google и Microsoft. Этот выпуск биографию не проверял. Блок статуса README говорит: серия на 30 дней, с 1 по 30 декабря, и что 15 из 30 уже вышли. Список <code>apps/</code> через API contents это подтверждает: каталоги <code>01-answer-framework</code> … <code>15-voice-agent-latency</code>, плюс <code>README.md</code> и <code>common/</code>. Шестнадцатого каталога в этом списке нет. В таблице README рецепты 01–15 ведут на текст и приложение, рецепты 16–30 помечены датами выхода, рецепт 16 — 16 декабря. Пять разделов дерева, которые README ставит в «начать здесь»: <code>01-what-is-an-fde/</code>, <code>02-engineering/</code>, <code>03-soft-skills/</code>, <code>04-interview-prep/</code>, <code>05-roadmap/</code>. Поле homepage — <a href="https://priyankavergadia.substack.com">priyankavergadia.substack.com</a>. Запрос релизов вернул пустой список.</p>
+    <p>Быстрый старт README не требует ключа API и установки пакетов: Python 3.9 или новее, затем <code>cd apps/01-answer-framework</code> и <code>python3 app.py</code>. Файл <code>apps/01-answer-framework/app.py</code>, прочитанный через API, занимает 53 строки. Докстринг называет рецепт 01 помощником для полевых техников HVAC и прогоном семи шагов. Импорты в начале файла — <code>sys</code>, <code>pathlib</code> и локальные модули шагов. <code>CONTRIBUTING.md</code> просит держать приложения на стандартной библиотеке Python, чтобы они по-прежнему запускались без установки и без ключа, и проверять их командой <code>python3 -m unittest</code> из папки приложения. Тот же файл пишет, что страницы в <code>02-engineering/recipes/</code> генерируются и правка там затрётся. Поле <code>license</code> снимка — null, файлов <code>LICENSE</code>, <code>LICENSE.md</code> и <code>COPYING</code> в корне нет. В снимке язык Python, 301 звезда, push 15.12.2026, 17:50 МСК, репозиторий не архивный. Локально <code>python3 app.py</code> и <code>unittest</code> не запускались.</p>
+
+    <h2>Sweep: очиститель и карта диска для Mac</h2>
+    <p><a href="https://github.com/Lunarion31/Sweep">Lunarion31/Sweep</a> в описании API — бесплатный очиститель и монитор хранилища для Mac. README уточняет: нативное приложение на SwiftUI, строка меню, окно, CLI <code>sweep</code> и сочетание ⌥⌘S, macOS 14 или новее, Apple silicon и Intel. Файл <code>Package.swift</code> задаёт платформу macOS 14, продукты <code>SweepApp</code> и <code>sweep</code> и зависимость <code>Vendor/Vitrum</code>. Файл <code>VERSION</code> содержит <code>1.3.1</code>. Запрос релизов вернул тег <code>v1.3.1</code>: не черновик и не prerelease, <code>published_at</code> — 2026-12-15T05:27:08Z, это 15.12.2026, 08:27 МСК. Поле <code>pushed_at</code> того же репозитория — 15.12.2026, 08:29 МСК. В ассетах этого тега: <code>Sweep-1.3.1.dmg</code>, <code>Sweep-1.3.1.dmg.sha256</code>, <code>Sweep-1.3.1.dmg.sig</code>, <code>Sweep-1.3.1-windows-x64.zip</code> и его <code>.sha256</code>, <code>Sweep-1.3.1-linux-x64.deb</code>, <code>Sweep-1.3.1-linux-x64.tar.gz</code> и <code>Sweep-1.3.1-linux-x64.sha256</code>. README пишет, что сборка Mac ещё не нотаризована Apple: при отказе Gatekeeper путь в тексте — System Settings, Privacy &amp; Security, Open Anyway. CHANGELOG для 1.3.1 называет список процессов в панели строки меню и первую внешнюю правку. Тот же журнал для 1.1.0 пишет, что обновление сверяется с подписью Ed25519 до установки. Поле homepage — null.</p>
+    <p>Удаление README описывает как перенос в Корзину, не как немедленное стирание: подтверждение — удержание кнопки, работа внутри домашней папки, папки Documents, Desktop и Library README помечает защищёнными. Clean Up по README находит кэши, логи, Xcode DerivedData, кэши симулятора и кэши пакетных менеджеров; по умолчанию отмечены только пункты Safe, кэш запущенного приложения пропускается. Старые каталоги сборки README предлагает, если они не менялись 30 дней и рядом лежит файл проекта. Large Files — файлы от 100 МБ. Duplicates — побайтово одинаковые файлы, старейшую копию README оставляет. Карта хранилища — treemap домашней папки. Сжатие README связывает с 7-Zip и командой <code>brew install sevenzip</code>. Ask an AI README держит выключенным по умолчанию: запрос идёт в OpenRouter со своим ключом из Связки ключей, содержимое файлов README говорит, что не отправляет. Команды CLI в README: <code>sweep scan</code>, <code>sweep clean --dry-run</code>, <code>sweep clean</code>, <code>sweep history</code>, <code>sweep putback last</code>. Windows и Linux README описывает отдельным приложением на Rust в каталоге <code>desktop/</code>; в этом каталоге через API contents есть <code>Cargo.toml</code> и <code>Cargo.lock</code>. Сборку README пишет как <code>cd desktop &amp;&amp; cargo build --release</code>. Сборку Mac README относит к Xcode 26 или новее и скриптам <code>scripts/build.sh</code> и <code>scripts/make-dmg.sh</code>. Лицензию программы README отдаёт под GNU GPL v3.0; шрифты Space Grotesk и JetBrains Mono в <code>Fonts/</code> README относит к SIL Open Font License. В <code>Sources/</code> три каталога: <code>SweepApp</code>, <code>SweepCore</code>, <code>sweep</code>. В снимке язык Swift, лицензия GPL-3.0, 399 звёзд, push 15.12.2026, 08:29 МСК, репозиторий не архивный. Локально dmg, <code>cargo build</code> и <code>scripts/build.sh</code> не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает четыре репозитория. На момент снимка ни один не был архивным, и поле <code>fork</code> у всех четырёх было false. keytremor — Python, MIT, 528 звёзд, push 16.12.2026, 04:40 МСК: исследование побочного канала на датчике движения MacBook, с оценкой автора и текстом допустимого применения в <code>DISCLAIMER.md</code>. Цифры 87,9% и 93,0% символов — из таблиц README, этот выпуск их не повторял и шаги чтения датчика не пересказывает. icode-dive — Go, Apache-2.0, 365 звёзд, push 16.12.2026, 05:23 МСК: sidecar на Go и оболочка Electron, в README статус Phase 3C и «релизы впереди», а API релизов уже отдал prerelease <code>v0.1.0-phase3d</code> с Windows-установщиком, опубликованный 15.12.2026, 22:49 МСК. fde-cookbook — Python, поле лицензии null, 301 звезда, push 15.12.2026, 17:50 МСК: в <code>apps/</code> лежат приложения 01–15, рецепты 16–30 в README помечены будущими датами, быстрый старт — <code>python3 app.py</code> без ключа. Sweep — Swift, GPL-3.0, 399 звёзд, push 15.12.2026, 08:29 МСК: очистка в Корзину и карта диска, тег <code>v1.3.1</code> опубликован 15.12.2026, 08:27 МСК, README пишет, что сборка Mac не нотаризована. Локально эти четыре репозитория не устанавливались и не запускались. Данные GitHub API на 16.12.2026, ~06:22 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 16.12.2026, ~06:22 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
