@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Humanoit, Blender Anything, localdive и PaperDraw, день 17.12.2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор azakhary/humanoit, TiElixir/blender-anything, EschatiaLabs/localdive и xzx34/PaperDraw. Звёзды, лицензии и дата push сняты с GitHub 17 декабря 2026, ~11:25 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-17-midday-humanoit-blenderanything-localdive-paperdraw/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-17-midday-humanoit-blenderanything-localdive-paperdraw/">
+  <meta property="og:title" content="Humanoit, Blender Anything, localdive и PaperDraw: дневной выпуск 17 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 17 декабря 2026, дневной выпуск: 3D-персонаж в браузере, сцена в Blender по видео с телефона, локальный computer use голосом и рисунки научных статей",
+        "datePublished": "2026-12-17",
+        "dateModified": "2026-12-17",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-17-midday-humanoit-blenderanything-localdive-paperdraw/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Humanoit, Blender Anything, localdive и PaperDraw. Данные GitHub API на 17.12.2026, ~11:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 17.12.2026, ~11:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "17 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-17-midday-humanoit-blenderanything-localdive-paperdraw/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">17 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 17.12.2026, ~11:25 МСК</p>
+    <h1>GitHub Radar — 17 декабря 2026, дневной выпуск: 3D-персонаж в браузере, сцена в Blender по видео с телефона, локальный computer use голосом и рисунки научных статей</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/azakhary/humanoit">azakhary/humanoit</a> в описании API — открытый 3D-редактор персонажа: скульптинг тела и лица, укладка волос по прядям, проектирование одежды и анимация. <a href="https://github.com/TiElixir/blender-anything">TiElixir/blender-anything</a> в описании API — снять место на телефон и получить его в Blender в реальном размере: навык агента, который сначала измеряет и помечает свои догадки. <a href="https://github.com/EschatiaLabs/localdive">EschatiaLabs/localdive</a> в описании API — полностью локальная бесплатная открытая альтернатива OpenAI Skydive: голосовое управление компьютером на Mac, Windows и Linux, всё на своей машине. <a href="https://github.com/xzx34/PaperDraw">xzx34/PaperDraw</a> в описании API — harness, которым агенты вроде Claude Code и Codex рисуют рисунки и таблицы научных статей. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Числа из README этот выпуск не перепроверял. Данные GitHub API на 17.12.2026, ~11:25 МСК.</p>
+
+    <h2>Снимок на 17 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 17.12.2026, ~11:25 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 17.12.2026, ~11:25 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/azakhary/humanoit">azakhary/humanoit</a></td>
+          <td>Открытый 3D-редактор персонажа: тело и лицо, волосы по прядям, одежда и анимация</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>1068</td>
+          <td>17.12.2026, 01:46 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/TiElixir/blender-anything">TiElixir/blender-anything</a></td>
+          <td>Снять место на телефон и собрать его в Blender в реальном размере; навык агента сначала измеряет и помечает догадки</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>368</td>
+          <td>16.12.2026, 23:46 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/EschatiaLabs/localdive">EschatiaLabs/localdive</a></td>
+          <td>Локальная открытая замена OpenAI Skydive: голос и клики на Mac, Windows и Linux, на своей машине</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>350</td>
+          <td>17.12.2026, 10:31 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/xzx34/PaperDraw">xzx34/PaperDraw</a></td>
+          <td>Harness, которым агенты вроде Claude Code и Codex рисуют рисунки и таблицы научных статей</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>290</td>
+          <td>17.12.2026, 01:26 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, дата создания, признак архива. Данные GitHub API на 17.12.2026, ~11:25 МСК. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: humanoit и blender-anything — MIT; localdive и PaperDraw — Apache-2.0. MIT и Apache-2.0 — разрешительные лицензии: в производной программе сохраняют уведомления и текст лицензии. В Apache-2.0 есть ещё явное предоставление патентных прав, изменённые файлы помечают. Поле <code>language</code>: humanoit — JavaScript; blender-anything, localdive и PaperDraw — Python. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): humanoit — 2026-12-16T22:46:38Z, это 17.12.2026, 01:46 МСК; blender-anything — 2026-12-16T20:46:05Z, это 16.12.2026, 23:46 МСК; localdive — 2026-12-17T07:31:04Z, это 17.12.2026, 10:31 МСК; PaperDraw — 2026-12-16T22:26:01Z, это 17.12.2026, 01:26 МСК. Дата создания в том же снимке: humanoit — 2026-12-15T16:09:30Z, это 15.12.2026, 19:09 МСК; blender-anything — 2026-12-16T12:56:18Z, это 16.12.2026, 15:56 МСК; localdive — 2026-12-15T01:30:06Z, это 15.12.2026, 04:30 МСК; PaperDraw — 2026-12-16T21:50:17Z, это 17.12.2026, 00:50 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ поля description.</p>
+
+    <h2>Humanoit: 3D-персонаж в одной вкладке</h2>
+    <p><a href="https://github.com/azakhary/humanoit">azakhary/humanoit</a> в описании API — открытый 3D-редактор персонажа: скульптинг тела и лица, укладка волос по прядям, проектирование одежды и анимация. README собирает эти задачи в одной вкладке браузера и сравнивает части редактора с управлением телом и лицом в MetaHuman Creator, укладкой прядей в Ornatrix и одеждой по лекалам в Marvelous Designer. Это сравнение авторов, не заявление о совместимости с этими продуктами. Редактор README запускает в Chrome или Edge на компьютере. Humanoit Companion README называет обязательным даже для первого персонажа: он готовит файлы персонажа на компьютере и запускает необязательные инструменты, среди них симуляция ткани. Папку проектов выбирает тот, кто работает в редакторе. Первый сценарий README ведёт через проект Petite: маркеры лица, причёску Bob Straight, лекала свитера и юбки, замер руки и клип Idle в библиотеке анимации.</p>
+    <p>Локальный запуск README описывает так: Node.js 22.12 или новее, из корня <code>npm ci</code> и <code>npm run dev</code>, затем адрес <code>localhost:5848/editor</code>. Первая настройка, по README, скачивает до примерно 440 МБ файлов редактора, плюс установщик и недостающие инструменты. Аккаунт ИИ README не требует. Экспорт README делит на файл проекта <code>.humanoit</code>, GLB в текущей позе с видимой одеждой, нейтральный GLB с выбранными клипами, OBJ поверхности, CSV измерений и PNG из камеры. Оригинальный код, документация и три карты текстур Soft Porcelain v1 README относит к MIT. Подпись «Based on Humanoit by Avetis Zakharyan» README называет желательной и необязательной. Чужие компоненты README отсылает в <code>LICENSES.md</code> и в экран About Humanoit. Этот выпуск <code>LICENSES.md</code> не открывал. Код README раскладывает по <code>src/app/</code>, <code>src/hair-studio/</code>, <code>src/clothing/</code>, <code>companion/</code> и <code>services/package-catalog.mjs</code>, а рядом указывает руководство по браузеру и MCP. Эти файлы выпуск не сверял. Смотреть тем, кто хочет собрать персонажа в браузере и выгрузить GLB или OBJ, держа проект у себя. На что смотреть: Companion обязателен, первая загрузка в README — до примерно 440 МБ, чужие ассеты живут по своим условиям. В снимке язык JavaScript, лицензия MIT, 1068 звёзд на момент выпуска, push 17.12.2026, 01:46 МСК, создан 15.12.2026, 19:09 МСК. Репозиторий не архивный. Локально <code>npm ci</code> и редактор не запускались.</p>
+
+    <h2>Blender Anything: видео с телефона в сцену реального размера</h2>
+    <p><a href="https://github.com/TiElixir/blender-anything">TiElixir/blender-anything</a> в описании API обещает снять место на телефон и получить его в Blender в реальном размере. Это навык агента, который сначала измеряет и помечает свои догадки. README уточняет, что на выходе лежат камера по отмеченным кадрам, размеры в метрах от плитки, кирпича или известной высоты двери, подгонка экспозиции и бликов, камера по пути телефона и список объектов со статусом measured, estimated или guessed и ошибкой в сантиметрах, где она есть. Без известного размера README оставляет масштабы только относительными. Это навык агента и обычные скрипты Python на своём компьютере. Кадры, которые смотрит агент, уходят провайдеру модели: к ним README прямо относит условия приватности этого провайдера. Скрипты README перечисляет и без агента: среди них <code>frames.py</code>, <code>solve_scene.py</code>, <code>measure.py</code>, <code>fit_look.py</code>, <code>compare.py</code> и набор в <code>blender/</code>.</p>
+    <p>Нужны Blender 5, ffmpeg и Python 3.10 или новее. Для Claude Code README даёт <code>/plugin marketplace add TiElixir/blender-anything</code> и <code>/plugin install blender-anything@blender-anything</code>, пакеты <code>numpy</code>, <code>scipy</code> и <code>pillow</code>. Других агентов README отсылает к папке <code>skills/blender-anything</code>, если они читают <code>SKILL.md</code>. Проверено, по README, только Claude Code, с Claude Opus 5.5. Комнату на первом экране README собрали моделью Claude Opus 5.5 на усилии xhigh. Таблица точности в README относится к двум синтетическим сценам, где истинные размеры известны: night room — 24 камеры из 24, типичная ошибка положения 0,8 см, фокус 636 px при истинных 640, экспозиция в пределах 0,2 ступени; courtyard — 24 из 24, 1,6 см, 642 px при 640, в пределах 0,01 ступени. README пишет, что это чистые тестовые ролики, где метки ставит скрипт, а к ним добавлены промахи человеческого масштаба. На реальном ролике 33 секунды README сообщает 32 решённых кадра из 38, медианное смещение меток 1,6 px и размеры комнаты в пределах примерно 5% от ручной подгонки того же ролика. В примере с картой робота-пылесоса README пишет, что стена выглядела наклонённой примерно на 19°, карта показала примерно 18°, а масштаб карты из квадратов по 5 см сошёлся с плиткой в пределах примерно 5%. Карту README просит считать проверкой: она показывает, куда робот проехал, и не знает высот. Про сканы README пишет, что на публичных данных iPad LiDAR ошибся на 2,2 см на типичном расстоянии от стены до стены и уложился в 5 см в 95% случаев, а RealityScan по хорошим кадрам и одной известной дистанции — на 1,3 см в одной проверенной сцене. Этот выпуск эти замеры не повторял. Хорошо, по README, получаются комнаты, магазины, фасады, улицы, дворы, мебель и коробчатые предметы. Плохо — деревья, рельеф, вода, толпа, зеркала и стеклянные стены. Складки ткани, мелкий беспорядок и узоры README описывает как похожие на оригинал, а не как копию кадра. То, чего видео не показывает, README называет догадкой и пишет, что она помечается. Это не одна кнопка: подробная комната, по README, может занять час и больше. Проект README отделяет и от Blender Foundation, и от <a href="https://github.com/morluto/rea">REA</a>: общий код с REA README отрицает. Смотреть тем, кто уже ведёт сцену в Blender и может дать известный размер в кадре. В снимке язык Python, лицензия MIT, 368 звёзд на момент выпуска, push 16.12.2026, 23:46 МСК, создан 16.12.2026, 15:56 МСК. Репозиторий не архивный. Локально плагин, скрипты и Blender не запускались.</p>
+
+    <h2>localdive: голос и клики на своей машине</h2>
+    <p><a href="https://github.com/EschatiaLabs/localdive">EschatiaLabs/localdive</a> в описании API — полностью локальная бесплатная открытая альтернатива OpenAI Skydive: голосовое управление компьютером на Mac, Windows и Linux, всё на своей машине. Описание собирает четыре части: модель решений выбирает действие, Deixis указывает и кликает, программа слушает, отвечает VoxCPM или локальный голос, языковая модель отвечает. Можно взять все четыре части или только кликер. README раскладывает то же самое подробнее. Голос необязателен: VoxCPM даёт речь и клонирование голоса, более лёгкий путь sherpa-onnx говорит через Kokoro или Piper и слушает через Moonshine, вместо голоса можно печатать. Deixis README называет кликером и указателем: он видит экран и показывает цель или кликает по ней. Модель решений README предлагает выбрать: Deem-4B для английского, Karar-4B для турецкого, Wähler-4B для немецкого, обычную Qwen или другую модель с logprobs. Языковая модель пишет ответы, текст для ввода и реплики. Режим Do, по README, кликает, печатает, листает, перетаскивает, открывает программы и жмёт клавиши. Режим Show me только показывает элемент и в этом режиме не кликает. Ниже порога <code>act_min_confidence</code> README описывает вопрос человеку, а не действие. Число этого порога README в прочитанном разделе не приводит. Рядом README описывает локальный MCP-сервер и плагин Hermes Agent.</p>
+    <p>Установку README начинает с Ollama 0.12.11 или новее для профилей по умолчанию: решателю нужны logprobs первого токена. Короткий путь — <code>npx localdive</code>: Node.js 18 или новее и uv или pipx в <code>PATH</code>. Отдельно README даёт Homebrew, команду <code>brew install eschatialabs/tap/localdive</code>, Scoop и установку из исходников через uv или pipx. Профили README такие: <code>tiny</code> — CPU и 8 ГБ ОЗУ, мозг <code>qwen3.5:2b</code>, глаза <code>mertkayacs/deixis-0.8b:q4_k_m</code>; <code>balanced</code> — 16 ГБ, <code>qwen3.5:4b</code> и <code>mertkayacs/deixis-4b:q4_k_m</code>; <code>max</code> — GPU 24 ГБ или Apple Silicon с 32 ГБ ОЗУ, <code>qwen3.5:27b</code> и <code>mertkayacs/deixis-4b:q4_k_m</code>; <code>hermes</code> — 16 ГБ, <code>hermes3:8b</code> и <code>mertkayacs/deixis-4b:q4_k_m</code>. Бейдж README указывает Python 3.11, 3.12 и 3.13 и платформы macOS, Windows и Linux. На Linux README просит сессию X11: у Wayland в этом релизе localdive есть ограничения ввода и захвата. Бейдж README ведёт на сайт <a href="https://localdive.mertkayacs.com">localdive.mertkayacs.com</a> и на пакет npm <code>localdive</code>. Версию npm из бейджа этот выпуск не снимал. Демо README помечает как настоящий интерфейс и срежиссированную сессию. README пишет, что телеметрии и аккаунта нет, экран, звук и промпты при локальных конечных точках остаются на компьютере, а первая установка и загрузка моделей ходят в сеть. Удалённая конечная точка, по README, эту границу меняет. Клиент MCP получает результаты инструментов, и облачный агент может унести скриншоты и расшифровки к своему провайдеру. Веса моделей и голосовые ассеты README выносит под отдельные лицензии. Рискованные действия README просит подтверждать, если не переданы <code>--yolo</code> или <code>--allow-risky</code>. Таблица сравнения со Skydive в README опирается, по словам авторов, на факты запуска от 14 декабря 2026. В этой таблице у Skydive указаны приложение ChatGPT для macOS, планы Pro по 100 или 500 долларов в месяц и запуск Pro без EEA, Великобритании и Швейцарии. Этот выпуск страницу запуска не открывал и эти цены не сверял. Смотреть тем, кто хочет клики и голос на локальных моделях и держит экран на своей машине, пока конечная точка модели локальная. В снимке язык Python, лицензия Apache-2.0, 350 звёзд на момент выпуска, push 17.12.2026, 10:31 МСК, создан 15.12.2026, 04:30 МСК. Репозиторий не архивный. Локально <code>npx localdive</code> не запускался.</p>
+
+    <h2>PaperDraw: рисунки и таблицы статьи через агента</h2>
+    <p><a href="https://github.com/xzx34/PaperDraw">xzx34/PaperDraw</a> в описании API — harness, которым агенты вроде Claude Code и Codex рисуют рисунки и таблицы научных статей. README покрывает Figure 1, рисунки и таблицы экспериментов и приложение LaTeX-статьи. Несколько моделей рисуют одну фигуру независимо, человек выбирает вариант, затем идут правка, вычитка и установка в статью. Главный разговор README оставляет организатором: он говорит с автором, раздаёт задачи и показывает картинки, а рисование уходит в отдельные вызовы с коротким контекстом. Для Figure 1 README ставит четырёх художников параллельно. Остальные иллюстрации основного текста README предлагает спланировать вместе и каждую отдать двоим. Вычитку README описывает как проверку двумя моделями и скриптом, после чего исходный художник правит подтверждённые ошибки. Готовые иллюстрации README собирает как веб-страницы, скрипты Python или таблицы LaTeX и экспортирует в векторный PDF со встроенными шрифтами. Пример на странице README — перерисовка Figure 1 статьи <a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need</a>: вариант выбран из четырёх первых версий, затем одна вычитка и одна небольшая правка. Это описание примера в README, не замер этого выпуска.</p>
+    <p>Быстрый старт README: клонировать репозиторий и попросить агента прочитать <code>INSTALL.md</code>. Среда в README: macOS, Linux или WSL, Python 3.10 или новее, Chrome или Chromium, <code>tectonic</code> или <code>latexmk</code>. Интерфейсы Claude Code и Codex README называет встроенными. Хватает одного семейства моделей, два README рекомендует, чтобы первые версии сильнее различались. Перед первым вызовом агент, по README, перечисляет сервисы моделей и спрашивает разрешение. Расход примера в README: четыре первые версии заняли от 4 до 20 минут каждая, около 200&nbsp;000 выходных токенов и 8,7 млн входных, вместе с повторным чтением контекста. Поставляемую референсную фигуру README относит к Figure 5 статьи TrustGen, <a href="https://arxiv.org/abs/2502.14296">arXiv:2502.14296</a>, лицензия CC BY 4.0. Это не тот же рисунок, что пример с Attention. Шрифты в <code>fonts/</code> README относит к SIL Open Font License 1.1. Зависимость PyMuPDF README называет AGPL: лицензия репозитория Apache-2.0 на эту зависимость не распространяется. <code>requirements.txt</code> этот выпуск не открывал. Смотреть тем, кто уже пишет статью в LaTeX и хочет отдать черновики рисунков нескольким агентам, а выбор оставить себе. На что смотреть: без моделей и без человека, который выбирает вариант, конвейер README не замыкается. Расход токенов в README — про один пример. У PyMuPDF другая лицензия, чем у кода PaperDraw. <code>INSTALL.md</code> и руководства в <code>kinds/</code> этот выпуск не открывал. В снимке язык Python, лицензия Apache-2.0, 290 звёзд на момент выпуска, push 17.12.2026, 01:26 МСК, создан 17.12.2026, 00:50 МСК. Репозиторий не архивный. Локально агент и сборка PDF не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, собирает четыре репозитория. На момент снимка ни один не был архивным: в поле <code>archived</code> у всех четырёх стоит false. humanoit — JavaScript, MIT, 1068 звёзд, push 17.12.2026, 01:46 МСК: редактор 3D-персонажа в браузере, Companion обязателен, первая загрузка в README — до примерно 440 МБ, чужие ассеты README выносит в отдельный список лицензий. blender-anything — Python, MIT, 368 звёзд, push 16.12.2026, 23:46 МСК: навык агента собирает сцену в Blender по видео и помечает догадки, README сам пишет, что это не одна кнопка и что подробная комната может занять час и больше. localdive — Python, Apache-2.0, 350 звёзд, push 17.12.2026, 10:31 МСК: клики и голос на Mac, Windows и Linux локальными моделями, у Wayland в README ограничения ввода и захвата, веса моделей под своими лицензиями. PaperDraw — Python, Apache-2.0, 290 звёзд, push 17.12.2026, 01:26 МСК: рисунки и таблицы статьи через Claude Code или Codex, выбор версии README оставляет человеку, зависимость PyMuPDF README называет AGPL. Локально эти четыре репозитория не устанавливались и не запускались. Звёзды — на момент выпуска. Данные GitHub API на 17.12.2026, ~11:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 17.12.2026, ~11:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
