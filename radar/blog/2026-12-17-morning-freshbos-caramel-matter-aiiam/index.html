@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Freshbos, Caramel-2, Matter и AI-IAM, утро 17.12.2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор wesbos/freshbos, naklecha/caramel-2, current/matter и huizhi-ai/AI-IAM. Звёзды, лицензии и дата push сняты с GitHub 17 декабря 2026, ~06:24 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-17-morning-freshbos-caramel-matter-aiiam/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-17-morning-freshbos-caramel-matter-aiiam/">
+  <meta property="og:title" content="Freshbos, Caramel-2, Matter и AI-IAM: утренний выпуск 17 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — утро 17.12.2026: счета на своём Cloudflare, голос на MacBook, окно для код-агентов и доступ для людей и агентов",
+        "datePublished": "2026-12-17",
+        "dateModified": "2026-12-17",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-17-morning-freshbos-caramel-matter-aiiam/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Freshbos, Caramel-2, Matter и AI-IAM. Данные GitHub API на 17.12.2026, ~06:24 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 17.12.2026, ~06:24 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "17 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-17-morning-freshbos-caramel-matter-aiiam/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">17 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 17.12.2026, ~06:24 МСК</p>
+    <h1>GitHub Radar — утро 17.12.2026: счета на своём Cloudflare, голос на MacBook, окно для код-агентов и доступ для людей и агентов</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/wesbos/freshbos">wesbos/freshbos</a> в описании API — самохостинг счетов и учёта для тех, кто уходит с Freshbooks. <a href="https://github.com/naklecha/caramel-2">naklecha/caramel-2</a> в описании API — голосовая модель Caramel-2, которая работает на MacBook. <a href="https://github.com/current/matter">current/matter</a> в описании API — способ управлять Claude Code, Codex и другими агентами с компьютера или телефона. <a href="https://github.com/huizhi-ai/AI-IAM">huizhi-ai/AI-IAM</a> в описании API — корпоративные учётные записи, RBAC и управление шлюзом для людей и ИИ-агентов: OIDC/JWT, обмен токенов, ключи sk_live, APISIX и MCP Gateway. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Числа из README этот выпуск не перепроверял. Данные GitHub API на 17.12.2026, ~06:24 МСК.</p>
+
+    <h2>Снимок на 17 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 17.12.2026, ~06:24 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 17.12.2026, ~06:24 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на 17.12.2026, ~06:24 МСК</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/wesbos/freshbos">wesbos/freshbos</a></td>
+          <td>Самохостинг счетов и учёта для тех, кто уходит с Freshbooks</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>157</td>
+          <td>17.12.2026, 06:20 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/naklecha/caramel-2">naklecha/caramel-2</a></td>
+          <td>Голосовая модель Caramel-2, которая работает на MacBook</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>477</td>
+          <td>16.12.2026, 06:03 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/current/matter">current/matter</a></td>
+          <td>Управление Claude Code, Codex и другими агентами с компьютера или телефона</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>317</td>
+          <td>17.12.2026, 05:56 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/huizhi-ai/AI-IAM">huizhi-ai/AI-IAM</a></td>
+          <td>Учётные записи, RBAC и шлюз для людей и ИИ-агентов: OIDC/JWT, обмен токенов, ключи sk_live, APISIX и MCP Gateway</td>
+          <td>Java</td>
+          <td>MIT</td>
+          <td>231</td>
+          <td>17.12.2026, 05:12 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. Данные GitHub API на 17.12.2026, ~06:24 МСК. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». В поле <code>fork</code> у всех четырёх стоит false. Лицензия в снимке: freshbos, matter и AI-IAM — MIT, имя MIT License, ключ mit; caramel-2 — Apache-2.0, имя Apache License 2.0, ключ apache-2.0. MIT и Apache-2.0 — разрешительные лицензии: в производной программе сохраняют уведомления и текст лицензии. В Apache-2.0 есть ещё явное предоставление патентных прав, изменённые файлы помечают. Поле <code>language</code>: freshbos и matter — TypeScript; caramel-2 — Python; AI-IAM — Java. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): freshbos — 2026-12-17T03:20:13Z, это 17.12.2026, 06:20 МСК; caramel-2 — 2026-12-16T03:03:22Z, это 16.12.2026, 06:03 МСК; matter — 2026-12-17T02:56:27Z, это 17.12.2026, 05:56 МСК; AI-IAM — 2026-12-17T02:12:20Z, это 17.12.2026, 05:12 МСК. Дата создания в том же снимке: freshbos — 2026-12-16T19:32:11Z, это 16.12.2026, 22:32 МСК; caramel-2 — 2026-12-16T01:37:29Z, это 16.12.2026, 04:37 МСК; matter — 2026-12-15T01:23:47Z, это 15.12.2026, 04:23 МСК; AI-IAM — 2026-12-16T08:59:17Z, это 16.12.2026, 11:59 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ поля description. Поле homepage: у freshbos и caramel-2 — пустая строка; у matter — <a href="https://christopherdahl.com">christopherdahl.com</a>; у AI-IAM — null. Ветка по умолчанию у всех четырёх — <code>main</code>. Поле <code>topics</code> пустое у freshbos, caramel-2 и matter. У AI-IAM темы: ai-agent, apisix, iam, litellm, mcp, oauth2, oidc, rbac, spring-boot, vue3. Поле <code>size</code> в ответе API, в килобайтах: freshbos — 12046, caramel-2 — 581, matter — 741113, AI-IAM — 2222.</p>
+
+    <h2>Freshbos: счета и учёт на своём Cloudflare</h2>
+    <p><a href="https://github.com/wesbos/freshbos">wesbos/freshbos</a> в описании API — самохостинг счетов и учёта для тех, кто уходит с Freshbooks. README называет Freshbos открытым учётом для фрилансеров и небольших компаний и пишет, что программа работает на аккаунте Cloudflare владельца: Workers, Durable Object с SQLite и R2. Импорт из FreshBooks README помечает как необязательный. Стек в README: TanStack Start (React, TanStack Router и Query), Vite, Drizzle и SQLite на Cloudflare Workers. Среди пунктов README — клиенты, счета, портал клиента, расходы, проекты, учёт времени, отчёты, почта и встроенный MCP-сервер по пути <code>/api/mcp</code>. Stripe, Plaid и почтовые провайдеры README относит к внешним сервисам, которые остаются выключенными, пока их не настроили. Рядом README даёт кнопку Deploy to Cloudflare и текст, который можно вставить агенту, чтобы тот развернул репозиторий по <code>AGENTS.md</code>.</p>
+    <p>Смотреть тем, кто хочет вести счета на своём аккаунте Cloudflare и отдать часть действий ассистенту через MCP. На что обратить внимание: фраза README, что бесплатного тарифа Cloudflare хватает большинству небольших компаний, — заявление авторов. Лимиты Cloudflare этот выпуск не сверял. Каталогизацию расходов через модели README описывает отдельно. Этот выпуск запросы к моделям не отправлял. Поле homepage в снимке — пустая строка. В снимке язык TypeScript, лицензия MIT, 157 звёзд на момент выпуска, push 17.12.2026, 06:20 МСК. Репозиторий не архивный. Локально Freshbos не разворачивался.</p>
+
+    <h2>Caramel-2: голос на MacBook</h2>
+    <p><a href="https://github.com/naklecha/caramel-2">naklecha/caramel-2</a> в описании API — голосовая модель Caramel-2, которая работает на MacBook. README называет её текстово-речевой моделью на 1,1 млрд параметров и пишет, что авторы считают этот звук текущим уровнем человекоподобного аудио. Там же два английских голоса, женский и мужской, и офлайн-запуск на Mac с Apple Silicon. README отдельно указывает загрузку весов с Hugging Face, репозиторий <a href="https://huggingface.co/naklecha/caramel-2">naklecha/caramel-2</a>, и пишет, что модель около 2,4 ГБ, а свободному месту на диске нужно около 4 ГБ. В корне через API contents лежат <code>caramel.py</code>, <code>web.py</code>, <code>requirements.txt</code>, <code>LICENSE</code> и <code>README.md</code>. Поле <code>size</code> репозитория — 581 КБ: веса в этот размер не входят.</p>
+    <p>Смотреть тем, кто хочет локальный синтез английской речи на Mac с Apple Silicon и готов скачать веса отдельно. На что обратить внимание: 1,1 млрд параметров, два голоса, 2,4 ГБ и около 4 ГБ свободного места — числа из README. Этот выпуск веса не скачивал и аудио не слушал. README пишет, что модель бесплатна, в том числе для коммерческого использования. Лицензия в API — Apache-2.0: условия текста лицензии надо читать в репозитории. Задержку «около 0,2 секунды до первого звука на M3 Pro» README относит к потоковому режиму. Этот выпуск её не измерял. README пишет, что вне Mac модель ещё не проверяли. Поле homepage — пустая строка. В снимке язык Python, 477 звёзд на момент выпуска, push 16.12.2026, 06:03 МСК. Репозиторий не архивный. Локально <code>caramel.py</code> и <code>web.py</code> не запускались.</p>
+
+    <h2>Matter: одно окно для код-агентов</h2>
+    <p><a href="https://github.com/current/matter">current/matter</a> в описании API — способ управлять Claude Code, Codex и другими агентами с любого компьютера или телефона. Слова «the best way» в описании — формулировка авторов, не сравнение этого выпуска. README описывает Matter как одно окно для агентов, которые уже работают по своим подпискам: Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx и любой агент по ACP. Приложение на Mac README называет хостом. Браузер и телефон подключаются ссылкой по своей сети или через Tailscale HTTPS, веб-приложение ставится как PWA. README пишет, что телеметрии нет. Поле homepage — <a href="https://christopherdahl.com">christopherdahl.com</a>.</p>
+    <p>Смотреть тем, кто уже пользуется несколькими код-агентами и хочет видеть их вопросы и треды в одном окне, в том числе с телефона. На что обратить внимание: список агентов и фраза про отсутствие телеметрии — из README. Сетевые вызовы этот выпуск не разбирал. Поле <code>size</code> в API — 741113 КБ: клон заметно тяжелее трёх остальных репозиториев этого выпуска. Сайт по homepage этот выпуск не открывал. В снимке язык TypeScript, лицензия MIT, 317 звёзд на момент выпуска, push 17.12.2026, 05:56 МСК. Репозиторий не архивный. Локально приложение не устанавливалось.</p>
+
+    <h2>AI-IAM: доступ для людей и агентов</h2>
+    <p><a href="https://github.com/huizhi-ai/AI-IAM">huizhi-ai/AI-IAM</a> в описании API — корпоративные учётные записи, RBAC и управление шлюзом для людей и ИИ-агентов: OIDC/JWT, обмен токенов, ключи sk_live, APISIX и MCP Gateway. README называет проект self-hosted мультиарендным IAM и перечисляет Java 17, Spring Boot 3.5, PostgreSQL с Flyway, Vue 3, Apache APISIX и MCP Gateway. Темы репозитория в снимке: ai-agent, apisix, iam, litellm, mcp, oauth2, oidc, rbac, spring-boot, vue3. Поле homepage — null.</p>
+    <p>Смотреть тем, кто хочет держать вход людей и ключи агентов в одном self-hosted контуре и пропускать MCP через шлюз со скоупами. На что обратить внимание: версии Java, Spring Boot и состав стека — из README и бейджей README. <code>pom.xml</code> и <code>docker-compose.yml</code> этот выпуск не сверял с этими строками. Значки CI на странице README этот выпуск не открывал. В снимке язык Java, лицензия MIT, 231 звезда на момент выпуска, push 17.12.2026, 05:12 МСК. Репозиторий не архивный. Локально стек не запускался.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, собирает четыре репозитория. На момент снимка ни один не был архивным, и поле <code>fork</code> у всех четырёх было false. freshbos — TypeScript, MIT, 157 звёзд, push 17.12.2026, 06:20 МСК: счета и учёт на аккаунте Cloudflare, в README есть MCP по <code>/api/mcp</code>. caramel-2 — Python, Apache-2.0, 477 звёзд, push 16.12.2026, 06:03 МСК: README описывает офлайн-голос на Mac с Apple Silicon и отдельные веса около 2,4 ГБ, поле <code>size</code> репозитория — 581 КБ. matter — TypeScript, MIT, 317 звёзд, push 17.12.2026, 05:56 МСК: одно окно для нескольких код-агентов, в README — Mac, браузер и телефон, поле <code>size</code> — 741113 КБ. AI-IAM — Java, MIT, 231 звезда, push 17.12.2026, 05:12 МСК: README описывает self-hosted IAM для людей и агентов со шлюзом MCP. Локально эти четыре репозитория не устанавливались и не запускались. Звёзды — на момент выпуска. Данные GitHub API на 17.12.2026, ~06:24 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://t.me/github_nahodki">Telegram</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 17.12.2026, ~06:24 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
