@@ -166,7 +166,7 @@
         "@id": "https://snezhko.ru/aiceh/#course"
       },
       "datePublished": "2026-08-20T12:00:00+03:00",
-      "dateModified": "2026-10-23T10:15:00+03:00",
+      "dateModified": "2026-12-17T20:00:00+03:00",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://snezhko.ru/aiceh/og.jpg?v=2",
@@ -199,7 +199,7 @@
       "@type": "Course",
       "@id": "https://snezhko.ru/aiceh/#course",
       "name": "AI.ЦЕХ — За 10 недель вы соберёте свой сервис сами. Поток — февраль 2027",
-      "description": "Практическая программа Никиты Велса по Claude Code, Codex, AI-агентам и вайбкодингу: 10 недель, 9 блоков, 65 тем, свой рабочий сервис и внедрение в бизнес без навыков программирования.",
+      "description": "Практическая программа Никиты Велса по Claude Code, Codex, AI-агентам и вайбкодингу: 10 недель, 10 блоков, 67 тем, свой рабочий сервис и внедрение в бизнес без навыков программирования.",
       "inLanguage": "ru",
       "url": "https://snezhko.ru/aiceh/",
       "image": "https://snezhko.ru/aiceh/og.jpg?v=2",
@@ -356,8 +356,6 @@
     </script>
   </head>
   <body>
-    <style>.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style>
-    <h1 class="visually-hidden">AI.ЦЕХ — собери свой сервис за 10 недель</h1>
     <div id="root"></div>
 <style id="aiceh-lock">
   main.pf-root {
@@ -371,7 +369,7 @@
   a[href*="whatsapp"],
   a[aria-label*="Telegram" i],
   a[aria-label*="WhatsApp" i],
-  a[aria-label*="Задать вопрос" i],
+  a[aria-label*="Задать вопрос" i]:not([href*="cert=RwL6uyd4W3l7"]),
   #apply form,
   #apply input,
   #apply textarea,
@@ -510,7 +508,7 @@
       }
       var label = ((a.getAttribute("aria-label") || a.textContent || "") + "");
       if (/задать вопрос|telegram|whatsapp/i.test(label) && !/telegram-бот|телеграм-бот|бот —|бот в/i.test(label)) {
-        if (AICEH_LEAK_RE.test(href) || /задать вопрос/i.test(label) || /^telegram$|^whatsapp$/i.test(label.trim())) {
+        if (!/cert=RwL6uyd4W3l7/.test(href) && (AICEH_LEAK_RE.test(href) || /задать вопрос/i.test(label) || /^telegram$|^whatsapp$/i.test(label.trim()))) {
           a.style.display = "none";
         }
       }

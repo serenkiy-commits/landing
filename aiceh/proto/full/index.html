@@ -137,7 +137,7 @@
   a[href*="whatsapp"],
   a[aria-label*="Telegram" i],
   a[aria-label*="WhatsApp" i],
-  a[aria-label*="Задать вопрос" i],
+  a[aria-label*="Задать вопрос" i]:not([href*="cert=RwL6uyd4W3l7"]),
   #apply form,
   #apply input,
   #apply textarea,
@@ -210,7 +210,7 @@
       }
       var label = ((a.getAttribute("aria-label") || a.textContent || "") + "");
       if (/задать вопрос|telegram|whatsapp/i.test(label) && !/telegram-бот|телеграм-бот|бот —|бот в/i.test(label)) {
-        if (AICEH_LEAK_RE.test(href) || /задать вопрос/i.test(label) || /^telegram$|^whatsapp$/i.test(label.trim())) {
+        if (!/cert=RwL6uyd4W3l7/.test(href) && (AICEH_LEAK_RE.test(href) || /задать вопрос/i.test(label) || /^telegram$|^whatsapp$/i.test(label.trim()))) {
           a.style.display = "none";
         }
       }
