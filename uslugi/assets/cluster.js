@@ -52,10 +52,10 @@ document.querySelectorAll('.lead-form').forEach(form=>{
     };
     try{
       await sendLead(payload);
-      form.innerHTML='<div class="form-success-screen" role="status"><strong>Заявка отправлена</strong><span>Сергей свяжется с вами в Telegram.</span></div>';
+      form.innerHTML='<div class="form-success-screen" role="status"><strong>Заявка отправлена</strong><span>Сергей свяжется с вами по указанному контакту.</span></div>';
     }catch(error){
       status.className='status error';
-      status.textContent='Не удалось отправить. Напишите напрямую: @snezhko_sergey';
+      status.innerHTML='Не удалось отправить. <a href="https://max.ru/u/f9LHodD0cOJMHH2bkm6Jx_dmu9BpX82wn6Yt04EPiXJf8dCkiLitsfmX0T4" target="_blank" rel="noopener">Напишите в MAX</a>';
     }finally{submit.disabled=false}
   });
 });

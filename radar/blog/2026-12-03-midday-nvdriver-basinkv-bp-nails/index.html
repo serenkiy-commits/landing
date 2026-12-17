@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#06080F">
   <meta name="robots" content="index, follow">
   <title>nvdriver, BasinKV, Browser-Pilot и Nails, полдень 3 декабря 2026 | GitHub Radar</title>
-  <meta name="description" content="Разбор QuixiAI/nvdriver, zellige-ai/basinkv, kasonye/browser-pilot и wesleygrimes/nails. Звёзды, лицензии и дата push сняты с GitHub 3 декабря 2026, ~11:25 МСК. Канал GitHub Radar в MAX и Telegram.">
+  <meta name="description" content="Разбор QuixiAI/nvdriver, zellige-ai/basinkv, kasonye/browser-pilot и wesleygrimes/nails. Звёзды, лицензии и дата push сняты с GitHub 3 декабря 2026, ~11:25 МСК. Канал GitHub Radar в MAX и ВК.">
   <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-03-midday-nvdriver-basinkv-bp-nails/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta property="og:locale" content="ru_RU">
@@ -38,7 +38,7 @@
         "@type": "FAQPage",
         "mainEntity": [
           {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Снимок GitHub API: 03.12.2026, ~11:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
-          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК."}}
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
         ]
       },
       {
@@ -142,17 +142,17 @@
     <p>Полуденный выпуск, 11:00, собирает четыре репозитория. nvdriver — модуль ядра <code>nvidia_rs.ko</code> на <code>#![no_std]</code> Rust. Поле описания в API пустое, определение взято из README: замена проприетарного модуля для железа, CUDA, Vulkan/OpenGL и будущего вывода картинки, со штатным userspace включая <code>nvidia-smi</code>, PyTorch и <code>llama.cpp</code>. README относит проверенный на железе паритет к Tesla V100 и называет живой CUDA-bring-up на RTX 4090, 4060, 3090 и 3050 / 3050 Ti Laptop, а штатный вывод на монитор оставляет в работе. Таблица README против драйвера 580.178.04 приводит для <code>llama.cpp</code> <code>pp512</code> 31 067 ток/с и 34 884 ток/с. Эти числа — формулировка README. Лицензия в API — MIT, язык Rust, топиков в снимке нет. BasinKV держит разреженный KV для llama.cpp, SGLang и vLLM V1, с рабочим набором <code>W = 2 048</code> токенов на голову по README и полной историей в RAM или на NVMe. README отказывает на старте семейству MLA, в примерах DeepSeek-V3/R1, GLM-5 и Kimi K2, и кладёт матрицу в <code>docs/SUPPORTED_MODELS.md</code>. Строка README по Qwen3-8B Q4_K_M на 128K — 54,28 ток/с против 124,29 ток/с, с пометкой 16/18 coding. Лицензия в API — NOASSERTION (имя Other), README и заголовок файла <code>LICENSE</code> говорят Apache-2.0. Язык Python, среди топиков есть llm и vllm, homepage — zellige.ai. Browser-Pilot (<code>bp</code>) — QA браузера без Playwright, Puppeteer и <code>geckodriver</code>: Chromium CDP и Firefox BiDi, шесть инструментов MCP <code>bp_session</code>, <code>bp_observe</code>, <code>bp_act</code>, <code>bp_assert</code>, <code>bp_telemetry</code> и <code>bp_report</code>, Node.js <code>&gt;= 20.19.0</code>. Таблица задержек README подписана как Chromium 158. Лицензия MIT, язык TypeScript, топиков в снимке нет. Nails переносит имена Rails в синхронный Rust: <code>nails new</code>, <code>nails g scaffold</code>, <code>db:migrate</code>, SQLite по умолчанию и Postgres через <code>-d postgresql</code>, под капотом axum, tokio и minijinja. README помечает проект как experimental и не для продакшена. Лицензия в API — Apache-2.0, README предлагает Apache-2.0 или MIT. Язык Rust, среди топиков есть rails и activerecord. Ни один из четырёх на момент снимка не был архивным и не был форком. Запуск на своей машине в текст не входит: локально эти четыре репозитория не проверялись. Снимок GitHub API: 03.12.2026, ~11:25 МСК.</p>
 
     <h2>Куда приходят следующие выпуски</h2>
-    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, канал в Telegram — <a href="https://t.me/github_nahodki">github_nahodki</a>.</p>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
     <div class="cta-row">
       <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
-      <a href="https://t.me/github_nahodki">Telegram</a>
+      <a href="https://vk.com/club226261628">ВК</a>
     </div>
 
     <h2>Короткие ответы</h2>
     <h3>Откуда взяты звёзды и лицензии?</h3>
     <p>С публичного API GitHub. Снимок GitHub API: 03.12.2026, ~11:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
     <h3>Где выходят следующие выпуски?</h3>
-    <p>На странице GitHub Radar, в канале MAX, в Telegram github_nahodki и во ВК.</p>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
   </article>
   <footer class="shell">
     <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>

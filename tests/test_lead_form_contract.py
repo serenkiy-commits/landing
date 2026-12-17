@@ -13,10 +13,14 @@ SERVICE_PAGES = sorted((ROOT / "uslugi").glob("*/index.html"))
 
 class LeadFormContractTests(unittest.TestCase):
     def test_primary_and_fallback_endpoints_are_configured(self) -> None:
-        for source in (INDEX, CLUSTER_JS, RKO_INDEX):
+        for source in (INDEX, CLUSTER_JS):
             self.assertIn("https://wb.snezhko.ru/webhook/lead-form", source)
             self.assertNotIn("https://n8n.82-38-69-40.sslip.io/webhook/lead-form", source)
             self.assertNotIn("https://n8n.snezhko.store/webhook/lead-form", source)
+
+    def test_rko_curator_lead_form_is_removed(self) -> None:
+        self.assertNotIn("lead-form", RKO_INDEX)
+        self.assertNotIn('id="curator"', RKO_INDEX)
 
     def test_success_requires_telegram_confirmation(self) -> None:
         for source in (INDEX, CLUSTER_JS):
