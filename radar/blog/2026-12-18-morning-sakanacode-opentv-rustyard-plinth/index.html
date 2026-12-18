@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>SakanaCode, opentv, rustyard и plinth, утро 18 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор SakanaAI/SakanaCode, nexu-io/opentv, rustyardorg/rustyard и Scorp1o117/plinth. Звёзды, лицензии и дата push сняты с GitHub 18 декабря 2026, ~06:20 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-18-morning-sakanacode-opentv-rustyard-plinth/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-18-morning-sakanacode-opentv-rustyard-plinth/">
+  <meta property="og:title" content="SakanaCode, opentv, rustyard и plinth: утренний выпуск 18 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 18 декабря 2026, утренний выпуск: кодинг-агент Sakana на Rust, вертикальные драмы 9:16, каталог Rust-приложений и локальные LLM в один клик",
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-18-morning-sakanacode-opentv-rustyard-plinth/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор SakanaCode, opentv, rustyard и plinth. Данные GitHub API на 18.12.2026, ~06:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 18.12.2026, ~06:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "18 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-18-morning-sakanacode-opentv-rustyard-plinth/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">18 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 18.12.2026, ~06:20 МСК</p>
+    <h1>GitHub Radar — 18 декабря 2026, утренний выпуск: кодинг-агент Sakana на Rust, вертикальные драмы 9:16, каталог Rust-приложений и локальные LLM в один клик</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/SakanaAI/SakanaCode">SakanaAI/SakanaCode</a> — открытый расширяемый кодинг-агент от Sakana AI: CLI, ядро на Rust и SDK плагинов, опубликован на crates.io. <a href="https://github.com/nexu-io/opentv">nexu-io/opentv</a> — open-source альтернатива Higgsfield и LibTV для вертикальных коротких драм и моушен-комиксов 9:16. <a href="https://github.com/rustyardorg/rustyard">rustyardorg/rustyard</a> — каталог и пакетный менеджер приложений на Rust для Windows, macOS и Linux. <a href="https://github.com/Scorp1o117/plinth">Scorp1o117/plinth</a> — запуск локальных LLM на Windows в один клик с OpenAI-совместимым API. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Числа «200+» и «20+» у opentv взяты из описания проекта, этот выпуск их не пересчитывал. Данные GitHub API на 18.12.2026, ~06:20 МСК.</p>
+
+    <h2>Снимок на 18 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 18.12.2026, ~06:20 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 18.12.2026, ~06:20 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/SakanaAI/SakanaCode">SakanaAI/SakanaCode</a></td>
+          <td>Открытый расширяемый кодинг-агент: CLI, ядро на Rust и SDK плагинов</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>274</td>
+          <td>17.12.2026, 18:25 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/nexu-io/opentv">nexu-io/opentv</a></td>
+          <td>Вертикальные короткие драмы и моушен-комиксы 9:16</td>
+          <td>TypeScript</td>
+          <td>Apache-2.0</td>
+          <td>1118</td>
+          <td>18.12.2026, 06:18 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/rustyardorg/rustyard">rustyardorg/rustyard</a></td>
+          <td>Каталог и пакетный менеджер Rust-приложений для Windows, macOS и Linux</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>195</td>
+          <td>18.12.2026, 06:01 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Scorp1o117/plinth">Scorp1o117/plinth</a></td>
+          <td>Локальные LLM на Windows в один клик, OpenAI-совместимый API</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>165</td>
+          <td>18.12.2026, 06:17 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 18.12.2026, ~06:20 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: SakanaCode, opentv и plinth — Apache-2.0; rustyard — MIT. Apache-2.0 и MIT — разрешительные лицензии: в производной программе сохраняют уведомления и текст лицензии. В Apache-2.0 есть ещё явное предоставление патентных прав, изменённые файлы помечают. Поле <code>language</code>: SakanaCode, rustyard и plinth — Rust; opentv — TypeScript. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): SakanaCode — 2026-12-17T15:25:40Z, это 17.12.2026, 18:25 МСК; opentv — 2026-12-18T03:18:12Z, это 18.12.2026, 06:18 МСК; rustyard — 2026-12-18T03:01:00Z, это 18.12.2026, 06:01 МСК; plinth — 2026-12-18T03:17:33Z, это 18.12.2026, 06:17 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ описания репозитория. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>SakanaCode: кодинг-агент на Rust</h2>
+    <p><a href="https://github.com/SakanaAI/SakanaCode">SakanaAI/SakanaCode</a> — открытый расширяемый кодинг-агент от Sakana AI. Внутри три части: Sakana Code CLI, независимое от фронтенда ядро на Rust (<code>sakanacode-core</code>) и SDK для плагинов (<code>sakanacode-sdk</code>). Проект опубликован на crates.io.</p>
+    <p>Смотреть тем, кто собирает своего кодинг-агента и хочет держать ядро отдельно от интерфейса, а расширения подключать через SDK. В снимке язык Rust, лицензия Apache-2.0, 274 звезды, push 17.12.2026, 18:25 МСК. Репозиторий не архивный. Локально CLI, ядро и SDK не собирались: устройство плагинов и список уже подключённых фронтендов в этот текст не входили.</p>
+
+    <h2>opentv: вертикальные драмы 9:16</h2>
+    <p><a href="https://github.com/nexu-io/opentv">nexu-io/opentv</a> — open-source альтернатива Higgsfield и LibTV для вертикальных коротких драм и моушен-комиксов в кадре 9:16. В описании: 200+ шаблонов, бесконечный холст и интеграция с 20+ кодинг-агентами, среди них Claude Code, Codex и DeepSeek, плюс локальные и бюджетные модели через MCP и FFmpeg.</p>
+    <p>Смотреть тем, кто собирает вертикальные ролики и моушен-комиксы и хочет открытый конвейер с шаблонами, холстом и связкой с кодинг-агентами. «200+» и «20+» — формулировки описания, этот выпуск шаблоны не считал и агентов не подключал. В снимке язык TypeScript, лицензия Apache-2.0, 1118 звёзд, push 18.12.2026, 06:18 МСК. Репозиторий не архивный. Локально холст, шаблоны и MCP не запускались.</p>
+
+    <h2>rustyard: каталог Rust-приложений</h2>
+    <p><a href="https://github.com/rustyardorg/rustyard">rustyardorg/rustyard</a> — открытый каталог и пакетный менеджер приложений на Rust для Windows, macOS и Linux. По описанию помогает находить Rust-альтернативы привычным утилитам: VS Code → Zed, grep → ripgrep, TeamViewer → RustDesk. В комплекте десктоп-приложение, CLI, MCP-сервер для AI-агентов, REST API и открытый реестр.</p>
+    <p>Смотреть тем, кто подбирает замену привычным программам и хочет ставить её из одного каталога, в том числе из агента через MCP. Примеры замен — из описания проекта. В снимке язык Rust, лицензия MIT, 195 звёзд, push 18.12.2026, 06:01 МСК. Репозиторий не архивный. Локально десктоп, CLI и реестр не проверялись.</p>
+
+    <h2>plinth: локальные LLM на Windows</h2>
+    <p><a href="https://github.com/Scorp1o117/plinth">Scorp1o117/plinth</a> — запуск локальных LLM на Windows в один клик. По описанию выбираешь модель с Hugging Face, Plinth сам подбирает движок инференса — llama.cpp, Strata, PolyStrata или Basalt — и поднимает OpenAI-совместимый API.</p>
+    <p>Смотреть тем, кто хочет локальную модель на Windows и сразу получить API, совместимый с клиентами OpenAI. Платформа в этом описании — Windows. Какой движок встанет под конкретную модель, снимок не показывает. В снимке язык Rust, лицензия Apache-2.0, 165 звёзд, push 18.12.2026, 06:17 МСК. Репозиторий не архивный. Локально выбор движка и API не проверялись.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, про открытый софт вокруг агентов и локального запуска. SakanaCode — Rust, Apache-2.0, 274 звезды, push 17.12.2026, 18:25 МСК: кодинг-агент с CLI, ядром и SDK плагинов, опубликован на crates.io. opentv — TypeScript, Apache-2.0, 1118 звёзд, push 18.12.2026, 06:18 МСК: вертикальные драмы и моушен-комиксы 9:16, в описании 200+ шаблонов и связка с кодинг-агентами через MCP и FFmpeg. rustyard — Rust, MIT, 195 звёзд, push 18.12.2026, 06:01 МСК: каталог и пакетный менеджер Rust-приложений для трёх ОС, с CLI, десктопом, MCP, REST API и открытым реестром. plinth — Rust, Apache-2.0, 165 звёзд, push 18.12.2026, 06:17 МСК: локальные LLM на Windows в один клик и OpenAI-совместимый API. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 18.12.2026, ~06:20 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 18.12.2026, ~06:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
