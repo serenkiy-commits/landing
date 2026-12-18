@@ -12,6 +12,14 @@ if(topButton) topButton.addEventListener('click',()=>scrollTo({top:0,behavior:ma
 const LEAD_ENDPOINTS=[
   'https://wb.snezhko.ru/webhook/lead-form'
 ];
+// performance.now() measures time since navigation, including time before autofill.
+const form_loaded_at = Math.floor(performance.timeOrigin);
+function looksRandom(value) {
+  const word = value.trim();
+  return /^[A-Za-z]{12,}$/.test(word) &&
+    (word.match(/[a-z](?=[A-Z])|[A-Z](?=[a-z])/g) || []).length >= 4;
+}
+
 const sendLead=async payload=>{
   let lastError;
   for(const endpoint of LEAD_ENDPOINTS){
@@ -38,11 +46,19 @@ document.querySelectorAll('.lead-form').forEach(form=>{
     submit.disabled=true;
     const data=new FormData(form);
     const params=new URLSearchParams(location.search);
+    const name=data.get('name');
+    const task=data.get('task');
+    const trap=data.get('company_url') || '';
     const payload={
       lead_id:crypto.randomUUID?crypto.randomUUID():Date.now().toString(36),
-      task:`${form.dataset.service}: ${data.get('task')}`,
+      task:`${form.dataset.service}: ${task}`,
       telegram:data.get('telegram'),
-      name:data.get('name'),
+      name,
+      company_url:trap,
+      honeypot:trap,
+      form_loaded_at,
+      elapsed_ms:Math.floor(performance.now()),
+      anti_spam:'v1',
       timestamp:new Date().toISOString(),
       utm_source:params.get('utm_source'),
       utm_medium:params.get('utm_medium'),
@@ -51,7 +67,8 @@ document.querySelectorAll('.lead-form').forEach(form=>{
       landing_path:location.pathname
     };
     try{
-      await sendLead(payload);
+      const filtered=trap || payload.elapsed_ms<2500 || (looksRandom(name) && looksRandom(task));
+      if(!filtered) await sendLead(payload);
       form.innerHTML='<div class="form-success-screen" role="status"><strong>Заявка отправлена</strong><span>Сергей свяжется с вами по указанному контакту.</span></div>';
     }catch(error){
       status.className='status error';

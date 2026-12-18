@@ -566,10 +566,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:28px;align-items:fle
       <div class="form-copy"><h2>Разберём ваш процесс</h2><p>Опишите повторяющуюся операцию, объём и текущие системы. В ответ вы получите вопросы для уточнения и возможную схему первого контура.</p></div>
       <div>
         <form id="leadForm">
+          <div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden"><input type="text" name="company_url" tabindex="-1" autocomplete="off"></div>
           <div class="form-group"><label for="task">Ваша задача</label><textarea id="task" name="task" placeholder="Что хотите автоматизировать? Какие системы уже используете?" required></textarea></div>
           <div class="form-group"><label for="telegram">Контакт для связи (MAX, телефон или email)</label><input id="telegram" type="text" name="telegram" placeholder="MAX, телефон или email" required></div>
           <div class="form-group"><label for="name">Имя</label><input id="name" type="text" name="name" placeholder="Как к вам обращаться?" required></div>
-          <div class="form-consent"><label class="consent-label"><input type="checkbox" id="consent" required><span class="consent-check" aria-hidden="true"></span><span>Соглашаюсь на <a href="/privacy/" target="_blank">обработку персональных данных</a></span></label></div>
+          <div class="form-consent"><label class="consent-label"><input type="checkbox" id="consent" required><span class="consent-check" aria-hidden="true"></span><span>Соглашаюсь на <a href="/privacy/" target="_blank" rel="noopener">обработку персональных данных</a></span></label></div>
           <button type="submit" class="form-submit"><span>Получить разбор задачи</span></button>
           <div id="formError" role="alert" style="display:none;margin-top:12px;color:#ff8b7c;font-size:14px">Не удалось отправить заявку. Попробуйте ещё раз или <a href="https://max.ru/u/f9LHodD0cOJMHH2bkm6Jx_dmu9BpX82wn6Yt04EPiXJf8dCkiLitsfmX0T4" target="_blank" rel="noopener" style="color:var(--amber)">напишите в MAX</a>.</div>
           <p class="form-note">Бесплатная первичная консультация. Без спама.</p>
@@ -722,6 +723,14 @@ const LEAD_ENDPOINTS = [
   'https://wb.snezhko.ru/webhook/lead-form'
 ];
 
+// performance.now() measures time since navigation, including time before autofill.
+const form_loaded_at = Math.floor(performance.timeOrigin);
+function looksRandom(value) {
+  const word = value.trim();
+  return /^[A-Za-z]{12,}$/.test(word) &&
+    (word.match(/[a-z](?=[A-Z])|[A-Z](?=[a-z])/g) || []).length >= 4;
+}
+
 async function sendLead(payload) {
   let lastError;
   for (const endpoint of LEAD_ENDPOINTS) {
@@ -767,16 +776,24 @@ document.getElementById('leadForm').addEventListener('submit', async event => {
   formError.style.display = 'none';
   try {
     const params = new URLSearchParams(location.search);
-    await sendLead({
+    const trap = form.elements.company_url.value;
+    const payload = {
       lead_id: crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36),
       task, telegram, name,
+      company_url: trap,
+      honeypot: trap,
+      form_loaded_at,
+      elapsed_ms: Math.floor(performance.now()),
+      anti_spam: 'v1',
       timestamp:new Date().toISOString(),
       utm_source:params.get('utm_source'),
       utm_medium:params.get('utm_medium'),
       utm_campaign:params.get('utm_campaign'),
       referrer:document.referrer || null,
       landing_path:location.pathname
-    });
+    };
+    const filtered = trap || payload.elapsed_ms < 2500 || (looksRandom(name) && looksRandom(task));
+    if (!filtered) await sendLead(payload);
     form.style.display = 'none';
     document.getElementById('formSuccess').style.display = 'block';
   } catch (error) {

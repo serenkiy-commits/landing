@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 import unittest
 from pathlib import Path
 
@@ -59,6 +60,36 @@ class LeadFormContractTests(unittest.TestCase):
     def test_service_hub_routes_to_working_main_form(self) -> None:
         hub = (ROOT / "uslugi" / "index.html").read_text(encoding="utf-8")
         self.assertIn('href="/#calculator"', hub)
+
+    def test_trap_is_offscreen_and_not_focusable_in_every_form(self) -> None:
+        for page in [ROOT / "index.html", *SERVICE_PAGES]:
+            with self.subTest(page=page):
+                source = page.read_text(encoding="utf-8")
+                form = re.search(r"<form\b[^>]*>(.*?)</form>", source, re.S).group(1)
+                self.assertEqual(form.count('name="company_url"'), 1)
+                trap = re.search(r'<div ([^>]*)>\s*<input ([^>]*name="company_url"[^>]*)>', form)
+                self.assertIsNotNone(trap)
+                wrapper, field = trap.groups()
+                for marker in ('aria-hidden="true"', "position:absolute", "left:-10000px"):
+                    self.assertIn(marker, wrapper)
+                for marker in ('tabindex="-1"', 'autocomplete="off"'):
+                    self.assertIn(marker, field)
+                self.assertNotIn("required", field)
+                self.assertNotIn('minlength="10"', form)  # «Нужен бот» is valid.
+
+    def test_both_handlers_include_anti_spam_metadata(self) -> None:
+        for source in (INDEX, CLUSTER_JS):
+            for marker in ("company_url:", "honeypot:", "form_loaded_at", "elapsed_ms:",
+                           "performance.now()", "anti_spam:'v1'", "2500"):
+                self.assertTrue(marker in source.replace(" ", ""), marker)
+
+    def test_archived_pages_redirect_without_submission_code(self) -> None:
+        for file in ("v2.html", "v3.html", "index-v1-backup.html", "index-v3-backup.html"):
+            with self.subTest(file=file):
+                source = (ROOT / file).read_text(encoding="utf-8")
+                self.assertTrue('http-equiv="refresh" content="0;url=/"' in source)
+                self.assertTrue('rel="canonical" href="https://snezhko.ru/"' in source)
+                self.assertFalse("<form" in source or "/webhook/" in source)
 
 
 if __name__ == "__main__":

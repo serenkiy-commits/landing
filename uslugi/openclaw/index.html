@@ -113,9 +113,10 @@
 <section id="calc"><div class="wrap form-shell">
 <div><h2>Рассчитать контур внедрения</h2><p class="muted">Опишите текущий процесс и точку, где теряется время или данные. В ответе разберём первый измеримый сценарий.</p></div>
 <form class="lead-form form-grid" data-service="OpenClaw">
+  <div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden"><input type="text" name="company_url" tabindex="-1" autocomplete="off"></div>
   <div class="field"><label for="name">Имя</label><input id="name" name="name" autocomplete="name" required></div>
   <div class="field"><label for="telegram">Контакт для связи (MAX, телефон или email)</label><input id="telegram" name="telegram" autocomplete="off" placeholder="MAX, телефон или email" required></div>
-  <div class="field"><label for="task">Задача бизнеса</label><textarea id="task" name="task" required minlength="10" placeholder="Что происходит сейчас и какой результат нужен"></textarea></div>
+  <div class="field"><label for="task">Задача бизнеса</label><textarea id="task" name="task" required placeholder="Что происходит сейчас и какой результат нужен"></textarea></div>
   <label class="consent"><input type="checkbox" required><span>Согласен на обработку данных по <a href="/privacy/">политике конфиденциальности</a>.</span></label>
   <button class="button" type="submit">Отправить задачу</button><p class="status" aria-live="polite"></p>
 </form></div></section></main><div class="wrap"><nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="/">Главная</a> <span aria-hidden="true">/</span> <a href="/uslugi/">Услуги</a> <span aria-hidden="true">/</span> <span aria-current="page">OpenClaw</span></nav></div>
