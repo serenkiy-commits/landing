@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>AnyDive, a7s-builder, physika и Anyone3D: вечерний выпуск 18 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор jd-opensource/AnyDive, A7s-AI/a7s-builder, voyager-so/physika и CharlieDreemur/Anyone3D. Звёзды, лицензии и дата push сняты с GitHub 18 декабря 2026, ~21:25 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-18-evening-anydive-a7s-physika-anyone3d/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-18-evening-anydive-a7s-physika-anyone3d/">
+  <meta property="og:title" content="AnyDive, a7s-builder, physika и Anyone3D: вечерний выпуск 18 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 18 декабря 2026, вечерний выпуск: Anything-Use Agent AnyDive, стартер a7s на Cloudflare, физика physika для Blender и 3D-голова Anyone3D по портрету",
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-18-evening-anydive-a7s-physika-anyone3d/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор jd-opensource/AnyDive, A7s-AI/a7s-builder, voyager-so/physika и CharlieDreemur/Anyone3D. Данные GitHub API на 18.12.2026, ~21:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 18.12.2026, ~21:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "18 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-18-evening-anydive-a7s-physika-anyone3d/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">18 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 18.12.2026, ~21:25 МСК</p>
+    <h1>GitHub Radar — 18 декабря 2026, вечерний выпуск: Anything-Use Agent AnyDive, стартер a7s на Cloudflare, физика physika для Blender и 3D-голова Anyone3D по портрету</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/jd-opensource/AnyDive">jd-opensource/AnyDive</a> — единый фреймворк Anything-Use Agent от Joy Future Academy: голосом и текстом управляют компьютером, удалённым Android и роботами в симуляциях, с прерыванием на лету. <a href="https://github.com/A7s-AI/a7s-builder">A7s-AI/a7s-builder</a> — агент-ориентированный full-stack стартер на Cloudflare Workers, D1 и R2: инструкция <code>START.md</code> для кодинг-агентов и локальное превью без Docker. <a href="https://github.com/voyager-so/physika">voyager-so/physika</a> — открытый физический движок для ИИ-агентов и Blender 4.5+: твёрдые тела, раскалывание и разрушения на Jolt Physics. <a href="https://github.com/CharlieDreemur/Anyone3D">CharlieDreemur/Anyone3D</a> — агентский skill и пайплайн для Blender: один портрет становится редактируемой 3D-головой с геометрией полости рта и shape keys. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Цифры запекания physika взяты из README, этот выпуск бенчмарки не повторял. Данные GitHub API на 18.12.2026, ~21:25 МСК.</p>
+
+    <h2>Снимок на 18 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 18.12.2026, ~21:25 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 18.12.2026, ~21:25 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/jd-opensource/AnyDive">jd-opensource/AnyDive</a></td>
+          <td>Anything-Use Agent: компьютер, Android и роботы голосом и текстом</td>
+          <td>JavaScript</td>
+          <td>Apache-2.0</td>
+          <td>655</td>
+          <td>18.12.2026, 18:41 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/A7s-AI/a7s-builder">A7s-AI/a7s-builder</a></td>
+          <td>Full-stack стартер на Cloudflare Workers, D1 и R2 для кодинг-агентов</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>589</td>
+          <td>18.12.2026, 11:19 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/voyager-so/physika">voyager-so/physika</a></td>
+          <td>Физический движок для агентов и Blender: тела, раскол, разрушения</td>
+          <td>Python</td>
+          <td>NOASSERTION</td>
+          <td>439</td>
+          <td>17.12.2026, 07:28 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/CharlieDreemur/Anyone3D">CharlieDreemur/Anyone3D</a></td>
+          <td>Портрет в редактируемую 3D-голову с полостью рта в Blender</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>317</td>
+          <td>16.12.2026, 06:13 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 18.12.2026, ~21:25 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: AnyDive — Apache-2.0; a7s-builder и Anyone3D — MIT; physika — NOASSERTION. MIT — разрешительная лицензия: в производной программе сохраняют уведомления и текст лицензии. Apache-2.0 — разрешительная лицензия: сохраняют уведомления, изменённые файлы помечают, в тексте есть явное предоставление патентных прав. У physika GitHub не распознал SPDX: в README движок указан как MIT / Apache-2.0, аддон для Blender — GPL-3.0. GPL-3.0 — копилефт: при распространении изменённой программы её исходный код отдают под той же лицензией. Поле <code>language</code>: AnyDive — JavaScript; a7s-builder — TypeScript; physika и Anyone3D — Python. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): AnyDive — 2026-12-18T15:41:37Z, это 18.12.2026, 18:41 МСК; a7s-builder — 2026-12-18T08:19:45Z, это 18.12.2026, 11:19 МСК; physika — 2026-12-17T04:28:52Z, это 17.12.2026, 07:28 МСК; Anyone3D — 2026-12-16T03:13:11Z, это 16.12.2026, 06:13 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>AnyDive: компьютер, Android и робот одним агентом</h2>
+    <p><a href="https://github.com/jd-opensource/AnyDive">jd-opensource/AnyDive</a> — единый фреймворк Anything-Use Agent (AUA) от Joy Future Academy. README объединяет Computer-Use Agents (CUA) и Robot-Use Agents (RUA): голосовое и текстовое управление компьютерами, удалённое управление Android через AndroidWorld и роботами в симуляциях LIBERO, RoboDojo и ROSWorld в реальном времени. Главная фишка — управляемое прерывание на лету: при обнаружении речи следующий ввод удерживается локально, при перехвате набора учитываются уже отправленные символы, read-only вопросы не сбрасывают исходную задачу, а траекторию робота можно перепланировать в движении. Есть превью-установщики для macOS arm64 и Windows x64.</p>
+    <p>Смотреть тем, кто хочет одним контуром вести компьютер, удалённый Android и робота в симуляции и останавливать агента голосом без потери уже сделанного шага. В снимке язык JavaScript, лицензия Apache-2.0, 655 звёзд, push 18.12.2026, 18:41 МСК. Репозиторий не архивный. Локально установщики, AndroidWorld и симуляции роботов не запускались.</p>
+
+    <h2>a7s-builder: продукт на Cloudflare для кодинг-агента</h2>
+    <p><a href="https://github.com/A7s-AI/a7s-builder">A7s-AI/a7s-builder</a> — агент-ориентированный full-stack стартер. README описывает сборку продукта на Cloudflare Workers, D1 и R2 и готовую инструкцию <code>START.md</code> для кодинг-агентов: Codex, Orca, Claude Code и Antigravity. Подключена A7s Analytics. Локальное превью поднимается без Docker. Интерфейсы ИИ-моделей, платежей, почты и песочницы разделены: в платежах встроены Stripe, Dodo Payments и Waffo Pancake, для текста — OpenRouter. Хостинг завязан на экосистему Cloudflare.</p>
+    <p>Смотреть тем, кто отдаёт сборку продукта агенту и заранее принимает Cloudflare Workers, D1 и R2 как целевой хостинг. В снимке язык TypeScript, лицензия MIT, 589 звёзд, push 18.12.2026, 11:19 МСК. Репозиторий не архивный. Локально превью, платежи и <code>START.md</code> не запускались.</p>
+
+    <h2>physika: физика для агента и Blender</h2>
+    <p><a href="https://github.com/voyager-so/physika">voyager-so/physika</a> — открытый физический движок для ИИ-агентов и Blender 4.5+. README описывает твёрдые тела, раскалывание и разрушения на базе Jolt Physics. Работать можно четырьмя способами: как skill для кодинг-агентов (<code>npx skills add voyager-so/physika</code>, в репозитории есть <code>SKILL.md</code>), как расширение в Blender, через чистый Python (<code>physika.Scene</code> с экспортом в USD и Alembic) и через CLI (<code>uvx physika bake scene.blend --json</code>) для headless-ферм. По бенчмаркам из README на 8 сценах запекание в 2,4–21,9× быстрее встроенного солвера Blender: например, 100 000 камней за 5 мин 10 с против 53 мин 33 с и 145 408 костяшек домино за 2 мин 14 с против 49 мин 4 с.</p>
+    <p>Смотреть тем, кто запекает разрушения и твёрдые тела в Blender 4.5+ или отдаёт ту же сцену агенту через skill и CLI. Цифры 2,4–21,9×, 100 000 камней и 145 408 костяшек — формулировки README, этот выпуск бенчмарки не гонял. В снимке язык Python, лицензия NOASSERTION, 439 звёзд, push 17.12.2026, 07:28 МСК. В README движок — MIT / Apache-2.0, аддон для Blender — GPL-3.0. Репозиторий не архивный. Локально skill, аддон, Python и CLI не запускались.</p>
+
+    <h2>Anyone3D: портрет в голову с полостью рта</h2>
+    <p><a href="https://github.com/CharlieDreemur/Anyone3D">CharlieDreemur/Anyone3D</a> — агентский skill и пайплайн для Blender. README пишет, что проверка шла на 4.5 LTS и 5.2 LTS. Один портрет превращается в редактируемую 3D-голову с настоящей геометрией полости рта: зубы, дёсны, язык. Shape keys настраиваются, среди них <code>smile</code> и <code>jawOpen</code>. Пайплайн в три шага: GPT Image генерирует лист 3:1 из трёх выражений на согласование, затем берётся стартовый меш — свой GLB, локальная аппроксимация или опциональный Tripo, — после чего агент размечает ключевые точки и подгоняет риг в Blender с проверкой силуэта под 35° и 90°.</p>
+    <p>Смотреть тем, кто собирает в Blender редактируемую голову по одному портрету и хочет полость рта с зубами, дёснами и языком, а не только внешний меш. В снимке язык Python, лицензия MIT, 317 звёзд, push 16.12.2026, 06:13 МСК. Репозиторий не архивный. Локально GPT Image, стартовый меш и подгонка рига не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, про агента, который ведёт компьютер и робота, стартер продукта на Cloudflare, физику для Blender и голову по портрету. AnyDive — JavaScript, Apache-2.0, 655 звёзд, push 18.12.2026, 18:41 МСК: Anything-Use Agent от Joy Future Academy, CUA и RUA, голос и текст, AndroidWorld и симуляции LIBERO, RoboDojo, ROSWorld, прерывание на лету и превью-установщики для macOS arm64 и Windows x64. a7s-builder — TypeScript, MIT, 589 звёзд, push 18.12.2026, 11:19 МСК: Workers, D1 и R2, <code>START.md</code> для Codex, Orca, Claude Code и Antigravity, A7s Analytics, превью без Docker, раздельные интерфейсы моделей, платежей, почты и песочницы. physika — Python, в API NOASSERTION, 439 звёзд, push 17.12.2026, 07:28 МСК: Jolt Physics для агентов и Blender 4.5+, skill, аддон, <code>physika.Scene</code> и CLI; цифры ускорения — из README. Anyone3D — Python, MIT, 317 звёзд, push 16.12.2026, 06:13 МСК: портрет в 3D-голову с полостью рта, shape keys, три шага пайплайна и проверка силуэта под 35° и 90°. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 18.12.2026, ~21:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 18.12.2026, ~21:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
