@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Tear, Maiyulao CAD, Origami и NoModem: дневной выпуск 18 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор anomalyco/tear, daugf2527/maiyulao-cad, facebookincubator/origami-oss и jonathanmuller/NoModem. Звёзды, лицензии и дата push сняты с GitHub 18 декабря 2026, ~11:25 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-18-midday-tear-maiyulao-origami-nomodem/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-18-midday-tear-maiyulao-origami-nomodem/">
+  <meta property="og:title" content="Tear, Maiyulao CAD, Origami и NoModem: дневной выпуск 18 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 18 декабря 2026, дневной выпуск: детерминированные тесты Tear, CAD для DWG без AutoCAD, Origami Studio от Meta и LTE на ESP32 без модема",
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-18-midday-tear-maiyulao-origami-nomodem/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор anomalyco/tear, daugf2527/maiyulao-cad, facebookincubator/origami-oss и jonathanmuller/NoModem. Данные GitHub API на 18.12.2026, ~11:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 18.12.2026, ~11:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "18 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-18-midday-tear-maiyulao-origami-nomodem/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">18 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 18.12.2026, ~11:25 МСК</p>
+    <h1>GitHub Radar — 18 декабря 2026, дневной выпуск: детерминированные тесты Tear, CAD для DWG без AutoCAD, Origami Studio от Meta и LTE на ESP32 без модема</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/anomalyco/tear">anomalyco/tear</a> — детерминированная симуляция и тестирование на моделях: тесты управляют реальным приложением и ловят баги конкурентности, состояния и протоколов. <a href="https://github.com/daugf2527/maiyulao-cad">daugf2527/maiyulao-cad</a> — локальная утилита и MCP-сервер: ИИ открывает, читает, правит и измеряет DWG/DXF без AutoCAD, чертежи никуда не загружаются. <a href="https://github.com/facebookincubator/origami-oss">facebookincubator/origami-oss</a> — открытые исходники Origami Studio, редактора интерактивных прототипов Meta для macOS, и приложения Origami Viewer для iPhone и iPad. <a href="https://github.com/jonathanmuller/NoModem">jonathanmuller/NoModem</a> — LTE на плате ESP32-S3 без модемного чипа и без SIM: Wi-Fi-радио работает как программно-определяемый телефон. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. «Около 21 МБ» у Maiyulao и «около $5» у NoModem взяты из README и описания проекта, этот выпуск размер файла и цену платы не измерял. Данные GitHub API на 18.12.2026, ~11:25 МСК.</p>
+
+    <h2>Снимок на 18 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 18.12.2026, ~11:25 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 18.12.2026, ~11:25 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/anomalyco/tear">anomalyco/tear</a></td>
+          <td>Детерминированная симуляция и тестирование на моделях</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>2005</td>
+          <td>18.12.2026, 10:07 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/daugf2527/maiyulao-cad">daugf2527/maiyulao-cad</a></td>
+          <td>Локальный CAD: чтение, правка и замер DWG/DXF без AutoCAD</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>450</td>
+          <td>18.12.2026, 11:22 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/facebookincubator/origami-oss">facebookincubator/origami-oss</a></td>
+          <td>Исходники Origami Studio — редактора прототипов Meta для macOS</td>
+          <td>Objective-C++</td>
+          <td>Apache-2.0</td>
+          <td>248</td>
+          <td>17.12.2026, 00:16 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/jonathanmuller/NoModem">jonathanmuller/NoModem</a></td>
+          <td>LTE на ESP32-S3 без модемного чипа и SIM, Wi-Fi как SDR</td>
+          <td>C</td>
+          <td>AGPL-3.0</td>
+          <td>211</td>
+          <td>17.12.2026, 12:39 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 18.12.2026, ~11:25 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: tear и maiyulao-cad — MIT; origami-oss — Apache-2.0; NoModem — AGPL-3.0. MIT — разрешительная лицензия: в производной программе сохраняют уведомления и текст лицензии. Apache-2.0 — разрешительная лицензия: сохраняют уведомления, изменённые файлы помечают, в тексте есть явное предоставление патентных прав. AGPL-3.0 — копилефт: при распространении изменённой программы её исходный код отдают под той же лицензией, в том числе когда изменённая версия доступна по сети. Поле <code>language</code>: tear — TypeScript; maiyulao-cad — Rust; origami-oss — Objective-C++; NoModem — C. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): tear — 2026-12-18T07:07:58Z, это 18.12.2026, 10:07 МСК; maiyulao-cad — 2026-12-18T08:22:30Z, это 18.12.2026, 11:22 МСК; origami-oss — 2026-12-16T21:16:29Z, это 17.12.2026, 00:16 МСК; NoModem — 2026-12-17T09:39:45Z, это 17.12.2026, 12:39 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ описания репозитория. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>Tear: детерминированные тесты без моков</h2>
+    <p><a href="https://github.com/anomalyco/tear">anomalyco/tear</a> — детерминированная симуляция и тестирование на моделях, чтобы проверять код. README описывает поиск багов конкурентности, состояния и протоколов в реальном софте. Детерминированные тесты управляют реальным приложением: одним процессом, связкой клиент-сервер, браузером с бэкендом, Workers и Durable Objects. Моки README оставляет для внешних сервисов вроде LLM или платёжного API. Рядом — нативный многоязычный property-based testing. Инструмент позволяет задавать порядок асинхронных задач и ловить гонки check-then-act, lost updates и double claims: в этих прогонах он выступает сетью, часами и планировщиком. В репозитории есть готовый <code>SKILL.md</code> для подключения к ИИ-агентам.</p>
+    <p>Смотреть тем, кто ловит гонки и сбои состояния на живом приложении, а не на заглушках, и хочет отдать тот же прогон агенту через <code>SKILL.md</code>. Внешний LLM или платёжный API по README по-прежнему мокается. В снимке язык TypeScript, лицензия MIT, 2005 звёзд, push 18.12.2026, 10:07 МСК. Репозиторий не архивный. Локально тесты, симуляция и <code>SKILL.md</code> не запускались.</p>
+
+    <h2>Maiyulao CAD: DWG и DXF без AutoCAD</h2>
+    <p><a href="https://github.com/daugf2527/maiyulao-cad">daugf2527/maiyulao-cad</a> — Maiyulao CAD. В описании ИИ открывает, читает, правит и измеряет чертежи DWG/DXF без AutoCAD: подсчёт объёмов, проверка поддельных размеров, конвертация в PDF, бесплатно и локально, без загрузки, MCP для Claude Code, Cursor и Codex. README уточняет состав: локальная утилита около 21 МБ и MCP-сервер. Платформы в README — Windows, macOS, Linux и Android, работа полностью офлайн, чертежи никуда не загружаются. AutoCAD и ODA не нужны. README пишет, что лицензия MIT подходит для коммерческого использования. Геометрию, блоки, слои и тексты утилита читает по реальным координатам, не по скриншотам: считает элементы, длины труб и площади помещений, проверяет поддельные размеры и пакетно переводит DWG в PDF.</p>
+    <p>Смотреть тем, кто считает объёмы по DWG/DXF и хочет отдать чертёж агенту в Claude Code, Cursor или Codex, не выгружая файл наружу. «Около 21 МБ» — формулировка README, этот выпуск размер файла не мерил. В снимке язык Rust, лицензия MIT, 450 звёзд, push 18.12.2026, 11:22 МСК. Репозиторий не архивный. Локально чтение DWG, проверка размеров и конвертация в PDF не запускались.</p>
+
+    <h2>Origami: прототипы Meta на macOS</h2>
+    <p><a href="https://github.com/facebookincubator/origami-oss">facebookincubator/origami-oss</a> — открытый репозиторий Origami. Origami Studio — редактор Meta для macOS: из идеи интерфейса собирают интерактивный прототип, чтобы посмотреть, показать и проверить, как продукт ведёт себя на устройстве. README описывает холст интерфейса и визуальный редактор патчей для жестов, логики и анимаций. Рендер покадровый, на Core Animation, движок на C++ кроссплатформенный. Рядом приложение Origami Viewer для iOS: живой предпросмотр прототипа на iPhone и iPad. Сборка — Mac с Apple Silicon и Xcode. Скрипт сборки сам скачивает зависимости внутрь репозитория, без Homebrew и без платного сертификата Apple Developer, с ad hoc-подписью.</p>
+    <p>Смотреть тем, кто собирает интерактивные прототипы на Mac с Apple Silicon и хочет открытую сборку Origami Studio с предпросмотром на iPhone или iPad. В снимке язык Objective-C++, лицензия Apache-2.0, 248 звёзд, push 17.12.2026, 00:16 МСК. Репозиторий не архивный. Локально Studio, Viewer и скрипт сборки не запускались.</p>
+
+    <h2>NoModem: LTE на ESP32-S3 без модема</h2>
+    <p><a href="https://github.com/jonathanmuller/NoModem">jonathanmuller/NoModem</a> в описании — LTE на ESP32-S3 за около $5: без модемного чипа и без SIM-карты. Wi-Fi-радио становится программно-определяемым LTE-телефоном с SoftSIM, настоящими сокетами IP, UDP и TCP. В комплекте сканер базовых станций только на приём. README называет обычную плату ESP32-S3 и ESP-IDF 6.1.1. SDR на базе esp-sdr принимает и передаёт сырые I/Q-сэмплы. Реализованы стек LTE, SoftSIM и сокеты IP, UDP и TCP. Рабочий режим README указывает как 10 МГц, режим 20 МГц помечает как экспериментальный. Сканер базовых станций пассивный, receive-only.</p>
+    <p>Смотреть тем, кто собирает LTE на плате ESP32-S3 без отдельного модема и физической SIM и заранее учитывает AGPL-3.0: изменённую программу, в том числе отданную по сети, сопровождают исходным кодом под той же лицензией. «Около $5» — формулировка описания и README, цену платы этот выпуск не проверял. Ширина 10 МГц в README — рабочая, 20 МГц — экспериментальная. В снимке язык C, лицензия AGPL-3.0, 211 звёзд, push 17.12.2026, 12:39 МСК. Репозиторий не архивный. Локально прошивку, сокеты и сканер не запускали.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, про проверку реального софта, локальные чертежи, прототипы интерфейса и радио на дешёвой плате. Tear — TypeScript, MIT, 2005 звёзд, push 18.12.2026, 10:07 МСК: детерминированные тесты реального приложения без моков, кроме внешних сервисов вроде LLM или платёжного API, плюс property-based testing и <code>SKILL.md</code> для агента. Maiyulao CAD — Rust, MIT, 450 звёзд, push 18.12.2026, 11:22 МСК: локальные DWG/DXF без AutoCAD и без загрузки, MCP для Claude Code, Cursor и Codex, подсчёт элементов, длин и площадей, проверка поддельных размеров и пакетный PDF. Origami — Objective-C++, Apache-2.0, 248 звёзд, push 17.12.2026, 00:16 МСК: Origami Studio и Origami Viewer, сборка на Mac с Apple Silicon и Xcode, зависимости качает скрипт, без Homebrew и без платного сертификата Apple Developer. NoModem — C, AGPL-3.0, 211 звёзд, push 17.12.2026, 12:39 МСК: LTE на ESP32-S3 через Wi-Fi-радио, SoftSIM и сокеты IP, UDP и TCP, рабочая ширина 10 МГц, сканер станций только на приём. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 18.12.2026, ~11:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 18.12.2026, ~11:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
