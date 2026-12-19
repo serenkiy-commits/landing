@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>explainer-video, divemakeup, Roll-JEPA и swingverse: дневной выпуск 19 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор doorlessai/explainer-video, web-casa/divemakeup, teee000/Roll-JEPA и earthtojake/swingverse. Звёзды, лицензии и дата push сняты с GitHub 19 декабря 2026, ~11:20 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-19-midday-explainer-divemakeup-rolljepa-swingverse/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-19-midday-explainer-divemakeup-rolljepa-swingverse/">
+  <meta property="og:title" content="explainer-video, divemakeup, Roll-JEPA и swingverse: дневной выпуск 19 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 19 декабря 2026, дневной выпуск: скилл explainer-video для стилей YouTube на Three.js, голосовой агент divemakeup поверх экрана, политика Roll-JEPA на задачах LIBERO и браузерная 3D-игра swingverse",
+        "datePublished": "2026-12-19",
+        "dateModified": "2026-12-19",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-19-midday-explainer-divemakeup-rolljepa-swingverse/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор doorlessai/explainer-video, web-casa/divemakeup, teee000/Roll-JEPA и earthtojake/swingverse. Данные GitHub API на 19.12.2026, ~11:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 19.12.2026, ~11:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "19 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-19-midday-explainer-divemakeup-rolljepa-swingverse/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">19 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 19.12.2026, ~11:20 МСК</p>
+    <h1>GitHub Radar — 19 декабря 2026, дневной выпуск: скилл explainer-video для стилей YouTube на Three.js, голосовой агент divemakeup поверх экрана, политика Roll-JEPA на задачах LIBERO и браузерная 3D-игра swingverse</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/doorlessai/explainer-video">doorlessai/explainer-video</a> — скилл для Claude Code, Codex, Antigravity и Cursor: визуальные стили 100+ популярных YouTube-каналов с 3D и анимацией собираются чистым кодом на Three.js и Canvas. <a href="https://github.com/web-casa/divemakeup">web-casa/divemakeup</a> — open-source альтернатива OpenAI Skydive на Go и MyGo Native GPU: голосовое взаимодействие в реальном времени и аннотации поверх экрана. <a href="https://github.com/teee000/Roll-JEPA">teee000/Roll-JEPA</a> — исследовательский проект Тяньцзиньского университета: одна политика на около 20M параметров инференса обучается сразу на 40 задачах LIBERO. <a href="https://github.com/earthtojake/swingverse">earthtojake/swingverse</a> — бесплатная браузерная 3D-игра от третьего лица на Three.js: город Бруклин на закате собран в коде. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Цифры «100+», «около 30 МБ», «около 20M», «40 задач», «около 2 часов», «96,70%» и «2 000 тестовых прогонов» взяты из README, этот выпуск их не проверял. Данные GitHub API на 19.12.2026, ~11:20 МСК.</p>
+
+    <h2>Снимок на 19 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 19.12.2026, ~11:20 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 19.12.2026, ~11:20 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/doorlessai/explainer-video">doorlessai/explainer-video</a></td>
+          <td>Скилл: стили 100+ YouTube-каналов кодом на Three.js и Canvas</td>
+          <td>HTML</td>
+          <td>MIT</td>
+          <td>3717</td>
+          <td>18.12.2026, 08:23 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/web-casa/divemakeup">web-casa/divemakeup</a></td>
+          <td>Open-source альтернатива OpenAI Skydive: голос и аннотации поверх экрана</td>
+          <td>Go</td>
+          <td>NOASSERTION</td>
+          <td>861</td>
+          <td>19.12.2026, 09:15 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/teee000/Roll-JEPA">teee000/Roll-JEPA</a></td>
+          <td>Политика для робототехники: 40 задач LIBERO, около 20M параметров</td>
+          <td>Python</td>
+          <td>не указана</td>
+          <td>486</td>
+          <td>19.12.2026, 05:38 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/earthtojake/swingverse">earthtojake/swingverse</a></td>
+          <td>Браузерная 3D-игра: Бруклин, верёвка, транспорт и гонка</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>341</td>
+          <td>19.12.2026, 09:04 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 19.12.2026, ~11:20 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: explainer-video и swingverse — MIT; divemakeup — NOASSERTION; у Roll-JEPA поле <code>license</code> равно null, в таблице это «не указана». MIT — разрешительная лицензия: в производной программе сохраняют уведомления и текст лицензии. У divemakeup GitHub не распознал SPDX: в файле <code>LICENSE</code> в корне репозитория указана Apache License 2.0. Apache-2.0 — разрешительная лицензия: сохраняют уведомления, изменённые файлы помечают, в тексте есть явное предоставление патентных прав. У Roll-JEPA лицензия в репозитории не указана: это не вывод, что код можно брать без условий. Поле <code>language</code>: explainer-video — HTML; divemakeup — Go; Roll-JEPA — Python; swingverse — JavaScript. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): explainer-video — 2026-12-18T05:23:44Z, это 18.12.2026, 08:23 МСК; divemakeup — 2026-12-19T06:15:01Z, это 19.12.2026, 09:15 МСК; Roll-JEPA — 2026-12-19T02:38:38Z, это 19.12.2026, 05:38 МСК; swingverse — 2026-12-19T06:04:28Z, это 19.12.2026, 09:04 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>explainer-video: стили YouTube кодом, без AI-видеогенераторов</h2>
+    <p><a href="https://github.com/doorlessai/explainer-video">doorlessai/explainer-video</a> — скилл для Claude Code, Codex, Antigravity и Cursor. README описывает воспроизведение визуальных стилей 100+ популярных YouTube-каналов с 3D и анимацией: среди примеров Vox, Kurzgesagt, Fern и 3Blue1Brown. Сцены собираются чистым кодом на Three.js и Canvas, без расходов на AI-видеогенераторы. Живое демо лежит на <a href="https://doorlessai.github.io/explainer-video/">doorlessai.github.io/explainer-video</a>.</p>
+    <p>Смотреть тем, кто собирает объясняющие ролики в Claude Code, Codex, Antigravity или Cursor и хочет стили каналов с 3D и анимацией кодом, без AI-видеогенераторов. Число «100+» — формулировка README, этот выпуск список стилей не пересчитывал. В снимке язык HTML, лицензия MIT, 3717 звёзд, push 18.12.2026, 08:23 МСК. Репозиторий не архивный. Локально скилл, шаблоны Three.js и Canvas и демо не запускались.</p>
+
+    <h2>divemakeup: голос и аннотации поверх экрана</h2>
+    <p><a href="https://github.com/web-casa/divemakeup">web-casa/divemakeup</a> — open-source альтернатива OpenAI Skydive. README описывает приложение на Go и MyGo Native GPU, около 30 МБ, для macOS 14+, Windows 10/11 и Linux (Wayland и X11). Есть голосовое взаимодействие в реальном времени, аннотации поверх экрана с click-through и режим read-only по умолчанию. Модели подключаются по схеме BYOK: Qwen, Gemini Live, OpenAI и Ollama. Есть поддержка MCP. Сайт проекта — <a href="https://dive.makeup">dive.makeup</a>.</p>
+    <p>Смотреть тем, кто хочет голосовой разбор экрана с аннотациями, своими ключами к моделям и режимом read-only по умолчанию на macOS 14+, Windows 10/11 или Linux. «Около 30 МБ» — формулировка README, этот выпуск размер не мерил. В снимке язык Go, лицензия NOASSERTION, 861 звезда, push 19.12.2026, 09:15 МСК. В файле <code>LICENSE</code> в корне указана Apache License 2.0. Репозиторий не архивный. Локально голос, аннотации, BYOK и MCP не запускались.</p>
+
+    <h2>Roll-JEPA: одна политика на 40 задачах LIBERO</h2>
+    <p><a href="https://github.com/teee000/Roll-JEPA">teee000/Roll-JEPA</a> — исследовательский проект Тяньцзиньского университета для робототехники. README описывает единую политику на около 20M параметров инференса: её обучают сразу на 40 задачах наборов LIBERO-Goal, LIBERO-Spatial, LIBERO-Object и LIBERO-Long примерно за 2 часа на одной RTX 5090. По данным авторов, лучший чекпоинт показывает 96,70% успеха по итогам 2 000 тестовых прогонов. Длинный горизонт предсказания разбивается на короткие переходы с общим предиктором визуальных представлений.</p>
+    <p>Смотреть тем, кто читает исследовательские политики для робототехники на наборах LIBERO и заранее учитывает, что лицензия в репозитории не указана. Цифры около 20M параметров, 40 задач, около 2 часов, 96,70% и 2 000 прогонов — формулировки авторов в README, этот выпуск обучение и тесты не повторял. В снимке язык Python, лицензия не указана, 486 звёзд, push 19.12.2026, 05:38 МСК. Репозиторий не архивный. Локально политика, обучение и тестовые прогоны не запускались.</p>
+
+    <h2>swingverse: Бруклин на закате в браузере</h2>
+    <p><a href="https://github.com/earthtojake/swingverse">earthtojake/swingverse</a> — бесплатная браузерная 3D-игра от третьего лица с открытым миром на Three.js и кастомных шейдерах. README пишет, что весь город — Бруклин на закате — собран в коде. Можно летать на верёвке между башнями, кататься на поездах, паромах и канатной дороге или проходить гонку на время по чекпоинтам прямо в браузере. Игра открывается на <a href="https://swingverse.app/">swingverse.app</a>.</p>
+    <p>Смотреть тем, кто хочет открыть 3D-игру в браузере без установки и посмотреть, как город, транспорт и гонка собраны на Three.js и кастомных шейдерах. В снимке язык JavaScript, лицензия MIT, 341 звезда, push 19.12.2026, 09:04 МСК. Репозиторий не архивный. Локально игра, шейдеры и гонка не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, про скилл для роликов в стиле YouTube-каналов, голосового агента поверх экрана, исследовательскую политику для робототехники и браузерную 3D-игру. explainer-video — HTML, MIT, 3717 звёзд, push 18.12.2026, 08:23 МСК: скилл для Claude Code, Codex, Antigravity и Cursor, стили 100+ каналов кодом на Three.js и Canvas, без расходов на AI-видеогенераторы; «100+» — по заявлению авторов в README. divemakeup — Go, в API NOASSERTION, 861 звезда, push 19.12.2026, 09:15 МСК: open-source альтернатива OpenAI Skydive на Go и MyGo Native GPU, около 30 МБ, macOS 14+, Windows 10/11 и Linux, голос, аннотации с click-through, read-only по умолчанию, BYOK и MCP; в файле <code>LICENSE</code> указана Apache License 2.0. Roll-JEPA — Python, лицензия не указана, 486 звёзд, push 19.12.2026, 05:38 МСК: проект Тяньцзиньского университета, политика около 20M параметров на 40 задачах LIBERO примерно за 2 часа на одной RTX 5090; 96,70% успеха по итогам 2 000 прогонов — по данным авторов. swingverse — JavaScript, MIT, 341 звезда, push 19.12.2026, 09:04 МСК: браузерная 3D-игра на Three.js, Бруклин на закате собран в коде, верёвка между башнями, поезда, паромы, канатная дорога и гонка по чекпоинтам. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 19.12.2026, ~11:20 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 19.12.2026, ~11:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
