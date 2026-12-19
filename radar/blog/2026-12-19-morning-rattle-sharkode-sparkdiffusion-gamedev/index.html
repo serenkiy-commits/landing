@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>rattle, Sharkode, SparkDiffusion и gamedev-craft: утренний выпуск 19 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор anthropics/rattle, challmy/Sharkode, AlibabaResearch/SparkDiffusion и ndragun92/gamedev-craft. Звёзды, лицензии и дата push сняты с GitHub 19 декабря 2026, ~06:25 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-19-morning-rattle-sharkode-sparkdiffusion-gamedev/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-19-morning-rattle-sharkode-sparkdiffusion-gamedev/">
+  <meta property="og:title" content="rattle, Sharkode, SparkDiffusion и gamedev-craft: утренний выпуск 19 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 19 декабря 2026, утренний выпуск: язык rattle от Anthropic с формальной верификацией, удалённое управление Codex и Cursor через Sharkode, ускорение видео SparkDiffusion и навыки gamedev-craft",
+        "datePublished": "2026-12-19",
+        "dateModified": "2026-12-19",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-19-morning-rattle-sharkode-sparkdiffusion-gamedev/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор anthropics/rattle, challmy/Sharkode, AlibabaResearch/SparkDiffusion и ndragun92/gamedev-craft. Данные GitHub API на 19.12.2026, ~06:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 19.12.2026, ~06:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "19 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-19-morning-rattle-sharkode-sparkdiffusion-gamedev/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">19 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 19.12.2026, ~06:25 МСК</p>
+    <h1>GitHub Radar — 19 декабря 2026, утренний выпуск: язык rattle от Anthropic с формальной верификацией, удалённое управление Codex и Cursor через Sharkode, ускорение видео SparkDiffusion и навыки gamedev-craft</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/anthropics/rattle">anthropics/rattle</a> — research preview от Anthropic: Rust-подобный язык с зависимыми типами для сквозной формальной верификации программ вплоть до байтов исполняемого файла. <a href="https://github.com/challmy/Sharkode">challmy/Sharkode</a> — приложение для удалённого управления запущенными сессиями Codex и Cursor на Mac и Windows с телефона или планшета. <a href="https://github.com/AlibabaResearch/SparkDiffusion">AlibabaResearch/SparkDiffusion</a> — фреймворк ускорения генерации видео от Alibaba Research: ускорение инференса DiT и SparkStreamer для потоковой аудио-видео генерации. <a href="https://github.com/ndragun92/gamedev-craft">ndragun92/gamedev-craft</a> — набор Agent Skills в Markdown для Claude Code, Codex и других AI-агентов плюс практические уроки по разработке браузерных игр. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Цифры «менее 100 мс», «до 265×», «20» навыков и «60» уроков взяты из README, этот выпуск их не проверял. Данные GitHub API на 19.12.2026, ~06:25 МСК.</p>
+
+    <h2>Снимок на 19 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 19.12.2026, ~06:25 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 19.12.2026, ~06:25 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/anthropics/rattle">anthropics/rattle</a></td>
+          <td>Rust-подобный язык с зависимыми типами и формальной верификацией до байтов исполняемого файла</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>10269</td>
+          <td>17.12.2026, 21:59 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/challmy/Sharkode">challmy/Sharkode</a></td>
+          <td>Удалённое управление сессиями Codex и Cursor на Mac и Windows с телефона или планшета</td>
+          <td>Swift</td>
+          <td>NOASSERTION</td>
+          <td>393</td>
+          <td>19.12.2026, 03:46 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/AlibabaResearch/SparkDiffusion">AlibabaResearch/SparkDiffusion</a></td>
+          <td>Ускорение генерации видео: инференс DiT и потоковый SparkStreamer</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>187</td>
+          <td>17.12.2026, 14:19 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/ndragun92/gamedev-craft">ndragun92/gamedev-craft</a></td>
+          <td>Agent Skills и уроки по разработке браузерных игр</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>184</td>
+          <td>19.12.2026, 00:00 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 19.12.2026, ~06:25 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: rattle и SparkDiffusion — Apache-2.0; gamedev-craft — MIT; Sharkode — NOASSERTION. MIT — разрешительная лицензия: в производной программе сохраняют уведомления и текст лицензии. Apache-2.0 — разрешительная лицензия: сохраняют уведомления, изменённые файлы помечают, в тексте есть явное предоставление патентных прав. У Sharkode GitHub не распознал SPDX: в описании репозитория указано personal, non-commercial use only. Поле <code>language</code>: rattle — Rust; Sharkode — Swift; SparkDiffusion и gamedev-craft — Python. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): rattle — 2026-12-17T18:59:46Z, это 17.12.2026, 21:59 МСК; Sharkode — 2026-12-19T00:46:33Z, это 19.12.2026, 03:46 МСК; SparkDiffusion — 2026-12-17T11:19:14Z, это 17.12.2026, 14:19 МСК; gamedev-craft — 2026-12-18T21:00:27Z, это 19.12.2026, 00:00 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>rattle: язык с верификацией до байтов исполняемого файла</h2>
+    <p><a href="https://github.com/anthropics/rattle">anthropics/rattle</a> — research preview от Anthropic. README описывает Rust-подобный язык с зависимыми типами для сквозной формальной верификации программ вплоть до байтов исполняемого файла. По заявлению авторов в README, цель — инкрементальная сборка менее 100 мс и верифицированный self-hosted O3-бэкенд. В том же README стоит предупреждение: проект не поддерживается, PR не принимаются, security audit не проводился, для продакшена и недоверенного кода не подходит.</p>
+    <p>Смотреть тем, кто читает research preview языка с формальной верификацией до байтов исполняемого файла и заранее принимает ограничения из README. Цель «менее 100 мс» и верифицированный self-hosted O3-бэкенд — формулировки авторов в README, этот выпуск сборку и бэкенд не измерял. В снимке язык Rust, лицензия Apache-2.0, 10269 звёзд, push 17.12.2026, 21:59 МСК. Репозиторий не архивный. Локально компилятор и бэкенд не запускались.</p>
+
+    <h2>Sharkode: сессии Codex и Cursor с телефона</h2>
+    <p><a href="https://github.com/challmy/Sharkode">challmy/Sharkode</a> — приложение для удалённого управления запущенными сессиями Codex и Cursor на Mac и Windows с телефона или планшета. README пишет, что код и инструменты остаются на ПК. С телефона доступны уведомления о вопросах и подтверждениях, голосовой ввод с предпросмотром черновика, виртуальная клавиатура и трекпад, переключение окон и дисплеев, Live Activities.</p>
+    <p>Смотреть тем, кто ведёт сессии Codex или Cursor на Mac или Windows и хочет отвечать на вопросы агента с телефона, не перенося код на мобильное устройство. В снимке язык Swift, лицензия NOASSERTION, 393 звезды, push 19.12.2026, 03:46 МСК. В описании репозитория: personal, non-commercial use only. Репозиторий не архивный. Локально приложение, голосовой ввод и Live Activities не запускались.</p>
+
+    <h2>SparkDiffusion: ускорение генерации видео</h2>
+    <p><a href="https://github.com/AlibabaResearch/SparkDiffusion">AlibabaResearch/SparkDiffusion</a> — фреймворк ускорения генерации видео от Alibaba Research. README описывает ускорение инференса DiT: по заявлению авторов в README — до 265×. Там же SparkStreamer для потоковой аудио-видео генерации. Веса опубликованы на Hugging Face, есть ноды для ComfyUI (<code>ComfyUI-SparkStreamer</code>). 17.12.2026 репозиторий снова открыли после чистки истории коммитов: при переводе в приват звёзды GitHub сбросились.</p>
+    <p>Смотреть тем, кто ускоряет инференс DiT для генерации видео или собирает потоковую аудио-видео генерацию через SparkStreamer и ноды ComfyUI. Цифра «до 265×» — формулировка авторов в README, этот выпуск бенчмарк не повторял. В снимке язык Python, лицензия Apache-2.0, 187 звёзд, push 17.12.2026, 14:19 МСК. Репозиторий не архивный. Локально веса, SparkStreamer и ноды ComfyUI не запускались.</p>
+
+    <h2>gamedev-craft: навыки и уроки по браузерным играм</h2>
+    <p><a href="https://github.com/ndragun92/gamedev-craft">ndragun92/gamedev-craft</a> — набор Agent Skills в виде отдельных Markdown-файлов для Claude Code, Codex и других AI-агентов плюс практические уроки и контрольные вопросы по разработке браузерных игр. По заявлению авторов в README: 20 навыков и 60 уроков. Темы уроков в README: концепт, первое играбельное демо, диагностика проблем, ревью перед релизом.</p>
+    <p>Смотреть тем, кто подключает агента к разработке браузерной игры и хочет готовые Markdown-навыки плюс уроки от концепта до ревью перед релизом. Числа 20 и 60 — формулировки авторов в README, этот выпуск файлы не пересчитывал. В снимке язык Python, лицензия MIT, 184 звезды, push 19.12.2026, 00:00 МСК. Репозиторий не архивный. Локально навыки, уроки и контрольные вопросы не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, про research preview языка с верификацией, удалённое управление сессиями агентов, ускорение генерации видео и навыки для браузерных игр. rattle — Rust, Apache-2.0, 10269 звёзд, push 17.12.2026, 21:59 МСК: Rust-подобный язык с зависимыми типами, сквозная формальная верификация до байтов исполняемого файла; цель сборки менее 100 мс и верифицированный self-hosted O3-бэкенд — по заявлению авторов в README. README прямо пишет: проект не поддерживается, PR не принимаются, security audit не проводился, для продакшена и недоверенного кода не подходит. Sharkode — Swift, в API NOASSERTION, 393 звезды, push 19.12.2026, 03:46 МСК: управление сессиями Codex и Cursor на Mac и Windows с телефона или планшета, код остаётся на ПК; в описании репозитория personal, non-commercial use only. SparkDiffusion — Python, Apache-2.0, 187 звёзд, push 17.12.2026, 14:19 МСК: ускорение инференса DiT, SparkStreamer, веса на Hugging Face и ноды ComfyUI-SparkStreamer; «до 265×» — по заявлению авторов в README. 17.12.2026 репозиторий снова открыли после чистки истории коммитов, при переводе в приват звёзды сбросились. gamedev-craft — Python, MIT, 184 звезды, push 19.12.2026, 00:00 МСК: Agent Skills в Markdown и уроки по браузерным играм; 20 навыков и 60 уроков — по заявлению авторов в README. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 19.12.2026, ~06:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 19.12.2026, ~06:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
