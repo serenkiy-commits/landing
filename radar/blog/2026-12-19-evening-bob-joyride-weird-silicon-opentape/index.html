@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>bob, joyride, weird-silicon и OpenTape: вечерний выпуск 19 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор Bndrwe/bob, fundotinc/joyride, alesha-pro/weird-silicon и nekt0/free-trading-apis. Звёзды, лицензии и дата push сняты с GitHub 19 декабря 2026, ~21:20 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-19-evening-bob-joyride-weird-silicon-opentape/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-19-evening-bob-joyride-weird-silicon-opentape/">
+  <meta property="og:title" content="bob, joyride, weird-silicon и OpenTape: вечерний выпуск 19 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 19 декабря 2026, вечерний выпуск: 3D-движок Bob для AI-агентов, порт Joyride для Skydive на Android, аппаратные эксперименты weird-silicon и каталог OpenTape",
+        "datePublished": "2026-12-19",
+        "dateModified": "2026-12-19",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-19-evening-bob-joyride-weird-silicon-opentape/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Bndrwe/bob, fundotinc/joyride, alesha-pro/weird-silicon и nekt0/free-trading-apis. Данные GitHub API на 19.12.2026, ~21:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 19.12.2026, ~21:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "19 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-19-evening-bob-joyride-weird-silicon-opentape/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">19 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 19.12.2026, ~21:20 МСК</p>
+    <h1>GitHub Radar — 19 декабря 2026, вечерний выпуск: 3D-движок Bob для AI-агентов, порт Joyride для Skydive на Android, аппаратные эксперименты weird-silicon и каталог OpenTape</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/Bndrwe/bob">Bndrwe/bob</a> — 3D-движок моделирования, освещения и CPU path-tracing для AI-агентов: один статический бинарник 1,02 МБ без зависимостей. <a href="https://github.com/fundotinc/joyride">fundotinc/joyride</a> — экспериментальный порт OpenAI Skydive под стоковый Android, foreground-прототип с APK в релизах. <a href="https://github.com/alesha-pro/weird-silicon">alesha-pro/weird-silicon</a> — пять аппаратных AI-экспериментов на блоках кремния, которые не создавали для ML, плюс один закрытый NO-GO. <a href="https://github.com/nekt0/free-trading-apis">nekt0/free-trading-apis</a> — OpenTape: 42 бесплатных торговых API-эндпоинта от 12 провайдеров, прогнозы по 20 крипторынкам, бэктест шести спотовых стратегий и экспорт промптов с MCP. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Цифры «1 023 504 байта», «497×», «220×», «31 деталь», «18,0–22,8 КиБ», «6 493», «2,04 мс» и «7,4 кбит/с» взяты из README, этот выпуск их не проверял. Данные GitHub API на 19.12.2026, ~21:20 МСК.</p>
+
+    <h2>Снимок на 19 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 19.12.2026, ~21:20 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 19.12.2026, ~21:20 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/Bndrwe/bob">Bndrwe/bob</a></td>
+          <td>3D-движок для AI-агентов: моделирование, свет и CPU path-tracing</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>846</td>
+          <td>19.12.2026, 20:57 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/fundotinc/joyride">fundotinc/joyride</a></td>
+          <td>Порт OpenAI Skydive под стоковый Android, APK в релизах</td>
+          <td>Kotlin</td>
+          <td>MIT</td>
+          <td>587</td>
+          <td>19.12.2026, 03:41 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/alesha-pro/weird-silicon">alesha-pro/weird-silicon</a></td>
+          <td>Пять AI-экспериментов на кремнии не для ML и один закрытый NO-GO</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>423</td>
+          <td>16.12.2026, 21:13 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/nekt0/free-trading-apis">nekt0/free-trading-apis</a></td>
+          <td>OpenTape: 42 торговых API, 20 крипторынков, бэктест и MCP</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>232</td>
+          <td>19.12.2026, 18:45 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 19.12.2026, ~21:20 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке у всех четырёх — MIT. MIT — разрешительная лицензия: в производной программе сохраняют уведомления и текст лицензии. Поле <code>language</code>: bob и weird-silicon — Python; joyride — Kotlin; free-trading-apis — JavaScript. README bob пишет, что движок написан на Rattle; в таблице стоит язык из API. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): bob — 2026-12-19T17:57:53Z, это 19.12.2026, 20:57 МСК; joyride — 2026-12-19T00:41:44Z, это 19.12.2026, 03:41 МСК; weird-silicon — 2026-12-16T18:13:19Z, это 16.12.2026, 21:13 МСК; free-trading-apis — 2026-12-19T15:45:10Z, это 19.12.2026, 18:45 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>bob: 3D-движок, который агент правит сам</h2>
+    <p><a href="https://github.com/Bndrwe/bob">Bndrwe/bob</a> — 3D-движок моделирования, освещения и рендера для AI-агентов. README описывает один статический бинарник размером 1,02 МБ (1 023 504 байта) без зависимостей. Агент пишет короткий скрипт Bob, читает проверки движка, сам исправляет ошибки и отдаёт 3D-модель, картинку или видео. Для ручной правки файлы открываются в Blender и других 3D-редакторах: GLB несёт меши, PBR-материалы, свет и камеру. Язык целиком помещается на один экран (<code>bob spec</code>). Запуск — из оболочки или как MCP-сервер. Нативно Bob — 64-битная программа под Linux; macOS и Windows README предлагает через Docker или WSL и пишет, что эти установщики ещё не проверяли на реальном Mac или ПК с Windows. Рендер — CPU path tracer без GPU.</p>
+    <p>По бенчмарку автора на 31 детали Bob до 497× быстрее Blender, в среднем 220×. README уточняет: это собственные тестовые детали, мелкие и быстрые в сборке, поэтому в цифрах Blender доминирует время старта; на крупной сцене Shanghai из 62 мешей Bob собрал её примерно в 7× быстрее Blender. Смотреть тем, кто отдаёт 3D-сцену агенту и хочет короткий скрипт, проверки геометрии и экспорт в GLB, STL или OBJ. Цифры 1 023 504 байта, 497×, 220× и 31 деталь — формулировки README, этот выпуск бенчмарк не повторял. В снимке язык Python, лицензия MIT, 846 звёзд, push 19.12.2026, 20:57 МСК. Репозиторий не архивный. Локально бинарник, MCP-сервер и рендер не запускались.</p>
+
+    <h2>joyride: Skydive на стоковом Android</h2>
+    <p><a href="https://github.com/fundotinc/joyride">fundotinc/joyride</a> — экспериментальный порт OpenAI Skydive под Android. Описание API: «Skydive foreground prototype for stock Android». README называет проект экспериментальным портом и даёт установку APK из последнего релиза. Нужны ARM64-смартфон на Android 13 или выше и доступ к OpenAI Skydive: сейчас он доступен пользователям ChatGPT Pro в поддерживаемых регионах вне ЕС, Швейцарии и Великобритании. После входа через ChatGPT включают Joyride Controls в спецвозможностях Android. Во время сессии Joyride передаёт экран и звук микрофона в OpenAI; сессия сама заканчивается через 10 минут. README прямо пишет, что проект сделан fun.inc и не связан с OpenAI.</p>
+    <p>Смотреть тем, у кого есть ChatGPT Pro, ARM64-телефон на Android 13+ и доступ к Skydive вне ЕС, Швейцарии и Великобритании. В снимке язык Kotlin, лицензия MIT, 587 звёзд, push 19.12.2026, 03:41 МСК. Репозиторий не архивный. Локально APK, вход через ChatGPT и сессия Skydive не запускались.</p>
+
+    <h2>weird-silicon: нейросети в декодере, таблицах страниц и кэше инструкций</h2>
+    <p><a href="https://github.com/alesha-pro/weird-silicon">alesha-pro/weird-silicon</a> — набор аппаратных AI-экспериментов. README перечисляет пять рабочих опытов на блоках кремния, которые не создавали для машинного обучения, и один честный NO-GO: эксперимент TEX-KAN закрыли, потому что цифры не сошлись. Первый опыт компилирует 32-слойную CNN в стандартный файл <code>.h264</code>. Второй дообучает <code>Qwen3-8B</code> через перестановки таблиц страниц Linux MMU: адаптеры 18,0–22,8 КиБ, 0 изменённых байтов весов. Третий кладёт классификатор в 6 493 опкода NVIDIA <code>LOP3.LUT</code> внутри L1 I-cache, 0 байт весов в VRAM. Четвёртый восстанавливает стёртый исходный код алгеброй GF(2) CRC32 за 2,04 мс. Пятый ведёт talking head на 7,4 кбит/с без клиентского AI. Для трёх опытов README даёт проверку на Mac или Linux без GPU: Python 3 и ffmpeg.</p>
+    <p>Смотреть тем, кто разбирает, как инференс кладут в видеодекодер, MMU, кэш инструкций GPU и контрольные суммы, и заранее читает закрытый NO-GO рядом с пятью опытами. Цифры 32 слоя, 18,0–22,8 КиБ, 6 493 опкода, 2,04 мс и 7,4 кбит/с — формулировки README, этот выпуск опыты не повторял. В снимке язык Python, лицензия MIT, 423 звезды, push 16.12.2026, 21:13 МСК. Репозиторий не архивный. Локально демо, адаптеры MMU и проверки H.264 не запускались.</p>
+
+    <h2>OpenTape: 42 торговых API без ключа</h2>
+    <p><a href="https://github.com/nekt0/free-trading-apis">nekt0/free-trading-apis</a> — OpenTape. Описание API и README сходятся: 42 бесплатных торговых API-эндпоинта от 12 провайдеров, отслеживание прогнозов по 20 крипторынкам, бэктест шести спотовых стратегий с настраиваемым риском и экспорт промптов для торговых ботов с поддержкой MCP. Провайдеры отдают эти запросы без ключа API; лимиты, регион и условия данных задаёт каждый провайдер сам. Горизонты прогноза: 1 день, 1 неделя, 1 месяц, 3 месяца и 1 год. Шесть стратегий в README: Meridian, Horizon, Nightweave, Orbit, Pulse и Vector. Сайт и MCP-сервер только читают публичные данные и считают; инструкция для отдельного торгового приложения требует подтверждения каждого реального ордера. Площадка открывается на <a href="https://opentape-nekt0.vercel.app/">opentape-nekt0.vercel.app</a>. Для CLI нужен Node.js 20+, пакеты ставить не требуется.</p>
+    <p>Смотреть тем, кто собирает котировки, стаканы и ончейн-данные без ключей и хочет прогнать спотовую стратегию на истории до того, как писать бота. Цифры 42 эндпоинта, 12 провайдеров, 20 рынков и шесть стратегий — формулировки README и описания API, этот выпуск каталог не пересчитывал. В снимке язык JavaScript, лицензия MIT, 232 звезды, push 19.12.2026, 18:45 МСК. Репозиторий не архивный. Локально playground, CLI, бэктест и MCP не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, про 3D-движок для агентов, порт Skydive на Android, аппаратные AI-эксперименты и каталог торговых API. bob — Python, MIT, 846 звёзд, push 19.12.2026, 20:57 МСК: один бинарник 1,02 МБ, агент пишет скрипт, читает проверки и отдаёт модель, картинку или видео; до 497× быстрее Blender на 31 детали — по бенчмарку автора в README, где отдельно сказано, что в этих цифрах доминирует старт Blender. joyride — Kotlin, MIT, 587 звёзд, push 19.12.2026, 03:41 МСК: экспериментальный foreground-порт Skydive, APK в релизах, ARM64 и Android 13+, ChatGPT Pro вне ЕС, Швейцарии и Великобритании; README пишет, что проект не связан с OpenAI. weird-silicon — Python, MIT, 423 звезды, push 16.12.2026, 21:13 МСК: пять опытов на H.264, MMU, LOP3.LUT, GF(2) CRC32 и talking head 7,4 кбит/с плюс закрытый TEX-KAN. OpenTape — JavaScript, MIT, 232 звезды, push 19.12.2026, 18:45 МСК: 42 эндпоинта от 12 провайдеров, 20 крипторынков, шесть спотовых стратегий и MCP. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 19.12.2026, ~21:20 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 19.12.2026, ~21:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
