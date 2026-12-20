@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>pretrain-index, sculta-rattle, openbnet и ThreadFit: вечерний выпуск 20 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор Sudhendra/pretrain-index, ShuaixinHuang/sculta-rattle, GloriousEggroll/openbnet и ycwdjb599-hub/ThreadFit. Звёзды, лицензии и дата push сняты с GitHub 20 декабря 2026, ~21:20 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-20-evening-pretrain-sculta-openbnet-threadfit/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-20-evening-pretrain-sculta-openbnet-threadfit/">
+  <meta property="og:title" content="pretrain-index, sculta-rattle, openbnet и ThreadFit: вечерний выпуск 20 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 20 декабря 2026, вечерний выпуск: база знаний претрейна pretrain-index, 3D-моделирование Sculta на Rattle через MCP, открытый лаунчер OpenBattlenet для Linux и браузерная симуляция ткани ThreadFit",
+        "datePublished": "2026-12-20",
+        "dateModified": "2026-12-20",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-20-evening-pretrain-sculta-openbnet-threadfit/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Sudhendra/pretrain-index, ShuaixinHuang/sculta-rattle, GloriousEggroll/openbnet и ycwdjb599-hub/ThreadFit. Данные GitHub API на 20.12.2026, ~21:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 20.12.2026, ~21:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "20 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-20-evening-pretrain-sculta-openbnet-threadfit/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">20 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 20.12.2026, ~21:20 МСК</p>
+    <h1>GitHub Radar — 20 декабря 2026, вечерний выпуск: база знаний претрейна pretrain-index, 3D-моделирование Sculta на Rattle через MCP, открытый лаунчер OpenBattlenet для Linux и браузерная симуляция ткани ThreadFit</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/Sudhendra/pretrain-index">Sudhendra/pretrain-index</a> — база знаний и лёгкий граф техник претрейна фундаментальных моделей в формате Markdown, оптимизированный под агентов. <a href="https://github.com/ShuaixinHuang/sculta-rattle">ShuaixinHuang/sculta-rattle</a> — открытый 3D-инструментарий моделирования на Rattle: AI-ассистенты через MCP собирают параметрические детали, проверяют пересечения и анимируют механизмы. <a href="https://github.com/GloriousEggroll/openbnet">GloriousEggroll/openbnet</a> — независимый открытый лаунчер игр Battle.net для Linux на Rust, без официального десктопного клиента. <a href="https://github.com/ycwdjb599-hub/ThreadFit">ycwdjb599-hub/ThreadFit</a> — интерактивная симуляция ткани в реальном времени на C++ и WebAssembly прямо в браузере. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Цифры «354 спецификации», «1 450 связей», «24 лаборатории», «1 104 источника» взяты из описания репозитория и README, «749 наблюдений», «8 направлений (27 категорий)», «9 модальностей» и масштабы «&lt;500M»–«100B+» — из README. Этот выпуск их не проверял. Данные GitHub API на 20.12.2026, ~21:20 МСК.</p>
+
+    <h2>Снимок на 20 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 20.12.2026, ~21:20 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 20.12.2026, ~21:20 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/Sudhendra/pretrain-index">Sudhendra/pretrain-index</a></td>
+          <td>Markdown-база знаний и лёгкий граф техник претрейна фундаментальных моделей, с REST/Scalar API и MCP</td>
+          <td>TypeScript</td>
+          <td>CC0 1.0 (файл LICENSE); API: Other / NOASSERTION</td>
+          <td>471</td>
+          <td>20.12.2026, 17:14 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/ShuaixinHuang/sculta-rattle">ShuaixinHuang/sculta-rattle</a></td>
+          <td>Открытый 3D-движок моделирования на Rattle: MCP для параметрических деталей, проверки пересечений и анимации механизмов</td>
+          <td>Python</td>
+          <td>GPL-3.0</td>
+          <td>132</td>
+          <td>20.12.2026, 17:55 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/GloriousEggroll/openbnet">GloriousEggroll/openbnet</a></td>
+          <td>Открытый лаунчер игр Battle.net для Linux на Rust, без официального десктопного клиента</td>
+          <td>Rust</td>
+          <td>GPL-3.0</td>
+          <td>130</td>
+          <td>20.12.2026, 13:02 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/ycwdjb599-hub/ThreadFit">ycwdjb599-hub/ThreadFit</a></td>
+          <td>Интерактивная симуляция ткани на C++ и WebAssembly: резка, многослойная одежда, ветер и инерция в браузере</td>
+          <td>HTML</td>
+          <td>MIT</td>
+          <td>128</td>
+          <td>20.12.2026, 09:38 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 20.12.2026, ~21:20 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: pretrain-index — Other / NOASSERTION; sculta-rattle и openbnet — GPL-3.0; ThreadFit — MIT. У pretrain-index файл LICENSE в корне — CC0 1.0 Universal: в таблице стоит CC0 1.0 по файлу LICENSE, API отдаёт Other / NOASSERTION. CC0 1.0 — отказ от авторских прав на оригинальный текст и код репозитория в пользу общественного достояния; цитируемые статьи и внешние материалы остаются под своими лицензиями. GPL-3.0 — копилефт: производную программу распространяют под той же лицензией и с исходным кодом. MIT — разрешительная лицензия: в производной программе сохраняют уведомления и текст лицензии. README sculta-rattle и openbnet пишут GPL-3.0-or-later; в таблице стоит лицензия из API. Поле <code>language</code>: pretrain-index — TypeScript; sculta-rattle — Python; openbnet — Rust; ThreadFit — HTML. README sculta-rattle пишет, что инструментарий собран на Rattle; в таблице стоит язык из API. Описание API ThreadFit называет симуляцию на C++ и WebAssembly; в таблице стоит язык из API. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): pretrain-index — 2026-12-20T14:14:18Z, это 20.12.2026, 17:14 МСК; sculta-rattle — 2026-12-20T14:55:36Z, это 20.12.2026, 17:55 МСК; openbnet — 2026-12-20T10:02:10Z, это 20.12.2026, 13:02 МСК; ThreadFit — 2026-12-20T06:38:42Z, это 20.12.2026, 09:38 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>pretrain-index: Markdown-граф техник претрейна для агентов</h2>
+    <p><a href="https://github.com/Sudhendra/pretrain-index">Sudhendra/pretrain-index</a> — база знаний и лёгкий граф техник претрейна фундаментальных моделей в формате Markdown, оптимизированный под агентов. README описывает охват: 8 направлений (27 категорий), 9 модальностей и масштабы от &lt;500M до 100B+. По описанию репозитория в корпусе 354 спецификации, 1 450 связей, 24 лаборатории и 1 104 живых проверенных источника; README отдельно называет 749 цитируемых наблюдений. Есть живая витрина <a href="https://pretrain-index.pages.dev">pretrain-index.pages.dev</a>, Scalar API Docs на <a href="https://pretrain-index.pages.dev/docs/">/docs/</a>, удалённый MCP на <a href="https://pretrain-index.pages.dev/mcp">https://pretrain-index.pages.dev/mcp</a> и плейбук <a href="https://pretrain-index.pages.dev/AGENTS.md">AGENTS.md</a>. Для локального запуска README указывает Node.js 22.12+.</p>
+    <p>Смотреть тем, кто собирает стек претрейна и хочет Markdown-спеки, связи между техниками и доступ для агента через REST, Scalar и MCP. Цифры 354, 1 450, 24 и 1 104 — формулировки описания репозитория и README; 749, 8 направлений, 27 категорий, 9 модальностей и Node.js 22.12+ — формулировки README. Этот выпуск корпус не пересчитывал. В снимке язык TypeScript, 471 звезда, push 20.12.2026, 17:14 МСК. Лицензия: CC0 1.0 по файлу LICENSE, API отдаёт Other / NOASSERTION. Репозиторий не архивный. Локально CLI, Scalar, MCP и проверка источников не запускались.</p>
+
+    <h2>sculta-rattle: параметрические детали и проверка пересечений через MCP</h2>
+    <p><a href="https://github.com/ShuaixinHuang/sculta-rattle">ShuaixinHuang/sculta-rattle</a> — открытый 3D-инструментарий моделирования на Rattle. Описание API: AI-ассистенты через MCP проектируют параметрические детали, правят модели и проверяют механические сборки на интерференцию. README добавляет проверку пересечений шестерён и анимацию механизмов. По описанию README для монтажной пластины можно задать отверстия, пазы и глубины карманов и за один вызов получить STEP-твердотельную модель и PDF-чертёж в трёх видах. Отдельно README даёт офлайн-приложение Studio: просмотр моделей и конвертация форматов. В топиках снимка также rattle, rust, cad и mcp.</p>
+    <p>Смотреть тем, кто отдаёт CAD-задачу ассистенту и хочет параметрическую деталь, проверку сборки и чертёж пластины без ручной перерисовки. Пример с отверстиями, пазами, карманами, STEP и PDF в трёх видах — формулировки README, этот выпуск MCP и Studio не запускал. В снимке язык Python, лицензия GPL-3.0, 132 звезды, push 20.12.2026, 17:55 МСК. Репозиторий не архивный. Локально CLI, MCP-сервер и Studio не запускались.</p>
+
+    <h2>openbnet: Battle.net на Linux без официального клиента</h2>
+    <p><a href="https://github.com/GloriousEggroll/openbnet">GloriousEggroll/openbnet</a> — независимый открытый лаунчер игр Battle.net для Linux на Rust. Описание API и README сходятся: проект не аффилирован с Blizzard Entertainment. README пишет, что лаунчер общается напрямую с публичными CDN и протоколами версий и запускает Windows-сборки через umu-launcher и Proton без официального десктопного клиента. Статус в README — Early. На этом этапе README называет рабочими три вещи: получение актуальных сборок из публичного сервиса версий без аккаунта, подхват уже установленных папок через <code>.build.info</code> и запуск через umu.</p>
+    <p>Смотреть тем, кто держит игры Battle.net на Linux и хочет открытый лаунчер без официального десктопного клиента. Пометка Early, публичный сервис версий без аккаунта, <code>.build.info</code> и umu — формулировки README, этот выпуск лаунчер не ставил. В снимке язык Rust, лицензия GPL-3.0, 130 звёзд, push 20.12.2026, 13:02 МСК. Репозиторий не архивный. Локально сборка, umu, Proton и запуск игр не запускались.</p>
+
+    <h2>ThreadFit: ткань, резка и ветер прямо в браузере</h2>
+    <p><a href="https://github.com/ycwdjb599-hub/ThreadFit">ycwdjb599-hub/ThreadFit</a> — интерактивная симуляция ткани в реальном времени на C++ и WebAssembly. Описание API называет свободную резку, многослойную одежду, ветер и инерцию в браузере. README даёт два онлайн-демо на <a href="https://threadfit-emi.pages.dev/">threadfit-emi.pages.dev</a>: раскрой ткани и ходьбу/бег с ветром и инерцией. В комплекте README — многослойная одежда, свободная резка ткани, пример интеграции и <code>AGENTS.md</code> для подключения симуляции в свой проект. Домашняя страница в снимке API: <a href="https://threadfit-emi.pages.dev/">https://threadfit-emi.pages.dev/</a>.</p>
+    <p>Смотреть тем, кто хочет открыть симуляцию ткани в браузере, порезать полотно, посмотреть многослойную одежду на бегу с ветром и затем читать <code>AGENTS.md</code> перед подключением в свой проект. Ссылки на демо, пример интеграции и <code>AGENTS.md</code> — формулировки README, этот выпуск демо не открывал. В снимке язык HTML, лицензия MIT, 128 звёзд, push 20.12.2026, 09:38 МСК. Репозиторий не архивный. Локально симуляция, резка и пример интеграции не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, про Markdown-базу претрейна для агентов, 3D-моделирование Sculta через MCP, открытый лаунчер Battle.net для Linux и браузерную симуляцию ткани. pretrain-index — TypeScript, 471 звезда, push 20.12.2026, 17:14 МСК: 8 направлений (27 категорий), 9 модальностей, масштабы от &lt;500M до 100B+ по README; 354 спецификации, 1 450 связей, 24 лаборатории и 1 104 источника — по описанию репозитория; 749 наблюдений — по README; Scalar на /docs/, MCP на pretrain-index.pages.dev/mcp и AGENTS.md. Лицензия: CC0 1.0 по файлу LICENSE, API отдаёт Other / NOASSERTION. sculta-rattle — Python, GPL-3.0, 132 звезды, push 20.12.2026, 17:55 МСК: инструментарий на Rattle, MCP для параметрических деталей, проверки пересечений шестерён и анимации механизмов; по README отверстия, пазы и глубины карманов монтажной пластины дают STEP и PDF в трёх видах за один вызов, плюс офлайн Studio. openbnet — Rust, GPL-3.0, 130 звёзд, push 20.12.2026, 13:02 МСК: независимый лаунчер Battle.net для Linux, без аффилиации с Blizzard Entertainment; статус Early, публичный сервис версий без аккаунта, подхват папок через .build.info и запуск через umu и Proton. ThreadFit — HTML, MIT, 128 звёзд, push 20.12.2026, 09:38 МСК: C++ и WebAssembly, демо раскроя и бега с ветром и инерцией на threadfit-emi.pages.dev, многослойная одежда, свободная резка, пример интеграции и AGENTS.md. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 20.12.2026, ~21:20 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 20.12.2026, ~21:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
