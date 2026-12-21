@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>handset-store, Chotu-TTS, box-adb и zerochrome: дневной выпуск 21 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор sunraku-dev7/handset-store, zhu-j-faceonlive/Chotu-TTS, bizbox-asia/box-adb и codejunkie99/zerochrome. Звёзды, лицензии и дата push сняты с GitHub 21 декабря 2026, ~11:25 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-21-midday-handset-chotutts-boxadb-zerochrome/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-21-midday-handset-chotutts-boxadb-zerochrome/">
+  <meta property="og:title" content="handset-store, Chotu-TTS, box-adb и zerochrome: дневной выпуск 21 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 21 декабря 2026, дневной выпуск: Android-магазин handset-store со сканером трекеров, потоковый TTS Chotu-TTS на 0,99 МБ, ADB на Rust box-adb и программное видео zerochrome без Chromium",
+        "datePublished": "2026-12-21",
+        "dateModified": "2026-12-21",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-21-midday-handset-chotutts-boxadb-zerochrome/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор sunraku-dev7/handset-store, zhu-j-faceonlive/Chotu-TTS, bizbox-asia/box-adb и codejunkie99/zerochrome. Данные GitHub API на 21.12.2026, ~11:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 21.12.2026, ~11:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "21 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-21-midday-handset-chotutts-boxadb-zerochrome/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">21 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 21.12.2026, ~11:25 МСК</p>
+    <h1>GitHub Radar — 21 декабря 2026, дневной выпуск: Android-магазин handset-store со сканером трекеров, потоковый TTS Chotu-TTS на 0,99 МБ, ADB на Rust box-adb и программное видео zerochrome без Chromium</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/sunraku-dev7/handset-store">sunraku-dev7/handset-store</a> — приложение для Android на Kotlin и Jetpack Compose: каталог, сканирование установленных приложений, план замены и скачивание APK. <a href="https://github.com/zhu-j-faceonlive/Chotu-TTS">zhu-j-faceonlive/Chotu-TTS</a> — англоязычная нейросетевая модель синтеза речи целиком, включая вокодер, в одном ONNX-файле 0,99 МБ; офлайн в Python или в браузере. <a href="https://github.com/bizbox-asia/box-adb">bizbox-asia/box-adb</a> — клиент ADB и тулкит автоматизации Android на чистом Rust поверх штатного ADB-сервера, без замены демона. <a href="https://github.com/codejunkie99/zerochrome">codejunkie99/zerochrome</a> — экспериментальный движок программного видео на Rattle без Chromium и Node.js. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Каталог, сканер, план замены, скачивание APK, каталоги <code>app/</code> и <code>catalog-pipeline/</code>, скрипт <code>build_catalog.py</code> и ветка <code>data</code> взяты из README handset-store. Файл 0,99 МБ, первый звук через ~5 мс, скорость ~100× быстрее реального времени на одном ядре CPU и Python 3.10+ взяты из README Chotu-TTS. Edition 2024, 8 крейтов, 128 тестов, адрес <code>127.0.0.1:5037</code>, четыре формы поставки и 30 MCP-инструментов взяты из README box-adb. Формулировка «Up to 823× Faster» стоит в описании API box-adb. Предупреждение, что zerochrome не готов к продакшену, Linux x86-64, подмножество Tier A, ELF 337 КБ, 9,25 МиБ пикового RSS, 502/502 доказательств AnTT, 150,65 fps на чистом движке, 22,35 fps в MP4 и 47,83 мс на кадр 1080p взяты из README zerochrome. Этот выпуск их не проверял. Данные GitHub API на 21.12.2026, ~11:25 МСК.</p>
+
+    <h2>Снимок на 21 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 21.12.2026, ~11:25 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 21.12.2026, ~11:25 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/sunraku-dev7/handset-store">sunraku-dev7/handset-store</a></td>
+          <td>Android-магазин приложений, сканер трекеров и план замены установленных приложений</td>
+          <td>Kotlin</td>
+          <td>GPL-3.0 (README); API: NOASSERTION</td>
+          <td>143</td>
+          <td>21.12.2026, 07:54 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/zhu-j-faceonlive/Chotu-TTS">zhu-j-faceonlive/Chotu-TTS</a></td>
+          <td>Потоковый синтез речи: модель 0,99 МБ, офлайн в Python или в браузере через ONNX и WebAssembly</td>
+          <td>JavaScript</td>
+          <td>Apache-2.0</td>
+          <td>119</td>
+          <td>20.12.2026, 10:37 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/bizbox-asia/box-adb">bizbox-asia/box-adb</a></td>
+          <td>Клиент ADB на Rust поверх штатного сервера: UI-дерево, скриншоты, файлы, logcat, Wi-Fi pairing и 30 MCP-инструментов</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>88</td>
+          <td>21.12.2026, 10:50 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/codejunkie99/zerochrome">codejunkie99/zerochrome</a></td>
+          <td>Экспериментальный движок программного видео на Rattle без Chromium и Node.js</td>
+          <td>Python</td>
+          <td>NOASSERTION</td>
+          <td>83</td>
+          <td>20.12.2026, 18:55 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 21.12.2026, ~11:25 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: handset-store — NOASSERTION; Chotu-TTS и box-adb — Apache-2.0; zerochrome — NOASSERTION. У handset-store в README указана GPL-3.0: в таблице стоит GPL-3.0 по README, API отдаёт NOASSERTION. GPL-3.0 — копилефт: производную программу распространяют под той же лицензией и с исходным кодом. Apache-2.0 — разрешительная лицензия: сохраняют уведомления, изменённые файлы помечают, в тексте есть явное предоставление патентных прав. У zerochrome GitHub не распознал SPDX: в таблице стоит NOASSERTION. Это не вывод, что код можно брать без условий. Поле <code>language</code>: handset-store — Kotlin; Chotu-TTS — JavaScript; box-adb — Rust; zerochrome — Python. README handset-store пишет Kotlin и Jetpack Compose; в таблице стоит язык из API. README Chotu-TTS пишет Python 3.10+ и браузер через ONNX + WebAssembly; в таблице стоит JavaScript из API. README zerochrome пишет движок на Rattle; в таблице стоит Python из API. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): handset-store — 2026-12-21T04:54:07Z, это 21.12.2026, 07:54 МСК; Chotu-TTS — 2026-12-20T07:37:36Z, это 20.12.2026, 10:37 МСК; box-adb — 2026-12-21T07:50:24Z, это 21.12.2026, 10:50 МСК; zerochrome — 2026-12-20T15:55:40Z, это 20.12.2026, 18:55 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>handset-store: магазин Android, сканер трекеров и план замены</h2>
+    <p><a href="https://github.com/sunraku-dev7/handset-store">sunraku-dev7/handset-store</a> — приложение для Android на Kotlin и Jetpack Compose. Описание API: Android app store, tracker scanner, and replacement planner. В репозитории README называет каталог <code>app/</code> — каталог, сканирование установленных приложений, план замены и скачивание APK — и <code>catalog-pipeline/</code> с Python-скриптом <code>build_catalog.py</code> для сборки данных каталога в ветку <code>data</code>. APK скачиваются напрямую с официальных релизов разработчиков на GitHub/F-Droid или зеркал сообщества.</p>
+    <p>Смотреть тем, кто читает открытый Android-каталог со сканированием установленных приложений и планом замены и готов учитывать, откуда берутся APK. Каталоги <code>app/</code> и <code>catalog-pipeline/</code>, скрипт <code>build_catalog.py</code>, ветка <code>data</code> и источники APK — формулировки README, этот выпуск приложение не ставил. В снимке язык Kotlin, 143 звезды, push 21.12.2026, 07:54 МСК. Лицензия: GPL-3.0 по README, API отдаёт NOASSERTION. Репозиторий не архивный. Локально каталог, сканер, план замены и скачивание APK не запускались.</p>
+
+    <h2>Chotu-TTS: синтез речи в одном ONNX-файле 0,99 МБ</h2>
+    <p><a href="https://github.com/zhu-j-faceonlive/Chotu-TTS">zhu-j-faceonlive/Chotu-TTS</a> — англоязычная нейросетевая модель синтеза речи целиком, включая вокодер, в одном ONNX-файле 0,99 МБ. README пишет: без GPU, потоковый режим; по данным автора первый звук через ~5 мс, скорость ~100× быстрее реального времени на одном ядре CPU. Работает офлайн в Python 3.10+ или в браузере через ONNX + WebAssembly. Позиционируется для голосовых LLM-агентов и edge-устройств. Описание API: One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.</p>
+    <p>Смотреть тем, кто собирает голосового LLM-агента или edge-устройство и хочет офлайн-синтез английской речи без GPU. Размер 0,99 МБ, ~5 мс, ~100× и Python 3.10+ — формулировки README, этот выпуск модель не запускал. В снимке язык JavaScript, лицензия Apache-2.0, 119 звёзд, push 20.12.2026, 10:37 МСК. Репозиторий не архивный. Локально Python, браузер, ONNX и WebAssembly не запускались.</p>
+
+    <h2>box-adb: клиент ADB на Rust поверх штатного сервера</h2>
+    <p><a href="https://github.com/bizbox-asia/box-adb">bizbox-asia/box-adb</a> — клиент ADB и тулкит автоматизации Android на чистом Rust. README пишет: edition 2024, 8 крейтов, 128 тестов; работает поверх штатного ADB-сервера (<code>127.0.0.1:5037</code>) без замены демона. Поставляется в 4 формах — Rust-библиотека, CLI, MCP-сервер (30 инструментов для AI-агентов) и зеркало экрана <code>box-mirror</code>. Поддерживает снимки UI-дерева, прямой ввод UTF-8, быстрые скриншоты, передачу файлов, управление приложениями, logcat и Wi-Fi pairing. Описание API: ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.</p>
+    <p>Смотреть тем, кто уже держит штатный ADB-сервер и хочет клиент на Rust с CLI, MCP-инструментами и зеркалом экрана. Edition 2024, 8 крейтов, 128 тестов, адрес сервера, четыре формы поставки и список возможностей — формулировки README; «Up to 823× Faster» — формулировка описания API. Этот выпуск скорость не измерял. В снимке язык Rust, лицензия Apache-2.0, 88 звёзд, push 21.12.2026, 10:50 МСК. Репозиторий не архивный. Локально CLI, MCP-сервер, <code>box-mirror</code> и pairing не запускались.</p>
+
+    <h2>zerochrome: программное видео на Rattle без Chromium</h2>
+    <p><a href="https://github.com/codejunkie99/zerochrome">codejunkie99/zerochrome</a> — экспериментальный прототип движка программного видео на Rattle без Chromium и Node.js. Автор в README прямо предупреждает, что проект не готов к продакшену: пока только Linux x86-64, DOM/CSS ограничен подмножеством Tier A Tailwind/Grid/SVG. README называет нативный Linux ELF 337 КБ, 9,25 МиБ пикового RSS и 502/502 формальных доказательств AnTT. В бенчмарках автора на 4 ядрах Linux x86-64 заявлено 150,65 fps на чистом движке (22,35 fps в MP4) и 47,83 мс на кадр 1080p. Описание API: Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure engine (30.6x vs Remotion), 47.83 ms 1080p still, 9.25 MiB RAM, 502/502 AnTT proofs.</p>
+    <p>Смотреть тем, кто читает экспериментальный движок программного видео без Chromium и готов учитывать статус прототипа. Предупреждение про продакшен, Linux x86-64, подмножество Tier A, размер ELF, пиковый RSS, 502/502 и цифры бенчмарков — формулировки README; 30.6x vs Remotion стоит в описании API. Этот выпуск движок не собирал и кадры не мерил. В снимке язык Python, лицензия NOASSERTION, 83 звезды, push 20.12.2026, 18:55 МСК. Репозиторий не архивный. Локально ELF, рендер 1080p и доказательства AnTT не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, про Android-магазин со сканером трекеров, потоковый TTS в файле 0,99 МБ, клиент ADB на Rust и экспериментальное программное видео без Chromium. handset-store — Kotlin, 143 звезды, push 21.12.2026, 07:54 МСК: приложение на Kotlin и Jetpack Compose; в репозитории <code>app/</code> (каталог, сканирование установленных приложений, план замены, скачивание APK) и <code>catalog-pipeline/</code> (Python-скрипт <code>build_catalog.py</code> для сборки данных каталога в ветку <code>data</code>); APK скачиваются напрямую с официальных релизов разработчиков на GitHub/F-Droid или зеркал сообщества. Лицензия: GPL-3.0 по README, API отдаёт NOASSERTION. Chotu-TTS — JavaScript, Apache-2.0, 119 звёзд, push 20.12.2026, 10:37 МСК: англоязычная модель синтеза речи целиком, включая вокодер, в одном ONNX-файле 0,99 МБ; без GPU, потоковый режим; по данным автора первый звук через ~5 мс, скорость ~100× быстрее реального времени на одном ядре CPU; офлайн в Python 3.10+ или в браузере через ONNX + WebAssembly; для голосовых LLM-агентов и edge-устройств. box-adb — Rust, Apache-2.0, 88 звёзд, push 21.12.2026, 10:50 МСК: клиент ADB и тулкит автоматизации Android на чистом Rust (edition 2024, 8 крейтов, 128 тестов) поверх штатного ADB-сервера <code>127.0.0.1:5037</code> без замены демона; четыре формы — Rust-библиотека, CLI, MCP-сервер с 30 инструментами и зеркало <code>box-mirror</code>; снимки UI-дерева, прямой ввод UTF-8, скриншоты, передача файлов, управление приложениями, logcat и Wi-Fi pairing. В описании API стоит «Up to 823× Faster». zerochrome — Python, NOASSERTION, 83 звезды, push 20.12.2026, 18:55 МСК: экспериментальный прототип, автор предупреждает, что не готов к продакшену (пока только Linux x86-64, DOM/CSS ограничен подмножеством Tier A Tailwind/Grid/SVG); движок на Rattle без Chromium и Node.js; ELF 337 КБ, 9,25 МиБ пикового RSS, 502/502 доказательств AnTT; в бенчмарках автора на 4 ядрах Linux x86-64 заявлено 150,65 fps на чистом движке (22,35 fps в MP4) и 47,83 мс на кадр 1080p. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 21.12.2026, ~11:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 21.12.2026, ~11:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
