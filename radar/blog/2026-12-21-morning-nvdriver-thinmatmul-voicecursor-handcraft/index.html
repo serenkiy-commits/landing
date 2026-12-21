@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>nvdriver-windows, thinmatmul, open-voice-cursor и handcraft: утренний выпуск 21 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор nvdriver/nvdriver-windows, izulin/thinmatmul, voice-cursor/open-voice-cursor и kevintngo/handcraft. Звёзды, лицензии и дата push сняты с GitHub 21 декабря 2026, ~06:20 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-21-morning-nvdriver-thinmatmul-voicecursor-handcraft/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-21-morning-nvdriver-thinmatmul-voicecursor-handcraft/">
+  <meta property="og:title" content="nvdriver-windows, thinmatmul, open-voice-cursor и handcraft: утренний выпуск 21 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 21 декабря 2026, утренний выпуск: открытый драйвер NVIDIA WDDM на Rust nvdriver-windows, тонкое умножение матриц thinmatmul, голосовое управление macOS open-voice-cursor и анимации рук handcraft",
+        "datePublished": "2026-12-21",
+        "dateModified": "2026-12-21",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-21-morning-nvdriver-thinmatmul-voicecursor-handcraft/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор nvdriver/nvdriver-windows, izulin/thinmatmul, voice-cursor/open-voice-cursor и kevintngo/handcraft. Данные GitHub API на 21.12.2026, ~06:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 21.12.2026, ~06:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "21 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-21-morning-nvdriver-thinmatmul-voicecursor-handcraft/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">21 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 21.12.2026, ~06:20 МСК</p>
+    <h1>GitHub Radar — 21 декабря 2026, утренний выпуск: открытый драйвер NVIDIA WDDM на Rust nvdriver-windows, тонкое умножение матриц thinmatmul, голосовое управление macOS open-voice-cursor и анимации рук handcraft</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/nvdriver/nvdriver-windows">nvdriver/nvdriver-windows</a> — открытый clean-room драйвер ядра NVIDIA WDDM 3.3 (<code>nvdriver_wddm.sys</code>) для Windows 10/11 на чистом Rust, для CUDA, рабочего стола и игр. <a href="https://github.com/izulin/thinmatmul">izulin/thinmatmul</a> — репозиторий к работе «Thin Matrix Multiplication in O(N²) Time»: PDF статьи, исходники LaTeX и формализация на Lean. <a href="https://github.com/voice-cursor/open-voice-cursor">voice-cursor/open-voice-cursor</a> — открытое голосовое управление macOS: озвучиваешь задачу — инструмент кликает, печатает, перетаскивает и скроллит. <a href="https://github.com/kevintngo/handcraft">kevintngo/handcraft</a> — 64 анимации кистей рук на 60 fps с браузерным 3D-предпросмотром и экспортом в GLB. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Статус Alpha Release v0.2.0, WDDM 3.3 20.0.16.2171, MSI-установщик, PowerShell-скрипт и проверка вживую на RTX 5090 (GB202) взяты из README nvdriver-windows. Автор работы Przemysław Uznański (Pathway, 16 декабря 2026), граница 0 ≤ β &lt; 1/2, пример N^0.49 и оценка N² + O(N^(2−λ)) билинейных произведений взяты из README thinmatmul. Формулировка «Control your Mac with your voice. Open source, and fast» и позиционирование как open-source альтернатива Skydive от OpenAI взяты из README open-voice-cursor. Числа 64 и 60 fps, режим Full interaction и Unreal Engine 5.9 взяты из README handcraft. Этот выпуск их не проверял. Данные GitHub API на 21.12.2026, ~06:20 МСК.</p>
+
+    <h2>Снимок на 21 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 21.12.2026, ~06:20 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 21.12.2026, ~06:20 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/nvdriver/nvdriver-windows">nvdriver/nvdriver-windows</a></td>
+          <td>Открытый clean-room драйвер ядра NVIDIA WDDM 3.3 для Windows 10/11 на чистом Rust</td>
+          <td>Rust</td>
+          <td>MIT (файл LICENSE); API: Other / NOASSERTION</td>
+          <td>1838</td>
+          <td>21.12.2026, 02:06 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/izulin/thinmatmul">izulin/thinmatmul</a></td>
+          <td>PDF, LaTeX и формализация на Lean к работе о тонком умножении матриц за O(N²)</td>
+          <td>Lean</td>
+          <td>не указана</td>
+          <td>504</td>
+          <td>17.12.2026, 06:48 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/voice-cursor/open-voice-cursor">voice-cursor/open-voice-cursor</a></td>
+          <td>Открытое голосовое управление macOS: клики, набор, перетаскивание и скролл</td>
+          <td>Swift</td>
+          <td>MIT</td>
+          <td>253</td>
+          <td>18.12.2026, 12:45 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/kevintngo/handcraft">kevintngo/handcraft</a></td>
+          <td>64 анимации кистей рук на 60 fps с 3D-предпросмотром и экспортом в GLB</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>249</td>
+          <td>17.12.2026, 07:45 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 21.12.2026, ~06:20 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: nvdriver-windows — Other / NOASSERTION; у thinmatmul поле <code>license</code> равно null, в таблице это «не указана»; open-voice-cursor и handcraft — MIT. У nvdriver-windows файл LICENSE в корне — MIT License (SPDX-License-Identifier: MIT): в таблице стоит MIT по файлу LICENSE, API отдаёт Other / NOASSERTION. MIT — разрешительная лицензия: в производной программе сохраняют уведомления и текст лицензии. У thinmatmul лицензия в репозитории не указана: это не вывод, что код можно брать без условий. Поле <code>language</code>: nvdriver-windows — Rust; thinmatmul — Lean; open-voice-cursor — Swift; handcraft — JavaScript. README nvdriver-windows пишет, что драйвер собран на чистом Rust с <code>#![no_std]</code>; в таблице стоит язык из API. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): nvdriver-windows — 2026-12-20T23:06:12Z, это 21.12.2026, 02:06 МСК; thinmatmul — 2026-12-17T03:48:44Z, это 17.12.2026, 06:48 МСК; open-voice-cursor — 2026-12-18T09:45:47Z, это 18.12.2026, 12:45 МСК; handcraft — 2026-12-17T04:45:39Z, это 17.12.2026, 07:45 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>nvdriver-windows: драйвер NVIDIA WDDM 3.3 на Rust</h2>
+    <p><a href="https://github.com/nvdriver/nvdriver-windows">nvdriver/nvdriver-windows</a> — открытый clean-room драйвер ядра NVIDIA WDDM 3.3 (<code>nvdriver_wddm.sys</code>) для Windows 10/11. README пишет: чистый Rust, для CUDA, рабочего стола и игр; проект построен на архитектуре и исследованиях nvdriver/nvdriver. Текущий статус в README — Alpha Release v0.2.0 (WDDM 3.3 20.0.16.2171). Есть MSI-установщик и PowerShell-скрипт. Авторы заявляют проверку вживую на RTX 5090 (GB202).</p>
+    <p>Смотреть тем, кто читает открытый драйвер NVIDIA для Windows 10/11 и готов учитывать статус Alpha. Версия v0.2.0, WDDM 3.3 20.0.16.2171, MSI, PowerShell-скрипт и проверка на RTX 5090 (GB202) — формулировки README, этот выпуск драйвер не ставил. В снимке язык Rust, 1 838 звёзд, push 21.12.2026, 02:06 МСК. Лицензия: MIT по файлу LICENSE, API отдаёт Other / NOASSERTION. Репозиторий не архивный. Локально MSI, PowerShell-скрипт, CUDA, рабочий стол и игры не запускались.</p>
+
+    <h2>thinmatmul: тонкое умножение матриц за O(N²)</h2>
+    <p><a href="https://github.com/izulin/thinmatmul">izulin/thinmatmul</a> — репозиторий к работе Przemysław Uznański (Pathway, 16 декабря 2026) «Thin Matrix Multiplication in O(N²) Time». В комплекте README: PDF статьи, исходники LaTeX и формализация на Lean. README пишет: умножение матрицы N×N на тонкую матрицу N×N^β для любого фиксированного 0 ≤ β &lt; 1/2 выполняется за O(N²) операций над любым полем. Пример из README — сразу N^0.49 векторов. Число билинейных произведений в той же формулировке — не более чем N² + O(N^(2−λ)).</p>
+    <p>Смотреть тем, кто читает статьи по сложности матричного умножения и хочет PDF, LaTeX и формализацию на Lean в одном репозитории. Граница β, пример N^0.49, оценка O(N²) и число билинейных произведений — формулировки README, этот выпуск доказательство и Lean не проверял. В снимке язык Lean, лицензия не указана, 504 звезды, push 17.12.2026, 06:48 МСК. Репозиторий не архивный. Локально PDF, сборка LaTeX и проверка Lean не запускались.</p>
+
+    <h2>open-voice-cursor: голос управляет Mac</h2>
+    <p><a href="https://github.com/voice-cursor/open-voice-cursor">voice-cursor/open-voice-cursor</a> — открытое голосовое управление macOS. README открывается так: «Control your Mac with your voice. Open source, and fast». Озвучиваешь задачу — инструмент кликает, печатает, перетаскивает и скроллит в любых приложениях. Авторы позиционируют проект как open-source альтернативу Skydive от OpenAI. Сайт проекта: <a href="https://www.voicecursor.ai/">https://www.voicecursor.ai/</a>.</p>
+    <p>Смотреть тем, кто хочет управлять Mac голосом и читать открытый код кликов, набора, перетаскивания и скролла. Формулировка README, сравнение со Skydive и сайт проекта — заявления авторов, этот выпуск приложение не ставил. В снимке язык Swift, лицензия MIT, 253 звезды, push 18.12.2026, 12:45 МСК. Репозиторий не архивный. Локально голос, клики и сайт проекта не запускались.</p>
+
+    <h2>handcraft: 64 анимации кистей рук</h2>
+    <p><a href="https://github.com/kevintngo/handcraft">kevintngo/handcraft</a> — набор анимаций кистей рук. README пишет: 64 анимации, подходят для левой и правой руки, 60 fps, браузерный 3D-предпросмотр и экспорт в GLB, включая Full interaction с весом и контактом. Есть готовые библиотеки для Blender, glTF и Unreal Engine 5.9. Демо: <a href="https://kevintngo.github.io/handcraft/">https://kevintngo.github.io/handcraft/</a>.</p>
+    <p>Смотреть тем, кто собирает сцену с руками в браузере, Blender, glTF или Unreal Engine 5.9 и хочет готовые анимации с экспортом в GLB. Числа 64 и 60 fps, режим Full interaction и версия 5.9 — формулировки README, этот выпуск демо не открывал. В снимке язык JavaScript, лицензия MIT, 249 звёзд, push 17.12.2026, 07:45 МСК. Репозиторий не архивный. Локально предпросмотр, экспорт GLB и библиотеки не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, про открытый драйвер NVIDIA WDDM на Rust, тонкое умножение матриц, голосовое управление macOS и анимации рук. nvdriver-windows — Rust, 1 838 звёзд, push 21.12.2026, 02:06 МСК: clean-room драйвер ядра WDDM 3.3 (<code>nvdriver_wddm.sys</code>) для Windows 10/11, CUDA, рабочий стол и игры; статус Alpha Release v0.2.0 (WDDM 3.3 20.0.16.2171), MSI-установщик и PowerShell-скрипт; авторы заявляют проверку вживую на RTX 5090 (GB202). Лицензия: MIT по файлу LICENSE, API отдаёт Other / NOASSERTION. thinmatmul — Lean, лицензия не указана, 504 звезды, push 17.12.2026, 06:48 МСК: PDF, LaTeX и Lean к работе Przemysław Uznański (Pathway, 16 декабря 2026); по README умножение N×N на N×N^β при 0 ≤ β &lt; 1/2 идёт за O(N²) над любым полем, не более чем N² + O(N^(2−λ)) билинейных произведений. open-voice-cursor — Swift, MIT, 253 звезды, push 18.12.2026, 12:45 МСК: голос кликает, печатает, перетаскивает и скроллит в приложениях macOS; авторы позиционируют проект как open-source альтернативу Skydive от OpenAI; сайт https://www.voicecursor.ai/. handcraft — JavaScript, MIT, 249 звёзд, push 17.12.2026, 07:45 МСК: 64 анимации кистей на 60 fps, 3D-предпросмотр, экспорт в GLB, библиотеки для Blender, glTF и Unreal Engine 5.9; демо на kevintngo.github.io/handcraft. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 21.12.2026, ~06:20 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 21.12.2026, ~06:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
