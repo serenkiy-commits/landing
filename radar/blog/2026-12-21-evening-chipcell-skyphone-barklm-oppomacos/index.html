@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>ChipCell, skyphone, BarkLM и OPPO-Pad-Mini-macOS-Release: вечерний выпуск 21 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор whstudio123/ChipCell, qybaihe/skyphone, GudevPatrik/BarkLM и GuangYiDing/OPPO-Pad-Mini-macOS-Release. Звёзды, лицензии и дата push сняты с GitHub 21 декабря 2026, ~21:18 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-21-evening-chipcell-skyphone-barklm-oppomacos/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-21-evening-chipcell-skyphone-barklm-oppomacos/">
+  <meta property="og:title" content="ChipCell, skyphone, BarkLM и OPPO-Pad-Mini-macOS-Release: вечерний выпуск 21 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 21 декабря 2026, вечерний выпуск: LTE-станция ChipCell на ESP32-S31, CLI skyphone для экрана смартфона в ChatGPT Skydive, переводчик лая BarkLM и нативная macOS 27.3 на OPPO Pad Mini",
+        "datePublished": "2026-12-21",
+        "dateModified": "2026-12-21",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-21-evening-chipcell-skyphone-barklm-oppomacos/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор whstudio123/ChipCell, qybaihe/skyphone, GudevPatrik/BarkLM и GuangYiDing/OPPO-Pad-Mini-macOS-Release. Данные GitHub API на 21.12.2026, ~21:18 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 21.12.2026, ~21:18 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "21 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-21-evening-chipcell-skyphone-barklm-oppomacos/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">21 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 21.12.2026, ~21:18 МСК</p>
+    <h1>GitHub Radar — 21 декабря 2026, вечерний выпуск: LTE-станция ChipCell на ESP32-S31, CLI skyphone для экрана смартфона в ChatGPT Skydive, переводчик лая BarkLM и нативная macOS 27.3 на OPPO Pad Mini</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/whstudio123/ChipCell">whstudio123/ChipCell</a> — однокристальная LTE-базовая станция на ESP32-S31: один микроконтроллер аутентифицирует тестовую SIM и отдаёт веб-страницу на смартфон по 4G. <a href="https://github.com/qybaihe/skyphone">qybaihe/skyphone</a> — CLI на Rust в одном бинарнике: стримит экран смартфона в ChatGPT Skydive realtime computer-use по WebRTC и выполняет голосовые или текстовые команды касаниями. <a href="https://github.com/GudevPatrik/BarkLM">GudevPatrik/BarkLM</a> — переводчик лая собак: детектор на Raspberry Pi, затем аудио лая и снимок морды в OpenAI GPT-6.3 Astra, на выходе намерение и человеческая фраза. <a href="https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release">GuangYiDing/OPPO-Pad-Mini-macOS-Release</a> — порт нативной macOS 27.3 на планшет OPPO Pad Mini с сенсорным интерфейсом уровня iPadOS, загрузочными образами и руководствами по dual-boot. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Проверка на iPhone 16 и vivo S17t в экранированной лаборатории и предупреждение README ChipCell про авторизованные экранированные RF-лаборатории взяты из описания API и README. Аппаратное кодирование H.264 напрямую через WebRTC без транскодирования, поддержка Android-смартфонов, эмуляторов и iPhone, адаптивное разрешение, быстрая настройка MCP и Skill, релиз v0.1.0 и требование Rust 1.85+ взяты из README skyphone. Raspberry Pi 5, PyTorch 2.x, Python 3.10–3.12, распознавание лая за 18 мс и fleet-дашборд взяты из README BarkLM. Модель OPD2515, 8.8″ 2.5K 1680×2520, 144 Гц OLED, толщина 5.39 мм и Snapdragon 8 Gen 5 взяты из README OPPO-Pad-Mini-macOS-Release. Этот выпуск их не проверял. Данные GitHub API на 21.12.2026, ~21:18 МСК.</p>
+
+    <h2>Снимок на 21 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 21.12.2026, ~21:18 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 21.12.2026, ~21:18 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/whstudio123/ChipCell">whstudio123/ChipCell</a></td>
+          <td>Однокристальная LTE-базовая станция на ESP32-S31: тестовая SIM и веб-страница на смартфон по 4G</td>
+          <td>C</td>
+          <td>GPL-3.0</td>
+          <td>440</td>
+          <td>21.12.2026, 13:01 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/qybaihe/skyphone">qybaihe/skyphone</a></td>
+          <td>CLI на Rust: стрим экрана смартфона в ChatGPT Skydive по WebRTC и команды касаниями</td>
+          <td>Rust</td>
+          <td>MIT OR Apache-2.0 (LICENSE); API: NOASSERTION</td>
+          <td>318</td>
+          <td>21.12.2026, 21:07 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/GudevPatrik/BarkLM">GudevPatrik/BarkLM</a></td>
+          <td>Переводчик лая: детектор на Raspberry Pi, GPT-6.3 Astra по аудио и снимку морды, fleet-дашборд</td>
+          <td>Jupyter Notebook</td>
+          <td>MIT</td>
+          <td>181</td>
+          <td>19.12.2026, 18:55 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release">GuangYiDing/OPPO-Pad-Mini-macOS-Release</a></td>
+          <td>Нативная macOS 27.3 на OPPO Pad Mini: сенсорный интерфейс уровня iPadOS, образы и dual-boot</td>
+          <td>C++</td>
+          <td>Other / не стандартная SPDX</td>
+          <td>2507</td>
+          <td>21.12.2026, 20:42 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 21.12.2026, ~21:18 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: ChipCell — GPL-3.0; skyphone — NOASSERTION; BarkLM — MIT; OPPO-Pad-Mini-macOS-Release — NOASSERTION. У skyphone в файле LICENSE двойная лицензия MIT OR Apache-2.0: в таблице стоит MIT OR Apache-2.0 по LICENSE, API отдаёт NOASSERTION. У OPPO-Pad-Mini-macOS-Release GitHub не распознал SPDX: в таблице стоит Other / не стандартная SPDX. Это не вывод, что код можно брать без условий. GPL-3.0 — копилефт: производную программу распространяют под той же лицензией и с исходным кодом. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. Apache-2.0 — разрешительная лицензия: сохраняют уведомления, изменённые файлы помечают, в тексте есть явное предоставление патентных прав. Поле <code>language</code>: ChipCell — C; skyphone — Rust; BarkLM — Jupyter Notebook; OPPO-Pad-Mini-macOS-Release — C++. README skyphone пишет CLI на Rust; в таблице стоит Rust из API. README BarkLM пишет Raspberry Pi 5, PyTorch 2.x и Python 3.10–3.12; в таблице стоит Jupyter Notebook из API. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): ChipCell — 2026-12-21T10:01:31Z, это 21.12.2026, 13:01 МСК; skyphone — 2026-12-21T18:07:58Z, это 21.12.2026, 21:07 МСК; BarkLM — 2026-12-19T15:55:44Z, это 19.12.2026, 18:55 МСК; OPPO-Pad-Mini-macOS-Release — 2026-12-21T17:42:23Z, это 21.12.2026, 20:42 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>ChipCell: LTE-станция на одном ESP32-S31</h2>
+    <p><a href="https://github.com/whstudio123/ChipCell">whstudio123/ChipCell</a> — однокристальная LTE-базовая станция на ESP32-S31. Описание API: A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab. README пишет: один микроконтроллер ESP32-S31 сам генерирует LTE-сигнал, аутентифицирует тестовую SIM-карту и отдаёт веб-страницу на смартфон по 4G; проверено на iPhone 16 и vivo S17t. В README прямо предупреждают: только для авторизованных экранированных RF-лабораторий, прошивка или сброс питания могут сразу запустить передачу.</p>
+    <p>Смотреть тем, кто читает лабораторный RF-эксперимент на одном микроконтроллере и готов учитывать предупреждение README. Проверка на iPhone 16 и vivo S17t, экранированная лаборатория и предупреждение про авторизованные экранированные RF-лаборатории — формулировки описания API и README, этот выпуск станцию не собирал и эфир не проверял. В снимке язык C, лицензия GPL-3.0, 440 звёзд, push 21.12.2026, 13:01 МСК. Репозиторий не архивный. Локально прошивка, тестовая SIM и отдача страницы по 4G не запускались.</p>
+
+    <h2>skyphone: экран смартфона в ChatGPT Skydive через CLI на Rust</h2>
+    <p><a href="https://github.com/qybaihe/skyphone">qybaihe/skyphone</a> — CLI-приложение на Rust в одном бинарнике. Описание API: Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time. README пишет: стримит экран смартфона — аппаратное кодирование H.264 напрямую через WebRTC без транскодирования — в ChatGPT Skydive realtime computer-use и выполняет голосовые или текстовые команды касаниями в реальном времени. Поддерживает Android-смартфоны, эмуляторы и iPhone, адаптивное разрешение, а также быструю настройку MCP и Skill для ИИ-агентов. Есть релиз v0.1.0, требуется Rust 1.85+.</p>
+    <p>Смотреть тем, кто хочет управлять смартфоном голосом или текстом через computer-use и готов собирать CLI на Rust 1.85+. H.264 без транскодирования, список устройств, адаптивное разрешение, MCP, Skill, релиз v0.1.0 и требование Rust 1.85+ — формулировки README, этот выпуск CLI не собирал. В снимке язык Rust, 318 звёзд, push 21.12.2026, 21:07 МСК. Лицензия: MIT OR Apache-2.0 по файлу LICENSE, API отдаёт NOASSERTION. Репозиторий не архивный. Локально стрим, WebRTC, касания, MCP и Skill не запускались.</p>
+
+    <h2>BarkLM: переводчик лая на Raspberry Pi и GPT-6.3 Astra</h2>
+    <p><a href="https://github.com/GudevPatrik/BarkLM">GudevPatrik/BarkLM</a> — мультимодальный переводчик лая собак. Описание API: Dog bark translator: on-device bark detection on a Raspberry Pi harness + OpenAI GPT-6.3 Astra (audio + image) → intent → human phrase. Fleet dashboard included. README пишет: на устройстве (Raspberry Pi 5, PyTorch 2.x, Python 3.10–3.12) детектор распознаёт лай за 18 мс, затем аудио лая и снимок морды отправляются в OpenAI GPT-6.3 Astra для определения намерения и формирования фразы. В комплекте есть fleet-дашборд.</p>
+    <p>Смотреть тем, кто собирает носимый детектор лая на Raspberry Pi и готов отправлять аудио и снимок во внешнюю модель. Raspberry Pi 5, PyTorch 2.x, Python 3.10–3.12, 18 мс и fleet-дашборд — формулировки README, этот выпуск детектор и дашборд не запускал. В снимке язык Jupyter Notebook, лицензия MIT, 181 звезда, push 19.12.2026, 18:55 МСК. Репозиторий не архивный. Локально детектор, запрос к GPT-6.3 Astra и fleet-дашборд не запускались.</p>
+
+    <h2>OPPO-Pad-Mini-macOS-Release: нативная macOS 27.3 на OPPO Pad Mini</h2>
+    <p><a href="https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release">GuangYiDing/OPPO-Pad-Mini-macOS-Release</a> — порт нативной десктопной macOS 27.3 на планшет OPPO Pad Mini. Описание API: Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images &amp; dual-boot guides. README пишет: модель OPD2515, 8.8″ 2.5K 1680×2520, 144 Гц OLED, толщина 5.39 мм, Snapdragon 8 Gen 5; сенсорный интерфейс уровня iPadOS, загрузочные образы и руководства по dual-boot.</p>
+    <p>Смотреть тем, кто читает порт macOS 27.3 на планшет OPPO Pad Mini с загрузочными образами и руководствами по dual-boot. Модель, диагональ, разрешение, частота, толщина, чип, сенсорный интерфейс, образы и dual-boot — формулировки README и описания API, этот выпуск образы не ставил. В снимке язык C++, лицензия Other / не стандартная SPDX, 2507 звёзд, push 21.12.2026, 20:42 МСК. Репозиторий не архивный. Локально загрузка macOS 27.3, сенсорный интерфейс и dual-boot не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, про LTE-станцию на одном ESP32-S31, CLI для экрана смартфона в ChatGPT Skydive, переводчик лая на Raspberry Pi и нативную macOS 27.3 на OPPO Pad Mini. ChipCell — C, GPL-3.0, 440 звёзд, push 21.12.2026, 13:01 МСК: один микроконтроллер ESP32-S31 сам генерирует LTE-сигнал, аутентифицирует тестовую SIM-карту и отдаёт веб-страницу на смартфон по 4G; проверено на iPhone 16 и vivo S17t; README предупреждает: только для авторизованных экранированных RF-лабораторий, прошивка или сброс питания могут сразу запустить передачу. skyphone — Rust, 318 звёзд, push 21.12.2026, 21:07 МСК: CLI в одном бинарнике стримит экран смартфона с аппаратным кодированием H.264 напрямую через WebRTC без транскодирования в ChatGPT Skydive realtime computer-use и выполняет голосовые или текстовые команды касаниями; Android-смартфоны, эмуляторы и iPhone, адаптивное разрешение, быстрая настройка MCP и Skill; релиз v0.1.0, требуется Rust 1.85+. Лицензия: MIT OR Apache-2.0 по файлу LICENSE, API отдаёт NOASSERTION. BarkLM — Jupyter Notebook, MIT, 181 звезда, push 19.12.2026, 18:55 МСК: на Raspberry Pi 5 с PyTorch 2.x и Python 3.10–3.12 детектор распознаёт лай за 18 мс, затем аудио лая и снимок морды уходят в OpenAI GPT-6.3 Astra; на выходе намерение и человеческая фраза; в комплекте fleet-дашборд. OPPO-Pad-Mini-macOS-Release — C++, Other / не стандартная SPDX, 2507 звёзд, push 21.12.2026, 20:42 МСК: порт нативной macOS 27.3 на OPPO Pad Mini (OPD2515, 8.8″ 2.5K 1680×2520, 144 Гц OLED, толщина 5.39 мм, Snapdragon 8 Gen 5) с сенсорным интерфейсом уровня iPadOS, загрузочными образами и руководствами по dual-boot. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 21.12.2026, ~21:18 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 21.12.2026, ~21:18 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
