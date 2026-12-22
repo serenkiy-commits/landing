@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>echo, caldera, inboxctl и RustyRelay: вечерний выпуск 22 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор deegolol/echo, gokayfem/caldera, exlee/inboxctl и Sujalx77/RustyRelay. Звёзды, лицензии и дата push сняты с GitHub 22 декабря 2026, ~21:25 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-22-evening-echo-caldera-inboxctl-rustyrelay/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-22-evening-echo-caldera-inboxctl-rustyrelay/">
+  <meta property="og:title" content="echo, caldera, inboxctl и RustyRelay: вечерний выпуск 22 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 22 декабря 2026, вечерний выпуск: голосовой агент echo для Windows, 24 PBR-материала caldera из одной бани, клавиатурный почтовый клиент inboxctl для macOS и трансляция звука RustyRelay с ПК на Android или браузер",
+        "datePublished": "2026-12-22",
+        "dateModified": "2026-12-22",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-22-evening-echo-caldera-inboxctl-rustyrelay/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор deegolol/echo, gokayfem/caldera, exlee/inboxctl и Sujalx77/RustyRelay. Данные GitHub API на 22.12.2026, ~21:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 22.12.2026, ~21:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "22 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-22-evening-echo-caldera-inboxctl-rustyrelay/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">22 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 22.12.2026, ~21:25 МСК</p>
+    <h1>GitHub Radar — 22 декабря 2026, вечерний выпуск: голосовой агент echo для Windows, 24 PBR-материала caldera из одной бани, клавиатурный почтовый клиент inboxctl для macOS и трансляция звука RustyRelay с ПК на Android или браузер</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/deegolol/echo">deegolol/echo</a> — опенсорсная альтернатива Skydive для Windows 11 x64: голосовой агент с локальной моделью зрения Echo Vision 1. <a href="https://github.com/gokayfem/caldera">gokayfem/caldera</a> — из одного изображения бани извлечены 24 переиспользуемых PBR-материала и 144 текстурные карты. <a href="https://github.com/exlee/inboxctl">exlee/inboxctl</a> — почтовый клиент для macOS с управлением с клавиатуры на Rust: IMAP, JMAP и POP3 в локальную базу. <a href="https://github.com/Sujalx77/RustyRelay">Sujalx77/RustyRelay</a> — нативное десктоп-приложение на чистом Rust для трансляции звука с ПК на Android 8.0+ или любой браузер. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Опенсорсная альтернатива Skydive для Windows 11 x64, лёгкий Rust-компаньон (плавающая сфера, курсор-компаньон, экранные заметки), гибридный планировщик (Windows UI Automation в приоритете, локальный Vulkan-фоллбэк Echo Vision 1 — Q8_0 8.1 ГБ / Q4_K_M 4.7 ГБ, облачное мультимодальное планирование), локальный STT (Parakeet v3) и нейронный TTS (Kokoro-82M ONNX), отдача управления сразу, как пользователь касается мыши, и установка через EchoSetup.exe в %LOCALAPPDATA%\Echo без прав администратора взяты из README echo. 24 переиспользуемых PBR-материала и 144 текстурные карты (по 6 карт на материал) из одного изображения бани (10 880 × 6 120 px), исходники GLSL-шейдеров, библиотека полноразмерных PNG для Blender (Caldera-Materials.zip) и автономный офлайн-вьюер Caldera.html с режимами Scene, Index и Relight взяты из README caldera. Синхронизация IMAP, JMAP и POP3 в локальную базу, правила сортировки (file, tag, flag, count) и правила отображения строк списка, локальный поиск на том же языке правил, отмена действий на сервере по клавише u, встроенный редактор Kakoune или Neovim, ответы в Markdown с живым превью, блокировка удалённых картинок в HTML-письмах и выборочный доступ ИИ-агентов через MCP только к расшаренным письмам взяты из README inboxctl. Нативное десктоп-приложение на чистом Rust (Windows 10/11, Linux x86_64, macOS Apple Silicon и Intel), трансляция на Android 8.0+ или любой браузер (включая подключение по QR-коду), потребление около 58 МБ ОЗУ, отсутствие WebView2 и рекламы и работа офлайн по Wi-Fi и USB взяты из README RustyRelay. Этот выпуск их не проверял. Данные GitHub API на 22.12.2026, ~21:25 МСК.</p>
+
+    <h2>Снимок на 22 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 22.12.2026, ~21:25 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 22.12.2026, ~21:25 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/deegolol/echo">deegolol/echo</a></td>
+          <td>Голосовой агент для Windows: локальная модель зрения Echo Vision 1, UI Automation и облачное планирование</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>135</td>
+          <td>22.12.2026, 05:04 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/gokayfem/caldera">gokayfem/caldera</a></td>
+          <td>24 PBR-материала из одного изображения бани: GLSL, карты, студия Blender и офлайн-вьюер</td>
+          <td>GLSL</td>
+          <td>MIT</td>
+          <td>112</td>
+          <td>20.12.2026, 19:48 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/exlee/inboxctl">exlee/inboxctl</a></td>
+          <td>Почтовый клиент для macOS с управлением с клавиатуры: IMAP, JMAP и POP3 в локальную базу</td>
+          <td>Rust</td>
+          <td>MIT-NoClaude (API: NOASSERTION)</td>
+          <td>90</td>
+          <td>22.12.2026, 16:00 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Sujalx77/RustyRelay">Sujalx77/RustyRelay</a></td>
+          <td>Трансляция звука с ПК на Android или любой браузер: чистый Rust, QR-код, Wi-Fi и USB</td>
+          <td>Rust</td>
+          <td>не определена в API (в бейдже README указана MIT)</td>
+          <td>87</td>
+          <td>22.12.2026, 15:14 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 22.12.2026, ~21:25 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: echo — MIT; caldera — MIT; inboxctl — NOASSERTION; у RustyRelay поле лицензии в API равно null, в таблице это «не определена в API (в бейдже README указана MIT)». MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. У inboxctl описание API пишет License: MIT-NoClaude; README называет MIT-NoClaude (MITNC-1.0): условия MIT, без прав для Anthropic. GitHub API отдаёт NOASSERTION. В таблице стоит MIT-NoClaude (API: NOASSERTION). Это не вывод, что код можно брать без условий. Перед использованием кода стоит проверить права, в том числе ограничение MIT-NoClaude. У RustyRelay лицензия в API не определена: бейдж README указывает MIT, файла LICENSE в ответе API нет. Это не вывод, что код можно брать без условий. Перед использованием кода стоит проверить права. Поле <code>language</code>: echo — Python; caldera — GLSL; inboxctl — Rust; RustyRelay — Rust. README echo описывает лёгкий Rust-компаньон рядом с Python-частью; в таблице стоит Python из API. README caldera описывает исходники GLSL-шейдеров; в таблице стоит GLSL из API. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): echo — 2026-12-22T02:04:48Z, это 22.12.2026, 05:04 МСК; caldera — 2026-12-20T16:48:51Z, это 20.12.2026, 19:48 МСК; inboxctl — 2026-12-22T13:00:28Z, это 22.12.2026, 16:00 МСК; RustyRelay — 2026-12-22T12:14:36Z, это 22.12.2026, 15:14 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>echo: голосовой агент для Windows с локальной моделью зрения</h2>
+    <p><a href="https://github.com/deegolol/echo">deegolol/echo</a> — голосовой агент для Windows. Описание API: Talk to your Windows PC and it does the work. Voice agent with its own local vision model, Echo Vision 1. README пишет: опенсорсная альтернатива Skydive для Windows 11 x64. В комплекте лёгкий Rust-компаньон (плавающая сфера, курсор-компаньон, экранные заметки) и гибридный планировщик: Windows UI Automation в приоритете, локальный Vulkan-фоллбэк Echo Vision 1 — Q8_0 8.1 ГБ / Q4_K_M 4.7 ГБ, облачное мультимодальное планирование. Речь на устройстве: локальный STT (Parakeet v3) и нейронный TTS (Kokoro-82M ONNX). Управление отдаётся сразу, как пользователь касается мыши. Установка через EchoSetup.exe в %LOCALAPPDATA%\Echo без прав администратора.</p>
+    <p>Смотреть тем, кто хочет голосовое управление рабочим столом Windows 11 x64 и готов учитывать локальную модель зрения и облачный планировщик. Windows 11 x64, Rust-компаньон, UI Automation, Echo Vision 1, размеры Q8_0 и Q4_K_M, Parakeet v3, Kokoro-82M ONNX, отдача управления по касанию мыши и установка без прав администратора — формулировки README, этот выпуск агента не ставил. В снимке язык Python, лицензия MIT, 135 звёзд, push 22.12.2026, 05:04 МСК. Репозиторий не архивный. Локально EchoSetup.exe, UI Automation, Echo Vision 1, STT и TTS не запускались.</p>
+
+    <h2>caldera: 24 PBR-материала из одного изображения бани</h2>
+    <p><a href="https://github.com/gokayfem/caldera">gokayfem/caldera</a> — набор переиспользуемых PBR-материалов из одного изображения. Описание API: One bathhouse, 24 materials. GLSL source, PBR maps, a Blender studio and a self-contained material viewer. README пишет: из одного изображения бани (10 880 × 6 120 px) извлечены 24 переиспользуемых PBR-материала и 144 текстурные карты (по 6 карт на материал). В комплекте исходники GLSL-шейдеров, библиотека полноразмерных PNG для Blender (Caldera-Materials.zip) и автономный офлайн-вьюер Caldera.html с режимами Scene, Index и Relight: вращение модели, ползунки света, рельефа и шероховатости, просмотр плоских карт.</p>
+    <p>Смотреть тем, кто собирает PBR-материалы для Blender или разбирает GLSL-шейдеры поверх одного исходного кадра. Размер кадра, 24 материала, 144 карты, Caldera-Materials.zip, Caldera.html и режимы Scene, Index и Relight — формулировки README, этот выпуск вьюер и библиотеку не открывал. В снимке язык GLSL, лицензия MIT, 112 звёзд, push 20.12.2026, 19:48 МСК. Репозиторий не архивный. Локально bake, Blender и офлайн-вьюер не запускались.</p>
+
+    <h2>inboxctl: почтовый клиент для macOS с управлением с клавиатуры</h2>
+    <p><a href="https://github.com/exlee/inboxctl">exlee/inboxctl</a> — почтовый клиент для macOS с управлением с клавиатуры на Rust. Описание API: Keyboard-driven email client for macOS. License: MIT-NoClaude. README пишет: синхронизирует IMAP, JMAP и POP3 в локальную базу. Поддерживает правила сортировки (file, tag, flag, count) и правила отображения строк списка, локальный поиск на том же языке правил, отмену действий на сервере по клавише u, встроенный редактор Kakoune или Neovim, ответы в Markdown с живым превью, блокировку удалённых картинок в HTML-письмах и выборочный доступ ИИ-агентов через MCP только к расшаренным письмам.</p>
+    <p>Смотреть тем, кто читает почту на macOS с клавиатуры и готов учитывать лицензию MIT-NoClaude. IMAP, JMAP, POP3, правила file, tag, flag, count, поиск, клавиша u, Kakoune или Neovim, Markdown с живым превью, блокировка удалённых картинок и MCP только к расшаренным письмам — формулировки README, этот выпуск клиент не собирал. В снимке язык Rust, 90 звёзд, push 22.12.2026, 16:00 МСК. Лицензия: MIT-NoClaude (MITNC-1.0), API отдаёт NOASSERTION. Репозиторий не архивный. Локально синхронизация, правила, поиск, редактор и MCP не запускались.</p>
+
+    <h2>RustyRelay: звук с ПК на Android или браузер</h2>
+    <p><a href="https://github.com/Sujalx77/RustyRelay">Sujalx77/RustyRelay</a> — трансляция звука с ПК на телефон или браузер. Описание API: Lightweight, clean-room, low-latency audio streaming from Windows PC to Android or any browser — written in Rust. README пишет: нативное десктоп-приложение на чистом Rust (Windows 10/11, Linux x86_64, macOS Apple Silicon и Intel) для трансляции звука с ПК на Android 8.0+ или любой браузер (включая подключение по QR-коду). Потребление около 58 МБ ОЗУ, без WebView2 и рекламы, работает офлайн по Wi-Fi и USB.</p>
+    <p>Смотреть тем, кто хочет слушать звук ПК на Android или в браузере по локальной сети без облачного сервера. Список платформ, Android 8.0+, QR-код, около 58 МБ ОЗУ, отсутствие WebView2 и рекламы, Wi-Fi и USB — формулировки README, этот выпуск приложение не ставил. В снимке язык Rust, 87 звёзд, push 22.12.2026, 15:14 МСК. Лицензия в API не определена, в бейдже README указана MIT. Репозиторий не архивный. Локально трансляция, QR-код, Wi-Fi и USB не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, про голосовой агент для Windows, 24 PBR-материала из одной бани, клавиатурный почтовый клиент для macOS и трансляцию звука с ПК на Android или браузер. echo — Python, MIT, 135 звёзд, push 22.12.2026, 05:04 МСК: опенсорсная альтернатива Skydive для Windows 11 x64; лёгкий Rust-компаньон (плавающая сфера, курсор-компаньон, экранные заметки) + гибридный планировщик (Windows UI Automation в приоритете, локальный Vulkan-фоллбэк Echo Vision 1 — Q8_0 8.1 ГБ / Q4_K_M 4.7 ГБ, облачное мультимодальное планирование) + локальный STT (Parakeet v3) и нейронный TTS (Kokoro-82M ONNX); отдаёт управление сразу, как пользователь касается мыши; установка через EchoSetup.exe в %LOCALAPPDATA%\Echo без прав администратора. caldera — GLSL, MIT, 112 звёзд, push 20.12.2026, 19:48 МСК: из одного изображения бани (10 880 × 6 120 px) извлечены 24 переиспользуемых PBR-материала и 144 текстурные карты (по 6 карт на материал); исходники GLSL-шейдеров, библиотека полноразмерных PNG для Blender (Caldera-Materials.zip) и автономный офлайн-вьюер Caldera.html с режимами Scene, Index и Relight. inboxctl — Rust, 90 звёзд, push 22.12.2026, 16:00 МСК: почтовый клиент для macOS с управлением с клавиатуры; синхронизирует IMAP, JMAP и POP3 в локальную базу; правила сортировки (file, tag, flag, count) и правила отображения строк списка, локальный поиск на том же языке правил, отмена действий на сервере по клавише u, встроенный редактор Kakoune или Neovim, ответы в Markdown с живым превью, блокировка удалённых картинок в HTML-письмах и выборочный доступ ИИ-агентов через MCP только к расшаренным письмам. Лицензия: MIT-NoClaude (MITNC-1.0), API отдаёт NOASSERTION. RustyRelay — Rust, 87 звёзд, push 22.12.2026, 15:14 МСК: нативное десктоп-приложение на чистом Rust (Windows 10/11, Linux x86_64, macOS Apple Silicon и Intel) для трансляции звука с ПК на Android 8.0+ или любой браузер (включая подключение по QR-коду); около 58 МБ ОЗУ, без WebView2 и рекламы, офлайн по Wi-Fi и USB. Лицензия в API не определена, в бейдже README указана MIT. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 22.12.2026, ~21:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 22.12.2026, ~21:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
