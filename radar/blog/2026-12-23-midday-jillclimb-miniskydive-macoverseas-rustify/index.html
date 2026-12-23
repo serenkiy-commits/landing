@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>jillclimb, MiniSkydive, MacOverseas и rustify: дневной выпуск 23 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор openai/jillclimb, MiG-NJU/MiniSkydive, yushu-ing/MacOverseas и Davidonchik/rustify. Звёзды, лицензии и дата push сняты с GitHub 23 декабря 2026, ~11:18 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-23-midday-jillclimb-miniskydive-macoverseas-rustify/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-23-midday-jillclimb-miniskydive-macoverseas-rustify/">
+  <meta property="og:title" content="jillclimb, MiniSkydive, MacOverseas и rustify: дневной выпуск 23 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 23 декабря 2026, дневной выпуск: экспериментальные движки JavaScript jillclimb и WebAssembly willclimb на безопасном Rust, полнодуплексный голосовой десктоп-агент MiniSkydive, утилита MacOverseas для региональных функций Apple и независимый клиент Spotify rustify на Rust",
+        "datePublished": "2026-12-23",
+        "dateModified": "2026-12-23",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-23-midday-jillclimb-miniskydive-macoverseas-rustify/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор openai/jillclimb, MiG-NJU/MiniSkydive, yushu-ing/MacOverseas и Davidonchik/rustify. Данные GitHub API на 23.12.2026, ~11:18 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 23.12.2026, ~11:18 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "23 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-23-midday-jillclimb-miniskydive-macoverseas-rustify/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">23 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 23.12.2026, ~11:18 МСК</p>
+    <h1>GitHub Radar — 23 декабря 2026, дневной выпуск: экспериментальные движки JavaScript jillclimb и WebAssembly willclimb на безопасном Rust, полнодуплексный голосовой десктоп-агент MiniSkydive, утилита MacOverseas для региональных функций Apple и независимый клиент Spotify rustify на Rust</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/openai/jillclimb">openai/jillclimb</a> — экспериментальный движок JavaScript (jillclimb) и WebAssembly (willclimb) на 100% безопасном Rust (<code>#![forbid(unsafe_code)]</code>, <code>#![no_std]</code>, без внешних зависимостей, с проверкой сборки без panic handler) для запуска недоверенного кода внутри процесса. <a href="https://github.com/MiG-NJU/MiniSkydive">MiG-NJU/MiniSkydive</a> — открытый полнодуплексный голосовой десктоп-агент («You Speak, I Act») в стиле Skydive для взаимодействия с компьютером в реальном времени. <a href="https://github.com/yushu-ing/MacOverseas">yushu-ing/MacOverseas</a> — нативная утилита для macOS 13+ (с интерфейсом Liquid Glass на macOS 26+) для диагностики и разблокировки региональных функций экосистемы Apple без отключения SIP. <a href="https://github.com/Davidonchik/rustify">Davidonchik/rustify</a> — независимый нативный клиент Spotify на Rust (Rust 2021) для Windows, Linux и macOS. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Лимиты хоста по execution fuel и живой памяти, контроль доступа к I/O, часам и случайным числам, Send-futures (пауза и возобновление без повторного прогона завершённых вызовов) и версионированные снапшоты состояния JS-realm и Wasm-store с сохранением потраченного fuel взяты из README и описания jillclimb. Основной нативный опыт сейчас на macOS (.dmg), preview-сборки для Windows (.exe), Linux (.run) и Android (.apk), поддержка MCP и Skill, статья arXiv:2612.35593 и бенчмарк Skydive-Arena из 13 задач взяты из README и описания MiniSkydive. На Apple Silicon доступ к Apple Intelligence, расширению ChatGPT и мосту Siri Any-Model Bridge (подключение Claude, DeepSeek, GPT, Gemini, Qwen); на Apple Silicon и Intel — Apple News, глобальная версия Apple Maps и iCloud+ Private Relay; языки китайский, японский и английский взяты из README и описания MacOverseas. Собственный движок воспроизведения, каталог и интерфейс в стиле Liquid Glass, документация на английском и русском языках взяты из README и описания rustify. Этот выпуск их не проверял. Данные GitHub API на 23.12.2026, ~11:18 МСК.</p>
+
+    <h2>Снимок на 23 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 23.12.2026, ~11:18 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 23.12.2026, ~11:18 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/openai/jillclimb">openai/jillclimb</a></td>
+          <td>Экспериментальные движки JavaScript (jillclimb) и WebAssembly (willclimb) на 100% безопасном Rust</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>819</td>
+          <td>23.12.2026, 00:35 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/MiG-NJU/MiniSkydive">MiG-NJU/MiniSkydive</a></td>
+          <td>Открытый полнодуплексный голосовой десктоп-агент в стиле Skydive</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>778</td>
+          <td>23.12.2026, 07:20 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/yushu-ing/MacOverseas">yushu-ing/MacOverseas</a></td>
+          <td>Нативная утилита macOS 13+ для диагностики и разблокировки региональных функций Apple без отключения SIP</td>
+          <td>Swift</td>
+          <td>GPL-3.0</td>
+          <td>1388</td>
+          <td>23.12.2026, 11:04 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Davidonchik/rustify">Davidonchik/rustify</a></td>
+          <td>Независимый нативный клиент Spotify на Rust для Windows, Linux и macOS</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>127</td>
+          <td>23.12.2026, 05:35 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 23.12.2026, ~11:18 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: jillclimb — Apache-2.0; MiniSkydive — Apache-2.0; MacOverseas — GPL-3.0; rustify — MIT. Apache-2.0 — разрешительная лицензия: сохраняют уведомления, изменённые файлы помечают, в тексте есть явное предоставление патентных прав. GPL-3.0 — копилефт: производную программу распространяют под той же лицензией и с исходным кодом. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. Поле <code>language</code>: jillclimb — Rust; MiniSkydive — Python; MacOverseas — Swift; rustify — Rust. README jillclimb описывает движки JavaScript и WebAssembly на 100% безопасном Rust; в таблице стоит Rust из API. README MiniSkydive описывает полнодуплексный голосовой десктоп-агент; в таблице стоит Python из API. README MacOverseas описывает нативную утилиту для macOS 13+; в таблице стоит Swift из API. README rustify описывает клиент на Rust 2021; в таблице стоит Rust из API. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): jillclimb — 2026-12-22T21:35:26Z, это 23.12.2026, 00:35 МСК; MiniSkydive — 2026-12-23T04:20:30Z, это 23.12.2026, 07:20 МСК; MacOverseas — 2026-12-23T08:04:34Z, это 23.12.2026, 11:04 МСК; rustify — 2026-12-23T02:35:36Z, это 23.12.2026, 05:35 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>jillclimb: движки JavaScript и WebAssembly на безопасном Rust</h2>
+    <p><a href="https://github.com/openai/jillclimb">openai/jillclimb</a> — экспериментальный движок JavaScript (jillclimb) и WebAssembly (willclimb). README и описание пишут: код на 100% безопасном Rust — <code>#![forbid(unsafe_code)]</code>, <code>#![no_std]</code>, без внешних зависимостей, с проверкой сборки без panic handler. Назначение — запуск недоверенного кода внутри процесса. Хост сам задаёт лимиты по execution fuel и живой памяти, контролирует доступ к I/O, часам и случайным числам. Поддерживает Send-futures (пауза и возобновление без повторного прогона завершённых вызовов) и версионированные снапшоты состояния JS-realm и Wasm-store с сохранением потраченного fuel.</p>
+    <p>Смотреть тем, кто запускает недоверенный JavaScript или WebAssembly внутри своего процесса и хочет, чтобы хост задавал лимиты fuel и живой памяти и доступ к I/O, часам и случайным числам. <code>#![forbid(unsafe_code)]</code>, <code>#![no_std]</code>, отсутствие внешних зависимостей, проверка сборки без panic handler, Send-futures и снапшоты с сохранением fuel — формулировки README и описания, этот выпуск движки не собирал. В снимке язык Rust, лицензия Apache-2.0, 819 звёзд, push 23.12.2026, 00:35 МСК. Репозиторий не архивный. Локально jillclimb, willclimb, Send-futures и снапшоты не запускались.</p>
+
+    <h2>MiniSkydive: полнодуплексный голосовой десктоп-агент</h2>
+    <p><a href="https://github.com/MiG-NJU/MiniSkydive">MiG-NJU/MiniSkydive</a> — открытый полнодуплексный голосовой десктоп-агент («You Speak, I Act») в стиле Skydive. README и описание пишут: взаимодействие с компьютером в реальном времени. Основной нативный опыт сейчас на macOS (.dmg). Также есть preview-сборки для Windows (.exe), Linux (.run) и Android (.apk), поддержка MCP и Skill. В репозитории приложены статья arXiv:2612.35593 и бенчмарк Skydive-Arena из 13 задач.</p>
+    <p>Смотреть тем, кто читает голосовое управление компьютером в реальном времени и готов учитывать, что основной нативный опыт сейчас на macOS, а Windows, Linux и Android помечены как preview. .dmg, .exe, .run, .apk, MCP, Skill, arXiv:2612.35593 и Skydive-Arena из 13 задач — формулировки README и описания, этот выпуск агента не ставил. В снимке язык Python, лицензия Apache-2.0, 778 звёзд, push 23.12.2026, 07:20 МСК. Репозиторий не архивный. Локально сборки, MCP, Skill и бенчмарк не запускались.</p>
+
+    <h2>MacOverseas: региональные функции Apple без отключения SIP</h2>
+    <p><a href="https://github.com/yushu-ing/MacOverseas">yushu-ing/MacOverseas</a> — нативная утилита для macOS 13+. README и описание пишут: интерфейс Liquid Glass на macOS 26+. Назначение — диагностика и разблокировка региональных функций экосистемы Apple без отключения SIP. На Apple Silicon открывает доступ к Apple Intelligence, расширению ChatGPT и мосту Siri Any-Model Bridge (подключение Claude, DeepSeek, GPT, Gemini, Qwen). На Apple Silicon и Intel разблокирует Apple News, глобальную версию Apple Maps и iCloud+ Private Relay. Доступна на китайском, японском и английском языках.</p>
+    <p>Смотреть тем, кто на Mac с macOS 13+ читает диагностику и разблокировку региональных функций Apple без отключения SIP и заранее учитывает лицензию GPL-3.0. Разделение функций для Apple Silicon и Intel, Liquid Glass на macOS 26+ и три языка интерфейса — формулировки README и описания, этот выпуск утилиту не ставил. В снимке язык Swift, лицензия GPL-3.0, 1388 звёзд, push 23.12.2026, 11:04 МСК. Репозиторий не архивный. Локально диагностика, Apple Intelligence, Siri Any-Model Bridge, Apple News, Apple Maps и Private Relay не запускались.</p>
+
+    <h2>rustify: независимый клиент Spotify на Rust</h2>
+    <p><a href="https://github.com/Davidonchik/rustify">Davidonchik/rustify</a> — независимый нативный клиент Spotify на Rust (Rust 2021) для Windows, Linux и macOS. README и описание пишут: собственный движок воспроизведения, каталог и интерфейс в стиле Liquid Glass. Есть документация на английском и русском языках.</p>
+    <p>Смотреть тем, кто ищет независимый нативный клиент Spotify на Windows, Linux или macOS и готов опираться на README, а не на запуск этого выпуска. Rust 2021, собственный движок воспроизведения, каталог, интерфейс в стиле Liquid Glass и документация на английском и русском — формулировки README и описания, этот выпуск клиент не ставил. В снимке язык Rust, лицензия MIT, 127 звёзд, push 23.12.2026, 05:35 МСК. Репозиторий не архивный. Локально воспроизведение, каталог и интерфейс не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, про экспериментальные движки JavaScript и WebAssembly на безопасном Rust, полнодуплексный голосовой десктоп-агент, утилиту для региональных функций Apple и независимый клиент Spotify на Rust. jillclimb — Rust, Apache-2.0, 819 звёзд, push 23.12.2026, 00:35 МСК: экспериментальный движок JavaScript (jillclimb) и WebAssembly (willclimb) на 100% безопасном Rust (<code>#![forbid(unsafe_code)]</code>, <code>#![no_std]</code>, без внешних зависимостей, с проверкой сборки без panic handler) для запуска недоверенного кода внутри процесса; хост сам задаёт лимиты по execution fuel и живой памяти, контролирует доступ к I/O, часам и случайным числам; Send-futures (пауза и возобновление без повторного прогона завершённых вызовов) и версионированные снапшоты состояния JS-realm и Wasm-store с сохранением потраченного fuel. MiniSkydive — Python, Apache-2.0, 778 звёзд, push 23.12.2026, 07:20 МСК: открытый полнодуплексный голосовой десктоп-агент («You Speak, I Act») в стиле Skydive для взаимодействия с компьютером в реальном времени; основной нативный опыт сейчас на macOS (.dmg), также есть preview-сборки для Windows (.exe), Linux (.run) и Android (.apk), поддержка MCP и Skill; в репозитории приложены статья arXiv:2612.35593 и бенчмарк Skydive-Arena из 13 задач. MacOverseas — Swift, GPL-3.0, 1388 звёзд, push 23.12.2026, 11:04 МСК: нативная утилита для macOS 13+ (с интерфейсом Liquid Glass на macOS 26+) для диагностики и разблокировки региональных функций экосистемы Apple без отключения SIP; на Apple Silicon открывает доступ к Apple Intelligence, расширению ChatGPT и мосту Siri Any-Model Bridge (подключение Claude, DeepSeek, GPT, Gemini, Qwen); на Apple Silicon и Intel разблокирует Apple News, глобальную версию Apple Maps и iCloud+ Private Relay; доступна на китайском, японском и английском языках. rustify — Rust, MIT, 127 звёзд, push 23.12.2026, 05:35 МСК: независимый нативный клиент Spotify на Rust (Rust 2021) для Windows, Linux и macOS; собственный движок воспроизведения, каталог и интерфейс в стиле Liquid Glass; есть документация на английском и русском языках. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 23.12.2026, ~11:18 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 23.12.2026, ~11:18 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
