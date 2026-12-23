@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>skyfall, slopsans, newmodem и diffusers.js: вечерний выпуск 23 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор PycKamil/skyfall, context-dot-dev/slopsans, HeroesLament/newmodem и zhu-j-faceonlive/diffusers.js. Звёзды, лицензии и дата push сняты с GitHub 23 декабря 2026, ~21:25 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-23-evening-skyfall-slopsans-newmodem-diffusersjs/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-23-evening-skyfall-slopsans-newmodem-diffusersjs/">
+  <meta property="og:title" content="skyfall, slopsans, newmodem и diffusers.js: вечерний выпуск 23 декабря 2026, 21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 23 декабря 2026, вечерний выпуск: local-first computer-use агент skyfall для macOS на Gemma и Apple Core AI, OpenType-шрифт slopsans, который подчёркивает AI-штампы при наборе, стек 5G NR UE newmodem на Rust для ESP32-S3 и неофициальный форк Diffusers.js для генерации изображений, видео и музыки в браузере через WebGPU",
+        "datePublished": "2026-12-23",
+        "dateModified": "2026-12-23",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-23-evening-skyfall-slopsans-newmodem-diffusersjs/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор PycKamil/skyfall, context-dot-dev/slopsans, HeroesLament/newmodem и zhu-j-faceonlive/diffusers.js. Данные GitHub API на 23.12.2026, ~21:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 23.12.2026, ~21:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "23 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-23-evening-skyfall-slopsans-newmodem-diffusersjs/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">23 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 23.12.2026, ~21:25 МСК</p>
+    <h1>GitHub Radar — 23 декабря 2026, вечерний выпуск: local-first computer-use агент skyfall для macOS на Gemma и Apple Core AI, OpenType-шрифт slopsans, который подчёркивает AI-штампы при наборе, стек 5G NR UE newmodem на Rust для ESP32-S3 и неофициальный форк Diffusers.js для генерации изображений, видео и музыки в браузере через WebGPU</h1>
+    <p>Вечерний выпуск, слот 21:00 МСК, — четыре репозитория. <a href="https://github.com/PycKamil/skyfall">PycKamil/skyfall</a> — local-first computer-use агент для macOS на Gemma и Apple Core AI: понимает экран и предлагает действия, не отправляя данные в облако. <a href="https://github.com/context-dot-dev/slopsans">context-dot-dev/slopsans</a> — OpenType-шрифт, который подчёркивает типичные AI-штампы прямо во время набора; его можно попробовать локально в браузере. <a href="https://github.com/HeroesLament/newmodem">HeroesLament/newmodem</a> — телефон 5G NR (UE) на Rust для ESP32-S3, итерация NoModem. <a href="https://github.com/zhu-j-faceonlive/diffusers.js">zhu-j-faceonlive/diffusers.js</a> — неофициальный community-форк Diffusers.js: генерация изображений, видео и музыки в браузере через WebGPU, с гайдами интеграции, запускаемыми примерами и live-демо. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Стадия Alpha, Apple silicon, macOS 27+, загрузка локальной модели 3,2 ГБ при установке, чтение экрана, локальное планирование шагов и показ следующего действия пользователю на подтверждение перед выполнением, без отправки данных в облако, взяты из README skyfall. OpenType-шрифт Slop Sans от Context.dev, подчёркивание типичных AI-штампов прямо во время набора без браузерных расширений и серверных API, локальная проба в веб-редакторе slopsans.vercel.app и установка шрифта в систему взяты из README slopsans. Стек 5G NR UE (nrwave) на Rust в режиме <code>no_std</code>, без кучи (no heap), без вычислений с плавающей точкой в рантайме и без внешних зависимостей, работа на ПК и на ESP32-S3 со штатным радиомодулем, регистрация и ping соты OCUDU по воздуху, хэндовер между двумя сотами по отчётам измерений и независимая реализация без общего кода с NoModem взяты из README newmodem. Запуск диффузионных моделей генерации изображений, видео и музыки прямо на GPU пользователя через WebGPU без сервера, API-ключей и оплаты за каждую генерацию, 9 рецептов интеграции, запускаемые примеры и live-демо на Hugging Face Spaces взяты из README diffusers.js. Этот выпуск их не проверял. Данные GitHub API на 23.12.2026, ~21:25 МСК.</p>
+
+    <h2>Снимок на 23 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 23.12.2026, ~21:25 МСК. В колонке push — дата из этого снимка. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 23.12.2026, ~21:25 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/PycKamil/skyfall">PycKamil/skyfall</a></td>
+          <td>Local-first computer-use агент для macOS на Gemma и Apple Core AI: читает экран и предлагает действия без облака</td>
+          <td>Swift</td>
+          <td>MIT</td>
+          <td>1482</td>
+          <td>23.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/context-dot-dev/slopsans">context-dot-dev/slopsans</a></td>
+          <td>OpenType-шрифт, который подчёркивает AI-штампы при наборе; локальная проба в браузере</td>
+          <td>Python</td>
+          <td>не указана</td>
+          <td>323</td>
+          <td>23.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/HeroesLament/newmodem">HeroesLament/newmodem</a></td>
+          <td>Телефон 5G NR (UE) на Rust для ESP32-S3, итерация NoModem</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>288</td>
+          <td>20.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/zhu-j-faceonlive/diffusers.js">zhu-j-faceonlive/diffusers.js</a></td>
+          <td>Неофициальный форк Diffusers.js: генерация изображений, видео и музыки в браузере через WebGPU</td>
+          <td>TypeScript</td>
+          <td>Apache-2.0</td>
+          <td>282</td>
+          <td>20.12.2026</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 23.12.2026, ~21:25 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: skyfall — MIT; slopsans — не указана; newmodem — Apache-2.0; diffusers.js — Apache-2.0. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. Apache-2.0 — разрешительная лицензия: сохраняют уведомления, изменённые файлы помечают, в тексте есть явное предоставление патентных прав. У slopsans лицензия в снимке не указана: права на использование кода из этого снимка не следуют. Перед использованием кода стоит проверить права. Поле <code>language</code>: skyfall — Swift; slopsans — Python; newmodem — Rust; diffusers.js — TypeScript. README skyfall описывает local-first computer-use агент для macOS; в таблице стоит Swift из API. README slopsans описывает OpenType-шрифт; в таблице стоит Python из API. README newmodem описывает стек 5G NR UE на Rust; в таблице стоит Rust из API. README diffusers.js описывает неофициальный community-форк на TypeScript; в таблице стоит TypeScript из API. Поле push в этом снимке: skyfall — 2026-12-23; slopsans — 2026-12-23; newmodem — 2026-12-20; diffusers.js — 2026-12-20. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>skyfall: local-first computer-use агент для macOS</h2>
+    <p><a href="https://github.com/PycKamil/skyfall">PycKamil/skyfall</a> — local-first computer-use агент для macOS. Описание API: A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud. README пишет: стадия Alpha, Apple silicon, macOS 27+. При установке загружает локальную модель 3,2 ГБ. Читает экран, локально планирует шаги и показывает следующее действие пользователю на подтверждение перед выполнением, не отправляя данные в облако.</p>
+    <p>Смотреть тем, кто на Mac с Apple silicon и macOS 27+ читает local-first computer-use и готов учитывать стадию Alpha и загрузку локальной модели 3,2 ГБ. Gemma, Apple Core AI, чтение экрана, локальное планирование шагов и подтверждение следующего действия перед выполнением — формулировки README и описания, этот выпуск агента не ставил. В снимке язык Swift, лицензия MIT, 1482 звезды, push 23.12.2026. Репозиторий не архивный. Локально установка, модель 3,2 ГБ, чтение экрана и подтверждение действий не запускались.</p>
+
+    <h2>slopsans: OpenType-шрифт, который подчёркивает AI-штампы</h2>
+    <p><a href="https://github.com/context-dot-dev/slopsans">context-dot-dev/slopsans</a> — OpenType-шрифт. Описание API: An OpenType font that underlines AI clichés as you type. Try it locally in your browser. README пишет: OpenType-шрифт Slop Sans от Context.dev прямо во время набора подчёркивает типичные AI-штампы — без браузерных расширений и серверных API. Можно попробовать локально в веб-редакторе (<a href="https://slopsans.vercel.app">slopsans.vercel.app</a>) или установить шрифт в систему.</p>
+    <p>Смотреть тем, кто набирает текст и хочет видеть типичные AI-штампы прямо во время набора, без браузерного расширения и серверного API. Slop Sans, Context.dev, веб-редактор slopsans.vercel.app и установка шрифта в систему — формулировки README и описания, этот выпуск шрифт не ставил. В снимке язык Python, 323 звезды, push 23.12.2026. Лицензия не указана. Репозиторий не архивный. Локально веб-редактор и установка шрифта не запускались.</p>
+
+    <h2>newmodem: стек 5G NR UE на Rust для ESP32-S3</h2>
+    <p><a href="https://github.com/HeroesLament/newmodem">HeroesLament/newmodem</a> — телефон 5G NR (UE) на Rust для ESP32-S3. Описание API: Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem. README пишет: реализация стека 5G NR UE (nrwave) на Rust в режиме <code>no_std</code>, без кучи (no heap), без вычислений с плавающей точкой в рантайме и без внешних зависимостей. Работает на ПК и на ESP32-S3 с его штатным радиомодулем. Регистрируется и пингует соту OCUDU по воздуху, поддерживает хэндовер между двумя сотами по отчётам измерений. Независимая реализация без общего кода с NoModem.</p>
+    <p>Смотреть тем, кто читает стек 5G NR UE на ESP32-S3 или на ПК и готов опираться на README, а не на запуск этого выпуска. nrwave, <code>no_std</code>, отсутствие кучи, отсутствие вычислений с плавающей точкой в рантайме, отсутствие внешних зависимостей, штатный радиомодуль ESP32-S3, сота OCUDU и хэндовер между двумя сотами — формулировки README и описания, этот выпуск стек не собирал. В снимке язык Rust, лицензия Apache-2.0, 288 звёзд, push 20.12.2026. Репозиторий не архивный. Локально регистрация, ping соты и хэндовер не запускались.</p>
+
+    <h2>diffusers.js: генерация изображений, видео и музыки в браузере</h2>
+    <p><a href="https://github.com/zhu-j-faceonlive/diffusers.js">zhu-j-faceonlive/diffusers.js</a> — неофициальный community-форк Diffusers.js. Описание API: Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork. README пишет: запуск диффузионных моделей генерации изображений, видео и музыки прямо на GPU пользователя через WebGPU — без сервера, API-ключей и оплаты за каждую генерацию. В репозитории 9 рецептов интеграции, запускаемые примеры и live-демо на Hugging Face Spaces.</p>
+    <p>Смотреть тем, кто хочет запускать диффузионные модели в браузере на своём GPU через WebGPU и готов учитывать, что это неофициальный community-форк. 9 рецептов интеграции, запускаемые примеры и live-демо на Hugging Face Spaces — формулировки README и описания, этот выпуск демо не открывал. В снимке язык TypeScript, лицензия Apache-2.0, 282 звезды, push 20.12.2026. Репозиторий не архивный. Локально генерация изображений, видео и музыки не запускалась.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, 21:00, про local-first computer-use агент для macOS, OpenType-шрифт против AI-штампов, стек 5G NR UE на Rust для ESP32-S3 и неофициальный форк Diffusers.js для генерации в браузере. skyfall — Swift, MIT, 1482 звезды, push 23.12.2026: local-first computer-use агент для macOS на Gemma и Apple Core AI; понимает экран и предлагает действия, не отправляя данные в облако; стадия Alpha, Apple silicon, macOS 27+; при установке загружает локальную модель 3,2 ГБ; читает экран, локально планирует шаги и показывает следующее действие пользователю на подтверждение перед выполнением. slopsans — Python, лицензия не указана, 323 звезды, push 23.12.2026: OpenType-шрифт Slop Sans от Context.dev, который прямо во время набора подчёркивает типичные AI-штампы — без браузерных расширений и серверных API; можно попробовать локально в веб-редакторе slopsans.vercel.app или установить шрифт в систему. newmodem — Rust, Apache-2.0, 288 звёзд, push 20.12.2026: реализация стека 5G NR UE (nrwave) на Rust в режиме <code>no_std</code>, без кучи (no heap), без вычислений с плавающей точкой в рантайме и без внешних зависимостей; работает на ПК и на ESP32-S3 с его штатным радиомодулем; регистрируется и пингует соту OCUDU по воздуху, поддерживает хэндовер между двумя сотами по отчётам измерений; независимая реализация без общего кода с NoModem. diffusers.js — TypeScript, Apache-2.0, 282 звезды, push 20.12.2026: неофициальный community-форк Diffusers.js для запуска диффузионных моделей генерации изображений, видео и музыки прямо на GPU пользователя через WebGPU — без сервера, API-ключей и оплаты за каждую генерацию; в репозитории 9 рецептов интеграции, запускаемые примеры и live-демо на Hugging Face Spaces. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 23.12.2026, ~21:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 23.12.2026, ~21:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
