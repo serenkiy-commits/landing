@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>piratecontextprotocol, wasmshake, tables и gemini-web-bridge: утренний выпуск 23 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор thom-heinrich/piratecontextprotocol, sudo-kw/wasmshake, taylorotwell/tables и TKY-27/gemini-web-bridge. Звёзды, лицензии и дата push сняты с GitHub 23 декабря 2026, ~06:22 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-23-morning-pcp-wasmshake-tables-gemini-bridge/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-23-morning-pcp-wasmshake-tables-gemini-bridge/">
+  <meta property="og:title" content="piratecontextprotocol, wasmshake, tables и gemini-web-bridge: утренний выпуск 23 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 23 декабря 2026, утренний выпуск: открытый протокол Pirate Context Protocol для LLM-агентов через HTTPS-ссылки, tree-shaker wasmshake для бинарников WebAssembly, нативные таблицы Tables для macOS и loopback-шлюз gemini-web-bridge к моделям Gemini Web",
+        "datePublished": "2026-12-23",
+        "dateModified": "2026-12-23",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-23-morning-pcp-wasmshake-tables-gemini-bridge/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор thom-heinrich/piratecontextprotocol, sudo-kw/wasmshake, taylorotwell/tables и TKY-27/gemini-web-bridge. Данные GitHub API на 23.12.2026, ~06:22 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 23.12.2026, ~06:22 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "23 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-23-morning-pcp-wasmshake-tables-gemini-bridge/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">23 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 23.12.2026, ~06:22 МСК</p>
+    <h1>GitHub Radar — 23 декабря 2026, утренний выпуск: открытый протокол Pirate Context Protocol для LLM-агентов через HTTPS-ссылки, tree-shaker wasmshake для бинарников WebAssembly, нативные таблицы Tables для macOS и loopback-шлюз gemini-web-bridge к моделям Gemini Web</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/thom-heinrich/piratecontextprotocol">thom-heinrich/piratecontextprotocol</a> — открытый протокол Pirate Context Protocol (PCP): любой LLM-агент с выходом в сеть подключается к приложениям и данным через обычные HTTPS-ссылки, без плагинов, SDK и одобрения вендоров. <a href="https://github.com/sudo-kw/wasmshake">sudo-kw/wasmshake</a> — tree-shaker для бинарников WebAssembly без зависимостей на чистом Odin плюс post-AST плагины на TypeScript для Vite, Rollup, Rolldown и esbuild. <a href="https://github.com/taylorotwell/tables">taylorotwell/tables</a> — минималистичное нативное приложение электронных таблиц для macOS (Apple Silicon) на Rust с Rune в духе Apple Notes. <a href="https://github.com/TKY-27/gemini-web-bridge">TKY-27/gemini-web-bridge</a> — локальный loopback-шлюз на Node.js 24+ для работы с моделями Gemini Web из CLI-агентов через локальный OpenAI-совместимый бэкенд. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Запись поверх GET-запросов, права read-only или read/write на уровне ссылки, бесплатная демо-песочница на 60 минут без регистрации (<a href="https://pcp.cx/#demo">pcp.cx/#demo</a>) и self-hosted запуск на localhost взяты из README piratecontextprotocol. Вырезание мёртвого кода из уже собранных .wasm без исходников и перекомпиляции, команда <code>npm i -D wasmshake</code> и замеры автора в README (V8, немодифицированные npm-сборки) взяты из README wasmshake. Более 100 формул (от SUM и IF до XLOOKUP), форматы валют/процентов/дат, сортировка, CSV импорт/экспорт, хранение таблиц локально или в Dropbox / iCloud Drive, встроенный MCP-сервер для Claude Code и Codex, запрет агенту удалять таблицы и откат изменений по шагам через Command-Z взяты из README tables. Node.js 24+, клиенты Codex CLI, OpenCode 2.x, Pi, DeepSeek Harness и Hermes, бэкенд вроде Gemini-Web2API, сохранение модели по умолчанию, других провайдеров, выполнения инструментов и запросов разрешений клиента, а также бейдж Educational Purposes Only взяты из README gemini-web-bridge. Этот выпуск их не проверял. Данные GitHub API на 23.12.2026, ~06:22 МСК.</p>
+
+    <h2>Снимок на 23 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 23.12.2026, ~06:22 МСК. В колонке push — дата и время из этого снимка, в МСК. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 23.12.2026, ~06:22 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push в МСК</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/thom-heinrich/piratecontextprotocol">thom-heinrich/piratecontextprotocol</a></td>
+          <td>Открытый протокол PCP: LLM-агент с выходом в сеть подключается к приложениям через HTTPS-ссылки</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>191</td>
+          <td>22.12.2026, 23:05 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/sudo-kw/wasmshake">sudo-kw/wasmshake</a></td>
+          <td>Tree-shaker для уже собранных .wasm на Odin и плагины для Vite, Rollup, Rolldown и esbuild</td>
+          <td>Odin</td>
+          <td>MIT</td>
+          <td>159</td>
+          <td>23.12.2026, 04:30 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/taylorotwell/tables">taylorotwell/tables</a></td>
+          <td>Нативные таблицы для macOS на Apple Silicon: Rust, Rune, MCP для агентов</td>
+          <td>Rust</td>
+          <td>не указана</td>
+          <td>156</td>
+          <td>23.12.2026, 01:29 МСК</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/TKY-27/gemini-web-bridge">TKY-27/gemini-web-bridge</a></td>
+          <td>Локальный loopback-шлюз к моделям Gemini Web для CLI-агентов</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>128</td>
+          <td>22.12.2026, 22:37 МСК</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 23.12.2026, ~06:22 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: piratecontextprotocol — MIT; wasmshake — MIT; у tables поле <code>license</code> равно null, в таблице это «не указана»; gemini-web-bridge — MIT. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. У tables лицензия в API не указана, файла LICENSE в ответе API нет: это не вывод, что код можно брать без условий. Перед использованием кода стоит проверить права. Поле <code>language</code>: piratecontextprotocol — Python; wasmshake — Odin; tables — Rust; gemini-web-bridge — JavaScript. README wasmshake описывает post-AST плагины на TypeScript рядом с ядром на Odin; в таблице стоит Odin из API. README tables пишет, что приложение написано на Rust с Rune; в таблице стоит Rust из API. Поле <code>pushed_at</code> в UTC, в МСК (UTC+3): piratecontextprotocol — 2026-12-22T20:05:57Z, это 22.12.2026, 23:05 МСК; wasmshake — 2026-12-23T01:30:14Z, это 23.12.2026, 04:30 МСК; tables — 2026-12-22T22:29:57Z, это 23.12.2026, 01:29 МСК; gemini-web-bridge — 2026-12-22T19:37:21Z, это 22.12.2026, 22:37 МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>piratecontextprotocol: LLM-агент подключается к приложениям через HTTPS-ссылки</h2>
+    <p><a href="https://github.com/thom-heinrich/piratecontextprotocol">thom-heinrich/piratecontextprotocol</a> — открытый протокол Pirate Context Protocol (PCP). Описание API: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. README пишет: протокол даёт ИИ-агентам пользоваться приложениями через обычные HTTPS-ссылки. Владелец решает, что каждая ссылка позволяет агенту прочитать или изменить. Первая страница показывает доступные данные и действия. Агенту нужен браузер или веб-инструмент, который умеет открыть ссылку. Запись намеренно сделана поверх GET-запросов, потому что открывать ссылки умеет почти каждый ИИ-агент; права (read-only или read/write) задаются на уровне ссылки. Есть бесплатная демо-песочница на 60 минут без регистрации (<a href="https://pcp.cx/#demo">pcp.cx/#demo</a>) и self-hosted запуск на localhost. README отдельно пишет: любой, у кого есть URL, может воспользоваться его правами; PCP использует GET для записи, что расходится с семантикой безопасных методов HTTP.</p>
+    <p>Смотреть тем, кто хочет дать веб-агенту доступ к своим данным по ссылке и готов учитывать, что права живут в самой ссылке. GET-запись, read-only и read/write, песочница на 60 минут и localhost — формулировки README, этот выпуск протокол и сервер не поднимал. В снимке язык Python, лицензия MIT, 191 звезда, push 22.12.2026, 23:05 МСК. Репозиторий не архивный. Локально демо-песочница, self-hosted сервер и ссылки агента не запускались.</p>
+
+    <h2>wasmshake: мёртвый код из уже собранных бинарников WebAssembly</h2>
+    <p><a href="https://github.com/sudo-kw/wasmshake">sudo-kw/wasmshake</a> — tree-shaker для бинарников WebAssembly. Описание API: Zero-dependency WebAssembly tree-shaker in Odin + post-AST TypeScript bundler plugins (Vite/Rollup/Rolldown/esbuild). README пишет: вырезает мёртвый код из любого бинарника WebAssembly — без исходников, без перекомпиляции, с теми же выходами. Ядро без зависимостей на чистом Odin, плюс плагины для Vite, Rollup, Rolldown и esbuild; установка плагина — <code>npm i -D wasmshake</code>. По замерам автора в README (V8, немодифицированные npm-сборки, одинаковые выходы на входах, которых профилировщик не видел): <code>@biomejs/wasm-web</code> с 63.47 MiB до 1.29 MiB (−98.0%, 414.9 KiB gz, компиляция в V8 в 31.0× быстрее), <code>@duckdb/duckdb-wasm</code> с 34.25 MiB до 2.21 MiB (−93.6%), <code>@ffmpeg/core</code> с 30.64 MiB до 996.5 KiB (−96.8%), <code>onnxruntime-web</code> с 14.16 MiB до 166.2 KiB (−98.9%), <code>@electric-sql/pglite</code> с 9.03 MiB до 1.77 MiB (−80.4%), <code>tiktoken</code> с 5.33 MiB до 1.36 MiB (−74.4%).</p>
+    <p>Смотреть тем, кто уменьшает уже собранные .wasm в сборке Vite, Rollup, Rolldown или esbuild и готов опираться на замеры автора, а не на повтор этого выпуска. Цифры размера и ускорения компиляции — формулировки README, этот выпуск tree-shaker не запускал. В снимке язык Odin, лицензия MIT, 159 звёзд, push 23.12.2026, 04:30 МСК. Репозиторий не архивный. Локально shaking, плагины сборщиков и замеры V8 не запускались.</p>
+
+    <h2>tables: нативные электронные таблицы для macOS</h2>
+    <p><a href="https://github.com/taylorotwell/tables">taylorotwell/tables</a> — минималистичное нативное приложение электронных таблиц для macOS. Описание API: A native, minimal macOS spreadsheet app, inspired by Apple Notes. README пишет: это как Apple Notes для Excel. Более 100 формул, от <code>SUM</code> и <code>IF</code> до <code>XLOOKUP</code>. Форматы валют, процентов и дат, стили текста и цвета ячеек. Сортировка, заполнение и отмена. CSV импорт и экспорт. Таблицы хранятся на Mac, в Dropbox, iCloud Drive или любой другой выбранной папке. Приложение написано на Rust с Rune. Установка: скачать Tables.zip, распаковать и перенести в Applications; нужен Mac с Apple Silicon. Встроенный MCP-сервер подключается к Claude Code и Codex: агент может читать, создавать и править таблицы, но не удалять их; изменения откатываются по шагам через Command-Z. Если Tables закрыт, приложение открывается само.</p>
+    <p>Смотреть тем, кто ведёт таблицы на Mac с Apple Silicon и хочет править их из Claude Code или Codex через MCP. Apple Silicon, 100+ формул, CSV, Dropbox / iCloud Drive, MCP, запрет удаления и Command-Z — формулировки README, этот выпуск приложение не ставил. В снимке язык Rust, 156 звёзд, push 23.12.2026, 01:29 МСК. Лицензия в API не указана. Репозиторий не архивный. Локально Tables, MCP и откат Command-Z не запускались.</p>
+
+    <h2>gemini-web-bridge: локальный шлюз к моделям Gemini Web для CLI-агентов</h2>
+    <p><a href="https://github.com/TKY-27/gemini-web-bridge">TKY-27/gemini-web-bridge</a> — локальный loopback-шлюз для CLI-агентов. Описание API: Use Gemini Web in Codex CLI, OpenCode, Pi, DeepSeek Harness, and Hermes through a local OpenAI-compatible gateway. README пишет: Gemini Web Bridge поднимает loopback-шлюз между клиентом и локальным OpenAI-совместимым бэкендом вроде Gemini-Web2API. Модель по умолчанию, другие провайдеры, выполнение инструментов и запросы разрешений клиента остаются без изменений. Нужны Node.js 24+ и npm; для DeepSeek Harness — Node.js 24.9+. В README указан бейдж Educational Purposes Only. README отдельно пишет: локальный бэкенд всё равно пересылает промпты, исходный код и выводы инструментов на внешние серверы; неофициальные веб-интеграции могут сломаться при смене протокола на стороне сервиса и привести к ограничениям аккаунта.</p>
+    <p>Смотреть тем, кто читает локальный шлюз к моделям Gemini Web из CLI-агентов и заранее учитывает бейдж Educational Purposes Only и предупреждение README про неофициальные веб-интеграции. Node.js 24+, список клиентов, Gemini-Web2API и сохранение модели по умолчанию — формулировки README, этот выпуск шлюз не ставил. В снимке язык JavaScript, лицензия MIT, 128 звёзд, push 22.12.2026, 22:37 МСК. Репозиторий не архивный. Локально loopback-шлюз, бэкенд и клиенты не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, про открытый протокол PCP через HTTPS-ссылки, tree-shaker для бинарников WebAssembly, нативные таблицы для macOS и локальный loopback-шлюз к моделям Gemini Web. piratecontextprotocol — Python, MIT, 191 звезда, push 22.12.2026, 23:05 МСК: открытый протокол Pirate Context Protocol (PCP) для подключения любого LLM-агента с выходом в сеть к приложениям и данным через обычные HTTPS-ссылки (capability URLs), без плагинов, SDK и одобрения вендоров; запись намеренно сделана поверх GET-запросов; права (read-only или read/write) задаются на уровне ссылки; есть бесплатная демо-песочница на 60 минут без регистрации (pcp.cx/#demo) и self-hosted запуск на localhost. wasmshake — Odin, MIT, 159 звёзд, push 23.12.2026, 04:30 МСК: tree-shaker для бинарников WebAssembly без зависимостей на чистом Odin плюс post-AST плагины на TypeScript для Vite, Rollup, Rolldown и esbuild (<code>npm i -D wasmshake</code>); вырезает мёртвый код из уже собранных .wasm без исходников и перекомпиляции; цифры сжатия в README — замеры автора на V8 и немодифицированных npm-сборках. tables — Rust, лицензия не указана, 156 звёзд, push 23.12.2026, 01:29 МСК: минималистичное нативное приложение электронных таблиц для macOS (Apple Silicon) на Rust с Rune в духе Apple Notes; более 100 формул (от SUM и IF до XLOOKUP), форматы валют/процентов/дат, сортировка, CSV импорт/экспорт, хранение таблиц локально или в Dropbox / iCloud Drive; встроенный MCP-сервер для Claude Code и Codex: агент может читать, создавать и править таблицы, но не удалять их; изменения откатываются по шагам через Command-Z; перед использованием кода стоит проверить права. gemini-web-bridge — JavaScript, MIT, 128 звёзд, push 22.12.2026, 22:37 МСК: локальный loopback-шлюз на Node.js 24+ для работы с моделями Gemini Web из CLI-агентов (Codex CLI, OpenCode 2.x, Pi, DeepSeek Harness, Hermes) через локальный OpenAI-совместимый бэкенд вроде Gemini-Web2API; модель по умолчанию, другие провайдеры, выполнение инструментов и запросы разрешений клиента остаются без изменений; в README указан бейдж Educational Purposes Only. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 23.12.2026, ~06:22 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 23.12.2026, ~06:22 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
