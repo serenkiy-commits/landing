@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Harmonic-Reasoning, inferrax, NemoSand и baremetal.llm: утренний выпуск 24 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор houlong-xiong/Harmonic-Reasoning, erfanzar/inferrax, RNA4219/NemoSand и quanliew28/baremetal.llm. Звёзды, лицензии и дата push сняты с GitHub 24 декабря 2026, ~06:25 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-24-morning-harmonic-inferrax-nemosand-baremetalllm/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-24-morning-harmonic-inferrax-nemosand-baremetalllm/">
+  <meta property="og:title" content="Harmonic-Reasoning, inferrax, NemoSand и baremetal.llm: утренний выпуск 24 декабря 2026, 06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 24 декабря 2026, утренний выпуск: независимая PyTorch-реализация Harmonic Reasoning для реактивных VLA-политик, движок инференса inferrax на Rust и Metal 4.1 для Apple Silicon, пересадка таблицы Conditional Memory NemoSand на замороженную LLM другой архитектуры и no_std ядро baremetal.llm, которое загружает Qwen3.5 на POCO F3 без Linux и Android",
+        "datePublished": "2026-12-24",
+        "dateModified": "2026-12-24",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-24-morning-harmonic-inferrax-nemosand-baremetalllm/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор houlong-xiong/Harmonic-Reasoning, erfanzar/inferrax, RNA4219/NemoSand и quanliew28/baremetal.llm. Данные GitHub API на 24.12.2026, ~06:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 24.12.2026, ~06:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "24 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-24-morning-harmonic-inferrax-nemosand-baremetalllm/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">24 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 24.12.2026, ~06:25 МСК</p>
+    <h1>GitHub Radar — 24 декабря 2026, утренний выпуск: независимая PyTorch-реализация Harmonic Reasoning для реактивных VLA-политик, движок инференса inferrax на Rust и Metal 4.1 для Apple Silicon, пересадка таблицы Conditional Memory NemoSand на замороженную LLM другой архитектуры и no_std ядро baremetal.llm, которое загружает Qwen3.5 на POCO F3 без Linux и Android</h1>
+    <p>Утренний выпуск, слот 06:00 МСК, — четыре репозитория. <a href="https://github.com/houlong-xiong/Harmonic-Reasoning">houlong-xiong/Harmonic-Reasoning</a> — независимая open-source PyTorch-реализация подхода Harmonic Reasoning поверх Physical Intelligence openpi (π0 / π0.5): flow-based Vision-Language-Action политика думает и действует одновременно. <a href="https://github.com/erfanzar/inferrax">erfanzar/inferrax</a> — независимый движок инференса LLM и HTTP-сервер на Rust и Metal 4.1 для Apple Silicon. <a href="https://github.com/RNA4219/NemoSand">RNA4219/NemoSand</a> — пересадка предобученной таблицы Conditional Memory (Engram) на замороженную модель другой архитектуры и токенизатора. <a href="https://github.com/quanliew28/baremetal.llm">quanliew28/baremetal.llm</a> — исследовательское no_std ядро на Rust, которое загружается по USB в ОЗУ смартфона POCO F3 и запускает Qwen3.5 0.8B без Linux и Android. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Независимая реализация, вдохновлённая публикацией GEN-0 от Generalist AI, обучение в асинхронных непрерывных потоках токенов сенсорики и действий, замкнутый цикл без разделения на System 1 / System 2 и оговорка, что это не официальный релиз Generalist AI или Physical Intelligence, взяты из README Harmonic-Reasoning. OpenAI- и Anthropic-совместимые API, чтение MLX SafeTensors через read-only mmap без Python, MLX-рантайма и llama.cpp, запуск 95B-A7B MoE примерно в 23 GiB унифицированной памяти, ядра Metal 4.1 NAX на M5 с откатом на Metal 3+, спекулятивное декодирование MXFP4 DFlash2 и только текстовый инференс взяты из README inferrax. Донор DeepSeek-V4.1-Flash-1214, реципиент NemoChonk-Nano-95B-A7B-Preview, отсутствие изменения байтов в обоих GGUF, добавление 153 MiB GPU VRAM, zero-copy causal UTF-8 suffix bridge и отсылка к исследованию LongCat взяты из README NemoSand. Загрузка по USB в ОЗУ POCO F3, все 8 ядер CPU, собственный экран чата, отсутствие записи на флеш-память, возврат Android после удержания кнопки питания, 10-минутный прогон Qwen3.5 0.8B и запуск в QEMU или как Android-приложение взяты из README baremetal.llm. Этот выпуск их не проверял. Данные GitHub API на 24.12.2026, ~06:25 МСК.</p>
+
+    <h2>Снимок на 24 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 24.12.2026, ~06:25 МСК. В колонке push — дата из этого снимка. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 24.12.2026, ~06:25 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/houlong-xiong/Harmonic-Reasoning">houlong-xiong/Harmonic-Reasoning</a></td>
+          <td>Независимая PyTorch-реализация Harmonic Reasoning: VLA-политика думает и действует одновременно</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>547</td>
+          <td>23.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/erfanzar/inferrax">erfanzar/inferrax</a></td>
+          <td>Независимый движок инференса LLM на Rust и Metal 4.1 для Apple Silicon</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>403</td>
+          <td>23.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/RNA4219/NemoSand">RNA4219/NemoSand</a></td>
+          <td>Пересадка таблицы Conditional Memory (Engram) на замороженную LLM другой архитектуры и токенизатора</td>
+          <td>Python</td>
+          <td>NOASSERTION</td>
+          <td>234</td>
+          <td>24.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/quanliew28/baremetal.llm">quanliew28/baremetal.llm</a></td>
+          <td>no_std ядро на Rust: POCO F3 загружается в Qwen3.5 без Linux и Android</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>203</td>
+          <td>22.12.2026</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 24.12.2026, ~06:25 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: Harmonic-Reasoning — Apache-2.0; inferrax — MIT; NemoSand — NOASSERTION; baremetal.llm — Apache-2.0. Apache-2.0 — разрешительная лицензия: сохраняют уведомления, изменённые файлы помечают, в тексте есть явное предоставление патентных прав. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. У NemoSand в GitHub API стоит NOASSERTION: GitHub не сопоставил файл лицензии со стандартным SPDX-идентификатором. README называет лицензию MITNC-1.0. Права на использование кода из одного поля API не следуют. Перед использованием кода стоит проверить права. Поле <code>language</code>: Harmonic-Reasoning — Python; inferrax — Rust; NemoSand — Python; baremetal.llm — Rust. README Harmonic-Reasoning описывает независимую PyTorch-реализацию; в таблице стоит Python из API. README inferrax описывает движок на Rust и Metal 4.1; в таблице стоит Rust из API. README NemoSand описывает пересадку Engram и мост на C++; в таблице стоит Python из API. README baremetal.llm описывает no_std ядро на Rust; в таблице стоит Rust из API. Поле push в этом снимке: Harmonic-Reasoning — 2026-12-23; inferrax — 2026-12-23; NemoSand — 2026-12-24; baremetal.llm — 2026-12-22. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>Harmonic-Reasoning: VLA-политика думает и действует одновременно</h2>
+    <p><a href="https://github.com/houlong-xiong/Harmonic-Reasoning">houlong-xiong/Harmonic-Reasoning</a> — независимая open-source PyTorch-реализация подхода Harmonic Reasoning. Описание API: Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies. README пишет: реализация вдохновлена публикацией GEN-0 от Generalist AI и собрана поверх Physical Intelligence openpi (π0 / π0.5). Она обучает flow-based Vision-Language-Action (VLA) политики одновременно «думать и действовать» в асинхронных непрерывных потоках токенов сенсорики и действий для реактивного управления роботами в замкнутом цикле без разделения на System 1 / System 2. Это не официальный релиз Generalist AI или Physical Intelligence.</p>
+    <p>Смотреть тем, кто читает реактивные VLA-политики и готов учитывать, что репозиторий — независимая реализация, а не официальный релиз Generalist AI или Physical Intelligence. GEN-0, openpi, π0 / π0.5, асинхронные непрерывные потоки токенов сенсорики и действий и отказ от разделения System 1 / System 2 — формулировки README и описания, этот выпуск политику не обучал. В снимке язык Python, лицензия Apache-2.0, 547 звёзд, push 23.12.2026. Репозиторий не архивный. Локально обучение и замкнутый цикл управления роботом не запускались.</p>
+
+    <h2>inferrax: инференс LLM на Rust и Metal 4.1 для Apple Silicon</h2>
+    <p><a href="https://github.com/erfanzar/inferrax">erfanzar/inferrax</a> — независимый движок инференса LLM и HTTP-сервер. Описание API: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM. README пишет: движок написан с нуля на Rust и Metal 4.1 для Apple Silicon, только macOS. HTTP-сервер даёт OpenAI- и Anthropic-совместимые API: OpenAI SDK или Claude Code можно направить напрямую. Движок читает MLX SafeTensors напрямую через read-only mmap без Python, MLX-рантайма и llama.cpp. За счёт ограниченной селективной резидентности MoE-экспертов запускает модели 95B-A7B MoE (~46,55 GiB на диске) примерно в 23 GiB унифицированной памяти. На M5 активирует ядра Metal 4.1 NAX <code>tensor_ops::matmul2d</code> с откатом на Metal 3+. Поддерживает спекулятивное декодирование MXFP4 DFlash2; в README указан замер 275 tok/s на Qwen4-35B-A3B на M5 Max. Только текстовый инференс.</p>
+    <p>Смотреть тем, кто запускает LLM на Apple Silicon под macOS и готов опираться на README, а не на запуск этого выпуска. Только macOS, mmap без Python, MLX-рантайма и llama.cpp, ~23 GiB для 95B-A7B MoE, Metal 4.1 NAX, откат на Metal 3+, DFlash2 и замер 275 tok/s — формулировки README и описания, этот выпуск движок не собирал. В снимке язык Rust, лицензия MIT, 403 звезды, push 23.12.2026. Репозиторий не архивный. Локально сервер, mmap и спекулятивное декодирование не запускались.</p>
+
+    <h2>NemoSand: пересадка Conditional Memory на замороженную LLM</h2>
+    <p><a href="https://github.com/RNA4219/NemoSand">RNA4219/NemoSand</a> — пересадка предобученной таблицы условной памяти. Описание API: Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -&gt; NemoChonk-Nano-95B). README пишет: таблица Conditional Memory (Engram) на 196,6B параметров от модели-донора DeepSeek-V4.1-Flash-1214 (208,9 GB Q8_0) пересаживается на замороженную модель-реципиент другой архитектуры и токенизатора — NemoChonk-Nano-95B-A7B-Preview (95B MoE / 7B активных, токенизатор tekken на 262 144 токена). Байты в обоих GGUF-файлах не меняются, добавляется лишь 153 MiB GPU VRAM. Для стыковки разных токенизаторов используется zero-copy causal UTF-8 suffix bridge (6,46 мкс/токен на C++ на CPU DGX Spark). Подход вдохновлён исследованием LongCat о соотношении памяти N-грамм к MoE-основе (~2,07× для 196,6B / 95B).</p>
+    <p>Смотреть тем, кто читает пересадку Engram между разными архитектурами и токенизаторами и готов учитывать замороженные GGUF и отдельный мост токенизаторов. DeepSeek-V4.1-Flash-1214, NemoChonk-Nano-95B-A7B-Preview, tekken на 262 144 токена, 153 MiB GPU VRAM, 6,46 мкс/токен и ~2,07× — формулировки README и описания, этот выпуск пересадку не запускал. В снимке язык Python, 234 звезды, push 24.12.2026. В GitHub API лицензия NOASSERTION; README называет MITNC-1.0. Репозиторий не архивный. Локально grafting, suffix bridge и инференс реципиента не запускались.</p>
+
+    <h2>baremetal.llm: Qwen3.5 на POCO F3 без Linux и Android</h2>
+    <p><a href="https://github.com/quanliew28/baremetal.llm">quanliew28/baremetal.llm</a> — исследовательское no_std ядро на Rust. Описание API: We deleted the operating system and the phone still runs an LLM. No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer. README пишет: ядро без Linux, Android и libc загружается по USB в ОЗУ смартфона POCO F3, запускает все 8 ядер CPU, рисует собственный экран чата и запускает языковую модель Qwen3.5 0.8B. На флеш-память телефона ничего не записывается — после удержания кнопки питания возвращается обычный Android. В README приведён 10-минутный прогон Qwen3.5 0.8B на телефоне: средняя скорость 26,5 tok/s, пиковая температура 65,5 °C, 0 ошибочных токенов. Также можно запустить в эмуляторе QEMU на компьютере или как Android-приложение.</p>
+    <p>Смотреть тем, кто читает запуск LLM без ОС телефона и готов учитывать, что это исследовательское ядро, а цифры прогона — из README. POCO F3, USB в ОЗУ, 8 ядер CPU, Qwen3.5 0.8B, отсутствие записи на флеш, QEMU и Android-приложение — формулировки README и описания, этот выпуск ядро не загружал. В снимке язык Rust, лицензия Apache-2.0, 203 звезды, push 22.12.2026. Репозиторий не архивный. Локально загрузка на телефон, QEMU и Android-приложение не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, 06:00, про независимую реализацию Harmonic Reasoning для реактивных VLA-политик, движок инференса LLM на Apple Silicon, пересадку Conditional Memory на замороженную модель другой архитектуры и no_std ядро, которое запускает языковую модель на смартфоне без Linux и Android. Harmonic-Reasoning — Python, Apache-2.0, 547 звёзд, push 23.12.2026: независимая open-source PyTorch-реализация подхода Harmonic Reasoning, вдохновлённого публикацией GEN-0 от Generalist AI, поверх Physical Intelligence openpi (π0 / π0.5); обучает flow-based VLA политики одновременно «думать и действовать» в асинхронных непрерывных потоках токенов сенсорики и действий; реактивное управление роботами в замкнутом цикле без разделения на System 1 / System 2; не официальный релиз Generalist AI или Physical Intelligence. inferrax — Rust, MIT, 403 звезды, push 23.12.2026: независимый движок инференса LLM и HTTP-сервер с OpenAI- и Anthropic-совместимыми API на Rust и Metal 4.1 для Apple Silicon, только macOS; читает MLX SafeTensors напрямую через read-only mmap без Python, MLX-рантайма и llama.cpp; модели 95B-A7B MoE (~46,55 GiB на диске) запускает примерно в 23 GiB унифицированной памяти; на M5 активирует ядра Metal 4.1 NAX <code>tensor_ops::matmul2d</code> с откатом на Metal 3+; поддерживает спекулятивное декодирование MXFP4 DFlash2, в README указан замер 275 tok/s на Qwen4-35B-A3B на M5 Max; только текстовый инференс. NemoSand — Python, в API NOASSERTION (README называет MITNC-1.0), 234 звезды, push 24.12.2026: пересадка таблицы Conditional Memory (Engram) на 196,6B параметров от DeepSeek-V4.1-Flash-1214 (208,9 GB Q8_0) на замороженную NemoChonk-Nano-95B-A7B-Preview (95B MoE / 7B активных, токенизатор tekken на 262 144 токена) без изменения байтов в обоих GGUF и с добавлением 153 MiB GPU VRAM; zero-copy causal UTF-8 suffix bridge — 6,46 мкс/токен на C++ на CPU DGX Spark; вдохновлено исследованием LongCat (~2,07× для 196,6B / 95B); перед использованием кода стоит проверить права. baremetal.llm — Rust, Apache-2.0, 203 звезды, push 22.12.2026: исследовательское no_std ядро на Rust без Linux, Android и libc загружается по USB в ОЗУ POCO F3, запускает все 8 ядер CPU, рисует собственный экран чата и запускает Qwen3.5 0.8B; на флеш-память ничего не записывается, после удержания кнопки питания возвращается Android; в README 10-минутный прогон: средняя скорость 26,5 tok/s, пиковая температура 65,5 °C, 0 ошибочных токенов; также QEMU или Android-приложение. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 24.12.2026, ~06:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 24.12.2026, ~06:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
