@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Rustyrar, boxcraft, imsg и React Compiler: дневной выпуск 24 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор Sujalx77/Rustyrar, storytold/boxcraft, ehmo/imsg и react/compiler. Звёзды, лицензии и дата push сняты с GitHub 24 декабря 2026, ~11:20 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-24-midday-rustyrar-boxcraft-imsg-react-compiler/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-24-midday-rustyrar-boxcraft-imsg-react-compiler/">
+  <meta property="og:title" content="Rustyrar, boxcraft, imsg и React Compiler: дневной выпуск 24 декабря 2026, 11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 24 декабря 2026, дневной выпуск: десктопный архиватор Rustyrar на Rust и Tauri v2, менеджер виртуальных машин boxcraft на Rust с интерфейсом Craft, клиент iMessage imsg на чистом Rust и порт React Compiler на Rust поверх Oxc",
+        "datePublished": "2026-12-24",
+        "dateModified": "2026-12-24",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-24-midday-rustyrar-boxcraft-imsg-react-compiler/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Sujalx77/Rustyrar, storytold/boxcraft, ehmo/imsg и react/compiler. Данные GitHub API на 24.12.2026, ~11:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 24.12.2026, ~11:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "24 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-24-midday-rustyrar-boxcraft-imsg-react-compiler/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">24 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 24.12.2026, ~11:20 МСК</p>
+    <h1>GitHub Radar — 24 декабря 2026, дневной выпуск: десктопный архиватор Rustyrar на Rust и Tauri v2, менеджер виртуальных машин boxcraft на Rust с интерфейсом Craft, клиент iMessage imsg на чистом Rust и порт React Compiler на Rust поверх Oxc</h1>
+    <p>Дневной выпуск, слот 11:00 МСК, — четыре репозитория. <a href="https://github.com/Sujalx77/Rustyrar">Sujalx77/Rustyrar</a> — быстрый многопоточный десктопный менеджер архивов на Rust и Tauri v2. <a href="https://github.com/storytold/boxcraft">storytold/boxcraft</a> — менеджер виртуальных машин на Rust с интерфейсом Craft, пошаговой установкой ОС и нативной виртуализацией. <a href="https://github.com/ehmo/imsg">ehmo/imsg</a> — клиент протокола iMessage на чистом Rust, CLI и пошаговый справочник по протоколу. <a href="https://github.com/react/compiler">react/compiler</a> — порт React Compiler на Rust поверх Oxc. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Windows 10/11 и Linux, 8+ форматов (ZIP, RAR, 7Z, TAR, GZ, ZST), буферизованный ZIP I/O (1 МБ), многопоточность через Rayon и многопоточный Zstd, создание и распаковка архивов с шифрованием AES-256, отдельное компактное окно распаковки из контекстного меню Windows Explorer, неблокирующий UI, отдельные бинарники GUI и CLI, установка на пользователя без прав администратора, встроенное обновление из GitHub Releases и отсутствие рекламы, всплывающих окон и телеметрии взяты из README Rustyrar. Локальная альтернатива VirtualBox, интерфейс Craft, короткий путь от ISO до рабочего стола, собственная консоль, скриптовый движок, CLI, MCP-сервер для агентов, QEMU/KVM на Linux, Hyper-V и QEMU/WHPX на Windows, Apple Virtualization и QEMU/HVF на macOS, программная эмуляция x86-гостей через QEMU на Apple Silicon и статус активной pre-release разработки взяты из README boxcraft. Переписывание стека Apple iMessage на чистом Rust (Rust 1.88+) без нативных бинарников Apple и эмуляторов для macOS и Linux, мастер настройки <code>imsg setup</code>, диагностика <code>imsg doctor</code> и <code>imsg verify --loopback</code>, запросы <code>imsg query</code>, отправка <code>imsg send</code> и 14-главный справочник по протоколу взяты из README imsg. Крейт компилятора и линтера <code>crates/oxc_react_compiler/</code> с корпусом фикстур и снапшотов, проверка соответствия рантайма <code>tasks/sprout/</code>, npm-пакет <code>oxc-transform-react</code> в <code>napi/transform-react/</code>, роль источника правды для копии компилятора внутри <code>oxc</code> и двусторонняя синхронизация через <code>just sync-from-oxc</code> и <code>just sync-to-oxc</code> по пин-версии из <code>oxc-version</code> взяты из README react/compiler. Этот выпуск их не проверял. Данные GitHub API на 24.12.2026, ~11:20 МСК.</p>
+
+    <h2>Снимок на 24 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 24.12.2026, ~11:20 МСК. В колонке push — дата из этого снимка. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 24.12.2026, ~11:20 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/Sujalx77/Rustyrar">Sujalx77/Rustyrar</a></td>
+          <td>Быстрый многопоточный десктопный менеджер архивов на Rust и Tauri v2</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>590</td>
+          <td>24.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/storytold/boxcraft">storytold/boxcraft</a></td>
+          <td>Менеджер виртуальных машин на Rust с интерфейсом Craft и нативной виртуализацией</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>361</td>
+          <td>24.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/ehmo/imsg">ehmo/imsg</a></td>
+          <td>Клиент протокола iMessage на чистом Rust, CLI и справочник по протоколу</td>
+          <td>Rust</td>
+          <td>NOASSERTION</td>
+          <td>320</td>
+          <td>23.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/react/compiler">react/compiler</a></td>
+          <td>Порт React Compiler на Rust поверх Oxc</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>254</td>
+          <td>23.12.2026</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 24.12.2026, ~11:20 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: Rustyrar — MIT; boxcraft — Apache-2.0; imsg — NOASSERTION; react/compiler — MIT. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. Apache-2.0 — разрешительная лицензия: сохраняют уведомления, изменённые файлы помечают, в тексте есть явное предоставление патентных прав. README boxcraft также указывает двойную лицензию MIT OR Apache-2.0; в таблице стоит Apache-2.0 из API. У imsg в GitHub API стоит NOASSERTION: GitHub не сопоставил файл лицензии со стандартным SPDX-идентификатором. README указывает бейдж MITNC-1.0. Права на использование кода из одного поля API не следуют. Права на использование стоит проверить в файле LICENSE. Поле <code>language</code>: Rustyrar — Rust; boxcraft — Rust; imsg — Rust; react/compiler — Rust. README Rustyrar описывает десктопный архиватор на Rust и Tauri v2; в таблице стоит Rust из API. README boxcraft описывает менеджер виртуальных машин на Rust; в таблице стоит Rust из API. README imsg описывает клиент протокола iMessage на чистом Rust; в таблице стоит Rust из API. README react/compiler описывает порт React Compiler на Rust поверх Oxc; в таблице стоит Rust из API. Поле push в этом снимке: Rustyrar — 2026-12-24; boxcraft — 2026-12-24; imsg — 2026-12-23; react/compiler — 2026-12-23. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>Rustyrar: десктопный архиватор на Rust и Tauri v2</h2>
+    <p><a href="https://github.com/Sujalx77/Rustyrar">Sujalx77/Rustyrar</a> — быстрый многопоточный десктопный менеджер архивов. Описание API: Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2. README пишет: десктопный архиватор на Rust и Tauri v2 для Windows 10/11 и Linux. Поддерживает 8+ форматов (ZIP, RAR, 7Z, TAR, GZ, ZST), буферизованный ZIP I/O (1 МБ), многопоточность через Rayon и многопоточный Zstd, создание и распаковку архивов с шифрованием AES-256. Из контекстного меню Windows Explorer доступно отдельное компактное окно распаковки (Extract Here, Extract to Folder, Compress with RustyRAR) с отображением скорости, оставшегося времени, паузой/возобновлением и отменой. UI неблокирующий. Есть отдельные бинарники GUI (<code>rustyrar-desktop.exe</code>) и CLI (<code>rustyrar.exe</code>), установка на пользователя без прав администратора, встроенное обновление из GitHub Releases, без рекламы, всплывающих окон и телеметрии.</p>
+    <p>Смотреть тем, кто читает десктопный архиватор на Windows 10/11 или Linux и готов опираться на README, а не на запуск этого выпуска. Windows 10/11 и Linux, 8+ форматов, буферизованный ZIP I/O (1 МБ), Rayon, многопоточный Zstd, AES-256, окно распаковки из контекстного меню Windows Explorer, отдельные бинарники GUI и CLI, установка без прав администратора и обновление из GitHub Releases — формулировки README и описания, этот выпуск архиватор не ставил. В снимке язык Rust, лицензия MIT, 590 звёзд, push 24.12.2026. Репозиторий не архивный. Локально GUI, CLI, создание и распаковка архивов не запускались.</p>
+
+    <h2>boxcraft: менеджер виртуальных машин на Rust</h2>
+    <p><a href="https://github.com/storytold/boxcraft">storytold/boxcraft</a> — менеджер виртуальных машин на Rust. Описание API: A Rust virtual machine manager with a Craft interface, guided OS setup and native virtualization. README пишет: локальная альтернатива VirtualBox с интерфейсом Craft, коротким путём от ISO до рабочего стола, собственной консолью (захват ввода по клику, выход по Ctrl+Alt), скриптовым движком, CLI и MCP-сервером для агентов. Опирается на нативную виртуализацию хоста: QEMU/KVM на Linux, Hyper-V и QEMU/WHPX на Windows, Apple Virtualization и QEMU/HVF на macOS (плюс программная эмуляция x86-гостей через QEMU на Apple Silicon). В README явно отмечен статус активной pre-release разработки и наличие ограничений по каждой ОС.</p>
+    <p>Смотреть тем, кто читает локальный менеджер виртуальных машин на Rust и готов учитывать статус активной pre-release разработки и ограничения по каждой ОС. Интерфейс Craft, путь от ISO до рабочего стола, собственная консоль, скриптовый движок, CLI, MCP-сервер, QEMU/KVM, Hyper-V, QEMU/WHPX, Apple Virtualization, QEMU/HVF и программная эмуляция x86-гостей на Apple Silicon — формулировки README и описания, этот выпуск менеджер не ставил. В снимке язык Rust, лицензия Apache-2.0, 361 звезда, push 24.12.2026. README также указывает двойную лицензию MIT OR Apache-2.0. Репозиторий не архивный. Локально установка ОС, консоль, CLI и MCP-сервер не запускались.</p>
+
+    <h2>imsg: клиент iMessage на чистом Rust</h2>
+    <p><a href="https://github.com/ehmo/imsg">ehmo/imsg</a> — клиент протокола iMessage на чистом Rust, CLI и пошаговый справочник по протоколу. Описание API: Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparency). README пишет: переписывание стека Apple iMessage на чистом Rust (Rust 1.88+) без нативных бинарников Apple и эмуляторов для macOS и Linux. Входит CLI с мастером настройки <code>imsg setup</code> (Anisette, 2FA, выпуск сертификатов, регистрация в APNs), диагностика <code>imsg doctor</code> и <code>imsg verify --loopback</code>, запросы <code>imsg query</code> и отправка <code>imsg send</code>, а также 14-главный справочник по протоколу (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparency).</p>
+    <p>Смотреть тем, кто читает клиент протокола iMessage на чистом Rust для macOS и Linux и готов учитывать, что факты о CLI и справочнике взяты из README. Rust 1.88+, отсутствие нативных бинарников Apple и эмуляторов, <code>imsg setup</code>, <code>imsg doctor</code>, <code>imsg verify --loopback</code>, <code>imsg query</code>, <code>imsg send</code> и 14-главный справочник — формулировки README и описания, этот выпуск клиент не собирал. В снимке язык Rust, 320 звёзд, push 23.12.2026. В GitHub API лицензия NOASSERTION; README указывает бейдж MITNC-1.0. Права на использование стоит проверить в файле LICENSE. Репозиторий не архивный. Локально мастер настройки, диагностика, запросы и отправка не запускались.</p>
+
+    <h2>react/compiler: порт React Compiler на Rust поверх Oxc</h2>
+    <p><a href="https://github.com/react/compiler">react/compiler</a> — порт React Compiler на Rust. Описание API: Rust port of the React Compiler on top of Oxc. README пишет: порт React Compiler на Rust поверх AST проекта Oxc. Структура включает крейт компилятора и линтера <code>crates/oxc_react_compiler/</code> с корпусом фикстур и снапшотов, проверку соответствия рантайма <code>tasks/sprout/</code> (прогон фикстур до и после компиляции) и npm-пакет <code>oxc-transform-react</code> в <code>napi/transform-react/</code>. Репозиторий выступает источником правды для копии компилятора внутри <code>oxc</code> (её используют правила React в Oxlint), с двусторонней синхронизацией через <code>just sync-from-oxc</code> и <code>just sync-to-oxc</code> по пин-версии из <code>oxc-version</code>.</p>
+    <p>Смотреть тем, кто читает порт React Compiler на Rust поверх Oxc и готов опираться на README, а не на сборку этого выпуска. Крейт <code>crates/oxc_react_compiler/</code>, корпус фикстур и снапшотов, <code>tasks/sprout/</code>, npm-пакет <code>oxc-transform-react</code>, копия компилятора внутри <code>oxc</code>, правила React в Oxlint и синхронизация через <code>just sync-from-oxc</code> и <code>just sync-to-oxc</code> — формулировки README и описания, этот выпуск компилятор не собирал. В снимке язык Rust, лицензия MIT, 254 звезды, push 23.12.2026. Репозиторий не архивный. Локально компилятор, линтер, фикстуры и npm-пакет не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, 11:00, про десктопный архиватор на Rust и Tauri v2, менеджер виртуальных машин на Rust, клиент iMessage на чистом Rust и порт React Compiler на Rust поверх Oxc. Rustyrar — Rust, MIT, 590 звёзд, push 24.12.2026: быстрый многопоточный десктопный менеджер архивов на Rust и Tauri v2 для Windows 10/11 и Linux; 8+ форматов (ZIP, RAR, 7Z, TAR, GZ, ZST), буферизованный ZIP I/O (1 МБ), многопоточность через Rayon и многопоточный Zstd, создание и распаковка архивов с шифрованием AES-256; отдельное компактное окно распаковки из контекстного меню Windows Explorer (Extract Here, Extract to Folder, Compress with RustyRAR) с отображением скорости, оставшегося времени, паузой/возобновлением и отменой; неблокирующий UI; отдельные бинарники GUI (<code>rustyrar-desktop.exe</code>) и CLI (<code>rustyrar.exe</code>), установка на пользователя без прав администратора, встроенное обновление из GitHub Releases, без рекламы, всплывающих окон и телеметрии. boxcraft — Rust, Apache-2.0, 361 звезда, push 24.12.2026: менеджер виртуальных машин на Rust — локальная альтернатива VirtualBox с интерфейсом Craft, коротким путём от ISO до рабочего стола, собственной консолью (захват ввода по клику, выход по Ctrl+Alt), скриптовым движком, CLI и MCP-сервером для агентов; опирается на нативную виртуализацию хоста: QEMU/KVM на Linux, Hyper-V и QEMU/WHPX на Windows, Apple Virtualization и QEMU/HVF на macOS (плюс программная эмуляция x86-гостей через QEMU на Apple Silicon); в README явно отмечен статус активной pre-release разработки и наличие ограничений по каждой ОС; README также указывает двойную лицензию MIT OR Apache-2.0. imsg — Rust, в API NOASSERTION (README указывает бейдж MITNC-1.0), 320 звёзд, push 23.12.2026: переписывание стека Apple iMessage на чистом Rust (Rust 1.88+) без нативных бинарников Apple и эмуляторов для macOS и Linux; CLI с мастером настройки <code>imsg setup</code> (Anisette, 2FA, выпуск сертификатов, регистрация в APNs), диагностика <code>imsg doctor</code> и <code>imsg verify --loopback</code>, запросы <code>imsg query</code> и отправка <code>imsg send</code>, а также 14-главный справочник по протоколу (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparency); права на использование стоит проверить в файле LICENSE. react/compiler — Rust, MIT, 254 звезды, push 23.12.2026: порт React Compiler на Rust поверх AST проекта Oxc; крейт компилятора и линтера <code>crates/oxc_react_compiler/</code> с корпусом фикстур и снапшотов, проверка соответствия рантайма <code>tasks/sprout/</code> (прогон фикстур до и после компиляции) и npm-пакет <code>oxc-transform-react</code> в <code>napi/transform-react/</code>; репозиторий выступает источником правды для копии компилятора внутри <code>oxc</code> (её используют правила React в Oxlint), с двусторонней синхронизацией через <code>just sync-from-oxc</code> и <code>just sync-to-oxc</code> по пин-версии из <code>oxc-version</code>. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 24.12.2026, ~11:20 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 24.12.2026, ~11:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
