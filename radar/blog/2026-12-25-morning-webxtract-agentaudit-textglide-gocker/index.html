@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>webxtract, agentaudit, textglide и gocker: утренний выпуск 25 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор taehnkim/webxtract, abdelrahmanwesamgad/agentaudit, exezbcz/textglide и boracomet/gocker. Звёзды, лицензии и дата push сняты с GitHub 25 декабря 2026, ~06:20 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-25-morning-webxtract-agentaudit-textglide-gocker/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-25-morning-webxtract-agentaudit-textglide-gocker/">
+  <meta property="og:title" content="webxtract, agentaudit, textglide и gocker: утренний выпуск 25 декабря 2026, ~06:20">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 25 декабря 2026, утренний выпуск, ~06:20 МСК: ML-модель webxtract на 99 КБ для извлечения полей из HTML, read-only аудитор agentaudit для проверки репозитория перед открытием, надстройка textglide для чистого выделения текста в PDF.js и self-hosted панель gocker для выкладки приложений одним Go-бинарём",
+        "datePublished": "2026-12-25",
+        "dateModified": "2026-12-25",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-25-morning-webxtract-agentaudit-textglide-gocker/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор taehnkim/webxtract, abdelrahmanwesamgad/agentaudit, exezbcz/textglide и boracomet/gocker. Данные GitHub API на 25.12.2026, ~06:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 25.12.2026, ~06:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "25 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-25-morning-webxtract-agentaudit-textglide-gocker/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">25 декабря 2026, утро · ~06:20 МСК · Сергей Снежко · данные GitHub API на 25.12.2026, ~06:20 МСК</p>
+    <h1>GitHub Radar — 25 декабря 2026, утренний выпуск, ~06:20 МСК: ML-модель webxtract на 99 КБ для извлечения полей из HTML, read-only аудитор agentaudit для проверки репозитория перед открытием, надстройка textglide для чистого выделения текста в PDF.js и self-hosted панель gocker для выкладки приложений одним Go-бинарём</h1>
+    <p>Утренний выпуск, слот ~06:20 МСК, — четыре репозитория. <a href="https://github.com/taehnkim/webxtract">taehnkim/webxtract</a> — ML-модель на 99 КБ, которая достаёт поля из сырого HTML. <a href="https://github.com/abdelrahmanwesamgad/agentaudit">abdelrahmanwesamgad/agentaudit</a> — read-only CLI: проверяет клонированный репозиторий до открытия в VS Code, Cursor или ИИ-агенте. <a href="https://github.com/exezbcz/textglide">exezbcz/textglide</a> — надстройка для PDF.js: один чистый контур выделения и копирование текста абзацами. <a href="https://github.com/boracomet/gocker">boracomet/gocker</a> — self-hosted веб-панель выкладки приложений одним небольшим Go-бинарём. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Метаданные статьи (заголовок, авторы, дата), основной текст и Markdown из сырого HTML, ноль runtime-зависимостей, бандлы для Node.js и браузера меньше 100 КБ в gzip, npm-пакет <code>webxtract</code> и интерактивная веб-демка взяты из README webxtract. Read-only проверка клонированных репозиториев перед открытием в VS Code, Cursor или ИИ-агенте, отсутствие исполнения, сетевых соединений и печати значений секретов, Rust без сторонних зависимостей (macOS, Linux, Windows), скрытые автозадачи (в том числе замаскированные под шрифты скрипты в VS Code tasks), хуки, рискованные и незакреплённые MCP-серверы, широкие права агентов, утёкшие ключи, флаг <code>--json</code> и коды выхода (1 на HIGH, 2 при неполном скане) взяты из README agentaudit. Надстройка для PDF.js размером 31 КБ без зависимостей, установка <code>npm install textglide pdfjs-dist</code>, выделение по координатам каждого символа вместо стандартного невидимого текстового слоя PDF.js, один чистый контур по строкам, колонкам и формулам без перекрывающихся прямоугольников и копирование цельными абзацами без лишних переносов строк и дефисов взяты из README textglide. Self-hosted веб-панель одним небольшим Go-бинарём для Linux, macOS, Windows и FreeBSD, деплой из GitHub, GitLab, Gitea, Forgejo (с submodules и Git LFS), загрузка папки или zip в браузере, команда <code>gocker create</code>, автоопределение Go, Node, Python, PHP, Ruby, Rust, Java, .NET, Deno и HTML без обязательного Dockerfile, поддержка своего Dockerfile и <code>gocker.yaml</code>, отказ нестартующей версии заменять рабочую и откат в один клик взяты из README gocker. Этот выпуск их не проверял. Данные GitHub API на 25.12.2026, ~06:20 МСК.</p>
+
+    <h2>Снимок на 25 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 25.12.2026, ~06:20 МСК. В колонке push — дата из этого снимка. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 25.12.2026, ~06:20 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/taehnkim/webxtract">taehnkim/webxtract</a></td>
+          <td>ML-модель на 99 КБ: метаданные статьи, основной текст и Markdown из сырого HTML</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>810</td>
+          <td>25.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/abdelrahmanwesamgad/agentaudit">abdelrahmanwesamgad/agentaudit</a></td>
+          <td>Read-only CLI: скрытые автозадачи, хуки, MCP, права агентов и утёкшие ключи</td>
+          <td>Rust</td>
+          <td>NOASSERTION</td>
+          <td>247</td>
+          <td>25.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/exezbcz/textglide">exezbcz/textglide</a></td>
+          <td>Надстройка PDF.js: один контур выделения и копирование текста абзацами</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>145</td>
+          <td>24.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/boracomet/gocker">boracomet/gocker</a></td>
+          <td>Self-hosted веб-панель выкладки приложений одним Go-бинарём</td>
+          <td>Go</td>
+          <td>Apache-2.0</td>
+          <td>114</td>
+          <td>25.12.2026</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 25.12.2026, ~06:20 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: webxtract — MIT; agentaudit — NOASSERTION; textglide — MIT; gocker — Apache-2.0. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. Apache-2.0 — разрешительная лицензия: сохраняют уведомления, изменённые файлы помечают, в тексте есть явное предоставление патентных прав. У agentaudit в GitHub API стоит NOASSERTION: GitHub не сопоставил файл лицензии со стандартным SPDX-идентификатором. В файле LICENSE — Commons Clause v1.0: условие запрещает перепродажу самого ПО. Права на использование кода из одного поля API не следуют. Перед использованием кода стоит проверить права. Поле <code>language</code>: webxtract — JavaScript; agentaudit — Rust; textglide — TypeScript; gocker — Go. README webxtract описывает ML-модель для извлечения полей из HTML; в таблице стоит JavaScript из API. README agentaudit описывает CLI на Rust без сторонних зависимостей; в таблице стоит Rust из API. README textglide описывает надстройку для PDF.js; в таблице стоит TypeScript из API. README gocker описывает панель одним Go-бинарём; в таблице стоит Go из API. Поле push в этом снимке: webxtract — 2026-12-24T22:39:18Z (25.12.2026, 01:39 МСК); agentaudit — 2026-12-25T02:47:34Z (25.12.2026, 05:47 МСК); textglide — 2026-12-23T21:14:28Z (24.12.2026, 00:14 МСК); gocker — 2026-12-25T00:17:16Z (25.12.2026, 03:17 МСК). В колонке «Последний push» стоит календарная дата по МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>webxtract: поля статьи из сырого HTML</h2>
+    <p><a href="https://github.com/taehnkim/webxtract">taehnkim/webxtract</a> — компактная ML-модель для разбора HTML. Описание API: 99KB ML model for extracting fields from HTML. Демо: <a href="https://webxtract.taekim.dev">webxtract.taekim.dev</a>. README пишет: модель извлекает метаданные статьи (заголовок, авторов, дату), основной текст и Markdown из сырого HTML. Runtime-зависимостей нет. Бандлы для Node.js и браузера меньше 100 КБ в gzip. Проект доступен как npm-пакет <code>webxtract</code> и как интерактивная веб-демка.</p>
+    <p>Смотреть тем, кто снимает с HTML заголовок, авторов, дату и основной текст и готов опираться на README, а не на запуск этого выпуска. Ноль runtime-зависимостей, бандлы меньше 100 КБ в gzip, npm-пакет и веб-демка — формулировки README и описания, этот выпуск модель не ставил. В снимке язык JavaScript, лицензия MIT, 810 звёзд, push 25.12.2026, 01:39 МСК. Репозиторий не архивный. Локально извлечение полей и демка не запускались.</p>
+
+    <h2>agentaudit: проверка репозитория до открытия</h2>
+    <p><a href="https://github.com/abdelrahmanwesamgad/agentaudit">abdelrahmanwesamgad/agentaudit</a> — read-only CLI-аудитор клонированных репозиториев. Описание API: Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies. README пишет: утилита смотрит репозиторий перед открытием в VS Code, Cursor или ИИ-агенте. Ничего не исполняет, не открывает сетевых соединений и не печатает значения секретов. Написана на Rust без сторонних зависимостей и работает на macOS, Linux и Windows. Проверяет скрытые автозадачи (в том числе замаскированные под шрифты скрипты в VS Code tasks), хуки, рискованные и незакреплённые MCP-серверы, широкие права агентов и утёкшие ключи. Поддерживает <code>--json</code> и коды выхода: 1 на HIGH, 2 при неполном скане.</p>
+    <p>Нюанс лицензии: в GitHub API стоит NOASSERTION, в файле LICENSE — Commons Clause v1.0, которое запрещает перепродажу самого ПО. Перед встраиванием в продукт лицензию стоит прочитать целиком. Смотреть тем, кто открывает чужие клоны в редакторе или отдаёт их агенту и хочет сначала увидеть автозадачи, хуки, MCP и ключи. Read-only режим, отсутствие сети и печати секретов, Rust без сторонних зависимостей, <code>--json</code> и коды выхода — формулировки README и описания, этот выпуск аудитор не запускал. В снимке язык Rust, 247 звёзд, push 25.12.2026, 05:47 МСК. Репозиторий не архивный. Локально скан, JSON-вывод и коды выхода не проверялись.</p>
+
+    <h2>textglide: чистое выделение текста в PDF.js</h2>
+    <p><a href="https://github.com/exezbcz/textglide">exezbcz/textglide</a> — open-source надстройка для PDF.js. Описание API: Clean text selection for PDF.js: one clean outline around text, columns and equations, and text that copies as paragraphs. Демо: <a href="https://ondrejpulc.com/textglide">ondrejpulc.com/textglide</a>. README пишет: размер 31 КБ, зависимостей нет, установка — <code>npm install textglide pdfjs-dist</code>. Вместо стандартного невидимого текстового слоя PDF.js надстройка строит выделение по координатам каждого символа. Рисует один чистый контур по строкам, колонкам и формулам без перекрывающихся прямоугольников и копирует текст цельными абзацами без лишних переносов строк и дефисов.</p>
+    <p>Смотреть тем, кто встраивает PDF.js и устал от рваного выделения и копирования с лишними переносами. 31 КБ, отсутствие зависимостей, координаты символов, один контур и копирование абзацами — формулировки README и описания, этот выпуск надстройку не подключал. В снимке язык TypeScript, лицензия MIT, 145 звёзд, push 24.12.2026, 00:14 МСК. Репозиторий не архивный. Локально выделение, колонки, формулы и копирование не проверялись.</p>
+
+    <h2>gocker: выкладка приложений из веб-панели</h2>
+    <p><a href="https://github.com/boracomet/gocker">boracomet/gocker</a> — self-hosted панель, чтобы выкладывать приложения. Описание API: Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS, Windows and FreeBSD. Сайт: <a href="https://gocker.org">gocker.org</a>. README пишет: панель ставится одним небольшим Go-бинарём на Linux, macOS, Windows и FreeBSD. Деплой идёт из GitHub, GitLab, Gitea, Forgejo (с submodules и Git LFS), загрузкой папки или zip в браузере либо командой <code>gocker create</code>. Стек определяется сам: Go, Node, Python, PHP, Ruby, Rust, Java, .NET, Deno и HTML, Dockerfile не обязателен. Свой Dockerfile и <code>gocker.yaml</code> тоже поддерживаются. Нестартующая версия не заменяет рабочую, откат — в один клик.</p>
+    <p>Смотреть тем, кто хочет свою панель выкладки без обязательного Dockerfile и готов опираться на README. Один Go-бинарник, четыре ОС, Git-хостинги, загрузка папки или zip, автоопределение стека, <code>gocker.yaml</code> и откат — формулировки README и описания, этот выпуск панель не ставил. В снимке язык Go, лицензия Apache-2.0, 114 звёзд, push 25.12.2026, 03:17 МСК. Репозиторий не архивный. Локально деплой, автоопределение стека и откат не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, ~06:20 МСК, про извлечение полей из HTML, проверку репозитория до открытия, чистое выделение текста в PDF.js и self-hosted выкладку приложений. webxtract — JavaScript, MIT, 810 звёзд, push 25.12.2026, 01:39 МСК: ML-модель на 99 КБ достаёт из сырого HTML метаданные статьи (заголовок, авторов, дату), основной текст и Markdown; runtime-зависимостей нет, бандлы для Node.js и браузера меньше 100 КБ в gzip; есть npm-пакет <code>webxtract</code> и демка на webxtract.taekim.dev. agentaudit — Rust, в API NOASSERTION (в LICENSE — Commons Clause v1.0, запрет перепродажи самого ПО), 247 звёзд, push 25.12.2026, 05:47 МСК: read-only CLI смотрит клон до открытия в VS Code, Cursor или ИИ-агенте; ничего не исполняет, не ходит в сеть и не печатает значения секретов; проверяет скрытые автозадачи, хуки, рискованные и незакреплённые MCP-серверы, широкие права агентов и утёкшие ключи; есть <code>--json</code> и коды выхода 1 на HIGH и 2 при неполном скане. textglide — TypeScript, MIT, 145 звёзд, push 24.12.2026, 00:14 МСК: надстройка PDF.js на 31 КБ без зависимостей строит выделение по координатам символов, рисует один контур по строкам, колонкам и формулам и копирует текст абзацами; демка на ondrejpulc.com/textglide. gocker — Go, Apache-2.0, 114 звёзд, push 25.12.2026, 03:17 МСК: self-hosted веб-панель одним Go-бинарём для Linux, macOS, Windows и FreeBSD; деплой из GitHub, GitLab, Gitea, Forgejo, папкой или zip либо командой <code>gocker create</code>; стек определяется без обязательного Dockerfile; нестартующая версия не заменяет рабочую, откат в один клик; сайт gocker.org. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 25.12.2026, ~06:20 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 25.12.2026, ~06:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
