@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>homelab-os, leech, native-kit и deskglaze: дневной выпуск 25 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор imetn/homelab-os, cyriltovena/leech, danielwh2/native-kit и perfree/deskglaze. Звёзды, лицензии и дата push сняты с GitHub 25 декабря 2026, ~11:18 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-25-midday-homelab-os-leech-native-kit-deskglaze/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-25-midday-homelab-os-leech-native-kit-deskglaze/">
+  <meta property="og:title" content="homelab-os, leech, native-kit и deskglaze: дневной выпуск 25 декабря 2026, ~11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 25 декабря 2026, дневной выпуск, ~11:00 МСК: self-hosted консоль homelab-os для домашнего шлюза на OpenWrt, нативный анализатор диска leech на Blood и Metal, нативный рантайм native-kit для фонового WebKit и аппаратного медиа на Apple Silicon и кастомная оболочка deskglaze для Windows 11 вместо панели задач",
+        "datePublished": "2026-12-25",
+        "dateModified": "2026-12-25",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-25-midday-homelab-os-leech-native-kit-deskglaze/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор imetn/homelab-os, cyriltovena/leech, danielwh2/native-kit и perfree/deskglaze. Данные GitHub API на 25.12.2026, ~11:18 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 25.12.2026, ~11:18 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "25 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-25-midday-homelab-os-leech-native-kit-deskglaze/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">25 декабря 2026, день · ~11:00 МСК · Сергей Снежко · данные GitHub API на 25.12.2026, ~11:18 МСК</p>
+    <h1>GitHub Radar — 25 декабря 2026, дневной выпуск, ~11:00 МСК: self-hosted консоль homelab-os для домашнего шлюза на OpenWrt, нативный анализатор диска leech на Blood и Metal, нативный рантайм native-kit для фонового WebKit и аппаратного медиа на Apple Silicon и кастомная оболочка deskglaze для Windows 11 вместо панели задач</h1>
+    <p>Дневной выпуск, слот ~11:00 МСК, — четыре репозитория. <a href="https://github.com/imetn/homelab-os">imetn/homelab-os</a> — self-hosted консоль для домашнего шлюза на OpenWrt: один бинарник на Go и веб-интерфейс без внешней БД и облачных аккаунтов. <a href="https://github.com/cyriltovena/leech">cyriltovena/leech</a> — нативный визуальный анализатор диска: тяжёлые файлы, git worktrees и кэши сборок. <a href="https://github.com/danielwh2/native-kit">danielwh2/native-kit</a> — компактный нативный рантайм для macOS 14+ на Apple Silicon: фоновый WebKit и аппаратная обработка медиа. <a href="https://github.com/perfree/deskglaze">perfree/deskglaze</a> — кастомная оболочка рабочего стола для Windows 11: Dock и верхняя панель вместо системной панели задач. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Один бинарник на Go и веб-интерфейс без внешней БД и облачных аккаунтов, реальный трафик по портам и устройствам, топология и карта сети, управление устройствами через nftables (пауза, лимиты скорости, расписания, дневные квоты), прокси-группы Mihomo и замеры узлов, диски, Samba, Docker, безопасные правки сети с бэкапом, автооткатом через отдельный guard-процесс и аварийной страницей :4443, опциональный stateless MCP-эндпоинт <code>/mcp</code> и Agent Skills, а также оговорка автора, что проект проверен на его домашнем наборе железа и на другом роутере может требовать адаптации, взяты из README homelab-os. Нативный визуальный анализатор диска, поиск тяжёлых файлов, проверка git worktrees, очистка кэшей сборок, интерактивная веб-карта диска, установка через Homebrew на Apple Silicon (macOS 15+, ad-hoc подпись без нотаризации Apple), через Nix flake на Linux (x86-64-v3, Vulkan) и как неподписанный preview zip на Windows 10/11 (x86-64-v3) взяты из README leech. Компактный нативный рантайм для macOS 14+ (Apple Silicon) как замена Chromium (216 МБ) и FFmpeg (86 МБ) внутри десктоп-приложений и агентских обвязок, фоновые вкладки в нативном WebKit без перехвата фокуса и движения курсора, аппаратная обработка медиа на Apple Silicon (AVFoundation/VideoToolbox), 24 нативных инструмента, CLI + MCP на 444 КБ и автономный SDK на 2,2 МБ взяты из README native-kit. Кастомная оболочка рабочего стола для Windows 11 на Rust и чистом Win32, Dock и верхняя панель вместо системной панели задач, один портативный exe около 1 МБ без установки, отсутствие инжекта в Explorer, завершения Explorer и правок shell-реестра, автоматическое восстановление системной панели задач при выходе или сбое, поддержка нескольких мониторов (x64 и ARM64), 4 материала, 15 пресетов, 12 цветовых схем (Nord, Catppuccin, Dracula, Gruvbox, Tokyo Night, Rosé Pine и др.) и плагины через <code>plugin.ini</code> взяты из README deskglaze. Этот выпуск их не проверял. Данные GitHub API на 25.12.2026, ~11:18 МСК.</p>
+
+    <h2>Снимок на 25 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 25.12.2026, ~11:18 МСК. В колонке push — дата из этого снимка. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 25.12.2026, ~11:18 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/imetn/homelab-os">imetn/homelab-os</a></td>
+          <td>Self-hosted консоль для домашнего шлюза на OpenWrt</td>
+          <td>Go</td>
+          <td>NOASSERTION</td>
+          <td>610</td>
+          <td>24.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/cyriltovena/leech">cyriltovena/leech</a></td>
+          <td>Нативный визуальный анализатор диска: тяжёлые файлы, worktrees и кэши сборок</td>
+          <td>CSS</td>
+          <td>MIT</td>
+          <td>319</td>
+          <td>24.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/danielwh2/native-kit">danielwh2/native-kit</a></td>
+          <td>Нативный рантайм macOS: фоновый WebKit и аппаратное медиа на Apple Silicon</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>304</td>
+          <td>25.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/perfree/deskglaze">perfree/deskglaze</a></td>
+          <td>Кастомная оболочка Windows 11: Dock и верхняя панель вместо панели задач</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>302</td>
+          <td>25.12.2026</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 25.12.2026, ~11:18 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: homelab-os — NOASSERTION; leech — MIT; native-kit — MIT; deskglaze — MIT. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. У homelab-os в GitHub API стоит NOASSERTION: GitHub не сопоставил файл лицензии со стандартным SPDX-идентификатором. В файле LICENSE — MIT + NO CLAUDE License, MITNC-1.0. Права на использование кода из одного поля API не следуют. Перед использованием кода стоит проверить права. Поле <code>language</code>: homelab-os — Go; leech — CSS; native-kit — Rust; deskglaze — Rust. README homelab-os описывает консоль одним бинарником на Go; в таблице стоит Go из API. README leech описывает основную программу на Blood с GPU-рендерингом Metal на macOS, Vulkan на Linux и Direct3D 12 на Windows; в таблице стоит CSS из API. README native-kit описывает ядро на Blood + Objective-C; в таблице стоит Rust из API. README deskglaze описывает оболочку на Rust и чистом Win32; в таблице стоит Rust из API. Поле <code>description</code> у deskglaze в API пустое: колонка «Что это» опирается на README. Поле push в этом снимке: homelab-os — 2026-12-24T06:25:40Z (24.12.2026, 09:25 МСК); leech — 2026-12-24T17:34:19Z (24.12.2026, 20:34 МСК); native-kit — 2026-12-25T02:27:29Z (25.12.2026, 05:27 МСК); deskglaze — 2026-12-25T07:55:15Z (25.12.2026, 10:55 МСК). В колонке «Последний push» стоит календарная дата по МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>homelab-os: консоль домашнего шлюза на OpenWrt</h2>
+    <p><a href="https://github.com/imetn/homelab-os">imetn/homelab-os</a> — self-hosted консоль для домашнего шлюза на OpenWrt. Описание API: OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways. Сайт: <a href="https://homelab-os.yizhe.me">homelab-os.yizhe.me</a>. README пишет: один бинарник на Go и веб-интерфейс без внешней БД и облачных аккаунтов. Консоль показывает реальный трафик по портам и устройствам, топологию и карту сети. Устройствами управляют через nftables: пауза, лимиты скорости, расписания, дневные квоты. Есть прокси-группы Mihomo и замеры узлов, а также диски, Samba и Docker. Правки сети идут с бэкапом, автооткатом через отдельный guard-процесс и аварийной страницей :4443. Опционально доступны stateless MCP-эндпоинт <code>/mcp</code> и Agent Skills. Автор отдельно оговаривает, что проект проверен на его домашнем наборе железа и на другом роутере может требовать адаптации.</p>
+    <p>Нюанс лицензии: в GitHub API стоит NOASSERTION, в файле LICENSE — MIT + NO CLAUDE License, MITNC-1.0. Перед встраиванием в продукт лицензию стоит прочитать целиком. Смотреть тем, кто держит домашний шлюз на OpenWrt и готов опираться на README, а не на запуск этого выпуска, с учётом оговорки автора про другое железо. Один Go-бинарник, веб-интерфейс без внешней БД и облачных аккаунтов, трафик, топология, nftables, Mihomo, диски, Samba, Docker, бэкап, guard-процесс, страница :4443, <code>/mcp</code> и Agent Skills — формулировки README и описания, этот выпуск консоль не ставил. В снимке язык Go, 610 звёзд, push 24.12.2026, 09:25 МСК. Репозиторий не архивный. Локально трафик, nftables, откат сети и MCP не запускались.</p>
+
+    <h2>leech: нативный анализатор диска</h2>
+    <p><a href="https://github.com/cyriltovena/leech">cyriltovena/leech</a> — нативный визуальный анализатор диска. Описание API: A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches. Сайт: <a href="https://leech-mac.vercel.app/">leech-mac.vercel.app</a>. README пишет: программа помогает находить тяжёлые файлы, проверять git worktrees и чистить кэши сборок. Есть интерактивная веб-карта диска. Установка: через Homebrew на Apple Silicon (macOS 15+, ad-hoc подпись без нотаризации Apple), через Nix flake на Linux (x86-64-v3, Vulkan) и как неподписанный preview zip на Windows 10/11 (x86-64-v3). Основная программа написана на Blood с GPU-рендерингом Metal на macOS, Vulkan на Linux, Direct3D 12 на Windows.</p>
+    <p>Смотреть тем, кто ищет тяжёлые файлы, git worktrees и кэши сборок и готов учитывать ad-hoc подпись на macOS и неподписанный preview на Windows. Поиск файлов, worktrees, кэши, веб-карта диска, Homebrew, Nix flake и preview zip — формулировки README и описания, этот выпуск анализатор не ставил. В снимке язык CSS, лицензия MIT, 319 звёзд, push 24.12.2026, 20:34 МСК. README описывает основную программу на Blood; в таблице стоит CSS из API. Репозиторий не архивный. Локально карта диска, worktrees и очистка кэшей не запускались.</p>
+
+    <h2>native-kit: фоновый WebKit и аппаратное медиа на macOS</h2>
+    <p><a href="https://github.com/danielwh2/native-kit">danielwh2/native-kit</a> — компактный нативный рантайм для macOS. Описание API: Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood. README пишет: рантайм рассчитан на macOS 14+ (Apple Silicon) и создан как замена Chromium (216 МБ) и FFmpeg (86 МБ) внутри десктоп-приложений и агентских обвязок. Фоновые вкладки открываются в нативном WebKit без перехвата фокуса и движения курсора. Медиа обрабатывается аппаратно на Apple Silicon (AVFoundation/VideoToolbox). В наборе 24 нативных инструмента. CLI + MCP занимают 444 КБ, автономный SDK — 2,2 МБ. Ядро на Blood + Objective-C.</p>
+    <p>Смотреть тем, кто встраивает браузер и медиа в десктоп-приложение или агентскую обвязку на Apple Silicon и готов опираться на README. macOS 14+, замена Chromium и FFmpeg по размеру из README, фоновый WebKit, AVFoundation/VideoToolbox, 24 инструмента, 444 КБ и 2,2 МБ — формулировки README и описания, этот выпуск рантайм не ставил. В снимке язык Rust, лицензия MIT, 304 звезды, push 25.12.2026, 05:27 МСК. README описывает ядро на Blood + Objective-C; в таблице стоит Rust из API. Репозиторий не архивный. Локально фоновые вкладки, WebKit, CLI, MCP и SDK не запускались.</p>
+
+    <h2>deskglaze: Dock и верхняя панель вместо панели задач</h2>
+    <p><a href="https://github.com/perfree/deskglaze">perfree/deskglaze</a> — кастомная оболочка рабочего стола для Windows 11. Описание в GitHub API пустое. Из README: A customizable desktop shell for Windows 11: a Dock and top bar that replace the taskbar, with adjustable looks and plugin support. README пишет: оболочка на Rust и чистом Win32 ставит Dock и верхнюю панель вместо системной панели задач. Это один портативный exe около 1 МБ без установки. Программа не инжектится в Explorer, не завершает его и не правит shell-реестр; при выходе или сбое автоматически восстанавливает системную панель задач. Поддерживаются несколько мониторов (x64 и ARM64), 4 материала, 15 пресетов, 12 цветовых схем (Nord, Catppuccin, Dracula, Gruvbox, Tokyo Night, Rosé Pine и др.) и плагины через <code>plugin.ini</code>.</p>
+    <p>Смотреть тем, кто хочет заменить панель задач Windows 11 на Dock и верхнюю панель и готов опираться на README. Портативный exe около 1 МБ, отсутствие инжекта в Explorer, восстановление панели задач, несколько мониторов, материалы, пресеты, цветовые схемы и <code>plugin.ini</code> — формулировки README, этот выпуск оболочку не ставил. В снимке язык Rust, лицензия MIT, 302 звезды, push 25.12.2026, 10:55 МСК. Репозиторий не архивный. Локально Dock, верхняя панель, мониторы и плагины не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, ~11:00 МСК, про консоль домашнего шлюза на OpenWrt, нативный анализатор диска, нативный рантайм macOS и кастомную оболочку Windows 11. homelab-os — Go, в API NOASSERTION (в LICENSE — MIT + NO CLAUDE License, MITNC-1.0), 610 звёзд, push 24.12.2026, 09:25 МСК: self-hosted консоль для OpenWrt — один бинарник на Go и веб-интерфейс без внешней БД и облачных аккаунтов; реальный трафик по портам и устройствам, топология и карта сети; управление устройствами через nftables (пауза, лимиты скорости, расписания, дневные квоты); прокси-группы Mihomo и замеры узлов; диски, Samba, Docker; безопасные правки сети с бэкапом, автооткатом через отдельный guard-процесс и аварийной страницей :4443; опциональный stateless MCP-эндпоинт <code>/mcp</code> и Agent Skills; автор оговаривает, что проект проверен на его домашнем наборе железа и на другом роутере может требовать адаптации; сайт homelab-os.yizhe.me. leech — в API CSS (основная программа на Blood с GPU-рендерингом Metal на macOS, Vulkan на Linux, Direct3D 12 на Windows), MIT, 319 звёзд, push 24.12.2026, 20:34 МСК: нативный визуальный анализатор диска помогает находить тяжёлые файлы, проверять git worktrees и чистить кэши сборок; есть интерактивная веб-карта диска; установка через Homebrew на Apple Silicon (macOS 15+, ad-hoc подпись без нотаризации Apple), через Nix flake на Linux (x86-64-v3, Vulkan) и как неподписанный preview zip на Windows 10/11 (x86-64-v3); сайт leech-mac.vercel.app. native-kit — в API Rust (ядро на Blood + Objective-C), MIT, 304 звезды, push 25.12.2026, 05:27 МСК: компактный нативный рантайм для macOS 14+ (Apple Silicon) как замена Chromium (216 МБ) и FFmpeg (86 МБ) внутри десктоп-приложений и агентских обвязок; фоновые вкладки в нативном WebKit без перехвата фокуса и движения курсора; аппаратная обработка медиа на Apple Silicon (AVFoundation/VideoToolbox); 24 нативных инструмента, CLI + MCP занимают 444 КБ, автономный SDK — 2,2 МБ. deskglaze — Rust, MIT, 302 звезды, push 25.12.2026, 10:55 МСК: кастомная оболочка рабочего стола для Windows 11 на Rust и чистом Win32 — Dock и верхняя панель вместо системной панели задач; один портативный exe около 1 МБ без установки; не инжектится в Explorer, не завершает его и не правит shell-реестр, при выходе или сбое автоматически восстанавливает системную панель задач; несколько мониторов (x64 и ARM64), 4 материала, 15 пресетов, 12 цветовых схем (Nord, Catppuccin, Dracula, Gruvbox, Tokyo Night, Rosé Pine и др.), плагины через <code>plugin.ini</code>; описание в API пустое, суть взята из README. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 25.12.2026, ~11:18 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 25.12.2026, ~11:18 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
