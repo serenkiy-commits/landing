@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>magic-scraper, ombrine, OpenFactory и export2: вечерний выпуск 25 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор Abomination81/magic-scraper, ombrine/ombrine, AgentlyLabs/OpenFactory и wrong-nebula/export2. Звёзды, лицензии и дата push сняты с GitHub 25 декабря 2026, ~21:24 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-25-evening-magic-scraper-ombrine-openfactory-export2/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-25-evening-magic-scraper-ombrine-openfactory-export2/">
+  <meta property="og:title" content="magic-scraper, ombrine, OpenFactory и export2: вечерний выпуск 25 декабря 2026, ~21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 25 декабря 2026, вечерний выпуск, ~21:00 МСК: локальный Python-парсер magic-scraper для терминала и AI-ассистента, десктопный браузер ombrine на Go без Blink, WebKit, Gecko и Ladybird, открытый стандарт OpenFactory для AI-фабрик и конвертер export2 для творческих файлов на Rust, WASM и Tauri v2",
+        "datePublished": "2026-12-25",
+        "dateModified": "2026-12-25",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-25-evening-magic-scraper-ombrine-openfactory-export2/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Abomination81/magic-scraper, ombrine/ombrine, AgentlyLabs/OpenFactory и wrong-nebula/export2. Данные GitHub API на 25.12.2026, ~21:24 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 25.12.2026, ~21:24 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "25 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-25-evening-magic-scraper-ombrine-openfactory-export2/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">25 декабря 2026, вечер · ~21:00 МСК · Сергей Снежко · данные GitHub API на 25.12.2026, ~21:24 МСК</p>
+    <h1>GitHub Radar — 25 декабря 2026, вечерний выпуск, ~21:00 МСК: локальный Python-парсер magic-scraper для терминала и AI-ассистента, десктопный браузер ombrine на Go без Blink, WebKit, Gecko и Ladybird, открытый стандарт OpenFactory для AI-фабрик и конвертер export2 для творческих файлов на Rust, WASM и Tauri v2</h1>
+    <p>Вечерний выпуск, слот ~21:00 МСК, — четыре репозитория. <a href="https://github.com/Abomination81/magic-scraper">Abomination81/magic-scraper</a> — локальный Python-парсер для терминала или AI-ассистента: JSON и CSV из сайтов, API и документов. <a href="https://github.com/ombrine/ombrine">ombrine/ombrine</a> — десктопный браузер, написанный с нуля на Go. <a href="https://github.com/AgentlyLabs/OpenFactory">AgentlyLabs/OpenFactory</a> — открытый стандарт AI-фабрик: шесть строительных блоков для работы агентов под решением человека. <a href="https://github.com/wrong-nebula/export2">wrong-nebula/export2</a> — детерминированная конвертация и пайплайны творческих файлов: CLI на Rust, WASM и десктоп на Tauri v2. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Python 3.11+, локальный запуск в терминале или подключение к AI-ассистенту по MCP (Model Context Protocol), разбор веб-страниц, API и документов в JSON и CSV, трассировка источника каждого поля (open_graph, microdata, visible и др.), проверка пропусков (например, отсутствующих цен в каталоге), возобновление прерванного сбора и офлайн-демо без браузера и API-ключей взяты из README magic-scraper. Десктопный браузер с нуля на Go без Blink, WebKit, Gecko и Ladybird, собственные движки HTML, CSS, JavaScript, SVG, шрифтов, декодеров изображений, PDF, медиа, WebRTC и WebAssembly на memory-safe Go без C-библиотек и с собственным TLS-стеком Go, встроенный блокировщик рекламы и трекеров, DNS over HTTPS, HTTPS-Only, отсутствие телеметрии, управление JS по сайтам одной кнопкой, контейнеры, менеджер паролей с passkeys, встроенный PDF-просмотрщик с заполнением форм, терминальный режим и флаг <code>-dump</code> (выгрузка страницы в текст, JSON или Markdown) взяты из README ombrine. Открытый стандарт «AI-фабрик» без внешних зависимостей (0 dependencies) в виде обычных файлов в репозитории, шесть строительных блоков для работы агентов под контролем человека — роли, движение задач, проверяемые гейты (checks that can fail) и границы автономности, разворот в проекте одним сообщением и работа с любыми моделями и coding-агентами (Claude Code, Codex и др.) взяты из README OpenFactory. Pure-Rust CLI, WebAssembly-движок и десктопное приложение на Tauri v2 с готовыми сборками для macOS, Linux и Windows, конвертация и структурные правки файлов за один шаг, 157 форматов в CLI и 164 в Desktop Studio (изображения/RAW, PDF/офис, таблицы, SVG/вектор, видео/аудио, субтитры, 3D, шрифты, GIS/геоданные, биоинформатика) и цепочки правок (удаление скрытых слоёв, перекраска, очистка <code>.env</code> от секретов, аппаратное перекодирование видео, YAML-рецепты на папку) взяты из README export2. Этот выпуск их не проверял. Данные GitHub API на 25.12.2026, ~21:24 МСК.</p>
+
+    <h2>Снимок на 25 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 25.12.2026, ~21:24 МСК. В колонке push — дата из этого снимка. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 25.12.2026, ~21:24 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/Abomination81/magic-scraper">Abomination81/magic-scraper</a></td>
+          <td>Локальный Python-парсер для терминала или AI-ассистента: JSON и CSV из сайтов, API и документов</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>425</td>
+          <td>25.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/ombrine/ombrine">ombrine/ombrine</a></td>
+          <td>Десктопный браузер на Go без Blink, WebKit, Gecko и Ladybird</td>
+          <td>Go</td>
+          <td>Apache-2.0</td>
+          <td>114</td>
+          <td>25.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/AgentlyLabs/OpenFactory">AgentlyLabs/OpenFactory</a></td>
+          <td>Открытый стандарт AI-фабрик: шесть блоков для работы агентов под решением человека</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>109</td>
+          <td>25.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/wrong-nebula/export2">wrong-nebula/export2</a></td>
+          <td>Конвертер творческих файлов: CLI на Rust, WASM и десктоп на Tauri v2</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>90</td>
+          <td>25.12.2026</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 25.12.2026, ~21:24 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: magic-scraper — MIT; ombrine — Apache-2.0; OpenFactory — MIT; export2 — MIT. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. Apache-2.0 — разрешительная лицензия: сохраняют уведомления, изменённые файлы помечают, в тексте есть явное предоставление патентных прав. Права на использование кода из одного поля API не следуют. Перед использованием кода стоит проверить права. Поле <code>language</code>: magic-scraper — Python; ombrine — Go; OpenFactory — JavaScript; export2 — Rust. README magic-scraper описывает локальный Python-парсер; в таблице стоит Python из API. README ombrine описывает десктопный браузер на Go; в таблице стоит Go из API. README OpenFactory описывает открытый стандарт в виде обычных файлов в репозитории; в таблице стоит JavaScript из API. README export2 описывает pure-Rust CLI, WebAssembly-движок и десктоп на Tauri v2; в таблице стоит Rust из API. Поле <code>description</code> у export2 в API говорит о 90 форматах: README указывает 157 форматов в CLI и 164 в Desktop Studio. Поле push в этом снимке: magic-scraper — 2026-12-24T22:26:21Z (25.12.2026, 01:26 МСК); ombrine — 2026-12-25T13:02:59Z (25.12.2026, 16:02 МСК); OpenFactory — 2026-12-25T17:31:12Z (25.12.2026, 20:31 МСК); export2 — 2026-12-25T12:27:46Z (25.12.2026, 15:27 МСК). В колонке «Последний push» стоит календарная дата по МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>magic-scraper: локальный Python-парсер для терминала и AI-ассистента</h2>
+    <p><a href="https://github.com/Abomination81/magic-scraper">Abomination81/magic-scraper</a> — локальный Python-парсер. Описание API: A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections. README пишет: нужен Python 3.11+. Парсер запускается локально в терминале или подключается к AI-ассистенту по MCP (Model Context Protocol). Он разбирает веб-страницы, API и документы в JSON и CSV, трассирует источник каждого поля (open_graph, microdata, visible и др.), проверяет пропуски (например, отсутствующие цены в каталоге) и умеет возобновлять прерванный сбор. Есть офлайн-демо без браузера и API-ключей.</p>
+    <p>Смотреть тем, кто снимает поля с сайтов, API и документов в JSON или CSV и готов опираться на README, а не на запуск этого выпуска. Python 3.11+, терминал, MCP, трассировка open_graph, microdata и visible, проверка пропусков, возобновление сбора и офлайн-демо — формулировки README и описания, этот выпуск парсер не ставил. В снимке язык Python, лицензия MIT, 425 звёзд, push 25.12.2026, 01:26 МСК. Репозиторий не архивный. Локально терминал, MCP, трассировка полей и офлайн-демо не запускались.</p>
+
+    <h2>ombrine: десктопный браузер на Go</h2>
+    <p><a href="https://github.com/ombrine/ombrine">ombrine/ombrine</a> — десктопный браузер. Описание API: The Ombrine web browser. README пишет: браузер написан с нуля на Go — без Blink, WebKit, Gecko и Ladybird. Собственные движки HTML, CSS, JavaScript, SVG, шрифтов, декодеров изображений, PDF, медиа, WebRTC и WebAssembly собраны на memory-safe Go без C-библиотек и с собственным TLS-стеком Go. Есть встроенный блокировщик рекламы и трекеров, DNS over HTTPS, HTTPS-Only, без телеметрии. JS по сайтам включается одной кнопкой. Есть контейнеры, менеджер паролей с passkeys, встроенный PDF-просмотрщик с заполнением форм, терминальный режим и флаг <code>-dump</code> (выгрузка страницы в текст, JSON или Markdown).</p>
+    <p>Смотреть тем, кто читает браузер со своим движком на Go и готов опираться на README. Отсутствие Blink, WebKit, Gecko и Ladybird, собственные движки, TLS-стек Go, блокировщик, DNS over HTTPS, HTTPS-Only, контейнеры, passkeys, PDF-формы, терминальный режим и <code>-dump</code> — формулировки README и описания, этот выпуск браузер не ставил. В снимке язык Go, лицензия Apache-2.0, 114 звёзд, push 25.12.2026, 16:02 МСК. Репозиторий не архивный. Локально движки, блокировщик, контейнеры и <code>-dump</code> не запускались.</p>
+
+    <h2>OpenFactory: открытый стандарт AI-фабрик</h2>
+    <p><a href="https://github.com/AgentlyLabs/OpenFactory">AgentlyLabs/OpenFactory</a> — открытый стандарт AI-фабрик. Описание API: The open standard for AI factories: six building blocks for work that agents do and people decide on. Starts with software: sets up your software factory, tests it and shows how it runs. README пишет: стандарт без внешних зависимостей (0 dependencies) лежит обычными файлами в репозитории. Он задаёт шесть строительных блоков для работы агентов под контролем человека — роли, движение задач, проверяемые гейты (checks that can fail) и границы автономности. Разворачивается в проекте одним сообщением и работает с любыми моделями и coding-агентами (Claude Code, Codex и др.).</p>
+    <p>Смотреть тем, кто ставит агентов на работу в репозитории и оставляет решение человеку. 0 dependencies, обычные файлы, роли, движение задач, проверяемые гейты, границы автономности, разворот одним сообщением, Claude Code и Codex — формулировки README и описания, этот выпуск стандарт не ставил. В снимке язык JavaScript, лицензия MIT, 109 звёзд, push 25.12.2026, 20:31 МСК. Репозиторий не архивный. Локально разворот в проекте, гейты и работа с coding-агентами не запускались.</p>
+
+    <h2>export2: конвертер творческих файлов на Rust, WASM и Tauri v2</h2>
+    <p><a href="https://github.com/wrong-nebula/export2">wrong-nebula/export2</a> — конвертер и пайплайны творческих файлов. Описание API: IFTTT for creative files: deterministic conversion &amp; pipelines across 90 formats (Rust CLI, WASM, Tauri v2). README пишет: это pure-Rust CLI, WebAssembly-движок и десктопное приложение на Tauri v2 с готовыми сборками для macOS, Linux и Windows. Конвертация и структурные правки файлов идут за один шаг. В README указано 157 форматов в CLI и 164 в Desktop Studio: изображения/RAW, PDF/офис, таблицы, SVG/вектор, видео/аудио, субтитры, 3D, шрифты, GIS/геоданные, биоинформатика. Поддерживаются цепочки правок: удаление скрытых слоёв, перекраска, очистка <code>.env</code> от секретов, аппаратное перекодирование видео, YAML-рецепты на папку.</p>
+    <p>Смотреть тем, кто гоняет творческие файлы через CLI, WASM или десктоп и готов сверить число форматов в API и в README. Pure-Rust CLI, WASM, Tauri v2, сборки для macOS, Linux и Windows, 157 форматов в CLI, 164 в Desktop Studio и цепочки правок — формулировки README, этот выпуск конвертер не ставил. Описание API говорит о 90 форматах. В снимке язык Rust, лицензия MIT, 90 звёзд, push 25.12.2026, 15:27 МСК. Репозиторий не архивный. Локально CLI, WASM, Desktop Studio и YAML-рецепты не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, ~21:00 МСК, про локальный Python-парсер, десктопный браузер на Go, открытый стандарт AI-фабрик и конвертер творческих файлов. magic-scraper — Python, MIT, 425 звёзд, push 25.12.2026, 01:26 МСК: локальный парсер для терминала или AI-ассистента; нужен Python 3.11+; запуск в терминале или подключение по MCP (Model Context Protocol); веб-страницы, API и документы в JSON и CSV; трассировка источника каждого поля (open_graph, microdata, visible и др.); проверка пропусков (например, отсутствующих цен в каталоге); возобновление прерванного сбора; офлайн-демо без браузера и API-ключей. ombrine — Go, Apache-2.0, 114 звёзд, push 25.12.2026, 16:02 МСК: десктопный браузер с нуля на Go без Blink, WebKit, Gecko и Ladybird; собственные движки HTML, CSS, JavaScript, SVG, шрифтов, декодеров изображений, PDF, медиа, WebRTC и WebAssembly на memory-safe Go без C-библиотек и с собственным TLS-стеком Go; встроенный блокировщик рекламы и трекеров, DNS over HTTPS, HTTPS-Only, без телеметрии; управление JS по сайтам одной кнопкой, контейнеры, менеджер паролей с passkeys, встроенный PDF-просмотрщик с заполнением форм, терминальный режим и флаг <code>-dump</code> (выгрузка страницы в текст, JSON или Markdown). OpenFactory — JavaScript, MIT, 109 звёзд, push 25.12.2026, 20:31 МСК: открытый стандарт «AI-фабрик» без внешних зависимостей (0 dependencies) в виде обычных файлов в репозитории; шесть строительных блоков для работы агентов под контролем человека — роли, движение задач, проверяемые гейты (checks that can fail) и границы автономности; разворот в проекте одним сообщением; работа с любыми моделями и coding-агентами (Claude Code, Codex и др.). export2 — Rust, MIT, 90 звёзд, push 25.12.2026, 15:27 МСК: pure-Rust CLI, WebAssembly-движок и десктопное приложение на Tauri v2 с готовыми сборками для macOS, Linux и Windows; конвертация и структурные правки файлов за один шаг; в описании API — 90 форматов, в README — 157 форматов в CLI и 164 в Desktop Studio (изображения/RAW, PDF/офис, таблицы, SVG/вектор, видео/аудио, субтитры, 3D, шрифты, GIS/геоданные, биоинформатика); цепочки правок (удаление скрытых слоёв, перекраска, очистка <code>.env</code> от секретов, аппаратное перекодирование видео, YAML-рецепты на папку). На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 25.12.2026, ~21:24 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 25.12.2026, ~21:24 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
