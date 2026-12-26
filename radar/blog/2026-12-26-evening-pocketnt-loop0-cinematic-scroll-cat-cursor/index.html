@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>PocketNT, loop0, cinematic-scroll и cat-cursor: вечерний выпуск 26 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор everettjf/PocketNT, Het-Bhavsar/loop0, Motionsites-AI/cinematic-scroll и brocketdesign/cat-cursor. Звёзды, лицензии и дата push сняты с GitHub 26 декабря 2026, ~21:25 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-26-evening-pocketnt-loop0-cinematic-scroll-cat-cursor/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-26-evening-pocketnt-loop0-cinematic-scroll-cat-cursor/">
+  <meta property="og:title" content="PocketNT, loop0, cinematic-scroll и cat-cursor: вечерний выпуск 26 декабря 2026, ~21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 26 декабря 2026, вечерний выпуск, ~21:00 МСК: пользовательское NT-ядро PocketNT для запуска программ Windows on ARM64 на Android без виртуальной машины, трансляции и JIT, открытый браслет loop0 без экрана с пульсом, ЭКГ, движением и температурой кожи и сырыми данными, бесплатный skill cinematic-scroll для Claude Code, Codex и Cursor, который собирает сайты с кинематографичной скролл-анимацией, и утилита cat-cursor, которая заменяет указатель мыши на анимированного кота, лису или кролика",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-26-evening-pocketnt-loop0-cinematic-scroll-cat-cursor/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор everettjf/PocketNT, Het-Bhavsar/loop0, Motionsites-AI/cinematic-scroll и brocketdesign/cat-cursor. Данные GitHub API на 26.12.2026, ~21:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 26.12.2026, ~21:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "26 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-26-evening-pocketnt-loop0-cinematic-scroll-cat-cursor/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">26 декабря 2026, вечер · ~21:00 МСК · Сергей Снежко · данные GitHub API на 26.12.2026, ~21:25 МСК</p>
+    <h1>GitHub Radar — 26 декабря 2026, вечерний выпуск, ~21:00 МСК: пользовательское NT-ядро PocketNT для запуска программ Windows on ARM64 на Android без виртуальной машины, трансляции и JIT, открытый браслет loop0 без экрана с пульсом, ЭКГ, движением и температурой кожи и сырыми данными, бесплатный skill cinematic-scroll для Claude Code, Codex и Cursor, который собирает сайты с кинематографичной скролл-анимацией, и утилита cat-cursor, которая заменяет указатель мыши на анимированного кота, лису или кролика</h1>
+    <p>Вечерний выпуск, слот ~21:00 МСК, — четыре репозитория. <a href="https://github.com/everettjf/PocketNT">everettjf/PocketNT</a> — пользовательское NT-ядро, которое запускает немодифицированные программы Windows on ARM64 на Android без виртуальной машины, трансляции инструкций и JIT. <a href="https://github.com/Het-Bhavsar/loop0">Het-Bhavsar/loop0</a> — открытый браслет LOOPØ без экрана: пульс, ЭКГ, движение и температура кожи, с доступом к сырым данным. <a href="https://github.com/Motionsites-AI/cinematic-scroll">Motionsites-AI/cinematic-scroll</a> — бесплатный skill для Claude Code, Codex, Cursor и других AI-агентов разработки, который собирает сайты с кинематографичной скролл-анимацией. <a href="https://github.com/brocketdesign/cat-cursor">brocketdesign/cat-cursor</a> — десктопная утилита, которая заменяет указатель мыши на анимированного кота, лису или кролика. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Пользовательское NT-ядро, загрузка немодифицированных программ Windows on ARM64 и DLL Microsoft в обычные процессы Android, обработка системных вызовов напрямую на CPU смартфона без виртуальной машины, трансляции инструкций и JIT, версия 0.1.0, тест на Pixel 10 Pro с Windows 11 Pro 26H2 (build 26300.10251), рабочий стол, Проводник, своё меню «Пуск», панель задач, Direct3D 11 через Vulkan, .NET 10 и .NET Framework 4.8, PowerShell 5/7, Electron, MSI-установщики, Edge, Firefox, VS Code, LibreOffice, Paint.NET, VLC, 7-Zip, Notepad++, Git, Node.js, Python, только ARM64 (x86/x64 не цель проекта) и отсутствие поддержки Store/packaged apps, печати, AAC-звука, брандмауэра и планировщика задач взяты из README PocketNT. Открытый браслет без экрана LOOPØ для доступа к сырым данным без аккаунта, облака и подписки, схемы плат (основная 8-слойная 18.4×27.7 мм, сенсорная 4-слойная rigid-flex, катушка беспроводной зарядки 13.56 МГц), корпус 37.6×24.8×10.4 мм, прошивка, мобильное приложение, документированный формат передачи по Bluetooth LE, Ambiq Apollo4 Blue Plus, оптика Analog Devices ADPD4100 (3 зелёных, красный и ИК-светодиод, 4 фотодиода), ЭКГ с двумя стальными электродами к коже и боковой площадкой под палец, датчик движения TDK ICM-45686 (100 замеров/с), термометр кожи ams AS6221, 8 МБ NOR + 512 МБ NAND (по расчёту около 23 дней сырых сигналов), батарея 120 мА·ч (по расчёту 8–12 дней) и пометка, что это исследовательский проект, не медицинское изделие, взяты из README loop0. Бесплатный skill для Claude Code, Codex, Cursor и других AI-агентов разработки, сайты с кинематографичной скролл-анимацией (прокрутка вперёд и назад управляет сценами) и 10 готовых скролл-дизайнов от MotionSites (включая Emberbun, Ambrel, Coffee Spiral, Stone Mill Matcha, Knitwear, Stride) вместе с полными промптами сборки взяты из README cinematic-scroll. Десктопная утилита для macOS 14+ (Apple Silicon и Intel) и Windows 10/11, замена указателя мыши на анимированного кота, лису или кролика, который бегает за курсором и играет с игрушками (клубок, заводная мышь, перо, плюшевая рыба) при простое, 12 встроенных персонажей, 6 супергероев на macOS, звуковые эффекты кликов и скролла, редактор собственного стиля (цвета, узоры, эмодзи или своя картинка), 5 языков и добавление своего перевода через текстовый файл взяты из README cat-cursor. Этот выпуск их не проверял. Данные GitHub API на 26.12.2026, ~21:25 МСК.</p>
+
+    <h2>Снимок на 26 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 26.12.2026, ~21:25 МСК. В колонке push — дата из этого снимка. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 26.12.2026, ~21:25 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/everettjf/PocketNT">everettjf/PocketNT</a></td>
+          <td>Пользовательское NT-ядро: программы Windows on ARM64 на Android без виртуальной машины, трансляции и JIT</td>
+          <td>C++</td>
+          <td>GPL-3.0</td>
+          <td>431</td>
+          <td>26.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Het-Bhavsar/loop0">Het-Bhavsar/loop0</a></td>
+          <td>Открытый браслет без экрана: пульс, ЭКГ, движение, температура кожи и сырые данные</td>
+          <td>Dart</td>
+          <td>CERN-OHL-S-2.0</td>
+          <td>341</td>
+          <td>26.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Motionsites-AI/cinematic-scroll">Motionsites-AI/cinematic-scroll</a></td>
+          <td>Бесплатный skill для Claude Code, Codex и Cursor: сайты с кинематографичной скролл-анимацией</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>258</td>
+          <td>25.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/brocketdesign/cat-cursor">brocketdesign/cat-cursor</a></td>
+          <td>Указатель мыши заменяется на анимированного кота, лису или кролика</td>
+          <td>Swift</td>
+          <td>не указана</td>
+          <td>752</td>
+          <td>26.12.2026</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 26.12.2026, ~21:25 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: PocketNT — GPL-3.0; loop0 — CERN-OHL-S-2.0; cinematic-scroll — MIT; у cat-cursor поле лицензии null — в таблице «не указана». GPL-3.0 — копилефт: производную программу распространяют под той же лицензией и с исходным кодом. CERN-OHL-S-2.0 — сильно взаимная лицензия открытого железа: производные схемы и документацию распространяют под той же лицензией. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. У cat-cursor лицензия в API не указана: права на использование кода из снимка не следуют. Права на использование кода из одного поля API не следуют. Перед использованием кода стоит проверить права. Поле <code>language</code>: PocketNT — C++; loop0 — Dart; cinematic-scroll — JavaScript; cat-cursor — Swift. README PocketNT описывает пользовательское NT-ядро на C++; в таблице стоит C++ из API. README loop0 описывает схемы плат, корпус, прошивку и мобильное приложение; в таблице стоит Dart из API — это основной язык репозитория по оценке GitHub. README cinematic-scroll описывает бесплатный skill для Claude Code, Codex, Cursor и других AI-агентов разработки; в таблице стоит JavaScript из API. README cat-cursor описывает десктопную утилиту для macOS 14+ и Windows 10/11; в таблице стоит Swift из API. Поле push в этом снимке: PocketNT — 2026-12-26T16:26:49Z (26.12.2026, 19:26 МСК); loop0 — 2026-12-26T16:29:38Z (26.12.2026, 19:29 МСК); cinematic-scroll — 2026-12-25T05:06:46Z (25.12.2026, 08:06 МСК); cat-cursor — 2026-12-26T07:49:31Z (26.12.2026, 10:49 МСК). В колонке «Последний push» стоит календарная дата по МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>PocketNT: Windows on ARM64 на Android без виртуальной машины</h2>
+    <p><a href="https://github.com/everettjf/PocketNT">everettjf/PocketNT</a> — пользовательское NT-ядро. README пишет: ядро загружает немодифицированные программы Windows on ARM64 и DLL Microsoft в обычные процессы Android и обрабатывает системные вызовы напрямую на CPU смартфона. Виртуальной машины, трансляции инструкций и JIT нет. Версия 0.1.0. Тестировалось на Pixel 10 Pro с Windows 11 Pro 26H2 (build 26300.10251). По README работают рабочий стол, Проводник, своё меню «Пуск», панель задач, Direct3D 11 через Vulkan, .NET 10 и .NET Framework 4.8, PowerShell 5/7, Electron, MSI-установщики, Edge, Firefox, VS Code, LibreOffice, Paint.NET, VLC, 7-Zip, Notepad++, Git, Node.js и Python. Цель проекта — только ARM64; x86/x64 не цель. Пока нет поддержки Store/packaged apps, печати, AAC-звука, брандмауэра и планировщика задач.</p>
+    <p>Смотреть тем, кто хочет запускать программы Windows on ARM64 на Android и готов опираться на README, а не на запуск этого выпуска. Пользовательское NT-ядро, немодифицированные программы Windows on ARM64 и DLL Microsoft в обычных процессах Android, системные вызовы напрямую на CPU смартфона, отсутствие виртуальной машины, трансляции и JIT, версия 0.1.0, Pixel 10 Pro, Windows 11 Pro 26H2 (build 26300.10251), список работающих программ и оболочек, только ARM64 и список ещё не поддержанных функций — формулировки README, этот выпуск ядро не ставил. В снимке язык C++, лицензия GPL-3.0, 431 звезда, push 26.12.2026, 19:26 МСК. Репозиторий не архивный. Локально рабочий стол, Проводник, Direct3D 11 через Vulkan, .NET, PowerShell, браузеры и перечисленные программы не запускались.</p>
+
+    <h2>loop0: открытый браслет без экрана с сырыми данными</h2>
+    <p><a href="https://github.com/Het-Bhavsar/loop0">Het-Bhavsar/loop0</a> — открытый браслет без экрана. README пишет: LOOPØ даёт доступ к сырым данным без аккаунта, облака и подписки. В репозитории схемы плат (основная 8-слойная 18.4×27.7 мм, сенсорная 4-слойная rigid-flex, катушка беспроводной зарядки 13.56 МГц), корпус 37.6×24.8×10.4 мм, прошивка, мобильное приложение и документированный формат передачи по Bluetooth LE. По README внутри Ambiq Apollo4 Blue Plus, оптика Analog Devices ADPD4100 (3 зелёных, красный и ИК-светодиод, 4 фотодиода), ЭКГ с двумя стальными электродами к коже и боковой площадкой под палец, датчик движения TDK ICM-45686 (100 замеров/с), термометр кожи ams AS6221, 8 МБ NOR + 512 МБ NAND (по расчёту около 23 дней сырых сигналов) и батарея 120 мА·ч (по расчёту 8–12 дней). README помечает проект как исследовательский, не медицинское изделие.</p>
+    <p>Смотреть тем, кому нужны сырые сигналы с браслета без экрана и кто готов опираться на README. Отсутствие экрана, сырые данные без аккаунта, облака и подписки, схемы плат, корпус, прошивка, приложение, Bluetooth LE, перечисленные чипы и датчики, расчёт около 23 дней сырых сигналов, расчёт 8–12 дней батареи и пометка «исследовательский проект, не медицинское изделие» — формулировки README, этот выпуск браслет не собирал и не носил. В снимке язык Dart (как основной язык репозитория по оценке GitHub), лицензия CERN-OHL-S-2.0, 341 звезда, push 26.12.2026, 19:29 МСК. Репозиторий не архивный. Локально схемы, прошивка, приложение и передача по Bluetooth LE не запускались.</p>
+
+    <h2>cinematic-scroll: skill для сайтов со скролл-анимацией</h2>
+    <p><a href="https://github.com/Motionsites-AI/cinematic-scroll">Motionsites-AI/cinematic-scroll</a> — бесплатный skill для AI-агентов разработки. README пишет: skill рассчитан на Claude Code, Codex, Cursor и другие AI-агенты. Он собирает сайты с кинематографичной скролл-анимацией: прокрутка вперёд и назад управляет сценами. В комплекте 10 готовых скролл-дизайнов от MotionSites, включая Emberbun, Ambrel, Coffee Spiral, Stone Mill Matcha, Knitwear и Stride, вместе с полными промптами сборки для каждого.</p>
+    <p>Смотреть тем, кто собирает сайты со скролл-сценами через Claude Code, Codex или Cursor и готов опираться на README. Бесплатный skill, Claude Code, Codex, Cursor и другие AI-агенты разработки, прокрутка вперёд и назад, 10 скролл-дизайнов от MotionSites, названные примеры и полные промпты сборки — формулировки README, этот выпуск skill не ставил. В снимке язык JavaScript, лицензия MIT, 258 звёзд, push 25.12.2026, 08:06 МСК. Репозиторий не архивный. Локально skill, 10 дизайнов и промпты сборки не запускались.</p>
+
+    <h2>cat-cursor: анимированный кот вместо указателя мыши</h2>
+    <p><a href="https://github.com/brocketdesign/cat-cursor">brocketdesign/cat-cursor</a> — десктопная утилита. README пишет: она рассчитана на macOS 14+ (Apple Silicon и Intel) и Windows 10/11. Указатель мыши заменяется на анимированного кота, лису или кролика: персонаж бегает за курсором и при простое играет с игрушками — клубком, заводной мышью, пером и плюшевой рыбой. В README 12 встроенных персонажей и 6 супергероев на macOS. Есть звуковые эффекты кликов и скролла, редактор собственного стиля (цвета, узоры, эмодзи или своя картинка), 5 языков и добавление своего перевода через текстовый файл.</p>
+    <p>Смотреть тем, кто хочет заменить указатель на анимированного персонажа на macOS или Windows и готов опираться на README. macOS 14+, Apple Silicon и Intel, Windows 10/11, кот, лиса или кролик, бег за курсором, игрушки при простое, 12 персонажей, 6 супергероев на macOS, звуки кликов и скролла, редактор стиля, 5 языков и свой перевод через текстовый файл — формулировки README, этот выпуск утилиту не ставил. В снимке язык Swift, лицензия не указана (поле API — null), 752 звезды, push 26.12.2026, 10:49 МСК. Репозиторий не архивный. Локально замена указателя, игрушки, редактор стиля и переводы не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, ~21:00 МСК, про пользовательское NT-ядро для Windows on ARM64 на Android, открытый браслет без экрана с сырыми данными, skill для сайтов со скролл-анимацией и утилиту с анимированным курсором. PocketNT — C++, GPL-3.0, 431 звезда, push 26.12.2026, 19:26 МСК: пользовательское NT-ядро загружает немодифицированные программы Windows on ARM64 и DLL Microsoft в обычные процессы Android и обрабатывает системные вызовы напрямую на CPU смартфона без виртуальной машины, трансляции инструкций и JIT; версия 0.1.0; тест на Pixel 10 Pro с Windows 11 Pro 26H2 (build 26300.10251); по README работают рабочий стол, Проводник, своё меню «Пуск», панель задач, Direct3D 11 через Vulkan, .NET 10 и .NET Framework 4.8, PowerShell 5/7, Electron, MSI-установщики, Edge, Firefox, VS Code, LibreOffice, Paint.NET, VLC, 7-Zip, Notepad++, Git, Node.js и Python; только ARM64, x86/x64 не цель; пока нет поддержки Store/packaged apps, печати, AAC-звука, брандмауэра и планировщика задач. loop0 — Dart (по оценке GitHub), CERN-OHL-S-2.0, 341 звезда, push 26.12.2026, 19:29 МСК: открытый браслет LOOPØ без экрана для доступа к сырым данным без аккаунта, облака и подписки; в репозитории схемы плат (основная 8-слойная 18.4×27.7 мм, сенсорная 4-слойная rigid-flex, катушка беспроводной зарядки 13.56 МГц), корпус 37.6×24.8×10.4 мм, прошивка, мобильное приложение и документированный формат передачи по Bluetooth LE; по README внутри Ambiq Apollo4 Blue Plus, оптика Analog Devices ADPD4100, ЭКГ с двумя стальными электродами и боковой площадкой под палец, TDK ICM-45686, ams AS6221, 8 МБ NOR + 512 МБ NAND (по расчёту около 23 дней сырых сигналов) и батарея 120 мА·ч (по расчёту 8–12 дней); исследовательский проект, не медицинское изделие. cinematic-scroll — JavaScript, MIT, 258 звёзд, push 25.12.2026, 08:06 МСК: бесплатный skill для Claude Code, Codex, Cursor и других AI-агентов разработки собирает сайты с кинематографичной скролл-анимацией, где прокрутка вперёд и назад управляет сценами; в комплекте 10 готовых скролл-дизайнов от MotionSites (включая Emberbun, Ambrel, Coffee Spiral, Stone Mill Matcha, Knitwear, Stride) вместе с полными промптами сборки. cat-cursor — Swift, лицензия не указана, 752 звезды, push 26.12.2026, 10:49 МСК: десктопная утилита для macOS 14+ (Apple Silicon и Intel) и Windows 10/11 заменяет указатель мыши на анимированного кота, лису или кролика, который бегает за курсором и при простое играет с игрушками; 12 встроенных персонажей, 6 супергероев на macOS, звуковые эффекты кликов и скролла, редактор собственного стиля, 5 языков и свой перевод через текстовый файл. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 26.12.2026, ~21:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 26.12.2026, ~21:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
