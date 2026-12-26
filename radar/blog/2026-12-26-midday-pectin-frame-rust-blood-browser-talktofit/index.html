@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>pectin, frame-rust, blood-browser и talktofit-3d-exercises: дневной выпуск 26 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор Cosmo/pectin, aliumutidiz/frame-rust, context-dot-dev/blood-browser и cihataykas/talktofit-3d-exercises. Звёзды, лицензии и дата push сняты с GitHub 26 декабря 2026, ~11:25 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-26-midday-pectin-frame-rust-blood-browser-talktofit/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-26-midday-pectin-frame-rust-blood-browser-talktofit/">
+  <meta property="og:title" content="pectin, frame-rust, blood-browser и talktofit-3d-exercises: дневной выпуск 26 декабря 2026, ~11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 26 декабря 2026, дневной выпуск, ~11:00 МСК: экспериментальный проект pectin для запуска macOS на Raspberry Pi 5, Compute Module 5 и Raspberry Pi 500+ без виртуальной машины, лёгкий движок живых обоев frame-rust на Rust для Windows 10/11 и экспериментальной Linux на GNOME 46+ Wayland, headless-браузер blood-browser в одном файле на языке Blood без Chromium с MCP-сервером для AI-агентов и открытая библиотека 680 3D-упражнений talktofit-3d-exercises с плеерами для веба, iPhone и Android",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-26-midday-pectin-frame-rust-blood-browser-talktofit/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Cosmo/pectin, aliumutidiz/frame-rust, context-dot-dev/blood-browser и cihataykas/talktofit-3d-exercises. Данные GitHub API на 26.12.2026, ~11:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 26.12.2026, ~11:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "26 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-26-midday-pectin-frame-rust-blood-browser-talktofit/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">26 декабря 2026, день · ~11:00 МСК · Сергей Снежко · данные GitHub API на 26.12.2026, ~11:25 МСК</p>
+    <h1>GitHub Radar — 26 декабря 2026, дневной выпуск, ~11:00 МСК: экспериментальный проект pectin для запуска macOS на Raspberry Pi 5, Compute Module 5 и Raspberry Pi 500+ без виртуальной машины, лёгкий движок живых обоев frame-rust на Rust для Windows 10/11 и экспериментальной Linux на GNOME 46+ Wayland, headless-браузер blood-browser в одном файле на языке Blood без Chromium с MCP-сервером для AI-агентов и открытая библиотека 680 3D-упражнений talktofit-3d-exercises с плеерами для веба, iPhone и Android</h1>
+    <p>Дневной выпуск, слот ~11:00 МСК, — четыре репозитория. <a href="https://github.com/Cosmo/pectin">Cosmo/pectin</a> — экспериментальный проект для запуска macOS напрямую на Raspberry Pi 5, Compute Module 5 и Raspberry Pi 500+ без виртуальной машины. <a href="https://github.com/aliumutidiz/frame-rust">aliumutidiz/frame-rust</a> — лёгкий движок живых обоев на Rust для Windows 10/11 с экспериментальной поддержкой Linux. <a href="https://github.com/context-dot-dev/blood-browser">context-dot-dev/blood-browser</a> — headless-браузер в одном файле, написанный с нуля на языке Blood без Chromium, со встроенным MCP-сервером для AI-агентов. <a href="https://github.com/cihataykas/talktofit-3d-exercises">cihataykas/talktofit-3d-exercises</a> — открытая библиотека из 680 упражнений в 3D на мужской и женской анатомических моделях с плеерами для веба, iPhone и Android. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Запуск macOS на Raspberry Pi 5, Compute Module 5 и Raspberry Pi 500+ без виртуальной машины, установка на отдельный накопитель и откат простым отключением диска, аппаратно ускоренная графика Metal, работа двух дисплеев с 4K 60 Гц и 1440p 144 Гц, ultrawide 120 Гц и горячим подключением, Wi-Fi, Bluetooth, USB на драйвере Apple, 40-пиновый GPIO со входами/выходами/прерываниями, камера Camera Module 2 (IMX219) на CAM0 и работающие UART0/I²C1/SPI0 взяты из README pectin; тесты в README относятся к macOS 27.2.1 (26B131). Лёгкий движок живых обоев на Rust для Windows 10/11, включая 24H2, экспериментальная поддержка Linux на GNOME 46+ поверх Wayland, сцены Wallpaper Engine, модели Live2D (Cubism 3/4/5), видео, веб-страницы и приложения поверх рабочего стола за иконками и акцент на низкое потребление RAM и GPU с DirectX 12, wgpu и WebView2 взяты из README frame-rust. Headless-браузер в одном файле около 26 МБ, написанный с нуля на языке Blood без Chromium внутри, выполнение JavaScript, выгрузка HTML, Markdown, текста, ссылок, скриншотов и PDF, совместимость со скриптами Playwright, Puppeteer, Selenium и CDP, встроенный MCP-сервер для AI-агентов (Claude Code, Codex, Cursor), работа на Linux x64/Arm64, macOS на Apple Silicon и Windows x64 с AVX2, установка через скрипт или <code>npx -y @context-dot-dev/blood-browser</code> взяты из README blood-browser. Открытая библиотека 680 упражнений в 3D на мужской и женской анатомических моделях с плеерами для веба (Three.js), iPhone и Android, хранение каждого упражнения как компактного файла движения около 160 КБ, написанного кодом без motion capture, вращение модели, замедление анимации, подсветка отдельных мышц и переключение между правильной техникой и типичными ошибками, требования к локальному запуску (Node.js 22+ и данные около 300 МБ) взяты из README talktofit-3d-exercises. Этот выпуск их не проверял. Данные GitHub API на 26.12.2026, ~11:25 МСК.</p>
+
+    <h2>Снимок на 26 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 26.12.2026, ~11:25 МСК. В колонке push — дата из этого снимка. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 26.12.2026, ~11:25 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/Cosmo/pectin">Cosmo/pectin</a></td>
+          <td>macOS напрямую на Raspberry Pi 5, Compute Module 5 и Raspberry Pi 500+ без виртуальной машины</td>
+          <td>C</td>
+          <td>MIT</td>
+          <td>2152</td>
+          <td>26.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/aliumutidiz/frame-rust">aliumutidiz/frame-rust</a></td>
+          <td>Лёгкий движок живых обоев на Rust для Windows 10/11 и экспериментального Linux на GNOME 46+ Wayland</td>
+          <td>Rust</td>
+          <td>GPL-3.0</td>
+          <td>2018</td>
+          <td>25.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/context-dot-dev/blood-browser">context-dot-dev/blood-browser</a></td>
+          <td>Headless-браузер в одном файле на языке Blood без Chromium с MCP-сервером для AI-агентов</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>816</td>
+          <td>26.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/cihataykas/talktofit-3d-exercises">cihataykas/talktofit-3d-exercises</a></td>
+          <td>Открытая библиотека 680 3D-упражнений на мужской и женской моделях с плеерами для веба, iPhone и Android</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>822</td>
+          <td>24.12.2026</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 26.12.2026, ~11:25 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: pectin — MIT; frame-rust — GPL-3.0; blood-browser — MIT; talktofit-3d-exercises — MIT. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. GPL-3.0 — копилефт: производную программу распространяют под той же лицензией и с исходным кодом. Права на использование кода из одного поля API не следуют. Перед использованием кода стоит проверить права. Поле <code>language</code>: pectin — C; frame-rust — Rust; blood-browser — JavaScript; talktofit-3d-exercises — Python. README pectin описывает экспериментальный проект для запуска macOS на Raspberry Pi 5, Compute Module 5 и Raspberry Pi 500+; в таблице стоит C из API. README frame-rust описывает лёгкий движок живых обоев на Rust; в таблице стоит Rust из API. README blood-browser описывает headless-браузер, написанный с нуля на языке Blood; в поле language из API стоит JavaScript — это основной язык репозитория по оценке GitHub, в таблице он сохранён. README talktofit-3d-exercises описывает библиотеку движений с плеерами для веба, iPhone и Android; в таблице стоит Python из API. Поле push в этом снимке: pectin — 2026-12-26T03:57:50Z (26.12.2026, 06:57 МСК); frame-rust — 2026-12-25T15:52:36Z (25.12.2026, 18:52 МСК); blood-browser — 2026-12-26T08:24:23Z (26.12.2026, 11:24 МСК); talktofit-3d-exercises — 2026-12-24T10:00:00Z (24.12.2026, 13:00 МСК). В колонке «Последний push» стоит календарная дата по МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>pectin: macOS на Raspberry Pi 5 без виртуальной машины</h2>
+    <p><a href="https://github.com/Cosmo/pectin">Cosmo/pectin</a> — экспериментальный проект для запуска macOS на одноплатных компьютерах Raspberry Pi. README пишет: macOS ставится напрямую на Raspberry Pi 5, Compute Module 5 и Raspberry Pi 500+, без виртуальной машины. Система ставится на отдельный накопитель, откат — просто отключить этот диск. В README заявлены аппаратно ускоренная графика Metal, работа двух дисплеев (включая 4K 60 Гц и 1440p 144 Гц, ultrawide 120 Гц и горячее подключение), Wi-Fi, Bluetooth, USB на драйвере Apple, 40-пиновый GPIO со входами, выходами и прерываниями, камера Camera Module 2 (IMX219) на разъёме CAM0, работающие UART0, I²C1 и SPI0. Тесты в README относятся к macOS 27.2.1 (26B131).</p>
+    <p>Смотреть тем, кто хочет macOS на Raspberry Pi 5, Compute Module 5 или Raspberry Pi 500+ отдельным диском и готов опираться на README, а не на запуск этого выпуска. Отдельный накопитель, откат отключением диска, Metal, два дисплея с 4K 60 Гц и 1440p 144 Гц, ultrawide 120 Гц и горячим подключением, Wi-Fi, Bluetooth, USB на драйвере Apple, 40-пиновый GPIO, Camera Module 2 (IMX219) на CAM0, UART0/I²C1/SPI0 и тесты на macOS 27.2.1 (26B131) — формулировки README, этот выпуск систему не ставил. В снимке язык C, лицензия MIT, 2152 звезды, push 26.12.2026, 06:57 МСК. Репозиторий не архивный. Локально запуск на Raspberry Pi 5, Compute Module 5 и Raspberry Pi 500+, Metal, работа дисплеев, Wi-Fi, Bluetooth, USB, GPIO, камера и шины не проверялись.</p>
+
+    <h2>frame-rust: живые обои на Rust для Windows 10/11 и Linux</h2>
+    <p><a href="https://github.com/aliumutidiz/frame-rust">aliumutidiz/frame-rust</a> — лёгкий движок живых обоев. README пишет: движок написан на Rust и рассчитан на Windows 10 и Windows 11, включая 24H2. Есть экспериментальная поддержка Linux на GNOME 46 и новее поверх Wayland. Поддерживаются сцены Wallpaper Engine, модели Live2D на Cubism 3, 4 и 5, видео, веб-страницы и обычные приложения поверх рабочего стола, за иконками. В README подчёркнут акцент на низкое потребление оперативной памяти и GPU: рендеринг на Windows идёт через DirectX 12 и WebView2, на Linux — через wgpu.</p>
+    <p>Смотреть тем, кто хочет живые обои на Windows 10 или 11 либо проверить ранний Linux-вариант и готов опираться на README. Rust, Windows 10/11 с 24H2, экспериментальный Linux на GNOME 46+ поверх Wayland, сцены Wallpaper Engine, Live2D на Cubism 3/4/5, видео, веб-страницы и приложения за иконками, акцент на RAM и GPU, DirectX 12, wgpu и WebView2 — формулировки README, этот выпуск движок не ставил. В снимке язык Rust, лицензия GPL-3.0, 2018 звёзд, push 25.12.2026, 18:52 МСК. Репозиторий не архивный. Локально сцены Wallpaper Engine, Live2D, видео, веб-страницы и приложения за иконками не запускались.</p>
+
+    <h2>blood-browser: headless-браузер в одном файле без Chromium</h2>
+    <p><a href="https://github.com/context-dot-dev/blood-browser">context-dot-dev/blood-browser</a> — headless-браузер в одном файле. README пишет: бинарник занимает около 26 МБ и написан с нуля на языке Blood, без Chromium внутри. Браузер выполняет JavaScript и умеет выгружать HTML, Markdown, текст, ссылки, скриншоты и PDF. Он совместим со скриптами Playwright, Puppeteer, Selenium и CDP. В комплекте идёт встроенный MCP-сервер для AI-агентов, в README названы Claude Code, Codex и Cursor. Работает на Linux (x64 и Arm64), macOS на Apple Silicon и Windows x64 с AVX2. Устанавливается скриптом установки или одной командой <code>npx -y @context-dot-dev/blood-browser</code>.</p>
+    <p>Смотреть тем, кто ищет headless-браузер одним файлом без Chromium и готов опираться на README. Около 26 МБ, язык Blood без Chromium, выполнение JavaScript, выгрузка HTML, Markdown, текста, ссылок, скриншотов и PDF, совместимость со скриптами Playwright, Puppeteer, Selenium и CDP, встроенный MCP-сервер для Claude Code, Codex и Cursor, Linux x64/Arm64, macOS на Apple Silicon, Windows x64 с AVX2, установка через скрипт или <code>npx -y @context-dot-dev/blood-browser</code> — формулировки README, этот выпуск браузер не ставил. В снимке язык JavaScript (как основной язык репозитория по оценке GitHub), лицензия MIT, 816 звёзд, push 26.12.2026, 11:24 МСК. Репозиторий не архивный. Локально выполнение JavaScript, выгрузки, скрипты Playwright/Puppeteer/Selenium/CDP и MCP-сервер не запускались.</p>
+
+    <h2>talktofit-3d-exercises: 680 упражнений в 3D на веб, iPhone и Android</h2>
+    <p><a href="https://github.com/cihataykas/talktofit-3d-exercises">cihataykas/talktofit-3d-exercises</a> — открытая библиотека движений. README пишет: это 680 упражнений в 3D на мужской и женской анатомических моделях с плеерами для веба (Three.js), iPhone и Android. Вместо видеофайлов каждое упражнение хранится как компактный файл движения около 160 КБ, написанный кодом, без motion capture. В плеере можно вращать модель, замедлять анимацию, подсвечивать отдельные мышцы и переключаться между правильной техникой и типичными ошибками. Для локального запуска README указывает Node.js 22 или новее, а сами данные занимают около 300 МБ.</p>
+    <p>Смотреть тем, кому нужны 3D-анимации упражнений на вебе, iPhone и Android и кто готов опираться на README. 680 упражнений, мужская и женская анатомические модели, плееры для веба на Three.js, iPhone и Android, файл движения около 160 КБ без motion capture, вращение модели, замедление анимации, подсветка мышц, переключение между правильной техникой и типичными ошибками, Node.js 22+ и около 300 МБ данных для локального запуска — формулировки README, этот выпуск библиотеку не запускал. В снимке язык Python, лицензия MIT, 822 звезды, push 24.12.2026, 13:00 МСК. Репозиторий не архивный. Локально плееры для веба, iPhone и Android, подсветка мышц и сравнение техники не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, ~11:00 МСК, про macOS на Raspberry Pi 5 без виртуальной машины, живые обои на Rust для Windows и Linux, headless-браузер в одном файле без Chromium с MCP-сервером для AI-агентов и открытую библиотеку 680 3D-упражнений с плеерами для веба, iPhone и Android. pectin — C, MIT, 2152 звезды, push 26.12.2026, 06:57 МСК: экспериментальный проект для запуска macOS напрямую на Raspberry Pi 5, Compute Module 5 и Raspberry Pi 500+ без виртуальной машины; система ставится на отдельный накопитель, откат — отключить диск; в README заявлены аппаратно ускоренная графика Metal, работа двух дисплеев (4K 60 Гц и 1440p 144 Гц, ultrawide 120 Гц, горячее подключение), Wi-Fi, Bluetooth, USB на драйвере Apple, 40-пиновый GPIO со входами/выходами/прерываниями, Camera Module 2 (IMX219) на CAM0 и работающие UART0/I²C1/SPI0; тесты в README — на macOS 27.2.1 (26B131). frame-rust — Rust, GPL-3.0, 2018 звёзд, push 25.12.2026, 18:52 МСК: лёгкий движок живых обоев для Windows 10 и 11, включая 24H2, с экспериментальной поддержкой Linux на GNOME 46+ поверх Wayland; поддерживает сцены Wallpaper Engine, модели Live2D (Cubism 3/4/5), видео, веб-страницы и приложения поверх рабочего стола за иконками; акцент на низкое потребление RAM и GPU через DirectX 12, wgpu и WebView2. blood-browser — JavaScript (по оценке GitHub), MIT, 816 звёзд, push 26.12.2026, 11:24 МСК: headless-браузер в одном файле около 26 МБ, написанный с нуля на языке Blood без Chromium; выполняет JavaScript, выгружает HTML, Markdown, текст, ссылки, скриншоты и PDF, совместим со скриптами Playwright, Puppeteer, Selenium и CDP; содержит встроенный MCP-сервер для AI-агентов (Claude Code, Codex, Cursor); работает на Linux (x64/Arm64), macOS (Apple Silicon) и Windows x64 (AVX2); ставится скриптом установки или командой <code>npx -y @context-dot-dev/blood-browser</code>. talktofit-3d-exercises — Python, MIT, 822 звезды, push 24.12.2026, 13:00 МСК: 680 упражнений в 3D на мужской и женской анатомических моделях с плеерами для веба (Three.js), iPhone и Android; каждое упражнение хранится как компактный файл движения около 160 КБ, написанный кодом без motion capture; можно вращать модель, замедлять анимацию, подсвечивать мышцы и переключаться между правильной техникой и типичными ошибками; для локального запуска README указывает Node.js 22+ и около 300 МБ данных. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 26.12.2026, ~11:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 26.12.2026, ~11:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
