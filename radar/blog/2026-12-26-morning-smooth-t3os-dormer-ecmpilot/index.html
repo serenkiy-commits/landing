@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>smooth, t3os, dormer и ECMPilot: утренний выпуск 26 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор fursonek/smooth, pingdotgg/t3os, danielwh2/dormer и nxtrace/ECMPilot. Звёзды, лицензии и дата push сняты с GitHub 26 декабря 2026, ~06:26 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-26-morning-smooth-t3os-dormer-ecmpilot/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-26-morning-smooth-t3os-dormer-ecmpilot/">
+  <meta property="og:title" content="smooth, t3os, dormer и ECMPilot: утренний выпуск 26 декабря 2026, ~06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 26 декабря 2026, утренний выпуск, ~06:00 МСК: нативная оболочка smooth для Windows 11 на Rust — панель задач, «Пуск», Alt+Tab и быстрые настройки, ранняя альфа t3os как headless-среда на Ubuntu 26.04 для автономных AI-агентов, детерминированный движок рендеринга dormer на Rust с видами WebKit и аппаратным медиа для macOS и утилита ECMPilot для выбора TCP source-порта с меньшей задержкой на OpenWrt и ImmortalWrt",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-26-morning-smooth-t3os-dormer-ecmpilot/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор fursonek/smooth, pingdotgg/t3os, danielwh2/dormer и nxtrace/ECMPilot. Данные GitHub API на 26.12.2026, ~06:26 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 26.12.2026, ~06:26 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "26 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-26-morning-smooth-t3os-dormer-ecmpilot/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">26 декабря 2026, утро · ~06:00 МСК · Сергей Снежко · данные GitHub API на 26.12.2026, ~06:26 МСК</p>
+    <h1>GitHub Radar — 26 декабря 2026, утренний выпуск, ~06:00 МСК: нативная оболочка smooth для Windows 11 на Rust — панель задач, «Пуск», Alt+Tab и быстрые настройки, ранняя альфа t3os как headless-среда на Ubuntu 26.04 для автономных AI-агентов, детерминированный движок рендеринга dormer на Rust с видами WebKit и аппаратным медиа для macOS и утилита ECMPilot для выбора TCP source-порта с меньшей задержкой на OpenWrt и ImmortalWrt</h1>
+    <p>Утренний выпуск, слот ~06:00 МСК, — четыре репозитория. <a href="https://github.com/fursonek/smooth">fursonek/smooth</a> — нативная оболочка для Windows 11 одним бинарником на Rust: панель задач, меню «Пуск», Alt+Tab и быстрые настройки. <a href="https://github.com/pingdotgg/t3os">pingdotgg/t3os</a> — ранняя альфа headless-среды на Ubuntu 26.04 для автономных AI-агентов. <a href="https://github.com/danielwh2/dormer">danielwh2/dormer</a> — детерминированный движок рендеринга на Rust с видами WebKit и аппаратным медиа для macOS. <a href="https://github.com/nxtrace/ECMPilot">nxtrace/ECMPilot</a> — утилита на Go для выбора TCP source-порта с меньшей задержкой на OpenWrt и ImmortalWrt. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Нативная оболочка одним бинарником на Rust с отрисовкой через штатный композитор Windows, без браузерного движка, без фоновой службы и без аккаунта, замена панели задач, меню «Пуск», Alt+Tab и быстрых настроек, верхняя или нижняя плавающая панель из «стеклянных островов» (приложения, дата и погода, память, процессор, диски, сеть, лимиты AI-планов, активность GitHub, экранное время, обои), центральная «пилюля» с текущей музыкой и волной, таймером, ближайшим событием, уведомлением, громкостью, индикатором микрофона/камеры или кодом входа, раскрытие в домашнюю панель (плеер, таймер, режим фокуса, буфер/файловый stash, список дел, календарь), ранняя стадия 0.5 и безопасный режим <code>smooth --try</code> рядом со стандартной панелью задач без изменений в системе взяты из README smooth. Ранняя альфа headless-среды/сборки на базе Ubuntu 26.04 для автономных AI-агентов, а не для интерактивной работы человека за экраном, предупреждение автора не ставить на единственный компьютер и типичные проблемы запуска агентов на обычном десктопе/Mac (несовместимый синтаксис команд, постоянные ошибки прав доступа, невозможность сделать скриншот своей работы, конфликты параллельных потоков и простой CPU из-за системных ограничений) взяты из README t3os. Ранняя альфа для Mac на Apple Silicon с macOS 14 и новее, открытие веб-страниц, клики по кнопкам, инспекция вёрстки, скриншоты и рендер локальной HTML-анимации в MP4 для приложений macOS, скриптов и AI-агентов, движок WebKit по умолчанию для живых сайтов, форм входа и фонового клика/скролла без захвата курсора при залогиненном рабочем столе Mac и экспериментальный Rust-движок Scene для доверенного локального HTML с ручным управлением часами (пауза анимации, инспекция раскладки, воспроизведение) взяты из README dormer. Утилита на Go для роутеров на OpenWrt и ImmortalWrt (24.10 и 25.12), сети с ECMP-маршрутизацией (equal-cost multipath), где путь выбирается по хешу с учётом TCP source-порта, туннель, который может часами сидеть на медленном маршруте, тестирование портов на текущем WAN-канале и резервирование портов с меньшей измеренной задержкой handshake для новых прокси, туннелей и межрегиональных соединений без затрагивания NAT-привязок уже открытых сессий взяты из README ECMPilot. Этот выпуск их не проверял. Данные GitHub API на 26.12.2026, ~06:26 МСК.</p>
+
+    <h2>Снимок на 26 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 26.12.2026, ~06:26 МСК. В колонке push — дата из этого снимка. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 26.12.2026, ~06:26 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/fursonek/smooth">fursonek/smooth</a></td>
+          <td>Нативная оболочка Windows 11: панель задач, «Пуск», Alt+Tab и быстрые настройки</td>
+          <td>Rust</td>
+          <td>GPL-3.0</td>
+          <td>3109</td>
+          <td>26.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/pingdotgg/t3os">pingdotgg/t3os</a></td>
+          <td>Ранняя альфа headless-среды на Ubuntu 26.04 для автономных AI-агентов</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>781</td>
+          <td>26.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/danielwh2/dormer">danielwh2/dormer</a></td>
+          <td>Движок рендеринга для macOS: виды WebKit, клики, скриншоты и HTML в MP4</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>414</td>
+          <td>26.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/nxtrace/ECMPilot">nxtrace/ECMPilot</a></td>
+          <td>Выбор TCP source-порта с меньшей задержкой на OpenWrt и ImmortalWrt</td>
+          <td>Go</td>
+          <td>GPL-3.0</td>
+          <td>71</td>
+          <td>26.12.2026</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 26.12.2026, ~06:26 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: smooth — GPL-3.0; t3os — MIT; dormer — MIT; ECMPilot — GPL-3.0. GPL-3.0 — копилефт: производную программу распространяют под той же лицензией и с исходным кодом. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. Права на использование кода из одного поля API не следуют. Перед использованием кода стоит проверить права. Поле <code>language</code>: smooth — Rust; t3os — Python; dormer — Rust; ECMPilot — Go. README smooth описывает нативную оболочку одним бинарником на Rust; в таблице стоит Rust из API. README t3os описывает раннюю альфу headless-среды на Ubuntu 26.04; в таблице стоит Python из API. README dormer описывает детерминированный движок рендеринга на Rust; в таблице стоит Rust из API. README ECMPilot описывает утилиту на Go; в таблице стоит Go из API. Поле push в этом снимке: smooth — 2026-12-25T22:48:08Z (26.12.2026, 01:48 МСК); t3os — 2026-12-26T02:51:34Z (26.12.2026, 05:51 МСК); dormer — 2026-12-26T02:26:35Z (26.12.2026, 05:26 МСК); ECMPilot — 2026-12-26T00:12:16Z (26.12.2026, 03:12 МСК). В колонке «Последний push» стоит календарная дата по МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>smooth: нативная оболочка Windows 11 на Rust</h2>
+    <p><a href="https://github.com/fursonek/smooth">fursonek/smooth</a> — нативная оболочка для Windows 11. Описание API: A bar, home panel, Start and window switcher for Windows 11, written in Rust. README пишет: это один бинарник на Rust с отрисовкой через штатный композитор Windows — без браузерного движка, без фоновой службы и без аккаунта. Оболочка заменяет панель задач, меню «Пуск», Alt+Tab и быстрые настройки. Верхняя или нижняя плавающая панель состоит из «стеклянных островов»: приложения, дата и погода, память, процессор, диски, сеть, лимиты AI-планов, активность GitHub, экранное время, обои. Центральная «пилюля» показывает текущую музыку с волной, таймер, ближайшее событие, уведомление, громкость, индикатор микрофона/камеры или код входа и раскрывается в домашнюю панель: плеер, таймер, режим фокуса, буфер/файловый stash, список дел, календарь. Стадия ранняя (0.5). Есть безопасный режим <code>smooth --try</code>: он запускается рядом со стандартной панелью задач и ничего в системе не меняет.</p>
+    <p>Смотреть тем, кто хочет заменить панель задач, «Пуск» и Alt+Tab на Windows 11 и готов опираться на README, а не на запуск этого выпуска. Один бинарник на Rust, штатный композитор Windows, отсутствие браузерного движка, фоновой службы и аккаунта, «стеклянные острова», центральная «пилюля», домашняя панель, стадия 0.5 и <code>smooth --try</code> — формулировки README и описания, этот выпуск оболочку не ставил. В снимке язык Rust, лицензия GPL-3.0, 3109 звёзд, push 26.12.2026, 01:48 МСК. Репозиторий не архивный. Локально панель, «Пуск», Alt+Tab, домашняя панель и <code>smooth --try</code> не запускались.</p>
+
+    <h2>t3os: headless-среда для автономных AI-агентов</h2>
+    <p><a href="https://github.com/pingdotgg/t3os">pingdotgg/t3os</a> — ранняя альфа среды для агентов. Описание API: An OS for your agents. Pretty sloppy. Early alpha. Be careful. Сайт: <a href="https://t3os.dev">t3os.dev</a>. README пишет: это ранняя альфа headless-среды/сборки на базе Ubuntu 26.04, сделанной специально для автономных AI-агентов, а не для интерактивной работы человека за экраном. Автор прямо предупреждает не ставить её на единственный компьютер. Среда закрывает типичные проблемы запуска агентов на обычном десктопе/Mac: несовместимый синтаксис команд, постоянные ошибки прав доступа, невозможность сделать скриншот своей работы, конфликты параллельных потоков и простой CPU из-за системных ограничений.</p>
+    <p>Смотреть тем, кто запускает автономных агентов и готов учитывать раннюю альфу, предупреждение автора и README. Ubuntu 26.04, headless-сборка, отказ от интерактивной работы человека за экраном, запрет ставить на единственный компьютер и список проблем десктопа/Mac — формулировки README и описания, этот выпуск среду не ставил. В снимке язык Python, лицензия MIT, 781 звезда, push 26.12.2026, 05:51 МСК. Репозиторий не архивный. Локально установка, команды агентов, скриншоты и параллельные потоки не запускались.</p>
+
+    <h2>dormer: рендеринг страниц и HTML-анимации на macOS</h2>
+    <p><a href="https://github.com/danielwh2/dormer">danielwh2/dormer</a> — детерминированный движок рендеринга. Описание API: A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS. Сайт: <a href="https://dormer.dev">dormer.dev</a>. README пишет: это ранняя альфа для Mac на Apple Silicon с macOS 14 и новее. Приложения macOS, скрипты и AI-агенты могут открывать веб-страницы, кликать по кнопкам, инспектировать вёрстку, делать скриншоты и рендерить локальную HTML-анимацию в MP4. Внутри два движка. WebKit стоит по умолчанию: живые сайты, формы входа и фоновый клик/скролл без захвата курсора; нужен залогиненный рабочий стол Mac. Экспериментальный Rust-движок Scene рассчитан на доверенный локальный HTML с ручным управлением часами: пауза анимации, инспекция раскладки, воспроизведение.</p>
+    <p>Смотреть тем, кто открывает страницы, кликает и снимает вёрстку на Mac с Apple Silicon и готов опираться на README. macOS 14+, Apple Silicon, клики, инспекция, скриншоты, HTML в MP4, WebKit, залогиненный рабочий стол и Scene — формулировки README и описания, этот выпуск движок не ставил. В снимке язык Rust, лицензия MIT, 414 звёзд, push 26.12.2026, 05:26 МСК. Репозиторий не архивный. Локально WebKit, Scene, клики, скриншоты и рендер в MP4 не запускались.</p>
+
+    <h2>ECMPilot: TCP source-порт с меньшей задержкой на OpenWrt</h2>
+    <p><a href="https://github.com/nxtrace/ECMPilot">nxtrace/ECMPilot</a> — утилита для роутеров. Описание API: ECMP-aware TCP source port selection for lower latency on OpenWrt and ImmortalWrt. Сайт: <a href="https://ecmpilot.nxtrace.org">ecmpilot.nxtrace.org</a>. README пишет: утилита на Go рассчитана на OpenWrt и ImmortalWrt (24.10 и 25.12). В сетях с ECMP-маршрутизацией (equal-cost multipath), где путь выбирается по хешу с учётом TCP source-порта, туннель может часами сидеть на медленном маршруте. ECMPilot тестирует порты на текущем WAN-канале и резервирует порты с меньшей измеренной задержкой handshake для новых прокси, туннелей и межрегиональных соединений, не затрагивая NAT-привязки уже открытых сессий.</p>
+    <p>Смотреть тем, кто держит OpenWrt или ImmortalWrt в сети с ECMP и готов опираться на README. Go, версии 24.10 и 25.12, хеш с TCP source-портом, тест портов на текущем WAN, резерв портов с меньшей задержкой handshake и сохранение NAT-привязок открытых сессий — формулировки README и описания, этот выпуск утилиту не ставил. В снимке язык Go, лицензия GPL-3.0, 71 звезда, push 26.12.2026, 03:12 МСК. Репозиторий не архивный. Локально тест портов, резерв и туннели не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, ~06:00 МСК, про нативную оболочку Windows 11, headless-среду для автономных AI-агентов, движок рендеринга на macOS и выбор TCP source-порта на OpenWrt. smooth — Rust, GPL-3.0, 3109 звёзд, push 26.12.2026, 01:48 МСК: нативная оболочка для Windows 11 одним бинарником на Rust с отрисовкой через штатный композитор Windows — без браузерного движка, без фоновой службы и без аккаунта; заменяет панель задач, меню «Пуск», Alt+Tab и быстрые настройки; верхняя или нижняя плавающая панель из «стеклянных островов» (приложения, дата и погода, память, процессор, диски, сеть, лимиты AI-планов, активность GitHub, экранное время, обои); центральная «пилюля» показывает текущую музыку с волной, таймер, ближайшее событие, уведомление, громкость, индикатор микрофона/камеры или код входа и раскрывается в домашнюю панель (плеер, таймер, режим фокуса, буфер/файловый stash, список дел, календарь); стадия ранняя (0.5), есть безопасный режим <code>smooth --try</code> рядом со стандартной панелью задач без изменений в системе. t3os — Python, MIT, 781 звезда, push 26.12.2026, 05:51 МСК: ранняя альфа headless-среды/сборки на базе Ubuntu 26.04 для автономных AI-агентов, а не для интерактивной работы человека за экраном; автор прямо предупреждает не ставить на единственный компьютер; закрывает типичные проблемы запуска агентов на обычном десктопе/Mac — несовместимый синтаксис команд, постоянные ошибки прав доступа, невозможность сделать скриншот своей работы, конфликты параллельных потоков и простой CPU из-за системных ограничений; сайт t3os.dev. dormer — Rust, MIT, 414 звёзд, push 26.12.2026, 05:26 МСК: ранняя альфа для Mac на Apple Silicon с macOS 14 и новее; приложения macOS, скрипты и AI-агенты открывают веб-страницы, кликают по кнопкам, инспектируют вёрстку, делают скриншоты и рендерят локальную HTML-анимацию в MP4; WebKit по умолчанию — живые сайты, формы входа и фоновый клик/скролл без захвата курсора, нужен залогиненный рабочий стол Mac; экспериментальный Rust-движок Scene — доверенный локальный HTML с ручным управлением часами (пауза анимации, инспекция раскладки, воспроизведение); сайт dormer.dev. ECMPilot — Go, GPL-3.0, 71 звезда, push 26.12.2026, 03:12 МСК: утилита на Go для роутеров на OpenWrt и ImmortalWrt (24.10 и 25.12); в сетях с ECMP-маршрутизацией (equal-cost multipath), где путь выбирается по хешу с учётом TCP source-порта, туннель может часами сидеть на медленном маршруте; тестирует порты на текущем WAN-канале и резервирует порты с меньшей измеренной задержкой handshake для новых прокси, туннелей и межрегиональных соединений, не затрагивая NAT-привязки уже открытых сессий; сайт ecmpilot.nxtrace.org. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 26.12.2026, ~06:26 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 26.12.2026, ~06:26 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
