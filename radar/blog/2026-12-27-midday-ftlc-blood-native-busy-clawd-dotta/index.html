@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>ftlc, blood-native, busy-clawd и dotta-experiments: дневной выпуск 27 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор rysana-os/ftlc, erkamyaman/blood-native, samyin999/busy-clawd и aimrdy/dotta-experiments. Звёзды, лицензии и дата push сняты с GitHub 27 декабря 2026, ~11:20 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-27-midday-ftlc-blood-native-busy-clawd-dotta/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-27-midday-ftlc-blood-native-busy-clawd-dotta/">
+  <meta property="og:title" content="ftlc, blood-native, busy-clawd и dotta-experiments: дневной выпуск 27 декабря 2026, ~11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 27 декабря 2026, дневной выпуск, ~11:00 МСК: быстрый компилятор ftlc для C23 и C++23 со своим runtime и библиотекой, нативные iOS- и Android-приложения blood-native на языке Blood через Expo и рендерер Fabric, фанатский плагин busy-clawd, где маленький Clawd на поле ввода показывает, что делает Claude, и скилл Claude Code dotta-experiments в стиле hi-bit, где настоящие 3D-объекты рисуются как чёткий пиксель-арт",
+        "datePublished": "2026-12-27",
+        "dateModified": "2026-12-27",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-27-midday-ftlc-blood-native-busy-clawd-dotta/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор rysana-os/ftlc, erkamyaman/blood-native, samyin999/busy-clawd и aimrdy/dotta-experiments. Данные GitHub API на 27.12.2026, ~11:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 27.12.2026, ~11:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "27 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-27-midday-ftlc-blood-native-busy-clawd-dotta/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">27 декабря 2026, день · ~11:00 МСК · Сергей Снежко · данные GitHub API на 27.12.2026, ~11:20 МСК</p>
+    <h1>GitHub Radar — 27 декабря 2026, дневной выпуск, ~11:00 МСК: быстрый компилятор ftlc для C23 и C++23 со своим runtime и библиотекой, нативные iOS- и Android-приложения blood-native на языке Blood через Expo и рендерер Fabric, фанатский плагин busy-clawd, где маленький Clawd на поле ввода показывает, что делает Claude, и скилл Claude Code dotta-experiments в стиле hi-bit, где настоящие 3D-объекты рисуются как чёткий пиксель-арт</h1>
+    <p>Дневной выпуск, слот ~11:00 МСК, — четыре репозитория. <a href="https://github.com/rysana-os/ftlc">rysana-os/ftlc</a> — быстрый компилятор C23 и C++23 со своим runtime и библиотекой. <a href="https://github.com/erkamyaman/blood-native">erkamyaman/blood-native</a> — iOS- и Android-приложения на языке Blood через Expo: экран рисуется рендерером Fabric из React Native. <a href="https://github.com/samyin999/busy-clawd">samyin999/busy-clawd</a> — фанатский плагин для Claude Code: маленький Clawd стоит на поле ввода и показывает, что делает Claude. <a href="https://github.com/aimrdy/dotta-experiments">aimrdy/dotta-experiments</a> — скилл для Claude Code в стиле hi-bit: настоящие 3D-объекты, отрисованные как чёткий пиксель-арт. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Свойства проектов взяты из их README. Быстрый компилятор C23 и C++23 со своим runtime и библиотекой (Rysana, Inc.), тест против GCC и Clang на десятках миллионов программ и реальных проектах, отсутствие зависимостей, статические бинарники для x86-64 Linux (лучшая поддержка), arm64 Linux, macOS, Windows и WebAssembly (WASI), оптимизация по умолчанию, компиляция на всех ядрах прямо в машинный код, понятные диагностики с автофиксами, встроенные линты, JSON-вывод для инструментов, плагины внутри компилятора, установка <code>curl -fsSL https://ftlc.sh | bash</code>, текущий релиз — бинарники для x86-64 Linux и экспериментально arm64 Linux и macOS на Apple silicon, часть математических рутин из LLVM и Arm (Apache 2.0 with LLVM exceptions), торговая марка FTLC и просьба называть модифицированную версию иначе взяты из README ftlc. Тест против GCC и Clang — заявление авторов. iOS- и Android-приложения на языке Blood (новый компилируемый язык от Anomaly), отрисовка прямо через рендерер Fabric из React Native, экран из настоящих нативных view iOS/Android без React в цепочке рендера, создание, запуск, hot reload и сборка через Expo, пример Tour (пружинная анимация на Blood, список 10 000 строк, где существуют только видимые, нативные sheet, text field, switch, alert), требования Node 22.13+, Blood 0.0.23 и clang с выводом в WebAssembly, старт <code>npx blood-native doctor</code> → <code>npx blood-native new my-app</code> → <code>npx expo start</code> и оговорка, что проект независимый и не аффилирован с Anomaly, Expo, Coralogix и Meta, взяты из README blood-native. Связь с языком Blood есть в <a href="/radar/blog/2026-12-27-morning-bloodshot-ajian-motion-mimicnow-anime-pilot/">утреннем выпуске 27.12 про bloodshot</a>. «До 13× быстрее React Native» стоит в description репозитория: это заявление автора, выпуск его не проверял. Фанатский плагин для Claude Code, маленький Clawd на поле ввода сообщения в десктоп-приложении и в терминале, свои экраны для команд, правок, чтения, веба и ответов, мини-Clawd на каждый сабагент (до пяти), показ сжатия диалога, долгой команды, отсутствия сети, сбоя сабагента, отказа и конца лимита, установка через Plugins → Add marketplace (samyin999/busy-clawd) или <code>claude plugin install busy-clawd --marketplace samyin999/busy-clawd</code> и оговорка, что плагин не сделан и не поддерживается Anthropic, взяты из README busy-clawd. Скилл для Claude Code в стиле hi-bit, настоящие 3D-объекты как чёткий пиксель-арт, сборка 3D-модели Claude с осмотром со всех сторон и исправлением ошибок, три готовых примера (катана в трёх видах: pixel, blocks, cel shaded; пистолет с пятью цветовыми темами, который разбирается на 80 деталей; F-35 в полёте с ведомыми), работа в браузере на WebGPU и Three.js, установка ссылкой на репо, копированием skills/dotta-experiments в ~/.claude/skills/ или через /plugin marketplace add, требования Node 20.19+, Chrome или Edge с WebGPU, опциональный Rust для десктоп-приложения под Windows и тест на Windows взяты из README dotta-experiments. Этот выпуск их не проверял. Данные GitHub API на 27.12.2026, ~11:20 МСК.</p>
+
+    <h2>Снимок на 27 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 27.12.2026, ~11:20 МСК. В колонке push — дата из этого снимка. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 27.12.2026, ~11:20 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/rysana-os/ftlc">rysana-os/ftlc</a></td>
+          <td>Быстрый компилятор C23 и C++23 со своим runtime и библиотекой</td>
+          <td>C++</td>
+          <td>API: NOASSERTION; по README — MIT с runtime-исключением</td>
+          <td>1154</td>
+          <td>27.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/erkamyaman/blood-native">erkamyaman/blood-native</a></td>
+          <td>iOS- и Android-приложения на языке Blood через Expo и рендерер Fabric</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>376</td>
+          <td>27.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/samyin999/busy-clawd">samyin999/busy-clawd</a></td>
+          <td>Фанатский плагин: маленький Clawd на поле ввода показывает, что делает Claude</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>383</td>
+          <td>27.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/aimrdy/dotta-experiments">aimrdy/dotta-experiments</a></td>
+          <td>Скилл Claude Code: настоящие 3D-объекты, отрисованные как чёткий пиксель-арт</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>375</td>
+          <td>24.12.2026</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 27.12.2026, ~11:20 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: ftlc — API: NOASSERTION; по README — MIT с runtime-исключением; blood-native — MIT; busy-clawd — MIT; dotta-experiments — MIT. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. У ftlc в GitHub API стоит NOASSERTION: GitHub не сопоставил файл лицензии со стандартным SPDX-идентификатором. README ftlc пишет MIT с runtime-исключением. Часть математических рутин в ftlc взята из LLVM и Arm и идёт под Apache 2.0 with LLVM exceptions. Права на использование кода из одного поля API не следуют. Перед использованием кода стоит проверить права. Поле <code>language</code>: ftlc — C++; blood-native — TypeScript; busy-clawd — TypeScript; dotta-experiments — JavaScript. README ftlc описывает компилятор C23 и C++23; в таблице стоит C++ из API — это основной язык репозитория по оценке GitHub. README blood-native описывает iOS- и Android-приложения на языке Blood; в таблице стоит TypeScript из API. README busy-clawd описывает фанатский плагин для Claude Code; в таблице стоит TypeScript из API. README dotta-experiments описывает скилл Claude Code на WebGPU и Three.js; в таблице стоит JavaScript из API. Поле push в этом снимке: ftlc — 2026-12-27T02:46:53Z (27.12.2026, 05:46 МСК); blood-native — 2026-12-26T23:42:44Z (27.12.2026, 02:42 МСК); busy-clawd — 2026-12-27T07:38:25Z (27.12.2026, 10:38 МСК); dotta-experiments — 2026-12-24T08:43:45Z (24.12.2026, 11:43 МСК). В колонке «Последний push» стоит календарная дата по МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>ftlc: компилятор C23 и C++23</h2>
+    <p><a href="https://github.com/rysana-os/ftlc">rysana-os/ftlc</a> — быстрый компилятор C и C++. Описание API: FTLC is a C and C++ compiler. README пишет: это компилятор C23 и C++23 со своим runtime и библиотекой от Rysana, Inc. По README проект протестирован против GCC и Clang на десятках миллионов программ и реальных проектах. Зависимостей нет. Есть статические бинарники для x86-64 Linux (лучшая поддержка), arm64 Linux, macOS, Windows и WebAssembly (WASI). Компилятор оптимизирует по умолчанию и компилирует на всех ядрах прямо в машинный код. Диагностики понятные, с автофиксами. Есть встроенные линты и JSON-вывод для инструментов. Плагины встраиваются в компилятор: читают файлы, проверяют типы, генерируют код, добавляют свой синтаксис и ошибки. Установка: <code>curl -fsSL https://ftlc.sh | bash</code>. Текущий релиз — бинарники для x86-64 Linux, экспериментально arm64 Linux и macOS на Apple silicon. Часть математических рутин взята из LLVM и Arm (Apache 2.0 with LLVM exceptions). Название FTLC — торговая марка: модифицированную версию просят называть иначе.</p>
+    <p>Смотреть тем, кто собирает C23 или C++23 и готов опираться на README, а не на запуск этого выпуска. C23 и C++23, свой runtime и библиотека, тест против GCC и Clang, отсутствие зависимостей, список платформ, оптимизация по умолчанию, компиляция на всех ядрах в машинный код, диагностики с автофиксами, линты, JSON-вывод, плагины, команда установки, состав текущего релиза, рутины LLVM и Arm и торговая марка FTLC — формулировки README и описания, этот выпуск компилятор не ставил. Тест против GCC и Clang на десятках миллионов программ — заявление авторов. В снимке язык C++, лицензия API: NOASSERTION; по README — MIT с runtime-исключением, 1154 звезды, push 27.12.2026, 05:46 МСК. Репозиторий не архивный. Локально установка, сборка, диагностики, линты, JSON-вывод и плагины не запускались.</p>
+
+    <h2>blood-native: iOS и Android на языке Blood через Expo</h2>
+    <p><a href="https://github.com/erkamyaman/blood-native">erkamyaman/blood-native</a> — iOS- и Android-приложения на языке Blood. Описание API: Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native. «До 13× быстрее React Native» — заявление автора в description, выпуск не проверял. README пишет: Blood — новый компилируемый язык от Anomaly. Утренний выпуск Radar 27.12 разбирал киностудию bloodshot на том же языке: <a href="/radar/blog/2026-12-27-morning-bloodshot-ajian-motion-mimicnow-anime-pilot/">bloodshot, ajian-motion, MimicNow и anime-pilot</a>. Программа рисуется прямо через рендерер Fabric из React Native: экран собирается из настоящих нативных view iOS и Android, React в цепочке рендера нет. Создание, запуск, hot reload и сборка идут через Expo. Пример Tour: пружинная анимация на Blood, список 10 000 строк (существуют только видимые), нативные sheet, text field, switch, alert. Нужны Node 22.13+, Blood 0.0.23 и clang с выводом в WebAssembly. Старт: <code>npx blood-native doctor</code> → <code>npx blood-native new my-app</code> → <code>npx expo start</code>. README называет проект независимым: он не аффилирован с Anomaly, Expo, Coralogix и Meta.</p>
+    <p>Смотреть тем, кто пишет iOS- и Android-приложения на Blood через Expo и готов опираться на README. Язык Blood от Anomaly, рендерер Fabric, нативные view без React в цепочке рендера, Expo, пример Tour, Node 22.13+, Blood 0.0.23, clang с выводом в WebAssembly, три команды старта и оговорка про независимость — формулировки README и описания, этот выпуск приложения не собирал. Заявление «до 13× быстрее React Native» этот выпуск не проверял. В снимке язык TypeScript, лицензия MIT, 376 звёзд, push 27.12.2026, 02:42 МСК. Репозиторий не архивный. Локально doctor, new, expo start, пример Tour и сборка под iOS и Android не запускались.</p>
+
+    <h2>busy-clawd: Clawd на поле ввода Claude</h2>
+    <p><a href="https://github.com/samyin999/busy-clawd">samyin999/busy-clawd</a> — фанатский плагин для Claude Code. Описание API: A small Clawd on the Claude desktop app's message box who acts out what Claude is doing. README пишет: маленький Clawd стоит на поле ввода сообщения и показывает, что делает Claude, в десктоп-приложении и в терминале. Остальное в Claude Code не меняется. Есть свои экраны для команд, правок, чтения, веба и ответов. На каждый сабагент появляется мини-Clawd, до пяти. Плагин показывает сжатие диалога, долгую команду, отсутствие сети, сбой сабагента, отказ и конец лимита. Установка: Plugins → Add marketplace (samyin999/busy-clawd) или <code>claude plugin install busy-clawd --marketplace samyin999/busy-clawd</code>. README пишет: плагин не сделан и не поддерживается Anthropic.</p>
+    <p>Смотреть тем, кто работает в Claude Code и хочет видеть ход работы на поле ввода, и кто готов опираться на README. Clawd на поле ввода в десктопе и терминале, экраны для команд, правок, чтения, веба и ответов, мини-Clawd до пяти сабагентов, сжатие диалога, долгая команда, отсутствие сети, сбой сабагента, отказ, конец лимита, два способа установки и оговорка про Anthropic — формулировки README и описания, этот выпуск плагин не ставил. В снимке язык TypeScript, лицензия MIT, 383 звезды, push 27.12.2026, 10:38 МСК. Репозиторий не архивный. Локально установка marketplace, экраны Clawd и мини-Clawd на сабагентах не запускались.</p>
+
+    <h2>dotta-experiments: hi-bit пиксель-арт из 3D для Claude Code</h2>
+    <p><a href="https://github.com/aimrdy/dotta-experiments">aimrdy/dotta-experiments</a> — скилл для Claude Code в стиле hi-bit. Описание API: A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js. README пишет: настоящие 3D-объекты рисуются как чёткий пиксель-арт. Claude строит 3D-модель, осматривает её со всех сторон и исправляет ошибки. Три готовых примера: катана (три вида: pixel, blocks, cel shaded), пистолет (пять цветовых тем, разбирается на 80 деталей), F-35 в полёте с ведомыми. Работает в браузере на WebGPU и Three.js. Установка: дать агенту ссылку на репо, скопировать skills/dotta-experiments в ~/.claude/skills/ или через /plugin marketplace add. Нужны Node 20.19+, Chrome или Edge с WebGPU. Опционально нужен Rust для десктоп-приложения под Windows. README пишет: протестировано на Windows.</p>
+    <p>Смотреть тем, кто собирает hi-bit сцены в Claude Code и готов опираться на README. 3D-объекты как чёткий пиксель-арт, осмотр модели со всех сторон, катана в трёх видах, пистолет на 80 деталей с пятью темами, F-35 с ведомыми, WebGPU и Three.js, три способа установки, Node 20.19+, Chrome или Edge с WebGPU, опциональный Rust и тест на Windows — формулировки README и описания, этот выпуск скилл не ставил. В снимке язык JavaScript, лицензия MIT, 375 звёзд, push 24.12.2026, 11:43 МСК. Репозиторий не архивный. Локально катана, пистолет, F-35, WebGPU и десктоп-приложение под Windows не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, ~11:00 МСК, про компилятор C23 и C++23, нативные iOS- и Android-приложения на языке Blood, фанатский плагин Clawd для Claude Code и скилл hi-bit пиксель-арта из 3D. ftlc — C++, API: NOASSERTION; по README — MIT с runtime-исключением, 1154 звезды, push 27.12.2026, 05:46 МСК: быстрый компилятор C23 и C++23 со своим runtime и библиотекой (Rysana, Inc.); по README протестирован против GCC и Clang на десятках миллионов программ и реальных проектах — это заявление авторов; без зависимостей; статические бинарники для x86-64 Linux (лучшая поддержка), arm64 Linux, macOS, Windows и WebAssembly (WASI); оптимизирует по умолчанию, компилирует на всех ядрах прямо в машинный код; понятные диагностики с автофиксами, встроенные линты, JSON-вывод для инструментов; плагины встраиваются в компилятор; установка <code>curl -fsSL https://ftlc.sh | bash</code>; текущий релиз — бинарники для x86-64 Linux, экспериментально arm64 Linux и macOS на Apple silicon; часть математических рутин из LLVM и Arm (Apache 2.0 with LLVM exceptions); название FTLC — торговая марка, модифицированную версию просят называть иначе. blood-native — TypeScript, MIT, 376 звёзд, push 27.12.2026, 02:42 МСК: iOS- и Android-приложения на языке Blood (новый компилируемый язык от Anomaly); программа рисуется прямо через рендерер Fabric из React Native, экран из настоящих нативных view iOS/Android, React не в цепочке рендера; создание, запуск, hot reload и сборка через Expo; пример Tour — пружинная анимация на Blood, список 10 000 строк (существуют только видимые), нативные sheet, text field, switch, alert; нужны Node 22.13+, Blood 0.0.23 и clang с выводом в WebAssembly; старт <code>npx blood-native doctor</code> → <code>npx blood-native new my-app</code> → <code>npx expo start</code>; независимый проект, не аффилирован с Anomaly, Expo, Coralogix и Meta; «До 13× быстрее React Native» — заявление автора в description, выпуск не проверял. Связь с языком Blood есть в утреннем выпуске 27.12 про bloodshot. busy-clawd — TypeScript, MIT, 383 звезды, push 27.12.2026, 10:38 МСК: фанатский плагин для Claude Code — маленький Clawd стоит на поле ввода сообщения и показывает, что делает Claude, в десктоп-приложении и в терминале; остальное в Claude Code не меняется; свои экраны для команд, правок, чтения, веба и ответов; мини-Clawd на каждый сабагент (до пяти); показывает сжатие диалога, долгую команду, отсутствие сети, сбой сабагента, отказ и конец лимита; установка через Plugins → Add marketplace (samyin999/busy-clawd) или <code>claude plugin install busy-clawd --marketplace samyin999/busy-clawd</code>; не сделан и не поддерживается Anthropic. dotta-experiments — JavaScript, MIT, 375 звёзд, push 24.12.2026, 11:43 МСК: скилл для Claude Code в стиле hi-bit: настоящие 3D-объекты, отрисованные как чёткий пиксель-арт; Claude строит 3D-модель, осматривает со всех сторон и исправляет ошибки; три готовых примера — катана (три вида: pixel, blocks, cel shaded), пистолет (пять цветовых тем, разбирается на 80 деталей), F-35 в полёте с ведомыми; работает в браузере на WebGPU и Three.js; установка: дать агенту ссылку на репо, скопировать skills/dotta-experiments в ~/.claude/skills/ или через /plugin marketplace add; нужны Node 20.19+, Chrome или Edge с WebGPU; опционально Rust для десктоп-приложения под Windows; протестировано на Windows. На момент снимка ни один из четырёх не был архивным. Свойства проектов взяты из их README. Этот выпуск их не проверял. Звёзды — на момент выпуска. Данные GitHub API на 27.12.2026, ~11:20 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 27.12.2026, ~11:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
