@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>bloodshot, ajian-motion, MimicNow и anime-pilot: утренний выпуск 27 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор anomalyco/bloodshot, Ajian-Motion/ajian-motion, wangyenjen/MimicNow и andrewtdiz/anime-pilot. Звёзды, лицензии и дата push сняты с GitHub 27 декабря 2026, ~06:18 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-27-morning-bloodshot-ajian-motion-mimicnow-anime-pilot/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-27-morning-bloodshot-ajian-motion-mimicnow-anime-pilot/">
+  <meta property="og:title" content="bloodshot, ajian-motion, MimicNow и anime-pilot: утренний выпуск 27 декабря 2026, ~06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 27 декабря 2026, утренний выпуск, ~06:00 МСК: киностудия bloodshot на языке Blood, где фильм пишется кодом вместо пяти программ, движок процедурной анимации человека ajian-motion с редактируемыми жестами, восстановлением позы, офлайн-вьюером и Codex Skill, код MimicNow к статье о слежении за движением на всех 129 514 клипах BONES-SEED гуманоида Unitree G1 и аниме-персонаж anime-pilot, целиком собранный кодом в Clay Engine",
+        "datePublished": "2026-12-27",
+        "dateModified": "2026-12-27",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-27-morning-bloodshot-ajian-motion-mimicnow-anime-pilot/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор anomalyco/bloodshot, Ajian-Motion/ajian-motion, wangyenjen/MimicNow и andrewtdiz/anime-pilot. Данные GitHub API на 27.12.2026, ~06:18 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 27.12.2026, ~06:18 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "27 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-27-morning-bloodshot-ajian-motion-mimicnow-anime-pilot/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">27 декабря 2026, утро · ~06:00 МСК · Сергей Снежко · данные GitHub API на 27.12.2026, ~06:18 МСК</p>
+    <h1>GitHub Radar — 27 декабря 2026, утренний выпуск, ~06:00 МСК: киностудия bloodshot на языке Blood, где фильм пишется кодом вместо пяти программ, движок процедурной анимации человека ajian-motion с редактируемыми жестами, восстановлением позы, офлайн-вьюером и Codex Skill, код MimicNow к статье о слежении за движением на всех 129 514 клипах BONES-SEED гуманоида Unitree G1 и аниме-персонаж anime-pilot, целиком собранный кодом в Clay Engine</h1>
+    <p>Утренний выпуск, слот ~06:00 МСК, — четыре репозитория. <a href="https://github.com/anomalyco/bloodshot">anomalyco/bloodshot</a> — киностудия, написанная на языке Blood: фильм пишется кодом вместо пяти разных программ. <a href="https://github.com/Ajian-Motion/ajian-motion">Ajian-Motion/ajian-motion</a> — open-source движок процедурной анимации человека с редактируемыми жестами, восстановлением позы, офлайн-вьюером и Codex Skill. <a href="https://github.com/wangyenjen/MimicNow">wangyenjen/MimicNow</a> — код к научной статье о полном покрытии крупномасштабного слежения за движением за минуты через учебные программы на world-model. <a href="https://github.com/andrewtdiz/anime-pilot">andrewtdiz/anime-pilot</a> — аниме-персонаж, целиком собранный кодом в Clay Engine. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Ранняя версия 0.1.0, отсутствие обратной совместимости до 1.0, ориентация на Blood 0.0.23, фильм кодом вместо пяти программ (3D-моделирование, path tracing, симуляция, 2D-моушн-графика, композитинг, монтаж и сведение звука в одной кодовой базе), компиляция каждого фильма в один нативный бинарник ~5 МБ без сторонних runtime-библиотек, независимый и детерминированный рендер каждого кадра с делением кадров между машинами, меши кодом (lathe, sweep, loft, сплайны, subdivision, SDF-скульптинг и булевы до 1024³), процедурные PBR-текстуры, импорт и экспорт glTF/GLB, аппаратный MetalRT на Apple Silicon плюс headless Linux CPU/WGSL, материалы OpenPBR, физические камеры, AgX/OCIO, опциональный Open Image Denoise и симуляции жидкостей, огня и дыма, разрушений, волос и процедурных деревьев взяты из README bloodshot. Open-source движок процедурной анимации человека, задание шага, тайминга взмаха рукой или восстановление жеста по нескольким позам, превью на персонаже Ajian, экспорт в JSON или BVH, ретаргет на любого персонажа с совместимым гуманоидным ригом, Full Kit v6.3.1 (персонаж Ajian AC02, 18 движений, офлайн-вьюер на английском, упрощённом китайском и японском, режим «только скелет»), Codex Skill, готовый стартовый промпт для AI-агента и предложение README принять лицензию на файлы персонажа отдельно взяты из README ajian-motion. Код к научной статье со страницей проекта и arXiv, одна политика слежения за движением для всех 129 514 клипов BONES-SEED на гуманоиде Unitree G1 (29 степеней свободы), обучение 15 минут на одной RTX 5090 (900 с от старта до финального чекпойнта, с компиляцией), симуляция самостолкновений, требования Isaac Lab (бэкенд Newton), Python 3.12 и компилятор C, закрытый датасет BONES-SEED на Hugging Face с нужным HF_TOKEN взяты из README MimicNow. Аниме-персонаж, целиком собранный кодом в Clay Engine (Clay 0.5.8) без Blender, генератора мешей и файлов модели в репозитории, «запекание» модели из TypeScript меньше чем за минуту в assets/models/pilot.glb (15 МБ), тело, лицо, волосы и одежда из таблиц чисел, снятых с рисунков (253 000 треугольников), глаза шейдером по кривым, волосы и плащ на пружинах, шесть темпов шага от прогулки до спринта, запуск <code>clay run</code> и перекрой плаща после смены числа (например HEM в models/coat.ts) взяты из README anime-pilot. Этот выпуск их не проверял. Данные GitHub API на 27.12.2026, ~06:18 МСК.</p>
+
+    <h2>Снимок на 27 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 27.12.2026, ~06:18 МСК. В колонке push — дата из этого снимка. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 27.12.2026, ~06:18 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/anomalyco/bloodshot">anomalyco/bloodshot</a></td>
+          <td>Киностудия на языке Blood: фильм пишется кодом, каждый фильм компилируется в один нативный бинарник</td>
+          <td>C</td>
+          <td>MIT</td>
+          <td>3120</td>
+          <td>27.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Ajian-Motion/ajian-motion">Ajian-Motion/ajian-motion</a></td>
+          <td>Процедурная анимация человека: жесты, восстановление позы, офлайн-вьюер и Codex Skill</td>
+          <td>HTML</td>
+          <td>MIT</td>
+          <td>341</td>
+          <td>26.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/wangyenjen/MimicNow">wangyenjen/MimicNow</a></td>
+          <td>Код к статье: одна политика слежения за движением на 129 514 клипах BONES-SEED для Unitree G1</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>287</td>
+          <td>24.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/andrewtdiz/anime-pilot">andrewtdiz/anime-pilot</a></td>
+          <td>Аниме-персонаж, целиком собранный кодом в Clay Engine</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>287</td>
+          <td>26.12.2026</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 27.12.2026, ~06:18 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: bloodshot — MIT; ajian-motion — MIT; MimicNow — Apache-2.0; anime-pilot — MIT. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. Apache-2.0 — разрешительная лицензия: сохраняют уведомления, изменённые файлы помечают, в тексте есть явное предоставление патентных прав. README ajian-motion предлагает принять лицензию на файлы персонажа отдельно: поле лицензии репозитория эту отдельную лицензию не заменяет. Права на использование кода из одного поля API не следуют. Перед использованием кода стоит проверить права. Поле <code>language</code>: bloodshot — C; ajian-motion — HTML; MimicNow — Python; anime-pilot — TypeScript. README bloodshot описывает киностудию, написанную на языке Blood; в таблице стоит C из API — это основной язык репозитория по оценке GitHub. README ajian-motion описывает движок процедурной анимации человека с офлайн-вьюером; в таблице стоит HTML из API. README MimicNow описывает код к научной статье; в таблице стоит Python из API. README anime-pilot описывает аниме-персонажа, собранного кодом в Clay Engine; в таблице стоит TypeScript из API. Поле push в этом снимке: bloodshot — 2026-12-27T03:11:58Z (27.12.2026, 06:11 МСК); ajian-motion — 2026-12-26T01:15:13Z (26.12.2026, 04:15 МСК); MimicNow — 2026-12-24T07:27:32Z (24.12.2026, 10:27 МСК); anime-pilot — 2026-12-26T04:18:55Z (26.12.2026, 07:18 МСК). В колонке «Последний push» стоит календарная дата по МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>bloodshot: киностудия на языке Blood</h2>
+    <p><a href="https://github.com/anomalyco/bloodshot">anomalyco/bloodshot</a> — киностудия, написанная на языке Blood. Описание API: A code-first film studio written in Blood. README пишет: это ранняя версия 0.1.0, без обратной совместимости до 1.0, ориентирована на Blood 0.0.23. Фильм пишется кодом вместо пяти разных программ: 3D-моделирование, path tracing, симуляция, 2D-моушн-графика, композитинг, монтаж и сведение звука живут в одной кодовой базе. Каждый фильм компилируется в один нативный бинарник ~5 МБ без сторонних runtime-библиотек. Каждый кадр рендерится независимо и детерминированно, поэтому кадры можно делить между машинами. Меши задаются кодом: lathe, sweep, loft, сплайны, subdivision, SDF-скульптинг и булевы до 1024³. Есть процедурные PBR-текстуры и импорт/экспорт glTF/GLB. Рендер: аппаратный MetalRT на Apple Silicon плюс headless Linux CPU/WGSL, материалы OpenPBR, физические камеры, AgX/OCIO, опционально Open Image Denoise. Симуляции: жидкости, огонь и дым, разрушения, волосы, процедурные деревья.</p>
+    <p>Смотреть тем, кто хочет писать фильм кодом в одной базе и готов опираться на README, а не на запуск этого выпуска. Версия 0.1.0, отсутствие обратной совместимости до 1.0, Blood 0.0.23, одна кодовая база вместо пяти программ, бинарник ~5 МБ, независимый детерминированный рендер кадров, перечисленные операции мешей, glTF/GLB, MetalRT, headless Linux CPU/WGSL, OpenPBR, физические камеры, AgX/OCIO, Open Image Denoise и список симуляций — формулировки README и описания, этот выпуск студию не ставил. В снимке язык C (как основной язык репозитория по оценке GitHub), лицензия MIT, 3120 звёзд, push 27.12.2026, 06:11 МСК. Репозиторий не архивный. Локально компиляция фильма, рендер кадров, меши, импорт glTF/GLB и симуляции не запускались.</p>
+
+    <h2>ajian-motion: процедурная анимация человека</h2>
+    <p><a href="https://github.com/Ajian-Motion/ajian-motion">Ajian-Motion/ajian-motion</a> — open-source движок процедурной анимации человека. Описание API: Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill. README пишет: можно задать шаг, тайминг взмаха рукой или восстановить жест по нескольким позам. Превью идёт на персонаже Ajian. Экспорт — в JSON или BVH. Движение можно ретаргетить на любого персонажа с совместимым гуманоидным ригом. Full Kit v6.3.1 включает персонажа Ajian AC02, 18 движений и офлайн-вьюер на английском, упрощённом китайском и японском, с режимом «только скелет». Есть Codex Skill и готовый стартовый промпт для AI-агента. Лицензию на файлы персонажа README предлагает принять отдельно.</p>
+    <p>Смотреть тем, кто собирает процедурные жесты человека и готов опираться на README. Шаг, тайминг взмаха рукой, восстановление жеста по нескольким позам, превью на Ajian, JSON или BVH, ретаргет на совместимый гуманоидный риг, Full Kit v6.3.1, Ajian AC02, 18 движений, офлайн-вьюер на трёх языках, режим «только скелет», Codex Skill, стартовый промпт и отдельная лицензия на файлы персонажа — формулировки README и описания, этот выпуск движок не ставил. В снимке язык HTML, лицензия MIT, 341 звезда, push 26.12.2026, 04:15 МСК. Репозиторий не архивный. Локально вьюер, экспорт JSON/BVH, ретаргет, Codex Skill и стартовый промпт не запускались.</p>
+
+    <h2>MimicNow: слежение за движением на клипах BONES-SEED</h2>
+    <p><a href="https://github.com/wangyenjen/MimicNow">wangyenjen/MimicNow</a> — код к научной статье. Описание API: MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula. README пишет: есть страница проекта и arXiv. Одна политика слежения за движением покрывает все 129 514 клипов BONES-SEED на гуманоиде Unitree G1 (29 степеней свободы). По README обучение занимает 15 минут на одной RTX 5090: 900 с от старта до финального чекпойнта, с компиляцией. Самостолкновения симулируются. Для запуска нужны Isaac Lab (бэкенд Newton), Python 3.12 и компилятор C. Датасет BONES-SEED закрыт на Hugging Face: нужен HF_TOKEN.</p>
+    <p>Смотреть тем, кто работает со слежением за движением гуманоида Unitree G1 и готов опираться на README. Страница проекта, arXiv, одна политика на 129 514 клипов, 29 степеней свободы, 15 минут на одной RTX 5090, 900 с с компиляцией, самостолкновения, Isaac Lab с бэкендом Newton, Python 3.12, компилятор C и закрытый датасет с HF_TOKEN — формулировки README и описания, этот выпуск код не запускал. В снимке язык Python, лицензия Apache-2.0, 287 звёзд, push 24.12.2026, 10:27 МСК. Репозиторий не архивный. Локально обучение, симуляция самостолкновений и загрузка BONES-SEED не запускались.</p>
+
+    <h2>anime-pilot: аниме-персонаж кодом в Clay Engine</h2>
+    <p><a href="https://github.com/andrewtdiz/anime-pilot">andrewtdiz/anime-pilot</a> — аниме-персонаж, целиком собранный кодом. Описание API: An anime character built from code in Clay Engine. README пишет: персонаж собран в Clay Engine (Clay 0.5.8) без Blender, генератора мешей и файлов модели в репозитории. Модель «запекается» из TypeScript меньше чем за минуту в assets/models/pilot.glb (15 МБ). Тело, лицо, волосы и одежда считаются из таблиц чисел, снятых с рисунков: 253 000 треугольников. Глаза рисует шейдер по кривым. Волосы и плащ держатся на пружинах. Есть шесть темпов шага от прогулки до спринта. Запуск: <code>clay run</code>. Если изменить число, например HEM в models/coat.ts, плащ перекроится.</p>
+    <p>Смотреть тем, кто собирает персонажа кодом без Blender и готов опираться на README. Clay 0.5.8, отсутствие Blender, генератора мешей и файлов модели в репозитории, «запекание» меньше чем за минуту в pilot.glb на 15 МБ, таблицы чисел с рисунков, 253 000 треугольников, шейдер глаз, пружины волос и плаща, шесть темпов шага, <code>clay run</code> и HEM в models/coat.ts — формулировки README и описания, этот выпуск персонажа не собирал. В снимке язык TypeScript, лицензия MIT, 287 звёзд, push 26.12.2026, 07:18 МСК. Репозиторий не архивный. Локально <code>clay run</code>, «запекание» GLB, шейдер глаз и перекрой плаща не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, ~06:00 МСК, про киностудию на языке Blood, процедурную анимацию человека, код к статье о слежении за движением и аниме-персонажа, собранного кодом. bloodshot — C (по оценке GitHub), MIT, 3120 звёзд, push 27.12.2026, 06:11 МСК: киностудия на языке Blood; ранняя версия 0.1.0 без обратной совместимости до 1.0, ориентирована на Blood 0.0.23; фильм пишется кодом вместо пяти разных программ — 3D-моделирование, path tracing, симуляция, 2D-моушн-графика, композитинг, монтаж и сведение звука в одной кодовой базе; каждый фильм компилируется в один нативный бинарник ~5 МБ без сторонних runtime-библиотек; каждый кадр рендерится независимо и детерминированно, кадры можно делить между машинами; меши кодом (lathe, sweep, loft, сплайны, subdivision, SDF-скульптинг и булевы до 1024³), процедурные PBR-текстуры, импорт/экспорт glTF/GLB; аппаратный MetalRT на Apple Silicon плюс headless Linux CPU/WGSL, материалы OpenPBR, физические камеры, AgX/OCIO, опционально Open Image Denoise; симуляции жидкостей, огня и дыма, разрушений, волос и процедурных деревьев. ajian-motion — HTML, MIT, 341 звезда, push 26.12.2026, 04:15 МСК: open-source движок процедурной анимации человека; можно задать шаг, тайминг взмаха рукой или восстановить жест по нескольким позам; превью на персонаже Ajian, экспорт в JSON или BVH, ретаргет на любого персонажа с совместимым гуманоидным ригом; Full Kit v6.3.1 — персонаж Ajian AC02, 18 движений, офлайн-вьюер на английском, упрощённом китайском и японском, режим «только скелет»; есть Codex Skill и готовый стартовый промпт для AI-агента; лицензию на файлы персонажа README предлагает принять отдельно. MimicNow — Python, Apache-2.0, 287 звёзд, push 24.12.2026, 10:27 МСК: код к научной статье, есть страница проекта и arXiv; одна политика слежения за движением для всех 129 514 клипов BONES-SEED на гуманоиде Unitree G1 (29 степеней свободы); по README обучение 15 минут на одной RTX 5090 (900 с от старта до финального чекпойнта, с компиляцией), самостолкновения симулируются; нужны Isaac Lab (бэкенд Newton), Python 3.12, компилятор C; датасет BONES-SEED закрыт на Hugging Face, нужен HF_TOKEN. anime-pilot — TypeScript, MIT, 287 звёзд, push 26.12.2026, 07:18 МСК: аниме-персонаж, целиком собранный кодом в Clay Engine (Clay 0.5.8) без Blender, генератора мешей и файлов модели в репозитории; модель «запекается» из TypeScript меньше чем за минуту в assets/models/pilot.glb (15 МБ); тело, лицо, волосы и одежда считаются из таблиц чисел, снятых с рисунков (253 000 треугольников); глаза рисует шейдер по кривым; волосы и плащ на пружинах; шесть темпов шага от прогулки до спринта; запуск <code>clay run</code>; если изменить число, например HEM в models/coat.ts, плащ перекроится. На момент снимка ни один из четырёх не был архивным. Локально эти четыре репозитория не запускались. Звёзды — на момент выпуска. Данные GitHub API на 27.12.2026, ~06:18 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 27.12.2026, ~06:18 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
