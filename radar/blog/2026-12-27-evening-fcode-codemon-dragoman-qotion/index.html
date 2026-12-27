@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>fcode, Codemon, dragoman и qotion: вечерний выпуск 27 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор ftooling/fcode, Lingfei-Li/Codemon, wmcparla/dragoman и fastestdevalive/qotion. Звёзды, лицензии и дата push сняты с GitHub 27 декабря 2026, ~21:26 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-27-evening-fcode-codemon-dragoman-qotion/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-27-evening-fcode-codemon-dragoman-qotion/">
+  <meta property="og:title" content="fcode, Codemon, dragoman и qotion: вечерний выпуск 27 декабря 2026, ~21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 27 декабря 2026, вечерний выпуск, ~21:00 МСК: нативный Rust-харнесс fcode для кодинг-агента с CLI, TUI, десктопом, MCP/ACP и /swarm, монитор Codemon в строке меню macOS для Codex, Claude Code и Antigravity, dragoman, который показывает чужие коммутаторы в контроллере UniFi Network, и self-hosted аналог Notion qotion с базами, совместным редактированием и встроенным MCP-сервером",
+        "datePublished": "2026-12-27",
+        "dateModified": "2026-12-27",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-27-evening-fcode-codemon-dragoman-qotion/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор ftooling/fcode, Lingfei-Li/Codemon, wmcparla/dragoman и fastestdevalive/qotion. Данные GitHub API на 27.12.2026, ~21:26 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 27.12.2026, ~21:26 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "27 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-27-evening-fcode-codemon-dragoman-qotion/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">27 декабря 2026, вечер · ~21:00 МСК · Сергей Снежко · данные GitHub API на 27.12.2026, ~21:26 МСК</p>
+    <h1>GitHub Radar — 27 декабря 2026, вечерний выпуск, ~21:00 МСК: нативный Rust-харнесс fcode для кодинг-агента с CLI, TUI, десктопом, MCP/ACP и /swarm, монитор Codemon в строке меню macOS для Codex, Claude Code и Antigravity, dragoman, который показывает чужие коммутаторы в контроллере UniFi Network, и self-hosted аналог Notion qotion с базами, совместным редактированием и встроенным MCP-сервером</h1>
+    <p>Вечерний выпуск, слот ~21:00 МСК, — четыре репозитория. <a href="https://github.com/ftooling/fcode">ftooling/fcode</a> — нативный Rust-харнесс кодинг-агента: CLI, Ratatui TUI, десктоп на Tauri v2, MCP, ACP и многоагентный <code>/swarm</code>. <a href="https://github.com/Lingfei-Li/Codemon">Lingfei-Li/Codemon</a> — бесплатный монитор в строке меню macOS: какие сессии Codex, Claude Code и Antigravity ждут ответа. <a href="https://github.com/wmcparla/dragoman">wmcparla/dragoman</a> — коммутаторы Cisco, MikroTik, OpenWrt и другие появляются в контроллере UniFi Network как коммутаторы UniFi. <a href="https://github.com/fastestdevalive/qotion">fastestdevalive/qotion</a> — self-hosted аналог Notion: документы, базы, совместное редактирование и встроенный MCP-сервер для агентов. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Свойства проектов взяты из их README. Один демон и журнал SQLite, CLI, TUI, десктоп, ACP и MCP на одном журнале, отсутствие Python, Node и Electron, якоря <code>LINE#HASH</code>, песочницы Landlock, Seatbelt и AppContainer, каталог <code>/connect</code>, локальные Ollama, LM Studio, llama.cpp и vLLM, режим <code>/swarm</code>, установка через curl, PowerShell, Homebrew, Scoop и cargo, релиз v1.0.7 и лицензия AGPL-3.0-or-later взяты из README fcode. Замеры старта, памяти и сравнения с другими CLI — заявления авторов в README, этот выпуск их не повторял. Строка меню macOS 14+, Codex, Claude Code и Antigravity, проверка локальной активности каждые пять секунд, непрочитанные ответы, порог контекста, квоты, оценка стоимости сессии, ресурсы Mac, iPhone, MCP <code>get_settings</code> и <code>update_settings</code>, отсутствие аккаунта Codemon и чтение файлов агентов без записи взяты из README Codemon. Появление чужого коммутатора в UniFi, сухой прогон, контейнер Docker и агент на OpenWrt, таблица поддерживаемых моделей, оговорка, что проект неофициальный и не связан с Ubiquiti, хранение логина коммутатора и ключа API контроллера и лицензия GPL-3.0 взяты из README dragoman. Self-hosted рабочее пространство, живые страницы, базы, комментарии, teamspaces, шаблоны, офлайн, один контейнер приложения и Postgres, MCP для Claude и Cursor, Docker Compose, Google OAuth, версия 0.0.2 и оговорка, что проект независимый и не связан с Notion, взяты из README qotion. Этот выпуск их не проверял. Данные GitHub API на 27.12.2026, ~21:26 МСК.</p>
+
+    <h2>Снимок на 27 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 27.12.2026, ~21:26 МСК. В колонке push — дата из этого снимка. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 27.12.2026, ~21:26 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/ftooling/fcode">ftooling/fcode</a></td>
+          <td>Нативный Rust-харнесс кодинг-агента: CLI, TUI, десктоп, MCP/ACP и /swarm</td>
+          <td>Rust</td>
+          <td>AGPL-3.0</td>
+          <td>358</td>
+          <td>27.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Lingfei-Li/Codemon">Lingfei-Li/Codemon</a></td>
+          <td>Монитор в строке меню macOS для Codex, Claude Code и Antigravity</td>
+          <td>Swift</td>
+          <td>MIT</td>
+          <td>184</td>
+          <td>27.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/wmcparla/dragoman">wmcparla/dragoman</a></td>
+          <td>Чужие коммутаторы в контроллере UniFi Network: Cisco, OpenWrt, MikroTik и другие</td>
+          <td>Python</td>
+          <td>GPL-3.0</td>
+          <td>230</td>
+          <td>27.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/fastestdevalive/qotion">fastestdevalive/qotion</a></td>
+          <td>Self-hosted аналог Notion с базами, совместным редактированием и MCP для агентов</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>206</td>
+          <td>26.12.2026</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 27.12.2026, ~21:26 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: fcode — AGPL-3.0; Codemon — MIT; dragoman — GPL-3.0; qotion — MIT. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. GPL-3.0 и AGPL-3.0 требуют открывать исходный код производной программы на тех же условиях; у AGPL это касается и сетевого использования. README fcode пишет AGPL-3.0-or-later. Права на использование кода из одного поля API не следуют. Перед использованием кода стоит проверить права. Поле <code>language</code>: fcode — Rust; Codemon — Swift; dragoman — Python; qotion — TypeScript. README fcode описывает нативный Rust-харнесс; в таблице стоит Rust из API. README Codemon описывает приложение для macOS; в таблице стоит Swift из API. README dragoman описывает управление коммутаторами из UniFi; в таблице стоит Python из API. README qotion описывает self-hosted рабочее пространство; в таблице стоит TypeScript из API. Поле push в этом снимке: fcode — 2026-12-27T00:39:11Z (27.12.2026, 03:39 МСК); Codemon — 2026-12-27T15:35:38Z (27.12.2026, 18:35 МСК); dragoman — 2026-12-27T15:41:22Z (27.12.2026, 18:41 МСК); qotion — 2026-12-26T01:32:05Z (26.12.2026, 04:32 МСК). В колонке «Последний push» стоит календарная дата по МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>fcode: нативный харнесс кодинг-агента на Rust</h2>
+    <p><a href="https://github.com/ftooling/fcode">ftooling/fcode</a> — харнесс кодинг-агента. Описание API: Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, OS sandboxes, MCP/ACP, and /swarm. README пишет: один демон владеет журналом SQLite только на добавление, а CLI, Ratatui TUI, десктоп на Tauri v2, клиенты ACP и серверы MCP держатся на этом журнале. Python, Node и Electron в контуре нет. Запись в файл идёт через якоря <code>LINE#HASH</code>, перед изменением ставится контрольная точка. Разрешённые команды оболочки идут через Landlock на Linux, Seatbelt на macOS и AppContainer на Windows; если помощника песочницы нет, запуск останавливается. Ключи из окружения и локальные серверы Ollama, LM Studio, llama.cpp и vLLM подхватываются сами; каталог <code>/connect</code> ведёт к OpenAI, Anthropic, Google Gemini, Google Vertex AI, OpenRouter и своим шлюзам. Режим <code>/swarm</code>: оркестратор, планировщик, критик и воркеры в git worktree. Установка: <code>curl -fsSL https://raw.githubusercontent.com/ftooling/fcode/main/scripts/install.sh | bash</code>, в PowerShell <code>irm https://raw.githubusercontent.com/ftooling/fcode/main/scripts/install.ps1 | iex</code>, либо Homebrew, Scoop или <code>cargo install --git https://github.com/ftooling/fcode.git fcode-cli</code>. README указывает релиз v1.0.7. Документация: <a href="https://ftooling.dev/fcode/">ftooling.dev/fcode</a>.</p>
+    <p>Смотреть тем, кто собирает свой контур кодинг-агента и готов опираться на README. Журнал SQLite, CLI, TUI, десктоп, ACP, MCP, песочницы, каталог провайдеров, <code>/swarm</code>, команды установки и релиз v1.0.7 — формулировки README и описания, этот выпуск харнесс не ставил. Цифры старта <code>fcode --version</code>, пиковой памяти и сравнения с opencode, Claude Code, Codex, Gemini CLI и Aider стоят в README как замеры авторов на v1.0.6; этот выпуск их не повторял. В снимке язык Rust, лицензия AGPL-3.0, 358 звёзд, push 27.12.2026, 03:39 МСК. Репозиторий не архивный. Локально install.sh, TUI, десктоп, MCP и <code>/swarm</code> не запускались.</p>
+
+    <h2>Codemon: кто из агентов ждёт ответа</h2>
+    <p><a href="https://github.com/Lingfei-Li/Codemon">Lingfei-Li/Codemon</a> — монитор кодинг-агентов в строке меню macOS. Описание API: Free, open-source macOS menu-bar monitor for Codex, Claude Code, and Antigravity. Local-only, zero sign-up, with unread reminders, context alerts, quota projections, Mac stats, and MCP. README пишет: приложение следит за Codex, Claude Code и Antigravity на macOS 14 или новее. Установка: <code>brew install --cask lingfei-li/tap/codemon</code> или DMG с страницы релизов. После запуска Codemon проверяет локальную активность каждые пять секунд. В строке меню видно число идущих сессий, непрочитанные ответы и предупреждение о большом контексте. Для Codex читаются локальные базы и JSONL, для Claude Code — транскрипты в <code>~/.claude/projects/</code>, для Antigravity — сводки разговоров. Есть оценка оставшейся квоты, порог контекста 80% по умолчанию и оценка стоимости локальной сессии Codex по стандартным тарифам OpenAI: README пишет, что оценка может отличаться от списания по подписке. Отдельное приложение для iPhone синхронизируется через iCloud. MCP отдаёт только <code>get_settings</code> и <code>update_settings</code>: разговоры через MCP не открываются. Аккаунта Codemon нет. Файлы агентов читаются без записи. Заголовки сессий могут попасть в уведомления и отчёты iCloud.</p>
+    <p>Смотреть тем, кто держит несколько сессий Codex, Claude Code или Antigravity на Mac и готов опираться на README. Строка меню, пять секунд между проверками, непрочитанные ответы, квоты, контекст, стоимость, iPhone, MCP настроек и локальное чтение файлов — формулировки README и описания, этот выпуск монитор не ставил. В снимке язык Swift, лицензия MIT, 184 звезды, push 27.12.2026, 18:35 МСК. Репозиторий не архивный. Локально Homebrew, строка меню, уведомления, iPhone и MCP не запускались.</p>
+
+    <h2>dragoman: чужой коммутатор в контроллере UniFi</h2>
+    <p><a href="https://github.com/wmcparla/dragoman">wmcparla/dragoman</a> — мост между уже стоящими коммутаторами и UniFi Network. Описание API: Manage the switches you already own from a UniFi Network controller: Cisco, OpenWrt, and starting points for MikroTik, Juniper, Omada and Netgear. README пишет: Cisco, MikroTik, OpenWrt или другой коммутатор появляется в UniFi как коммутатор UniFi. Его принимают в контроллер, смотрят порты, трафик и клиентов, а на поддерживаемых моделях задают VLAN и порты с тех же страниц, что и для оборудования UniFi. Проект неофициальный, не связан с Ubiquiti и не содержит прошивку, бинарники или код Ubiquiti. По README на реальной сети уже работали показ и изменение Cisco Catalyst 3850 и OpenWrt на Realtek RTL9302D; для MikroTik RouterOS 7 показ шёл на живых CRS304, CRS305, CRS309 и CRS326, изменение — на виртуальном коммутаторе. Остальные строки таблицы README помечает как starting point. Контейнер Docker управляет одним коммутатором по сети; на OpenWrt агент может стоять на самом коммутаторе. Старт — сухой прогон: в журнал пишется, что было бы изменено, пока изменение не включат явно. README предупреждает: контейнер хранит логин коммутатора и, если задан, ключ API контроллера; обновление UniFi может сломать связку без предупреждения; до изменений нужен другой вход в коммутатор, например serial. Тесты README указывает для UniFi Network 10.6 (self-hosted) и 11.2 (UDM Pro).</p>
+    <p>Смотреть тем, кто уже ведёт сеть в UniFi и хочет видеть рядом коммутаторы других производителей, и кто готов опираться на README и гайды по моделям. Появление коммутатора в UniFi, сухой прогон, Docker, агент на OpenWrt, таблица моделей, оговорка про Ubiquiti, хранение логина и ключа API и риск обновления контроллера — формулировки README и описания, этот выпуск коммутаторы не подключал. Пометка Working в таблице README — отчёт авторов и тестеров, не проверка этого выпуска. В снимке язык Python, лицензия GPL-3.0, 230 звёзд, push 27.12.2026, 18:41 МСК. Репозиторий не архивный. Локально контейнер, агент OpenWrt, принятие в UniFi и смена VLAN не запускались.</p>
+
+    <h2>qotion: self-hosted заметки, базы и MCP</h2>
+    <p><a href="https://github.com/fastestdevalive/qotion">fastestdevalive/qotion</a> — рабочее пространство на своём компьютере или сервере. Описание API: Self-hosted, open-source Notion alternative with databases, live co-editing and a built-in MCP server for AI agents. README пишет: документы, базы и обсуждение команды живут у себя. Страницы правятся вместе в реальном времени: callout, чеклисты, таблицы, код и обложки. У баз есть виды таблицы, доски, календаря и списка, связи, rollup и формулы. Есть комментарии, teamspaces, пять шаблонов и офлайн для уже открытых страниц. Агенты Claude, Cursor и другие ходят в те же страницы через встроенный MCP, с тем доступом, который им выдали. README пишет: MCP вызывает те же сервисы, что и веб-приложение, доступ проверяется на каждом вызове. Стек: один контейнер приложения и Postgres, файлы на своём диске, без Redis и отдельного поискового сервера. Быстрый старт: Docker Compose и клиент Google OAuth, затем <code>http://localhost:3000</code>. Для команды README предлагает HTTPS через Tailscale, без публикации в интернет. Подключение Claude: <code>claude mcp add --scope user --transport http qotion &lt;адрес&gt;/mcp</code>. Версия в README — 0.0.2. Проект независимый и не связан с Notion.</p>
+    <p>Смотреть тем, кто хочет держать заметки и базы у себя и пускать к ним агентов через MCP, и кто готов опираться на README. Живые страницы, базы, комментарии, teamspaces, шаблоны, офлайн, один контейнер и Postgres, MCP, Docker Compose, Google OAuth, Tailscale и версия 0.0.2 — формулировки README и описания, этот выпуск сервер не поднимал. В снимке язык TypeScript, лицензия MIT, 206 звёзд, push 26.12.2026, 04:32 МСК. Репозиторий не архивный. Локально Compose, вход через Google, импорт из Notion и MCP не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, ~21:00 МСК, про нативный харнесс кодинг-агента, монитор сессий в строке меню macOS, чужие коммутаторы в контроллере UniFi и self-hosted аналог Notion с MCP. fcode — Rust, AGPL-3.0, 358 звёзд, push 27.12.2026, 03:39 МСК: нативный Rust-харнесс кодинг-агента с CLI, Ratatui TUI, десктопом на Tauri v2, MCP, ACP и <code>/swarm</code>; один демон владеет журналом SQLite; Python, Node и Electron в контуре нет; запись через якоря <code>LINE#HASH</code>; песочницы Landlock, Seatbelt и AppContainer; каталог <code>/connect</code> и локальные Ollama, LM Studio, llama.cpp и vLLM; установка через curl, PowerShell, Homebrew, Scoop или cargo; README указывает релиз v1.0.7; замеры старта и памяти — заявления авторов, этот выпуск их не повторял. Codemon — Swift, MIT, 184 звезды, push 27.12.2026, 18:35 МСК: монитор в строке меню macOS 14+ для Codex, Claude Code и Antigravity; локальная проверка каждые пять секунд; непрочитанные ответы, порог контекста, квоты и оценка стоимости сессии; iPhone через iCloud; MCP только для настроек; аккаунта Codemon нет, файлы агентов читаются без записи. dragoman — Python, GPL-3.0, 230 звёзд, push 27.12.2026, 18:41 МСК: коммутаторы Cisco, MikroTik, OpenWrt и другие появляются в UniFi Network как коммутаторы UniFi; сухой прогон по умолчанию; контейнер Docker или агент на OpenWrt; проект неофициальный и не связан с Ubiquiti; контейнер хранит логин коммутатора и ключ API контроллера. qotion — TypeScript, MIT, 206 звёзд, push 26.12.2026, 04:32 МСК: self-hosted аналог Notion с живыми страницами, базами, совместным редактированием и встроенным MCP; один контейнер приложения и Postgres; старт через Docker Compose и Google OAuth; версия в README — 0.0.2; проект независимый и не связан с Notion. На момент снимка ни один из четырёх не был архивным. Свойства проектов взяты из их README. Этот выпуск их не проверял. Звёзды — на момент выпуска. Данные GitHub API на 27.12.2026, ~21:26 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 27.12.2026, ~21:26 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
