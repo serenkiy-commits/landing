@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Tinydroid, Bungee, PacketTriage и SystemLens: вечерний выпуск 28 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор zhinea/tinydroid, sherwinvishesh/bungee, devzeroo/PacketTriage и Itskorrah/system-lens. Звёзды, лицензии и дата push сняты с GitHub 28 декабря 2026, ~21:25 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-28-evening-tinydroid-bungee-packettriage-systemlens/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-28-evening-tinydroid-bungee-packettriage-systemlens/">
+  <meta property="og:title" content="Tinydroid, Bungee, PacketTriage и SystemLens: вечерний выпуск 28 декабря 2026, ~21:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 28 декабря 2026, вечерний выпуск, ~21:00 МСК: Tinydroid запускает приложения Android 11 в одном процессе без виртуальной машины, Bungee — открытый десктоп-агент для macOS и Linux с откатом действий, PacketTriage разбирает PCAP в браузере, SystemLens объясняет, что происходит на Windows-ПК, и показывает изменения до того, как их сделать",
+        "datePublished": "2026-12-28",
+        "dateModified": "2026-12-28",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-28-evening-tinydroid-bungee-packettriage-systemlens/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор zhinea/tinydroid, sherwinvishesh/bungee, devzeroo/PacketTriage и Itskorrah/system-lens. Данные GitHub API на 28.12.2026, ~21:25 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 28.12.2026, ~21:25 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "28 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-28-evening-tinydroid-bungee-packettriage-systemlens/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">28 декабря 2026, вечер · ~21:00 МСК · Сергей Снежко · данные GitHub API на 28.12.2026, ~21:25 МСК</p>
+    <h1>GitHub Radar — 28 декабря 2026, вечерний выпуск, ~21:00 МСК: Tinydroid запускает приложения Android 11 в одном процессе без виртуальной машины, Bungee — открытый десктоп-агент для macOS и Linux с откатом действий, PacketTriage разбирает PCAP в браузере, SystemLens объясняет, что происходит на Windows-ПК, и показывает изменения до того, как их сделать</h1>
+    <p>Вечерний выпуск, слот ~21:00 МСК, — четыре репозитория. <a href="https://github.com/zhinea/tinydroid">zhinea/tinydroid</a> — запуск приложений Android 11 в одном процессе, без виртуальной машины: Windows, Linux и браузер. Описание API называет проект эмулятором в 50 МБ RAM; README пишет, что это слой совместимости, а не эмулятор телефона. Репозиторий создан 28.12.2026. <a href="https://github.com/sherwinvishesh/bungee">sherwinvishesh/bungee</a> — открытый десктоп-агент для macOS и Linux: задачу дают голосом или текстом, агент читает текущее окно и действует в приложениях, шаги можно откатить. <a href="https://github.com/devzeroo/PacketTriage">devzeroo/PacketTriage</a> — разбор PCAP прямо в браузере: больше 300 сигнатур для траблшутинга и DFIR, вероятная причина, граф расследования, карта трафика, инвентарь машин и таймлайн; статус beta. <a href="https://github.com/Itskorrah/system-lens">Itskorrah/system-lens</a> — локальное приложение для Windows: объясняет, что происходит на ПК, показывает превью изменений и undo; без аккаунта и телеметрии. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Свойства проектов взяты из их README и описания API. Один процесс, AOSP 11, отсутствие гостевого ядра, Windows 10 1803+, Linux x86-64, браузер на WebAssembly, одно устройство на компьютер, отсутствие Google Play, камеры и Bluetooth и оговорка, что проект экспериментальный, взяты из README Tinydroid. macOS и Linux, голос или текст, чтение текущего окна, откат snap back, локальная или облачная модель со своим ключом, статус 1.0.0 и оговорки про одну проверенную Mac, Linux у автора и Windows без запуска на компьютере взяты из README Bungee. Разбор в браузере, сигнатуры, причина, граф, карта, инвентарь, таймлайн, сравнение до и после, статус beta и оговорка, что диагноз — зацепка, а не доказательство, взяты из README PacketTriage. Локальная работа на Windows, объяснение находок, превью, undo, отсутствие аккаунта и телеметрии и предупреждение сделать бэкап взяты из README SystemLens. Этот выпуск их не проверял. Данные GitHub API на 28.12.2026, ~21:25 МСК.</p>
+
+    <h2>Снимок на 28 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 28.12.2026, ~21:25 МСК. В колонке push — дата из этого снимка. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 28.12.2026, ~21:25 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/zhinea/tinydroid">zhinea/tinydroid</a></td>
+          <td>Приложения Android 11 в одном процессе без виртуальной машины: Windows, Linux и браузер</td>
+          <td>C</td>
+          <td>Apache-2.0</td>
+          <td>370</td>
+          <td>28.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/sherwinvishesh/bungee">sherwinvishesh/bungee</a></td>
+          <td>Открытый десктоп-агент для macOS и Linux: задача голосом или текстом, действия в приложениях, откат</td>
+          <td>TypeScript</td>
+          <td>Apache-2.0</td>
+          <td>645</td>
+          <td>28.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/devzeroo/PacketTriage">devzeroo/PacketTriage</a></td>
+          <td>Разбор PCAP в браузере: сигнатуры, причина, граф расследования, карта трафика, инвентарь и таймлайн</td>
+          <td>JavaScript</td>
+          <td>AGPL-3.0</td>
+          <td>855</td>
+          <td>28.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Itskorrah/system-lens">Itskorrah/system-lens</a></td>
+          <td>Локальное приложение для Windows: объясняет находки и показывает каждое изменение до того, как его сделать</td>
+          <td>C#</td>
+          <td>Apache-2.0</td>
+          <td>316</td>
+          <td>28.12.2026</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 28.12.2026, ~21:25 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: tinydroid — Apache-2.0; bungee — Apache-2.0; PacketTriage — AGPL-3.0; system-lens — Apache-2.0. Apache-2.0 — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. AGPL-3.0 требует открывать исходный код производной программы на тех же условиях, в том числе при сетевом использовании. README PacketTriage пишет AGPL-3.0-only. Права на использование кода из одного поля API не следуют. Перед использованием кода стоит проверить права. Поле <code>language</code>: tinydroid — C; bungee — TypeScript; PacketTriage — JavaScript; system-lens — C#. README Tinydroid описывает слой совместимости для приложений Android; в таблице стоит C из API — это основной язык репозитория по оценке GitHub. README Bungee описывает десктоп-агент на TypeScript и Electron; в таблице стоит TypeScript из API. README PacketTriage описывает разбор PCAP на JavaScript в браузере; в таблице стоит JavaScript из API. README SystemLens описывает приложение для Windows; в таблице стоит C# из API. Поле push в этом снимке: tinydroid — 2026-12-28T12:26:34Z (28.12.2026, 15:26 МСК); bungee — 2026-12-28T00:52:59Z (28.12.2026, 03:52 МСК); PacketTriage — 2026-12-28T02:05:03Z (28.12.2026, 05:05 МСК); system-lens — 2026-12-28T15:09:48Z (28.12.2026, 18:09 МСК). В колонке «Последний push» стоит календарная дата по МСК. Поле <code>created_at</code> у tinydroid — 2026-12-28T04:20:34Z (28.12.2026, 07:20 МСК): репозиторий создан в день выпуска. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>Tinydroid: приложения Android 11 в одном процессе</h2>
+    <p><a href="https://github.com/zhinea/tinydroid">zhinea/tinydroid</a> — запуск приложений Android без виртуальной машины. Описание API: An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. README открывается иначе: Tinydroid запускает приложения Android, не запуская телефон; эмулируемого компьютера нет, ядро не грузится, в BIOS ничего включать не нужно. Автор называет проект слоем совместимости, как Wine, а не эмулятором. Каркас AOSP 11 работает в одном процессе на своей виртуальной машине для DEX-кода с JIT, рядом с приложением. Библиотеки ARM64 переводятся в x86-64 на ходу; гостевого ядра нет, системные вызовы отвечает сам Tinydroid. Службы, окна, текст, OpenGL ES и видеодекодеры написаны заново на Rust и Java. Windows: 64-bit, Windows 10 1803 или новее; ZIP с Releases, затем <code>tinydroid-v.exe</code> и APK в окно. Сборка не подписана. Linux x86-64: архив <code>.tar.xz</code> или сборка, затем <code>./tinydroid --serve 8080 --net</code> и <code>http://localhost:8080</code>. Браузер: тот же runtime как WebAssembly, медленнее, без JIT. Для разработки: <code>adb connect localhost:5555</code>; на Linux README просит старт с <code>--adb</code>. Отладчик JDWP пока отсутствует.</p>
+    <p>Смотреть тем, кто хочет открыть APK Android 11 на Windows, Linux или в браузере без полной виртуальной машины и готов опираться на README. Один процесс, отсутствие ВМ, Windows, Linux и браузер, 50 МБ RAM из описания API — формулировки описания и README, этот выпуск программу не ставил. README пишет, что проект экспериментальный: часть открытых приложений работает, часть нет. На компьютере запускается один Tinydroid. Нет замены сервисам Google, нет root; приложения, которым нужен сертифицированный телефон, не запустятся. Нет камеры, Bluetooth, Google Play и 32-битных библиотек. README запрещает ботинг, массовое создание аккаунтов и читы. Цифры памяти и диска в таблице README — заявления авторов, этот выпуск их не повторял. В снимке язык C, лицензия Apache-2.0, 370 звёзд, push 28.12.2026, 15:26 МСК. Репозиторий не архивный. Создан 28.12.2026, 07:20 МСК. Локально Windows, Linux, браузер и adb не запускались.</p>
+
+    <h2>Bungee: десктоп-агент, действия которого можно откатить</h2>
+    <p><a href="https://github.com/sherwinvishesh/bungee">sherwinvishesh/bungee</a> — открытый десктоп-агент. Описание API: The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back. README пишет: агент для macOS и Linux. Удерживают клавишу и говорят задачу или печатают её. Bungee читает окно, в котором идёт работа, затем нажимает и печатает в приложениях, пока человек смотрит. Каждый шаг записывается до действия, поэтому snap back может вернуть работу как было. Модель может стоять на своём компьютере, тогда данные его не покидают, или в облаке со своим ключом. Claude Code, Codex и Antigravity тоже могут пользоваться приложениями через Bungee. Установка: <code>npx bungee-irci</code>; нужен Node.js 22 или новее. На Mac — macOS 14 или новее на Apple silicon; на Linux — рабочий стол X11. На macOS нужны Accessibility и Screen Recording. Режим по умолчанию — фон: указатель не двигается, приложение не выходит на передний план. Drive mode использует настоящие указатель и клавиатуру. Отправка, оплата, публикация и безвозвратное удаление всегда спрашивают человека. Голос на этом компьютере превращается в текст и не сохраняется. Аккаунта, телеметрии и своих серверов README не обещает.</p>
+    <p>Смотреть тем, кто хочет дать задачу голосом или текстом на macOS или Linux и видеть действия в своих приложениях, и кто готов опираться на README. Чтение окна, действия в приложениях, откат, локальная или облачная модель — формулировки README и описания, этот выпуск агента не ставил. Статус в README — 1.0.0, первый релиз, проект ранний. Приложение для macOS собрано и проверено на одном Mac (Apple silicon, macOS 26.3). Linux автор запускал на своём компьютере. Приложение для Windows собрано и на компьютере с Windows ещё не запускалось. Snap back не отменяет отправку, оплату, публикацию и безвозвратное удаление. Если после Bungee человек сам что-то изменил, откат это оставляет. Таблицы успешных задач, времени и стоимости в README — замеры авторов, этот выпуск их не повторял. В снимке язык TypeScript, лицензия Apache-2.0, 645 звёзд, push 28.12.2026, 03:52 МСК. Репозиторий не архивный. Локально установка, разрешения macOS, голос, snap back и связка с Claude Code, Codex или Antigravity не запускались.</p>
+
+    <h2>PacketTriage: что сломано в сети, по файлу PCAP</h2>
+    <p><a href="https://github.com/devzeroo/PacketTriage">devzeroo/PacketTriage</a> — разбор захвата трафика. Описание API: See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your browser. README пишет: открыть PCAP, увидеть, что сломано, и понять следующий шаг. Это шаг до глубокого разбора в Wireshark: программа читает файл, называет поломку простым языком, показывает пакеты и даёт фильтр Wireshark для самостоятельной проверки. Живой трафик не снимает, читает уже снятый файл. Открывается на <a href="https://packettriage.com">packettriage.com</a> без установки и аккаунта; захват на сервер не загружается. Можно скачать один HTML-файл релиза и открыть его без сети. Из исходников README указывает Python 3 и <code>python3 build.py</code>, затем <code>dist/index.html</code>. Читает pcap, pcapng, gzip и вставленный текст <code>tcpdump -n</code>. Есть диагноз, машины и улики, граф и карта, сравнение до и после, командная строка. Описание API говорит о более чем 300 сигнатурах; README пишет 330 сигнатур в 19 группах. Статус в README — beta.</p>
+    <p>Смотреть тем, кто разбирает PCAP и хочет сначала увидеть, что сломано, а не листать весь захват, и кто готов опираться на README. Браузер, сигнатуры, причина, граф, карта, инвентарь, таймлайн и сравнение до и после — формулировки README и описания, этот выпуск программу не открывал. README предупреждает: PacketTriage в beta; диагноз — зацепка для проверки, а не судебное доказательство; признаки атаки — поведение, похожее могут дать агенты мониторинга, обновления и CDN. Большая часть автотестов сигнатур идёт на синтетическом трафике. Зашифрованное содержимое без ключей не читается; с ключами есть отдельный режим Boss Mode. Живой захват не ведётся. Цифры точности, размера файла и памяти в README — заявления авторов, этот выпуск их не повторял. VirusTotal и Flima AI включаются только своим ключом. В снимке язык JavaScript, лицензия AGPL-3.0, 855 звёзд, push 28.12.2026, 05:05 МСК. Репозиторий не архивный. Локально сайт, HTML-файл, сборка и разбор PCAP не запускались.</p>
+
+    <h2>SystemLens: что происходит на Windows-ПК и что изменится</h2>
+    <p><a href="https://github.com/Itskorrah/system-lens">Itskorrah/system-lens</a> — локальное приложение для Windows. Описание API: Understand, control and optimise your Windows PC. A free, open-source, local-first desktop app that explains what it finds and shows every change before making it. README пишет: SystemLens показывает, что делает ПК, объясняет это простым языком и даёт менять вещи сначала с превью, потом с undo. Где undo нет, программа говорит об этом до подтверждения. Работает целиком на этом ПК. Аккаунта и телеметрии нет. Интернет нужен, только когда ищут приложения или обновления, пользуются списком приложений, что-то ставят или проверяют соединение. Обзор гоняет проверки по уликам: сбои, здоровье диска, давление памяти, частота экрана ниже лучшей. У находки видно, что увидели, насколько это уверенно и как проверить самому. Балла здоровья нет. Есть активность за сутки, карта диска, автозагрузка, установленные приложения, параметры Windows для своей учётной записи, лента «что изменилось» и история изменений с undo. Установка: 64-bit Windows 11 или Windows 10 версии 2004 и новее; права администратора не нужны. ZIP с Releases, сверка с <code>SHA256SUMS.txt</code>, затем <code>SystemLens.exe</code>. Сборка не подписана. Режим <code>SystemLens.exe --demo</code> ничего с ПК не читает.</p>
+    <p>Смотреть тем, кто хочет понять состояние Windows-ПК и менять настройки с превью и откатом, и кто готов опираться на README. Объяснение находок, превью, undo, отсутствие аккаунта и телеметрии — формулировки README и описания, этот выпуск программу не ставил. README предупреждает: софт новый и может перемещать файлы, поэтому нужен бэкап того, что нельзя заменить. Программа не чистит реестр, не «освобождает» память, не выключает службы пачкой и не применяет игровые твики без улик. Не предлагает драйверы и «ускорители сети» и не ослабляет защиту. Удаление идёт в корзину; на носителях без корзины постоянное удаление — после отдельного предупреждения. Где включён Smart App Control, Windows может заблокировать неподписанную сборку; README просит защиту ради неё не выключать. В снимке язык C#, лицензия Apache-2.0, 316 звёзд, push 28.12.2026, 18:09 МСК. Репозиторий не архивный. Локально установка, демо, обзор, диск и undo не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечерний выпуск, ~21:00 МСК, про запуск приложений Android 11 без виртуальной машины, десктоп-агента с откатом, разбор PCAP в браузере и локальный разбор Windows-ПК. Tinydroid — C, Apache-2.0, 370 звёзд, push 28.12.2026, 15:26 МСК: приложения Android 11 в одном процессе, без виртуальной машины; Windows, Linux и браузер; описание API называет проект эмулятором в 50 МБ RAM, README — слоем совместимости; проект экспериментальный; на компьютере одно устройство; нет Google Play, камеры и Bluetooth; репозиторий создан 28.12.2026. Bungee — TypeScript, Apache-2.0, 645 звёзд, push 28.12.2026, 03:52 МСК: открытый десктоп-агент для macOS и Linux; задачу дают голосом или текстом; агент читает текущее окно и действует в приложениях; шаги можно откатить через snap back; модель локальная или облачная со своим ключом; статус 1.0.0, проверка на одном Mac, Linux у автора, Windows на компьютере ещё не запускали. PacketTriage — JavaScript, AGPL-3.0, 855 звёзд, push 28.12.2026, 05:05 МСК: разбор PCAP в браузере; больше 300 сигнатур для траблшутинга и DFIR; причина, граф расследования, карта трафика, инвентарь, таймлайн и сравнение до и после; захват на сервер не уходит; статус beta; диагноз — зацепка, а не доказательство. SystemLens — C#, Apache-2.0, 316 звёзд, push 28.12.2026, 18:09 МСК: локальное приложение для Windows; объясняет находки, показывает превью изменений и undo; без аккаунта и телеметрии; README предупреждает, что софт новый и может перемещать файлы, и просит бэкап. На момент снимка ни один из четырёх не был архивным. Свойства проектов взяты из их README. Этот выпуск их не проверял. Звёзды — на момент выпуска. Данные GitHub API на 28.12.2026, ~21:25 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 28.12.2026, ~21:25 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
