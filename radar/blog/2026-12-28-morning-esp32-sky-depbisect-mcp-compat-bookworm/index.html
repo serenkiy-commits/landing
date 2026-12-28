@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>esp32-space-observatory, DepBisect, mcp-compat и Bookworm: утренний выпуск 28 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор Keven-Crick/esp32-space-observatory, DoneitP1/DepBisect, davynaut/mcp-compat и resarytrew/bookworm. Звёзды, лицензии и дата push сняты с GitHub 28 декабря 2026, ~06:17 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-28-morning-esp32-sky-depbisect-mcp-compat-bookworm/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-28-morning-esp32-sky-depbisect-mcp-compat-bookworm/">
+  <meta property="og:title" content="esp32-space-observatory, DepBisect, mcp-compat и Bookworm: утренний выпуск 28 декабря 2026, ~06:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 28 декабря 2026, утренний выпуск, ~06:00 МСК: приём сигналов спутников на ESP32-C6 со стикер-антенной, DepBisect для поиска комбинаций обновлений зависимостей Python, которые ломают тесты, CLI и GitHub Action mcp-compat для проверки MCP-бандлов и 3D-читалка Bookworm для PDF, EPUB, FB2 и TXT",
+        "datePublished": "2026-12-28",
+        "dateModified": "2026-12-28",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-28-morning-esp32-sky-depbisect-mcp-compat-bookworm/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Keven-Crick/esp32-space-observatory, DoneitP1/DepBisect, davynaut/mcp-compat и resarytrew/bookworm. Данные GitHub API на 28.12.2026, ~06:17 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 28.12.2026, ~06:17 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "28 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-28-morning-esp32-sky-depbisect-mcp-compat-bookworm/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">28 декабря 2026, утро · ~06:00 МСК · Сергей Снежко · данные GitHub API на 28.12.2026, ~06:17 МСК</p>
+    <h1>GitHub Radar — 28 декабря 2026, утренний выпуск, ~06:00 МСК: приём сигналов спутников на ESP32-C6 со стикер-антенной, DepBisect для поиска комбинаций обновлений зависимостей Python, которые ломают тесты, CLI и GitHub Action mcp-compat для проверки MCP-бандлов и 3D-читалка Bookworm для PDF, EPUB, FB2 и TXT</h1>
+    <p>Утренний выпуск, слот ~06:00 МСК, — четыре репозитория. <a href="https://github.com/Keven-Crick/esp32-space-observatory">Keven-Crick/esp32-space-observatory</a> — приём сигналов спутников на ESP32-C6 со стикер-антенной: receive-only прошивка на ESP-SDR, декодеры Starlink Direct to Cell, LTE и 5G NR, живая 3D-страница неба. <a href="https://github.com/DoneitP1/DepBisect">DoneitP1/DepBisect</a> — поиск комбинаций обновлений зависимостей Python, которые ломают тесты, в чистых воспроизводимых окружениях. <a href="https://github.com/davynaut/mcp-compat">davynaut/mcp-compat</a> — CLI и GitHub Action для проверки MCP-бандлов на Windows, macOS и Linux: упаковка, stdio negotiation и tool discovery. <a href="https://github.com/resarytrew/bookworm">resarytrew/bookworm</a> — 3D-читалка PDF, EPUB, FB2 и TXT в браузере с перелистыванием, рукописными пометками и локальной полкой. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Свойства проектов взяты из их README и описания API. Receive-only прошивка, отказ от передачи, плата Seeed XIAO ESP32-C6, плоская антенна 2,4 ГГц с разъёмом U.FL, декодеры Starlink Direct to Cell, LTE и 5G NR, страница неба, демо без железа на Python 3.11+, регионы US, EU и APAC и оговорка, что спутники пока декодировали только на 1992,5 МГц над США, взяты из README esp32-space-observatory. Сравнение закреплённых снимков зависимостей, отдельное виртуальное окружение на кандидата, своя тестовая команда, delta debugging, коды выхода 0/1/иначе, офлайн-установка колёс по умолчанию, ограниченный разбор <code>uv.lock</code> и оговорка, что это не резолвер, не сканер уязвимостей и не песочница, взяты из README DepBisect. Node.js 22+, пакет <code>mcp-bundle-checker</code>, команда <code>mcp-compat check</code>, статические проверки по умолчанию, флаги <code>--run</code>, <code>--validate-schemas</code>, <code>--tool-tests</code> и <code>--fix</code> и GitHub Action <code>davynaut/mcp-compat@v0.5.0</code> взяты из README mcp-compat; Windows, macOS, Linux, упаковка, stdio negotiation и tool discovery — из описания API. PDF, EPUB, FB2, TXT и CBZ, перелистывание в 3D, пометки, полка в браузере, WebGL 2, лимит 120 МБ на книгу, локальное хранение файлов и опциональная синхронизация по отпечатку SHA-256 взяты из README Bookworm. Этот выпуск их не проверял. Данные GitHub API на 28.12.2026, ~06:17 МСК.</p>
+
+    <h2>Снимок на 28 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 28.12.2026, ~06:17 МСК. В колонке push — дата из этого снимка. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 28.12.2026, ~06:17 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/Keven-Crick/esp32-space-observatory">Keven-Crick/esp32-space-observatory</a></td>
+          <td>Приём сигналов спутников на ESP32-C6 со стикер-антенной: receive-only прошивка, декодеры и 3D-страница неба</td>
+          <td>Python</td>
+          <td>GPL-3.0</td>
+          <td>351</td>
+          <td>28.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/DoneitP1/DepBisect">DoneitP1/DepBisect</a></td>
+          <td>Поиск комбинаций обновлений зависимостей Python, которые ломают тесты</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>252</td>
+          <td>28.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/davynaut/mcp-compat">davynaut/mcp-compat</a></td>
+          <td>CLI и GitHub Action для проверки MCP-бандлов на Windows, macOS и Linux</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>185</td>
+          <td>27.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/resarytrew/bookworm">resarytrew/bookworm</a></td>
+          <td>3D-читалка PDF, EPUB, FB2 и TXT в браузере с перелистыванием, пометками и локальной полкой</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>149</td>
+          <td>28.12.2026</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 28.12.2026, ~06:17 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех четырёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: esp32-space-observatory — GPL-3.0; DepBisect — MIT; mcp-compat — MIT; Bookworm — MIT. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. GPL-3.0 требует открывать исходный код производной программы на тех же условиях. README esp32-space-observatory пишет GPL-3.0, кроме модуля Linux (GPL-2.0) и сторонних частей в NOTICE.md; ESP-SDR указан как GPL-3.0-or-later. Права на использование кода из одного поля API не следуют. Перед использованием кода стоит проверить права. Поле <code>language</code>: esp32-space-observatory — Python; DepBisect — Python; mcp-compat — JavaScript; Bookworm — TypeScript. README esp32-space-observatory описывает прошивку, декодеры и страницу неба; в таблице стоит Python из API. README DepBisect описывает CLI на Python; в таблице стоит Python из API. README mcp-compat описывает CLI и GitHub Action; в таблице стоит JavaScript из API. README Bookworm описывает 3D-читалку в браузере; в таблице стоит TypeScript из API. Поле push в этом снимке: esp32-space-observatory — 2026-12-27T21:59:51Z (28.12.2026, 00:59 МСК); DepBisect — 2026-12-27T22:05:24Z (28.12.2026, 01:05 МСК); mcp-compat — 2026-12-27T11:09:38Z (27.12.2026, 14:09 МСК); Bookworm — 2026-12-28T03:00:45Z (28.12.2026, 06:00 МСК). В колонке «Последний push» стоит календарная дата по МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти четыре репозитория не запускались.</p>
+
+    <h2>esp32-space-observatory: спутники на ESP32-C6</h2>
+    <p><a href="https://github.com/Keven-Crick/esp32-space-observatory">Keven-Crick/esp32-space-observatory</a> — приём сигналов спутников на недорогой плате. Описание API: Hear satellites with a $6 ESP32-C6 and a sticker antenna on a window. Receive-only firmware built on ESP-SDR, decoders for Starlink Direct to Cell, LTE and 5G NR, a live 3D sky page, and opt-in public sharing on ListenToSpace.com. README пишет: платы Seeed XIAO ESP32-C6, плоской антенны 2,4 ГГц с разъёмом U.FL и окна достаточно, чтобы слышать спутники. Прошивка только на приём: кода передачи нет, прошивка отказывает и считает любую попытку, программа останавливается, если счётчик сдвинулся. Полосы, которые она слышит, лицензированы. Проект построен на ESP-SDR. Без железа страницу можно открыть командой <code>python3 observatory/server.py --demo</code>: нужен Python 3.11 или новее, Linux, macOS или Raspberry Pi. Для живого приёма README указывает плату XIAO ESP32-C6, антенну, USB-кабель с данными, окно с видом на небо и компьютер. ESP32-S3, по README, пока декодировал Bluetooth, но не спутник. Прошивку ставят одним merged-файлом по адресу <code>0x0</code>, отдельно для C6 и для S3. Страница открывается на <code>http://127.0.0.1:8080/</code>. Регион задают <code>US</code>, <code>EU</code> или <code>APAC</code>; по умолчанию US. README отдельно пишет: спутники пока декодировали только на 1992,5 МГц над США, для другой частоты Direct to Cell задают <code>SAT_FREQ_MHZ</code>.</p>
+    <p>Смотреть тем, кто хочет принять сигналы спутников на ESP32-C6 и готов опираться на README. Receive-only, плата C6, стикер-антенна, декодеры Starlink Direct to Cell, LTE и 5G NR, 3D-страница неба, демо без железа, регионы и оговорка про 1992,5 МГц над США — формулировки README и описания, этот выпуск плату не прошивал. Таблица «что реально слышит голая C6», цифры σ и отчёт независимого теста — заявления README, этот выпуск их не повторял. Страница по умолчанию слушает только свой компьютер; README предупреждает, что в журнале приёмника есть место записи, и просит не публиковать папку <code>data/</code>. Публичная отдача на ListenToSpace.com включается отдельно. В снимке язык Python, лицензия GPL-3.0, 351 звезда, push 28.12.2026, 00:59 МСК. Репозиторий не архивный. Локально прошивка, декодеры, страница неба и демо не запускались.</p>
+
+    <h2>DepBisect: какие обновления зависимостей сломали тесты</h2>
+    <p><a href="https://github.com/DoneitP1/DepBisect">DoneitP1/DepBisect</a> — CLI для разбора регрессий зависимостей Python. Описание API: Find dependency-update combinations that break your tests in reproducible clean Python environments. README пишет: групповое обновление меняет несколько пакетов, CI падает, а проверка каждого обновления по отдельности ещё проходит. Виновником может быть сочетание пакетов. DepBisect сравнивает закреплённые снимки зависимостей, создаёт изолированное виртуальное окружение на каждого кандидата, запускает вашу тестовую команду и через delta debugging ищет локально минимальную падающую комбинацию. Установка: <code>python -m pip install depbisect-cli</code>. Нужен Python 3.10+ с pip и venv; для lock-файлов uv — Python 3.11+. Команда теста: 0 — успех, 1 — регрессия, любой другой код — UNKNOWN. Конфликт установки и таймаут тоже UNKNOWN, их не считают ни успехом, ни доказанной регрессией. По умолчанию установка офлайн, принимаются только готовые колёса; сеть включают флагом <code>--allow-index</code>. Запуск требует <code>--execute</code> и сам оболочку не вызывает. README прямо пишет: это не резолвер зависимостей, не сканер уязвимостей и не песочница безопасности. Запускать стоит только доверенный тестовый код и колёса; для недоверенных пакетов README предлагает отдельный контейнер или одноразовую ВМ.</p>
+    <p>Смотреть тем, у кого групповое обновление Dependabot или Renovate ломает набор тестов, а приложение проходит на старом lock-файле и падает на новом, и кто готов опираться на README. Снимки, свежие venv, своя тестовая команда, delta debugging, коды выхода, офлайн по умолчанию и оговорки про UNKNOWN и песочницу — формулировки README и описания, этот выпуск CLI не ставил. Вывод демо «шесть обновлений на входе, два взаимодействующих на выходе» — пример README на офлайн-демо, этот выпуск его не повторял. Нативный разбор <code>uv.lock</code> README ограничивает версией 1, ревизиями 0–5, одним виртуальным корнем, публичным PyPI и универсальными колёсами; платформенные колёса, маркеры, extras и git-источники отвергаются. В снимке язык Python, лицензия MIT, 252 звезды, push 28.12.2026, 01:05 МСК. Репозиторий не архивный. Локально демо, bisect, probe и разбор uv.lock не запускались.</p>
+
+    <h2>mcp-compat: проверка MCP-бандла до релиза</h2>
+    <p><a href="https://github.com/davynaut/mcp-compat">davynaut/mcp-compat</a> — проверка MCP-бандлов. Описание API: Test MCP bundles on Windows, macOS and Linux. A CLI and GitHub Action for packaging checks, stdio negotiation and tool discovery. README пишет: бандл проверяют до релиза, ловят сбои старта, проверяют схемы инструментов и находят ломающие изменения. CLI требует Node.js 22 или новее. Установка: <code>npm install -g mcp-bundle-checker</code>, затем <code>mcp-compat check server.mcpb</code>. По умолчанию проверки статические. Для доверенного бандла README предлагает <code>--run --validate-schemas</code>: сервер стартует, схемы инструментов проверяются, сами инструменты не вызываются. Флаг <code>--tool-tests tests.json</code> гоняет просмотренный набор тестов, <code>--fix</code> чинит права Unix-запускателя. GitHub Action: <code>davynaut/mcp-compat@v0.5.0</code> с полями <code>bundle</code>, <code>run</code> и <code>validate-schemas</code>; для <code>run</code> README пишет «Trusted bundles only». В README есть ссылки на руководство, changelog, результаты тестов и пакет npm.</p>
+    <p>Смотреть тем, кто собирает MCP-бандл и хочет проверить его до релиза на Windows, macOS или Linux, и кто готов опираться на README. Node.js 22+, пакет <code>mcp-bundle-checker</code>, статическая проверка по умолчанию, запуск только доверенного бандла, схемы без вызова инструментов и Action v0.5.0 — формулировки README; Windows, macOS, Linux, упаковка, stdio negotiation и tool discovery — формулировки описания API. Этот выпуск CLI и Action не запускал. README короткое: детали шагов лежат в связанном руководстве, этот выпуск его не пересказывал. В снимке язык JavaScript, лицензия MIT, 185 звёзд, push 27.12.2026, 14:09 МСК. Репозиторий не архивный. Локально <code>mcp-compat check</code>, флаги запуска и GitHub Action не запускались.</p>
+
+    <h2>Bookworm: 3D-читалка в браузере</h2>
+    <p><a href="https://github.com/resarytrew/bookworm">resarytrew/bookworm</a> — читалка, которая открывает книгу как трёхмерный том. Описание API: Bookworm is a 3D PDF, EPUB, FB2, TXT reader with realistic page turns, handwritten annotations, adjustable lighting and a browser-local bookshelf. README пишет: PDF, EPUB, FB2, TXT или CBZ становятся книгой, которую можно открыть, перелистнуть и пометить. Страница гнётся там, где её взяли, стопка сдвигается по мере чтения, лента отмечает место. Файлы книг остаются на устройстве. Живая читалка: <a href="https://resarytrew.github.io/bookworm/">resarytrew.github.io/bookworm</a>. Нужен браузер с WebGL 2. Интерфейс по умолчанию английский; на полке можно выбрать RU. Есть демо-книга. PDF сохраняет исходную вёрстку, включая схемы, формулы и сканы. EPUB идёт в порядке глав издателя, FB2 берёт название и автора из файла, TXT режется на страницы, CBZ кладёт каждое изображение на страницу. Лимит README — 120 МБ на книгу. Нужны файлы без DRM; у PDF с паролем пароль снимают до импорта. Пометки: выделение, подчёркивание, рисунок, ластик, заметка на поле. Есть текстовый режим с настраиваемым кеглем. Полка живёт в браузере. README пишет, что Tom’s Hardware 27 декабря 2026 разобрал перелистывание, свет, горячие клавиши и синхронизацию; это ссылка из README, этот выпуск статью не пересказывал.</p>
+    <p>Смотреть тем, кто хочет читать PDF, EPUB, FB2 или TXT в браузере с перелистыванием и пометками и готов опираться на README. 3D-книга, WebGL 2, пять форматов вместе с CBZ, лимит 120 МБ, локальные файлы, русский интерфейс и демо-книга — формулировки README и описания, этот выпуск читалку не открывал. Синхронизация между устройствами в README опциональна: совпадение идёт по отпечатку SHA-256, сами страницы на сервер синхронизации не уходят. README просит хранить отдельную копию исходника: очистка данных сайта удаляет локальную библиотеку. Для разработки README указывает Node.js 24. В снимке язык TypeScript, лицензия MIT, 149 звёзд, push 28.12.2026, 06:00 МСК. Репозиторий не архивный. Локально полка, перелистывание, пометки, импорт и синхронизация не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Утренний выпуск, ~06:00 МСК, про приём сигналов спутников на ESP32-C6, поиск ломающих обновлений зависимостей Python, проверку MCP-бандлов и 3D-читалку в браузере. esp32-space-observatory — Python, GPL-3.0, 351 звезда, push 28.12.2026, 00:59 МСК: receive-only прошивка на ESP-SDR для ESP32-C6 и стикер-антенны; декодеры Starlink Direct to Cell, LTE и 5G NR; живая 3D-страница неба; демо без железа на Python 3.11+; спутники, по README, пока декодировали только на 1992,5 МГц над США. DepBisect — Python, MIT, 252 звезды, push 28.12.2026, 01:05 МСК: сравнивает закреплённые снимки зависимостей, гоняет свою тестовую команду в свежем venv и ищет локально минимальную падающую комбинацию; установка и таймаут дают UNKNOWN; это не резолвер, не сканер уязвимостей и не песочница. mcp-compat — JavaScript, MIT, 185 звёзд, push 27.12.2026, 14:09 МСК: CLI и GitHub Action для проверки MCP-бандлов; описание API называет Windows, macOS, Linux, упаковку, stdio negotiation и tool discovery; README требует Node.js 22+, по умолчанию проверки статические, запуск сервера — только для доверенного бандла. Bookworm — TypeScript, MIT, 149 звёзд, push 28.12.2026, 06:00 МСК: 3D-читалка PDF, EPUB, FB2, TXT и CBZ в браузере с перелистыванием, рукописными пометками и локальной полкой; нужен WebGL 2; лимит 120 МБ на книгу; файлы остаются на устройстве. На момент снимка ни один из четырёх не был архивным. Свойства проектов взяты из их README. Этот выпуск их не проверял. Звёзды — на момент выпуска. Данные GitHub API на 28.12.2026, ~06:17 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 28.12.2026, ~06:17 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
