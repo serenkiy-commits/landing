@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Tablextract, pi-roam-computer-use и Tahoe UI: дневной выпуск 28 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор context-dot-dev/tablextract, badlogic/pi-roam-computer-use и bravohenry/tahoeui. Звёзды, лицензии и дата push сняты с GitHub 28 декабря 2026, ~11:21 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-28-midday-tablextract-pi-roam-tahoeui/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-28-midday-tablextract-pi-roam-tahoeui/">
+  <meta property="og:title" content="Tablextract, pi-roam-computer-use и Tahoe UI: дневной выпуск 28 декабря 2026, ~11:00">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 28 декабря 2026, дневной выпуск, ~11:00 МСК: Tablextract превращает грязные HTML-таблицы и текстовые PDF-таблицы в чистый JSON, pi-roam-computer-use даёт computer use и удалённый рабочий стол для Pi Roam, Tahoe UI собирает один React-интерфейс для людей и агентов",
+        "datePublished": "2026-12-28",
+        "dateModified": "2026-12-28",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-28-midday-tablextract-pi-roam-tahoeui/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор context-dot-dev/tablextract, badlogic/pi-roam-computer-use и bravohenry/tahoeui. Данные GitHub API на 28.12.2026, ~11:21 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 28.12.2026, ~11:21 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "28 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-28-midday-tablextract-pi-roam-tahoeui/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">28 декабря 2026, день · ~11:00 МСК · Сергей Снежко · данные GitHub API на 28.12.2026, ~11:21 МСК</p>
+    <h1>GitHub Radar — 28 декабря 2026, дневной выпуск, ~11:00 МСК: Tablextract превращает грязные HTML-таблицы и текстовые PDF-таблицы в чистый JSON, pi-roam-computer-use даёт computer use и удалённый рабочий стол для Pi Roam, Tahoe UI собирает один React-интерфейс для людей и агентов</h1>
+    <p>Дневной выпуск, слот ~11:00 МСК, — три репозитория. <a href="https://github.com/context-dot-dev/tablextract">context-dot-dev/tablextract</a> — грязные HTML-таблицы и текстовые PDF-таблицы в чистый JSON моделью 39 КБ: офлайн в Node.js и браузере, без ключа API, пакет <code>@context-dot-dev/tablextract</code>. <a href="https://github.com/badlogic/pi-roam-computer-use">badlogic/pi-roam-computer-use</a> — computer use и удалённый рабочий стол для Pi Roam: агенты работают в приложениях Mac или Windows в фоне, человек видит экран и управляет им из браузера или с телефона; автор прямо называет проект экспериментом. <a href="https://github.com/bravohenry/tahoeui">bravohenry/tahoeui</a> — один React-интерфейс для людей и агентов: 26 редактируемых компонентов на UI SDK и AI SDK, с демо и документацией. Звёзды, лицензии и push — из снимка, не оценка качества и не прогноз роста. Свойства проектов взяты из их README и описания API. Модель 39 КБ, офлайн в Node.js и браузере, отсутствие ключа API, пакет npm, извлечение HTML без runtime-зависимостей, PDF с выделяемым текстом через <code>pdfjs-dist@5.4.296</code>, OCR для сканов, файл <code>models/cursed.bin</code> в браузере и CLI <code>json</code>/<code>grid</code>/<code>render</code> взяты из README Tablextract. Эксперимент, работа агентов в фоне, удалённый рабочий стол, Pi Roam 1.11+, разрешения macOS, Windows 11 на x64, отсутствие драйвера для Linux и оговорка, что Windows пробовали на одной виртуальной машине, взяты из README pi-roam-computer-use. 26 редактируемых компонентов, UI SDK, AI SDK, демо, документация, React 19, Tailwind CSS 4, Node.js 20.11+ и оговорка, что установка компонентов сама модель не подключает, взяты из README Tahoe UI. Этот выпуск их не проверял. Данные GitHub API на 28.12.2026, ~11:21 МСК.</p>
+
+    <h2>Снимок на 28 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 28.12.2026, ~11:21 МСК. В колонке push — дата из этого снимка. Звёзды — на момент выпуска.</p>
+    <table>
+      <caption>Данные на 28.12.2026, ~11:21 МСК: description, language, license, stargazers_count, pushed_at, archived.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>Звёзды на момент выпуска</th><th>Последний push</th><th>Архив</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/context-dot-dev/tablextract">context-dot-dev/tablextract</a></td>
+          <td>Грязные HTML-таблицы и текстовые PDF-таблицы в чистый JSON моделью 39 КБ, офлайн в Node.js и браузере</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>108</td>
+          <td>27.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/badlogic/pi-roam-computer-use">badlogic/pi-roam-computer-use</a></td>
+          <td>Computer use и удалённый рабочий стол для Pi Roam: агенты работают в приложениях Mac или Windows в фоне</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>92</td>
+          <td>28.12.2026</td>
+          <td>нет</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/bravohenry/tahoeui">bravohenry/tahoeui</a></td>
+          <td>Один React-интерфейс для людей и агентов: 26 редактируемых компонентов на UI SDK и AI SDK</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>117</td>
+          <td>28.12.2026</td>
+          <td>нет</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Данные GitHub API на 28.12.2026, ~11:21 МСК. Источник строк: <code>https://api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;</code>. Поля этого снимка: описание, язык, лицензия, число звёзд, дата push, признак архива. В поле <code>archived</code> у всех трёх репозиториев стоит false: в колонке «Архив» это «нет». Лицензия в снимке: tablextract — MIT; pi-roam-computer-use — MIT; tahoeui — MIT. MIT — разрешительная лицензия: сохраняют уведомление об авторстве и текст лицензии. Права на использование кода из одного поля API не следуют. Перед использованием кода стоит проверить права. Поле <code>language</code>: tablextract — TypeScript; pi-roam-computer-use — TypeScript; tahoeui — TypeScript. README Tablextract описывает пакет для Node.js и браузера; в таблице стоит TypeScript из API. README pi-roam-computer-use описывает плагин Pi Roam, драйвер Mac на Swift и драйвер Windows на Rust; в таблице стоит TypeScript из API — это основной язык репозитория по оценке GitHub. README Tahoe UI описывает React-компоненты; в таблице стоит TypeScript из API. Поле push в этом снимке: tablextract — 2026-12-27T18:46:17Z (27.12.2026, 21:46 МСК); pi-roam-computer-use — 2026-12-28T03:00:55Z (28.12.2026, 06:00 МСК); tahoeui — 2026-12-28T03:46:12Z (28.12.2026, 06:46 МСК). В колонке «Последний push» стоит календарная дата по МСК. Звёзды в таблице — на момент выпуска: к моменту чтения число на GitHub может быть другим. Колонка «Что это» — короткий русский пересказ сути из README и описания API. Локально эти три репозитория не запускались.</p>
+
+    <h2>Tablextract: грязные таблицы в чистый JSON</h2>
+    <p><a href="https://github.com/context-dot-dev/tablextract">context-dot-dev/tablextract</a> — извлечение таблиц в JSON. Описание API: Turn messy HTML and text-based PDF tables into clean JSON with a 39 KB model. Runs offline in Node.js and browsers. No API key required. README пишет то же: грязные HTML-таблицы и текстовые PDF-таблицы становятся чистым JSON моделью 39 КБ, работа идёт офлайн в Node.js и браузере, ключ API не нужен. Установка: <code>npm install @context-dot-dev/tablextract</code>. CLI без добавления в проект: <code>npx @context-dot-dev/tablextract json file.html</code>. Извлечение HTML, по README, без runtime-зависимостей. Для PDF ставят <code>pdfjs-dist@5.4.296</code> и берут PDF с выделяемым текстом; сканы сначала прогоняют через OCR. В браузере и на edge-воркерах README просит отдать <code>models/cursed.bin</code> из публичных ассетов приложения и загрузить модель один раз до извлечения: вход остаётся на устройстве или воркере, где крутится код. CLI умеет <code>json</code> для записей, <code>grid</code> для разобранных ячеек и <code>render</code> для читаемого превью. Сборка из исходников, по README, требует Node.js 24 или новее.</p>
+    <p>Смотреть тем, кто разбирает HTML-таблицы со страниц или текстовые PDF и хочет получить JSON без внешнего ключа, и кто готов опираться на README. Модель 39 КБ, офлайн, Node.js и браузер, пакет <code>@context-dot-dev/tablextract</code>, PDF с выделяемым текстом, OCR для сканов и файл модели в браузере — формулировки README и описания, этот выпуск пакет не ставил. В README есть раздел Benchmarks и оговорки авторов про разметку, OCR и более трудные клинические таблицы и расписания: этот выпуск таблицу сравнения не повторял и цифры не проверял. В снимке язык TypeScript, лицензия MIT, 108 звёзд, push 27.12.2026, 21:46 МСК. Репозиторий не архивный. Локально HTML, PDF, CLI и браузерный путь не запускались.</p>
+
+    <h2>pi-roam-computer-use: агент в фоне и экран из браузера</h2>
+    <p><a href="https://github.com/badlogic/pi-roam-computer-use">badlogic/pi-roam-computer-use</a> — плагин для Pi Roam. Описание API: Computer use and remote desktop for Pi Roam: agents work in the apps of a Mac or Windows PC in the background, people see and control its screen from a browser or a phone. README открывается словами: это эксперимент, у автора он работает, любая следующая версия macOS или Windows может его сломать, живёт проект только на GitHub. Половина для Windows моложе маковской и пробовалась на одной виртуальной машине. Две вещи для Mac или Windows, который входит в машины вашего Pi: агенты работают с приложениями в фоне — читают окно, жмут кнопки, печатают в поля и снимают картинку окна, указатель остаётся на месте, ничего не выходит на передний план; и удалённый рабочий стол — экран видно и им можно управлять из Pi, в браузере на компьютере или телефоне. Установка: <code>pi-roam plugin install git:github.com/badlogic/pi-roam-computer-use</code> или Add plugin с тем же адресом. Нужен Pi Roam 1.11 или новее. На компьютер руками ничего не ставят: это должна быть машина вашего Pi. При первом использовании сервер Pi скачивает драйвер из этого репозитория, проверяет его и кладёт на машину. Внутри плагин всё ещё называется <code>badlogic.mac-cu</code>.</p>
+    <p>Смотреть тем, кто уже ведёт машины в Pi Roam и готов читать README как описание эксперимента, а не как обещание стабильного продукта. Работа в фоне, удалённый рабочий стол, Pi Roam 1.11+ и оговорка про эксперимент — формулировки README и описания, этот выпуск плагин не ставил. README отдельно пишет про доступ: кто может пользоваться компьютером в сессии, видит и управляет всем экраном; агент с этими инструментами может там всё, что может этот пользователь; содержимое экрана считается недоверенным. На Mac один раз нужны Accessibility и Screen &amp; System Audio Recording, их выдаёт человек за этим Mac. Windows в README — Windows 11 на x64, как Radius-машина или SSH-хост; разрешений Windows не спрашивает, но кто-то должен быть вошедшим на экран тем же пользователем. Linux драйвера не имеет. README пишет: на macOS проверяли только 26.4 на Apple silicon; Windows пробовали на одной виртуальной машине. В снимке язык TypeScript, лицензия MIT, 92 звезды, push 28.12.2026, 06:00 МСК. Репозиторий не архивный. Локально плагин, драйверы, разрешения и удалённый рабочий стол не запускались.</p>
+
+    <h2>Tahoe UI: один React-интерфейс для людей и агентов</h2>
+    <p><a href="https://github.com/bravohenry/tahoeui">bravohenry/tahoeui</a> — набор React-компонентов. Описание API: One React interface for people and agents. 26 editable components built with UI SDK and AI SDK. README пишет то же: один React-интерфейс для людей и агентов. Есть демо <a href="https://www.z1han.com/tahoeui/board">z1han.com/tahoeui/board</a> и документация <a href="https://www.z1han.com/tahoeui">z1han.com/tahoeui</a>. Демо, по README, на примерных данных и заранее написанных ответах. Шаблон пока только онлайн, установить его ещё нельзя. Установка: React 19, Tailwind CSS 4, Node.js 20.11+; команды <code>npx tahoeui init</code> и <code>npx tahoeui add tabs</code>. CLI ставит зависимости и копирует редактируемый исходник в приложение. Для агента в промпт README предлагает обернуть приложение в <code>TahoeProvider</code> и искать компоненты через <code>npx tahoeui list</code>. В репозитории карта имён лежит в <code>system.json</code>. UI SDK, по README, даёт агенту те же контролы, что видит человек. AI SDK связывает сообщения и вызовы инструментов с моделью. Установка одних компонентов модель не подключает. Команда <code>npx tahoeui@latest update</code> перезаписывает установленные файлы: README просит сначала сохранить локальные правки. Команда <code>add</code> правки сохраняет.</p>
+    <p>Смотреть тем, кто собирает React-интерфейс, которым пользуются и человек, и агент, и кто готов опираться на README. 26 редактируемых компонентов, UI SDK, AI SDK, демо, документация, React 19, Tailwind CSS 4 и Node.js 20.11+ — формулировки README и описания, этот выпуск CLI и демо не запускал. Пример в README: человек и агент делят один период графика через Tabs, смена с любой стороны отражается в тех же вкладках. Разрешения на инструменты, по README, проверяет само приложение. В снимке язык TypeScript, лицензия MIT, 117 звёзд, push 28.12.2026, 06:46 МСК. Репозиторий не архивный. Локально init, add, демо-доска и провайдер не запускались.</p>
+
+    <h2>Вывод</h2>
+    <p>Дневной выпуск, ~11:00 МСК, про извлечение таблиц в JSON, computer use для Pi Roam и React-интерфейс для людей и агентов. Tablextract — TypeScript, MIT, 108 звёзд, push 27.12.2026, 21:46 МСК: грязные HTML-таблицы и текстовые PDF-таблицы в чистый JSON моделью 39 КБ; офлайн в Node.js и браузере; ключ API не нужен; пакет <code>@context-dot-dev/tablextract</code>; PDF нужен с выделяемым текстом, сканы — после OCR. pi-roam-computer-use — TypeScript, MIT, 92 звезды, push 28.12.2026, 06:00 МСК: computer use и удалённый рабочий стол для Pi Roam; агенты работают в приложениях Mac или Windows в фоне; экран видно из браузера или с телефона; автор называет проект экспериментом; нужен Pi Roam 1.11+; Windows пробовали на одной виртуальной машине; Linux драйвера не имеет. Tahoe UI — TypeScript, MIT, 117 звёзд, push 28.12.2026, 06:46 МСК: один React-интерфейс для людей и агентов; 26 редактируемых компонентов на UI SDK и AI SDK; есть демо и документация; нужны React 19, Tailwind CSS 4 и Node.js 20.11+; установка компонентов сама модель не подключает. На момент снимка ни один из трёх не был архивным. Свойства проектов взяты из их README. Этот выпуск их не проверял. Звёзды — на момент выпуска. Данные GitHub API на 28.12.2026, ~11:21 МСК.</p>
+
+    <h2>Куда приходят следующие выпуски</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Подписаться на следующие выпуски: канал в MAX — <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>, сообщество ВК — <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 28.12.2026, ~11:21 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
