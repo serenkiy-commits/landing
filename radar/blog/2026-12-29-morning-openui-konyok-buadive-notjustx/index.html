@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>open-ui, konyok, BUADive и not-just-x: утренний выпуск 29 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор 21ar/open-ui, oy-ai/konyok, AliSharjeell/BUADive и farrashaykar/not-just-x. Звёзды, лицензии и дата push сняты с GitHub 29 декабря 2026, ~06:20 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-29-morning-openui-konyok-buadive-notjustx/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-29-morning-openui-konyok-buadive-notjustx/">
+  <meta property="og:title" content="open-ui, konyok, BUADive и not-just-x: утренний выпуск 29 декабря 2026">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 29 декабря 2026, утро",
+        "datePublished": "2026-12-29",
+        "dateModified": "2026-12-29",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-29-morning-openui-konyok-buadive-notjustx/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор 21ar/open-ui, oy-ai/konyok, AliSharjeell/BUADive и farrashaykar/not-just-x. Данные GitHub API на 29.12.2026, ~06:20 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 29.12.2026, ~06:20 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "29 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-29-morning-openui-konyok-buadive-notjustx/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">29 декабря 2026, утро · Сергей Снежко · данные GitHub API на 29.12.2026, ~06:20 МСК</p>
+    <h1>GitHub Radar — 29 декабря 2026, утро</h1>
+    <p>Утренний выпуск — четыре свежих репозитория: каталог UI-паттернов, движок локального инференса LLM на Rust для Mac, голосовой computer-use агент на Rust и скилл против «ИИ-шного» текста. Данные сняты с GitHub API 29.12.2026 около 06:20 МСК.</p>
+
+    <h2>Снимок на 29 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 29.12.2026, ~06:20 МСК. В колонке push — дата и время по МСК из этого снимка.</p>
+    <table>
+      <caption>Данные на 29.12.2026, ~06:20 МСК.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>★</th><th>Последний push, МСК</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/21ar/open-ui">21ar/open-ui</a></td>
+          <td>Каталог реальных UI-взаимодействий, моушн-паттернов и гайдов</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>6117</td>
+          <td>29.12.2026 01:38</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/oy-ai/konyok">oy-ai/konyok</a></td>
+          <td>Локальный движок инференса LLM на Rust для Mac на Apple Silicon</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>752</td>
+          <td>28.12.2026 21:17</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/AliSharjeell/BUADive">AliSharjeell/BUADive</a></td>
+          <td>Быстрый computer-use агент на Rust с голосовым управлением</td>
+          <td>Rust</td>
+          <td>не указана</td>
+          <td>655</td>
+          <td>29.12.2026 05:22</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/farrashaykar/not-just-x">farrashaykar/not-just-x</a></td>
+          <td>Anti-slop / humanizer скилл для текстов</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>638</td>
+          <td>29.12.2026 04:21</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>open-ui: каталог реальных UI-взаимодействий</h2>
+    <p><a href="https://github.com/21ar/open-ui">21ar/open-ui</a> — курируемая коллекция реальных UI-взаимодействий, моушн-паттернов и гайдов для дизайнеров и разработчиков. У проекта есть сайт <a href="https://openui.lol">openui.lol</a>. Кому полезно: тем, кто ищет референсы анимаций и микровзаимодействий перед вёрсткой.</p>
+
+    <h2>konyok: локальный инференс LLM на Rust для Mac</h2>
+    <p><a href="https://github.com/oy-ai/konyok">oy-ai/konyok</a> — движок локального инференса LLM на Rust для Mac с Apple Silicon. По описанию — OpenAI-совместимый сервер, поддержка GGUF, continuous batching, MTP (speculative decoding). Авторы заявляют более чем 2x к llama.cpp на 64 параллельных запросах — это их собственный замер, его стоит проверить на своём железе. Сайт <a href="https://oy-ai.dev">oy-ai.dev</a>.</p>
+
+    <h2>BUADive: голосовой computer-use агент на Rust</h2>
+    <p><a href="https://github.com/AliSharjeell/BUADive">AliSharjeell/BUADive</a> — computer-use агент на Rust: управляет рабочим столом, с ним можно говорить прямо во время работы и менять задачу на ходу. В темах репозитория — Windows, local-first, распознавание речи, UI-автоматизация. Лицензия в репозитории не указана — перед использованием в работе это важно учесть.</p>
+
+    <h2>not-just-x: скилл против «ИИ-шного» текста</h2>
+    <p><a href="https://github.com/farrashaykar/not-just-x">farrashaykar/not-just-x</a> — скилл для агентов (в темах — Claude Code plugin, MCP), который находит в тексте машинные привычки и правит их, сохраняя факты и голос автора. Языки: английский, индонезийский, мандарин (бета); по описанию не требует топовой модели. Русского в списке языков нет.</p>
+
+    <h2>Вывод</h2>
+    <p>open-ui — за референсами для интерфейсов, konyok — если нужен свой OpenAI-совместимый сервер на Mac, BUADive — посмотреть на подход к голосовому computer-use (с оглядкой на отсутствие лицензии), not-just-x — для вычитки текстов агентов.</p>
+
+    <h2>Больше находок — в каналах GitHub Radar</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Канал в MAX: <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>. Сообщество ВК: <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 29.12.2026, ~06:20 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
