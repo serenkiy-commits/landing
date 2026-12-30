@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>GFlow4AI, Assemblium, Transfuse и Kanti Tiny: утренний выпуск 30 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор andrew-babo/gflow4ai, abedelez/assemblium, s-kris/transfuse и kantiai/kanti-tts. Звёзды, лицензии и дата push сняты с GitHub 30 декабря 2026, ~06:30 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-30-morning-gflow4ai-assemblium-transfuse-kanti/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-30-morning-gflow4ai-assemblium-transfuse-kanti/">
+  <meta property="og:title" content="GFlow4AI, Assemblium, Transfuse и Kanti Tiny: утренний выпуск 30 декабря 2026">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 30 декабря 2026, утренний выпуск (06:00 МСК)",
+        "datePublished": "2026-12-30",
+        "dateModified": "2026-12-30",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-30-morning-gflow4ai-assemblium-transfuse-kanti/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор andrew-babo/gflow4ai, abedelez/assemblium, s-kris/transfuse и kantiai/kanti-tts. Данные GitHub API на 30.12.2026, ~06:30 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 30.12.2026, ~06:30 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "30 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-30-morning-gflow4ai-assemblium-transfuse-kanti/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">30 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 30.12.2026, ~06:30 МСК</p>
+    <h1>GitHub Radar — 30 декабря 2026, утренний выпуск (06:00 МСК)</h1>
+    <p>Утренний выпуск — четыре свежих репозитория: студия GFlow4AI поверх ваших аккаунтов Google Flow, браузер Assemblium меньше 1 МБ на ассемблере, API-клиент Transfuse на 1,7 МБ и синтез речи Kanti Tiny в 254 КБ. Данные сняты с GitHub API 30.12.2026 около 06:30 МСК. Все четыре репозитория не в архиве.</p>
+
+    <h2>Снимок на 30 декабря 2026</h2>
+    <p class="meta">Данные GitHub API на 30.12.2026, ~06:30 МСК. В колонке push — дата из этого снимка.</p>
+    <table>
+      <caption>Данные на 30.12.2026, ~06:30 МСК.</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>★</th><th>Последний push</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/andrew-babo/gflow4ai">andrew-babo/gflow4ai</a></td>
+          <td>Бесплатная open-source студия для Windows поверх ваших аккаунтов Google Flow: очередь задач, локальная библиотека, доступ для ИИ-агентов по MCP/REST</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>2088</td>
+          <td>29.12.2026</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/abedelez/assemblium">abedelez/assemblium</a></td>
+          <td>Веб-браузер для людей и ИИ-агентов размером меньше 1 МБ, целиком на ассемблере x86-64 (NASM), без libc и внешних библиотек</td>
+          <td>Assembly</td>
+          <td>MIT</td>
+          <td>410</td>
+          <td>29.12.2026</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/s-kris/transfuse">s-kris/transfuse</a></td>
+          <td>API-клиент на 1,7 МБ для Mac, Windows и Linux, импортирует коллекции Postman и Bruno, без аккаунта; написан на языке Blood</td>
+          <td>Shell</td>
+          <td>MIT</td>
+          <td>304</td>
+          <td>30.12.2026</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/kantiai/kanti-tts">kantiai/kanti-tts</a></td>
+          <td>Синтез английской речи в 254 КБ вместе с движком, чистый C99</td>
+          <td>C</td>
+          <td>Apache-2.0</td>
+          <td>215</td>
+          <td>30.12.2026</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>GFlow4AI: студия для Windows поверх ваших аккаунтов Google Flow</h2>
+    <p><a href="https://github.com/andrew-babo/gflow4ai">andrew-babo/gflow4ai</a> — десктоп-приложение для Windows 10/11 x64, которое превращает ваши собственные аккаунты Google Flow в творческую студию: поле для промпта, очередь задач, которая переживает перезапуск, и локальная библиотека готовых картинок и видео. Генерировать может не только человек, но и Claude, ChatGPT, Cursor или любой агент через MCP или REST. Работает через настоящий Chrome вашего залогиненного профиля Google. Статус — публичная бета (версия 0.5.15 от 29.12.2026), есть установщик и portable ZIP с SHA-256. Важно: проект независим от Google, не даёт доступа к Flow и кредитов; автор прямо предупреждает, что соблюдение правил Google — на пользователе и Google может ограничить аккаунты, которые используют автоматизацию. Сайт: <a href="https://gflow4ai.andrewbabo.com">https://gflow4ai.andrewbabo.com</a>. Кому: тем, кто делает много картинок и видео в Google Flow и хочет поручить это агенту.</p>
+
+    <h2>Assemblium: браузер меньше 1 МБ целиком на ассемблере</h2>
+    <p><a href="https://github.com/abedelez/assemblium">abedelez/assemblium</a> — браузер, написанный целиком на x86-64 NASM: исполняемый файл меньше 1 МБ, без Chromium/WebKit, без libc и внешних библиотек; сам загружает страницы, разбирает, вёрстает (CSS Grid, Flexbox, SVG) и рендерит в PNG. Ориентирован в том числе на ИИ-агентов и скрейпинг (поддерживает управление по CDP). В README авторы приводят собственные замеры против headless Chrome; само сравнение есть в README. Кому: тем, кому нужен лёгкий headless-браузер для агентов и краулинга, и любителям низкоуровневых проектов. Проект молодой — проверяйте на своих задачах.</p>
+
+    <h2>Transfuse: лёгкий API-клиент без облачного аккаунта</h2>
+    <p><a href="https://github.com/s-kris/transfuse">s-kris/transfuse</a> — маленький API-клиент: метод, адрес, заголовки и тело запроса, таблицы для query и форм, загрузка файлов, импорт из curl и копирование запроса как curl, запуск целой папки запросов, окружения (local/production), авторизация токеном, паролем, Digest, NTLM, AWS-подписью и OAuth 2.0, WebSockets, доступ ИИ-инструментов к сохранённым запросам через MCP. Каждый запрос хранится как .http-файл в ~/Transfuse, аккаунта нет. Импорт коллекций Postman (v2.0/v2.1) и Bruno (YAML и .bru). Версия 0.1.0 (декабрь 2026); написан на Blood — языке, который ещё в ранней разработке, сами запросы отправляет системный curl. Сборки Mac (Apple Silicon, macOS 15+), Windows 10/11 x64 (бета, не подписана) и Linux x64 (бета). Кому: тем, кто хочет лёгкую замену Postman без облачного аккаунта. На Blood написан и Switchblade из <a href="/radar/blog/2026-12-29-evening-openhawk-windroid-switchblade-claudus/">вчерашнего вечернего выпуска</a>.</p>
+
+    <h2>Kanti Tiny: синтез английской речи в 254 КБ</h2>
+    <p><a href="https://github.com/kantiai/kanti-tts">kantiai/kanti-tts</a> — синтез английской речи в 254 КБ вместе с движком: чистый C99, без выделения памяти, звук 24 кГц. Собирается через make на macOS/Linux и работает офлайн; в репозитории есть тест на 50 эталонных предложений. Есть пакеты для Python (<code>pip install kanti-tts</code>) и для веба/Node (<code>npm install kanti-tts</code>), демо в браузере на <a href="https://kantiai.com/#try">https://kantiai.com/#try</a> и приложение Kanti Voice для Android. Только английский язык. Кому: разработчикам встраиваемых устройств, игр и приложений, которым нужна крошечная офлайн-озвучка.</p>
+
+    <h2>Вывод</h2>
+    <p>Утро про минимализм: браузер меньше мегабайта, API-клиент на 1,7 МБ, TTS в 254 КБ, плюс студия, которая отдаёт генерацию в Google Flow агентам. Всё свежее и в ранних версиях — пробуйте как эксперименты, не как готовый продакшн.</p>
+
+    <h2>Больше находок — в каналах GitHub Radar</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Канал в MAX: <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>. Сообщество ВК: <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 30.12.2026, ~06:30 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
