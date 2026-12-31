@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>phone-cli, Excalidraw RS, Open Maker и RustPDF: дневной выпуск 31 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор lusor-ai/phone-cli, Venom-a/excalidraw-rs, afterlight-engineering/open-maker и badgujarkunal93-blip/rustpdf. Звёзды, лицензии и дата push сняты с GitHub 31 декабря 2026, ~11:18 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-31-midday-phone-cli-excalidraw-rs-open-maker-rustpdf/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-31-midday-phone-cli-excalidraw-rs-open-maker-rustpdf/">
+  <meta property="og:title" content="phone-cli, Excalidraw RS, Open Maker и RustPDF: дневной выпуск 31 декабря 2026">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 31 декабря 2026, дневной выпуск (11:00 МСК)",
+        "datePublished": "2026-12-31",
+        "dateModified": "2026-12-31",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-31-midday-phone-cli-excalidraw-rs-open-maker-rustpdf/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор lusor-ai/phone-cli, Venom-a/excalidraw-rs, afterlight-engineering/open-maker и badgujarkunal93-blip/rustpdf. Данные GitHub API на 31.12.2026, ~11:18 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 31.12.2026, ~11:18 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "31 декабря 2026, день", "item": "https://snezhko.ru/radar/blog/2026-12-31-midday-phone-cli-excalidraw-rs-open-maker-rustpdf/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">31 декабря 2026, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 31.12.2026, ~11:18 МСК</p>
+    <h1>GitHub Radar — 31 декабря 2026, дневной выпуск (11:00 МСК)</h1>
+    <p>Дневной выпуск — четыре свежих репозитория: phone-cli даёт кодинг-агенту CLI и MCP для реальных iPhone и Android; Excalidraw RS — нативный редактор схем Excalidraw на Rust; Open Maker — открытый text-to-CAD для 3D-печати на своём компьютере; RustPDF — 30 офлайн-инструментов для PDF. Данные сняты с GitHub API 31.12.2026 около 11:18 МСК. Все четыре репозитория не в архиве. Предыдущий выпуск: <a href="/radar/blog/2026-12-31-morning-kaban-hardwire-cancut-broker-optout/">31 декабря 2026, утро</a>.</p>
+
+    <h2>Снимок на 31 декабря 2026</h2>
+    <p class="meta">Снимок GitHub API на 31.12.2026, ~11:18 МСК. В колонке push — дата из этого снимка.</p>
+    <table>
+      <caption>Снимок GitHub API на 31.12.2026, ~11:18 МСК</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>★</th><th>Последний push (UTC)</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/lusor-ai/phone-cli">lusor-ai/phone-cli</a></td>
+          <td>управление реальными iPhone (iOS 27+, без Xcode) и Android из командной строки или MCP</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>394</td>
+          <td>2026-12-31</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Venom-a/excalidraw-rs">Venom-a/excalidraw-rs</a></td>
+          <td>редактор Excalidraw как нативное приложение для Windows, Linux и macOS на Rust</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>269</td>
+          <td>2026-12-29</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/afterlight-engineering/open-maker">afterlight-engineering/open-maker</a></td>
+          <td>открытый AI text-to-CAD для 3D-печати на своём Mac или Windows, с Claude Code, Codex или Cursor</td>
+          <td>Python</td>
+          <td>AGPL-3.0</td>
+          <td>324</td>
+          <td>2026-12-30</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/badgujarkunal93-blip/rustpdf">badgujarkunal93-blip/rustpdf</a></td>
+          <td>30 офлайн-инструментов PDF для Windows и Linux на Rust: просмотр, порядок страниц, склейка, сжатие и конвертация на устройстве</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>214</td>
+          <td>2026-12-31</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>phone-cli: телефон для агента из терминала или MCP</h2>
+    <p><a href="https://github.com/lusor-ai/phone-cli">lusor-ai/phone-cli</a> в описании GitHub — управление реальными iPhone (iOS 27+, без Xcode) и Android из командной строки или MCP. Лицензия MIT, основной язык Rust, 394 звезды, последний push 2026-12-31. Репозиторий создан 2026-12-25.</p>
+    <p>README пишет, что phone-cli даёт кодинг-агентам одну CLI и MCP-сервер (stdio и loopback Streamable HTTP) для реальных iPhone, Android, эмуляторов, симуляторов и опциональных облачных телефонов. Локальный режим, по README, работает на вашей машине без аккаунта Lusor, без ключа модели и без телеметрии. Для реального iPhone на iOS 27+ README указывает USB, Wi-Fi или Tailscale и отдельно пишет, что Xcode, WebDriverAgent и подпись Apple Developer не нужны. Готовые сборки README называет для macOS (arm64, x64) и Linux (x64); Windows и Linux arm64 README предлагает собирать из исходников на Rust. Облачный режим README оставляет опциональным: для него нужны аккаунт Lusor Cloud и кредиты. Команды установки этот выпуск не повторяет. Кому: тем, кто уже ведёт Claude Code, Codex или Cursor и хочет дать агенту живой телефон, а не только браузер.</p>
+
+    <h2>Excalidraw RS: схемы Excalidraw без браузера внутри</h2>
+    <p><a href="https://github.com/Venom-a/excalidraw-rs">Venom-a/excalidraw-rs</a> в описании GitHub — редактор Excalidraw как нативное приложение для Windows, Linux и macOS, написанное на Rust. Лицензия MIT, основной язык Rust, 269 звёзд, последний push 2026-12-29. Репозиторий создан 2026-12-25.</p>
+    <p>README называет проект независимым: его не делала и не одобряла команда Excalidraw. Внутри, по README, нет браузера; приложение открывает и сохраняет обычные файлы <code>.excalidraw</code>. README перечисляет инструменты рисования и «рукописный» вид Excalidraw, вкладки, тёмную тему и 30 языков, библиотеку фигур и презентации: каждый кадр — слайд, F5 показывает их на весь экран. Сборки Windows README указывает как неподписанные; версию для Mac README называет новой, без подписи Apple, для macOS 11 или новее. Linux README просит примерно уровня Ubuntu 22.04 или Debian 12, с FUSE. Лицензию README указывает MIT, как у Excalidraw, из которого, по README, перенесена большая часть кода. Кому: тем, кому нужны схемы в духе Excalidraw отдельным окном на Windows, Linux или Mac.</p>
+
+    <h2>Open Maker: text-to-CAD для 3D-печати на своём компьютере</h2>
+    <p><a href="https://github.com/afterlight-engineering/open-maker">afterlight-engineering/open-maker</a> в описании GitHub — бесплатный открытый AI text-to-CAD для 3D-печати на своём Mac или Windows, с Claude Code, Codex или Cursor; описание называет проект альтернативой Claude 3D Builds от Afterlight Engineering. Лицензия в API — AGPL-3.0, основной язык Python, 324 звезды, последний push 2026-12-30. Репозиторий создан 2026-12-23. Сайт проекта: <a href="https://open-maker.app">https://open-maker.app</a>.</p>
+    <p>README называет Open Maker бетой. Кроме Mac и Windows из описания GitHub, README указывает Linux и браузер, в том числе на телефоне. Модель, по README, пишет параметрический CAD: размеры остаются ползунками, на выходе STL, 3MF и STEP. README пишет, что проекты остаются на своём компьютере в обычных папках. Со своим ИИ README называет работу бесплатной; отдельно есть вход за кредитами на сайте. Windows-приложение README называет пока без подписи Microsoft. Стресс-тест, открытие чужого CAD-файла и детали для резки из дерева или картона README помечает как «в работе». Кому: тем, кто печатает на 3D-принтере и хочет описать деталь текстом в Claude Code, Codex или Cursor, без закрытого контура только внутри Claude.</p>
+
+    <h2>RustPDF: 30 инструментов PDF без загрузки на чужой сервер</h2>
+    <p><a href="https://github.com/badgujarkunal93-blip/rustpdf">badgujarkunal93-blip/rustpdf</a> в описании GitHub — 30 офлайн-инструментов PDF для Windows и Linux на Rust: просмотр, смена порядка страниц, склейка, сжатие и конвертация локально. Лицензия MIT, основной язык Rust, 214 звёзд, последний push 2026-12-31. Репозиторий создан 2026-12-22. Сайт: <a href="https://badgujarkunal93-blip.github.io/rustpdf/">https://badgujarkunal93-blip.github.io/rustpdf/</a>.</p>
+    <p>README расширяет список платформ: Windows, macOS, Android и Linux. README пишет, что файлы читают, упорядочивают и экспортируют офлайн, без аккаунта и без загрузки. Среди инструментов README называет склейку, разбиение, сжатие до целевого размера, экспорт страниц в PNG или JPG, видимую подпись картинкой, шифрование AES-256 и снятие метаданных. Подпись в README — картинка на странице, без цифровой сертификации PDF. Обработка, по README, идёт на устройстве; на Android для офлайна нужно выбрать локальное хранилище. Windows-сборки README называет неподписанными. Кому: тем, кому нужно править PDF на своём компьютере или телефоне и не отдавать файл облачному конвертеру.</p>
+
+    <h2>Вывод</h2>
+    <p>День про руки для агента и про локальные инструменты: телефон из CLI и MCP, схемы Excalidraw отдельным приложением, CAD по текстовому описанию и PDF без облака. Все четыре репозитория созданы 22–25 декабря 2026; Open Maker в README прямо назван бетой, у Excalidraw RS последний push в снимке — 29 декабря. Число звёзд — снимок на момент выпуска, не оценка качества кода.</p>
+
+    <h2>Больше находок — в каналах GitHub Radar</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Канал в MAX: <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>. Сообщество ВК: <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 31.12.2026, ~11:18 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
