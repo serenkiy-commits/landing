@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>picgrep, Kandinsky3D, GoatBase и carnage: вечерний выпуск 31 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор sunmodza/picgrep, ai-forever/Kandinsky3D, boracomet/goatbase и stefanpenner/carnage. Звёзды, лицензии и дата push сняты с GitHub 31 декабря 2026, ~21:19 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-31-evening-picgrep-kandinsky3d-goatbase-carnage/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-31-evening-picgrep-kandinsky3d-goatbase-carnage/">
+  <meta property="og:title" content="picgrep, Kandinsky3D, GoatBase и carnage: вечерний выпуск 31 декабря 2026">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 31 декабря 2026, вечерний выпуск (21:00 МСК)",
+        "datePublished": "2026-12-31",
+        "dateModified": "2026-12-31",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-31-evening-picgrep-kandinsky3d-goatbase-carnage/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор sunmodza/picgrep, ai-forever/Kandinsky3D, boracomet/goatbase и stefanpenner/carnage. Данные GitHub API на 31.12.2026, ~21:19 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 31.12.2026, ~21:19 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "31 декабря 2026, вечер", "item": "https://snezhko.ru/radar/blog/2026-12-31-evening-picgrep-kandinsky3d-goatbase-carnage/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">31 декабря 2026, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 31.12.2026, ~21:19 МСК</p>
+    <h1>GitHub Radar — 31 декабря 2026, вечерний выпуск (21:00 МСК)</h1>
+    <p>Вечерний выпуск — четыре свежих репозитория: picgrep ищет локальные картинки по объектам, раскладке, OCR и CLIP; Kandinsky3D собирает из изображения сетку и PBR-текстуры; GoatBase — клон self-hosted Supabase на Go; carnage ускоряет проверку обычного Rust. Данные сняты с GitHub API 31.12.2026 около 21:19 МСК. Все четыре репозитория не в архиве. Предыдущий выпуск: <a href="/radar/blog/2026-12-31-midday-phone-cli-excalidraw-rs-open-maker-rustpdf/">31 декабря 2026, день</a>.</p>
+
+    <h2>Снимок на 31 декабря 2026</h2>
+    <p class="meta">Снимок GitHub API на 31.12.2026, ~21:19 МСК. В колонке push — дата из этого снимка.</p>
+    <table>
+      <caption>Снимок GitHub API на 31.12.2026, ~21:19 МСК</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>★</th><th>Последний push (UTC)</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/sunmodza/picgrep">sunmodza/picgrep</a></td>
+          <td>поиск по локальным картинкам на Rust: объекты, раскладка, OCR и CLIP для терминала и ИИ-агентов</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>230</td>
+          <td>2026-12-31</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/ai-forever/Kandinsky3D">ai-forever/Kandinsky3D</a></td>
+          <td>генерация 3D из изображения с PBR-материалами</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>383</td>
+          <td>2026-12-30</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/boracomet/goatbase">boracomet/goatbase</a></td>
+          <td>клон self-hosted Supabase на Go: одна программа, PostgreSQL или SQLite</td>
+          <td>Go</td>
+          <td>Apache-2.0</td>
+          <td>123</td>
+          <td>2026-12-29</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/stefanpenner/carnage">stefanpenner/carnage</a></td>
+          <td>экспериментальный инструмент быстрой итерации для обычного Rust</td>
+          <td>Rust</td>
+          <td>MIT</td>
+          <td>178</td>
+          <td>2026-12-31</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>picgrep: grep по локальным картинкам</h2>
+    <p><a href="https://github.com/sunmodza/picgrep">sunmodza/picgrep</a> в описании GitHub — поиск по локальным картинкам на Rust: объекты, раскладка, OCR и CLIP для терминала и ИИ-агентов. Лицензия MIT, основной язык Rust, 230 звёзд, последний push 2026-12-31. Репозиторий создан 2026-12-29. Сайт: <a href="https://sunmodza.github.io/picgrep/">https://sunmodza.github.io/picgrep/</a>.</p>
+    <p>README называет picgrep аналогом ripgrep для локальных изображений: терминал, CI и кодинг-агенты. Запрос может считать объекты, проверять взаимное расположение, искать текст через OCR, отсекать лишнее и искать похожие кадры через CLIP. README пишет, что работа идёт локально, без сети после установки моделей, только на чтение и без телеметрии. Для агентов README даёт скилл и MCP-сервер. Цифры бенчмарков в README — замеры автора; этот выпуск их не повторял. Команды установки этот выпуск тоже не повторяет. Кому: тем, кто разбирает папки скриншотов, чеков или датасетов и не хочет открывать каждый файл глазами или отдавать пачку картинок модели.</p>
+
+    <h2>Kandinsky3D: сетка и PBR-текстуры из одной картинки</h2>
+    <p><a href="https://github.com/ai-forever/Kandinsky3D">ai-forever/Kandinsky3D</a> в описании GitHub — генерация 3D из изображения с PBR-материалами. Лицензия Apache-2.0, основной язык Python, 383 звезды, последний push 2026-12-30. Репозиторий создан 2026-12-29. Страница модели: <a href="https://aistudio.giga.chat/kandinsky-3d">https://aistudio.giga.chat/kandinsky-3d</a>.</p>
+    <p>README описывает два шага: сначала треугольная сетка по изображению, затем PBR-текстуры — карта albedo и упакованная карта metallic-roughness — и экспорт в GLB. Геометрия, по README, идёт в два прохода: грубая сетка, затем уточнение деталей. Для запуска README просит NVIDIA GPU с compute capability 8.0 или новее. Веса геометрии и текстур лежат на Hugging Face; геометрический конвейер ещё загружает DINOv3 ViT-H+, доступ к которому нужно запросить отдельно. Таблицы качества и времени в README сняты авторами на H100; выпуск их не повторял. README отдельно пишет, что 16 ГБ видеопамяти не гарантируют запуск на каждом входе. Кому: тем, кому нужна открытая связка «картинка → сетка → текстуры → GLB» на своей NVIDIA-карте.</p>
+
+    <h2>GoatBase: self-hosted Supabase одной программой на Go</h2>
+    <p><a href="https://github.com/boracomet/goatbase">boracomet/goatbase</a> в описании GitHub — клон self-hosted Supabase на Go: высокая производительность, одна программа, поддержка PostgreSQL и SQLite. Лицензия Apache-2.0, основной язык Go, 123 звезды, последний push 2026-12-29. Репозиторий создан 2026-12-29. Сайт: <a href="https://boracomet.github.io/goatbase/">https://boracomet.github.io/goatbase/</a>.</p>
+    <p>README пишет, что GoatBase держит тот же API, ту же панель, тот же файл <code>.env</code> и те же клиентские библиотеки. Вместо одиннадцати контейнеров официальной сборки README называет два: программу на Go и PostgreSQL; с SQLite остаётся один файл. На SQLite README оставляет урезанный набор: без социального входа, SAML, телефона, MFA, GraphQL и части storage. Импорт README проверял на self-hosted проекте, не на облачном. README прямо говорит, что проект независимый и не связан с Supabase. Замеры скорости в README — на одной машине автора. Кому: тем, кто уже сидит на клиентах Supabase и хочет поднять совместимый контур у себя, без россыпи контейнеров.</p>
+
+    <h2>carnage: быстрее проверять обычный Rust</h2>
+    <p><a href="https://github.com/stefanpenner/carnage">stefanpenner/carnage</a> в описании GitHub — экспериментальный инструмент: Rust с быстрой итерацией. Лицензия MIT, основной язык Rust, 178 звёзд, последний push 2026-12-31. Репозиторий создан 2026-12-27.</p>
+    <p>README раскрывает описание: скорость для ИИ-агентов и людей на обычном Rust, без смены языка. Если правка не может задеть соседние crate, carnage не пересобирает их заново. Для правок тела функции или <code>#[test]</code> README оставляет проверку внутри одного crate. Если правка неоднозначная — сигнатуры, generics, macros, <code>build.rs</code> — README откатывается к обычному <code>cargo</code>. Проект в README помечен как experimental. Таблицы ускорения в README — замеры автора на конкретных workspace; выпуск их не повторял. Кому: тем, кто гоняет частые <code>check</code> и <code>test</code> в многокрейтовом Rust, в том числе из кодинг-агента.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечер про локальный поиск по картинкам, открытую генерацию 3D, свой бэкенд вместо россыпи контейнеров и более короткую петлю проверки Rust. Три репозитория созданы 29 декабря 2026, carnage — 27 декабря; carnage в описании прямо назван экспериментальным, у GoatBase последний push в снимке — 29 декабря. Число звёзд — снимок на момент выпуска, не оценка качества кода.</p>
+
+    <h2>Больше находок — в каналах GitHub Radar</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Канал в MAX: <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>. Сообщество ВК: <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 31.12.2026, ~21:19 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
