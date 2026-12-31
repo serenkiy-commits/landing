@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Kaban, hardwire, CanCut и data-broker-opt-out: утренний выпуск 31 декабря 2026 | GitHub Radar</title>
+  <meta name="description" content="Разбор AffPapa/Kaban, Keven-Crick/hardwire, thumanggors/cancut и ghostayame/data-broker-opt-out-skill. Звёзды, лицензии и дата push сняты с GitHub 31 декабря 2026, ~06:22 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2026-12-31-morning-kaban-hardwire-cancut-broker-optout/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2026-12-31-morning-kaban-hardwire-cancut-broker-optout/">
+  <meta property="og:title" content="Kaban, hardwire, CanCut и data-broker-opt-out: утренний выпуск 31 декабря 2026">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 31 декабря 2026, утренний выпуск (06:00 МСК)",
+        "datePublished": "2026-12-31",
+        "dateModified": "2026-12-31",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2026-12-31-morning-kaban-hardwire-cancut-broker-optout/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор AffPapa/Kaban, Keven-Crick/hardwire, thumanggors/cancut и ghostayame/data-broker-opt-out-skill. Данные GitHub API на 31.12.2026, ~06:22 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 31.12.2026, ~06:22 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "31 декабря 2026, утро", "item": "https://snezhko.ru/radar/blog/2026-12-31-morning-kaban-hardwire-cancut-broker-optout/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">31 декабря 2026, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 31.12.2026, ~06:22 МСК</p>
+    <h1>GitHub Radar — 31 декабря 2026, утренний выпуск (06:00 МСК)</h1>
+    <p>Утренний выпуск — четыре свежих репозитория: Kaban — браузер для macOS с отдельными профилями, документами, таблицами, заметками и почтой; hardwire — локальный стенд AI-агента для ESP32, Arduino, Raspberry Pi Pico и STM32; CanCut — бесплатный видеоредактор для Windows и Android на Rust; data-broker-opt-out-skill — скилл Claude для поиска брокеров данных и запросов на отказ. Данные сняты с GitHub API 31.12.2026 около 06:22 МСК. Все четыре репозитория не в архиве. Предыдущий выпуск: <a href="/radar/blog/2026-12-30-evening-gpucc-wet-pixels-trapman-bleed/">30 декабря 2026, вечер</a>.</p>
+
+    <h2>Снимок на 31 декабря 2026</h2>
+    <p class="meta">Снимок GitHub API на 31.12.2026, ~06:22 МСК. В колонке push — дата из этого снимка.</p>
+    <table>
+      <caption>Снимок GitHub API на 31.12.2026, ~06:22 МСК</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>★</th><th>Последний push (UTC)</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/AffPapa/Kaban">AffPapa/Kaban</a></td>
+          <td>браузер для macOS на Swift и WebKit с отдельными профилями, документами, таблицами, заметками и почтой</td>
+          <td>Swift</td>
+          <td>MIT</td>
+          <td>809</td>
+          <td>2026-12-30</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Keven-Crick/hardwire">Keven-Crick/hardwire</a></td>
+          <td>локальный стенд AI-агента для ESP32, Arduino, Raspberry Pi Pico и STM32: 3D-разводка из своих деталей, прошивка, проверка на виртуальной или реальной плате, печатный корпус</td>
+          <td>JavaScript</td>
+          <td>MIT</td>
+          <td>257</td>
+          <td>2026-12-30</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/thumanggors/cancut">thumanggors/cancut</a></td>
+          <td>бесплатный open-source видеоредактор для Windows и Android на Rust, без водяного знака</td>
+          <td>Rust</td>
+          <td>GPL-3.0</td>
+          <td>471</td>
+          <td>2026-12-30</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/ghostayame/data-broker-opt-out-skill">ghostayame/data-broker-opt-out-skill</a></td>
+          <td>скилл Claude, который находит брокеров данных и сайты поиска людей с вашими персональными данными и помогает отказаться от публикации</td>
+          <td>не указан</td>
+          <td>MIT</td>
+          <td>274</td>
+          <td>2026-12-30</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Kaban: браузер для macOS с отдельным профилем на проект</h2>
+    <p><a href="https://github.com/AffPapa/Kaban">AffPapa/Kaban</a> в описании GitHub — браузер для macOS на Swift и WebKit с отдельными профилями, документами, таблицами, заметками и почтой. В описании указано, что есть английское руководство. Лицензия MIT, основной язык Swift, 809 звёзд, последний push 2026-12-30. Репозиторий создан 2026-12-30. Сайт проекта: <a href="https://browser.free/kaban">https://browser.free/kaban</a>.</p>
+    <p>README пишет, что каждый профиль открывается в своём окне WebKit и хранит свои куки и данные сайтов. В пульте можно найти профиль, открыть вкладки и вернуться к документам, заметкам и почте. Почта IMAP в README — только на чтение. Для Apple Silicon README указывает Kaban 1.2 и macOS 14.4 или новее; для Intel — Kaban 1.1. Профили, документы, таблицы и заметки README хранит на Mac, пароли сайтов, прокси и почты — в Связке ключей. Разные профили, по README, не гарантируют анонимность. Кому: тем, кому на Mac нужны несколько сессий одного сайта и рабочие записи рядом с браузером.</p>
+
+    <h2>hardwire: локальный стенд агента для плат и прошивки</h2>
+    <p><a href="https://github.com/Keven-Crick/hardwire">Keven-Crick/hardwire</a> в описании GitHub — локальный стенд AI-агента для ESP32, Arduino, Raspberry Pi Pico и STM32. Описание говорит, что стенд планирует 3D-разводку из деталей, которые есть у пользователя, пишет и прошивает firmware, проверяет на виртуальной или реальной плате и собирает печатный корпус. Лицензия MIT, основной язык JavaScript, 257 звёзд, последний push 2026-12-30. Репозиторий создан 2026-12-29. Сайт: <a href="https://kevencrick.com/p/hardwire/">https://kevencrick.com/p/hardwire/</a>.</p>
+    <p>README называет проект альфой и отделяет проверки на реальных платах от прогонов в симуляторе. Hardwire, по README, слушает 127.0.0.1. Виртуальные платы Arduino, Pico и части ESP32 README запускает в странице; для части плат виртуальной модели нет. Корпус README предлагает открыть в слайсере и прямо пишет, что ни один корпус ещё не печатали: размеры деталей нужно сверять до печати. Команды установки этот выпуск не повторяет. Кому: тем, кто собирает схемы на микроконтроллерах и хочет держать агента, разводку и прошивку на своём компьютере.</p>
+
+    <h2>CanCut: видеоредактор для Windows и Android без водяного знака</h2>
+    <p><a href="https://github.com/thumanggors/cancut">thumanggors/cancut</a> в описании GitHub — open-source видеоредактор для Windows и Android без водяного знака, бесплатный редактор на Rust. Лицензия в API — GPL-3.0, основной язык Rust, 471 звезда, последний push 2026-12-30. Репозиторий создан 2026-12-28.</p>
+    <p>README называет CanCut бесплатным редактором для Windows и Android: без водяного знака, без аккаунта, файлы остаются на устройстве. Интерфейс, по README, пока только на индонезийском. Сборки для Windows README указывает как 64-bit, для Android — Android 10 или новее, arm64. Официальных сборок macOS, Linux и iOS README пока не обещает. Код лицензирован под GPL-3.0; README отдельно пишет, что версии до 0.5.2 включительно выходили под MIT. Проект README называет независимым от CapCut и ByteDance. Кому: тем, кому нужен локальный редактор на Windows или Android и кто готов к интерфейсу на индонезийском.</p>
+
+    <h2>data-broker-opt-out-skill: скилл Claude для отказа у брокеров данных</h2>
+    <p><a href="https://github.com/ghostayame/data-broker-opt-out-skill">ghostayame/data-broker-opt-out-skill</a> в описании GitHub — скилл Claude, который находит брокеров данных и сайты поиска людей с вашими персональными данными и помогает отказаться от публикации. Лицензия MIT, язык в API не указан, 274 звезды, последний push 2026-12-30. Репозиторий создан 2026-12-29.</p>
+    <p>README описывает скилл для Claude Desktop: Claude ищет сайты, пишет запрос на удаление и отправляет его через Chrome и почту после вашего согласия. Список брокеров README берёт из открытого проекта cvs0/data-brokers-list. Удаление README не гарантирует: компания может отказать или не ответить, данные могут появиться снова. Скилл, по README, не вводит номера социального страхования, документы, пароли и платёжные данные и не даёт юридических консультаций. Использовать его README разрешает только для себя или для человека, который вас уполномочил. Кому: тем, кто в Claude Desktop хочет пройти отказ у брокеров данных по шагам и сам подтверждает отправку.</p>
+
+    <h2>Вывод</h2>
+    <p>Утро про браузер с профилями на Mac, локальный стенд для плат и прошивки, видеоредактор на Rust для Windows и Android и скилл Claude для отказа у брокеров данных. Три репозитория созданы 29–30 декабря 2026, CanCut — 28 декабря; hardwire в README прямо назван альфой, у CanCut интерфейс пока на индонезийском. Число звёзд — снимок на момент выпуска, не оценка качества кода.</p>
+
+    <h2>Больше находок — в каналах GitHub Radar</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Канал в MAX: <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>. Сообщество ВК: <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 31.12.2026, ~06:22 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
