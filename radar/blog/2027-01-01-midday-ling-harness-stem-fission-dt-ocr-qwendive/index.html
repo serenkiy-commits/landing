@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>Ling-Harness, Stem Fission, DT-OCR и QwenDive: дневной выпуск 1 января 2027 | GitHub Radar</title>
+  <meta name="description" content="Разбор inclusionAI/Ling-Harness, facebookresearch/stem-fission, ant-research/DT-OCR и SSS-Sunshine/QwenDive. Звёзды, лицензии и дата push сняты с GitHub 1 января 2027, ~11:27 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2027-01-01-midday-ling-harness-stem-fission-dt-ocr-qwendive/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2027-01-01-midday-ling-harness-stem-fission-dt-ocr-qwendive/">
+  <meta property="og:title" content="Ling-Harness, Stem Fission, DT-OCR и QwenDive: дневной выпуск 1 января 2027">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 1 января 2027, дневной выпуск (11:00 МСК)",
+        "datePublished": "2027-01-01",
+        "dateModified": "2027-01-01",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2027-01-01-midday-ling-harness-stem-fission-dt-ocr-qwendive/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор inclusionAI/Ling-Harness, facebookresearch/stem-fission, ant-research/DT-OCR и SSS-Sunshine/QwenDive. Данные GitHub API на 01.01.2027, ~11:27 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 01.01.2027, ~11:27 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "1 января 2027, день", "item": "https://snezhko.ru/radar/blog/2027-01-01-midday-ling-harness-stem-fission-dt-ocr-qwendive/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">1 января 2027, день · 11:00 МСК · Сергей Снежко · данные GitHub API на 01.01.2027, ~11:27 МСК</p>
+    <h1>GitHub Radar — 1 января 2027, дневной выпуск (11:00 МСК)</h1>
+    <p>Дневной выпуск — четыре свежих репозитория: Ling-Harness ведёт длинную задачу кодинг-агента в терминале; Stem Fission делит песню на вокал, бас, ударные и остальные инструменты; DT-OCR читает текст, таблицы и формулы в PDF и на картинках; QwenDive — голосовой помощник для рабочего стола Windows, которого можно перебить. Данные сняты с GitHub API 01.01.2027 около 11:27 МСК. Все четыре репозитория не в архиве. Предыдущий выпуск: <a href="/radar/blog/2027-01-01-morning-skycua-demiurge-ichor-tinyasr/">1 января 2027, утро</a>.</p>
+
+    <h2>Снимок на 1 января 2027</h2>
+    <p class="meta">Снимок GitHub API на 01.01.2027, ~11:27 МСК. В колонке push — дата из этого снимка.</p>
+    <table>
+      <caption>Снимок GitHub API на 01.01.2027, ~11:27 МСК</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>★</th><th>Последний push (UTC)</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/inclusionAI/Ling-Harness">inclusionAI/Ling-Harness</a></td>
+          <td>терминальный кодинг-агент для длинных задач: детерминированные проверки вывода, сжатие контекста и циклы верификации</td>
+          <td>TypeScript</td>
+          <td>MIT</td>
+          <td>130</td>
+          <td>2026-12-24</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/facebookresearch/stem-fission">facebookresearch/stem-fission</a></td>
+          <td>модель разделения аудио: песня на входе, вокал, бас, ударные и остальные инструменты на выходе</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>1114</td>
+          <td>2026-12-31</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/ant-research/DT-OCR">ant-research/DT-OCR</a></td>
+          <td>разбор PDF и картинок: текст, таблицы и формулы; описание в API на момент снимка пустое</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>237</td>
+          <td>2026-12-31</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/SSS-Sunshine/QwenDive">SSS-Sunshine/QwenDive</a></td>
+          <td>полнодуплексный помощник рабочего стола: речь на устройстве, зрение и Windows UIA, модель Qwen4-35B-A3B-FP8</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>435</td>
+          <td>2027-01-01</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Ling-Harness: кодинг-агент для задач на несколько часов</h2>
+    <p><a href="https://github.com/inclusionAI/Ling-Harness">inclusionAI/Ling-Harness</a> в описании GitHub — harness терминального кодинг-агента для длинных задач, собранный на pi: детерминированные ограничители вывода, точность сжатия контекста и циклы проверки для автономной работы часами. Лицензия MIT, основной язык TypeScript, 130 звёзд, последний push 2026-12-24. Репозиторий создан 2026-12-23.</p>
+    <p>README называет Ling-Harness интерактивной CLI: агент читает и правит файлы, запускает команды и ведёт сессии. Большинство кодинг-агентов, по README, заточены под чат; здесь ставка на работу, которая идёт часами — много вызовов инструментов, много файлов, несколько сжатий контекста. Правила такой работы README кладёт в логику harness, а не в промпт, который модель может не выполнить. Среди механизмов README называет починку вырожденного вывода, связку «изучить → воспроизвести → исправить → проверить», сжатие, которое не теряет формулировку задачи, и субагентов. Отдельной системы прав на файлы, процессы, сеть и ключи README не даёт: агент работает с правами пользователя, который его запустил. README прямо пишет, что проект — производная от pi Марио Зехнера и с командой pi не связан. Команды установки этот выпуск не повторяет. Кому: тем, кто уже гоняет агента в терминале и упирается в длинные задачи, где чат обрывается на сжатии контекста.</p>
+
+    <h2>Stem Fission: песня на четыре дорожки</h2>
+    <p><a href="https://github.com/facebookresearch/stem-fission">facebookresearch/stem-fission</a> в описании GitHub — модель разделения источников звука: на вход песня, на выход вокал, бас, ударные и остальные инструменты. Описание называет качество state of the art на момент релиза; это формулировка авторов. Лицензия MIT, основной язык Python, 1114 звёзд, последний push 2026-12-31. Репозиторий создан 2026-12-23. Статья: <a href="https://arxiv.org/abs/2612.27694">arXiv:2612.27694</a>. Веса: <a href="https://huggingface.co/facebook/stem-fission">https://huggingface.co/facebook/stem-fission</a>. Примеры: <a href="https://stemfission.com/">https://stemfission.com/</a>.</p>
+    <p>README даёт эталонный код инференса и пишет, что ускорить его можно своими ядрами — в репозитории их нет. Модели в README: <code>v1-Large</code> по умолчанию, меньшая <code>v1-Small</code> для своей машины и <code>dereverb-v1-Large</code>, которая снимает реверберацию с уже выделенного вокала. Нужен Python 3.11 или новее; GPU README настоятельно рекомендует. WAV открывается сразу; для FLAC и MP3 README просит системные библиотеки TorchCodec. Веса скачиваются при первом запуске. Код и веса README выпускает под MIT; веса аудиоэнкодеров, по README, взяты из PupuM2D и тоже под MIT. Оценки слушателей и таблицы времени в README — материалы авторов; выпуск их не повторял. Кому: тем, кому нужно разобрать трек на дорожки локально, без облачного сервиса сведения.</p>
+
+    <h2>DT-OCR: PDF и картинка в Markdown</h2>
+    <p><a href="https://github.com/ant-research/DT-OCR">ant-research/DT-OCR</a> на момент снимка не имеет описания в GitHub API. Лицензия Apache-2.0, основной язык Python, 237 звёзд, последний push 2026-12-31. Репозиторий создан 2026-12-28. Веса: <a href="https://huggingface.co/inclusionAI/DT-OCR-1.0">https://huggingface.co/inclusionAI/DT-OCR-1.0</a>.</p>
+    <p>README называет DT-OCR-1.0 разработкой Ant Digital Technologies: лёгкая модель OCR на 0,8 млрд параметров для текста, таблиц и формул. Модель, по README, дообучена от Qwen3.5. Для PDF и картинок раскладку страницы сначала разбирает PP-DocLayoutV4, затем DT-OCR-1.0 читает каждый фрагмент. Сборщик складывает текст в порядке чтения в Markdown: формулы как LaTeX, таблицы как HTML. README указывает смешанный китайский и английский, несколько колонок и многостраничные PDF. Для быстрого старта README просит Linux x86_64, Python 3.10 и одну видеокарту NVIDIA с драйвером под CUDA 12.8. Есть CLI, Python SDK и HTTP API. Таблицы OmniDocBench и скорость страниц в README — замеры авторов; этот выпуск их не повторял. Технический отчёт README помечает как «скоро». Кому: тем, кто переводит сканы, отчёты и статьи в Markdown и готов держать модель на своей GPU.</p>
+
+    <h2>QwenDive: помощник Windows, которого можно перебить</h2>
+    <p><a href="https://github.com/SSS-Sunshine/QwenDive">SSS-Sunshine/QwenDive</a> в описании GitHub — полнодуплексный помощник: речь на краю, зрение и Windows UIA, модель Qwen4-35B-A3B-FP8. Лицензия MIT, основной язык Python, 435 звёзд, последний push 2027-01-01. Репозиторий создан 2026-12-26. Веса: <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8">https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8</a>.</p>
+    <p>README называет QwenDive копилотом Windows, которого можно прервать: Alt+D, обвести кнопку и спросить, что она делает. Пока задача идёт, README разрешает поправить цель, сказать «стоп» или поставить следующий шаг в очередь. Распознавание речи README держит на устройстве, на китайском и английском. Обычные действия вроде открытия приложения, калькулятора, громкости и прокрутки README отдаёт самой Windows, без модели. Клиент, по README, стартует спящим в трее; когда он проснулся, экран уходит на ваш шлюз, микрофон остаётся на ПК. Основной клиент README описывает для Windows 10/11; Ubuntu и macOS 14+ на Apple Silicon тоже названы, macOS помечен как experimental. Без своей GPU README предлагает облачный vision API и локальный шлюз на той же машине Windows. Замеры задержки в README сняты авторами; выпуск их не повторял. Команды установки этот выпуск не повторяет. Кому: тем, кто работает в Windows и хочет голосом вести агента по окнам, с возможностью остановить его на полуслове.</p>
+
+    <h2>Вывод</h2>
+    <p>День про длинную работу агента и про локальные модели: harness для многочасовой задачи в терминале, разбор песни на дорожки, OCR документов в Markdown и голосовой помощник Windows. Ling-Harness и Stem Fission созданы 23 декабря 2026, QwenDive — 26 декабря, DT-OCR — 28 декабря; у Ling-Harness последний push в снимке — 24 декабря, у DT-OCR описание в API пустое. Число звёзд — снимок на момент выпуска, не оценка качества кода.</p>
+
+    <h2>Больше находок — в каналах GitHub Radar</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Канал в MAX: <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>. Сообщество ВК: <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 01.01.2027, ~11:27 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
