@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>SkyCUA, Demiurge, Ichor и tinyasr.blood: утренний выпуск 1 января 2027 | GitHub Radar</title>
+  <meta name="description" content="Разбор Accio-org/SkyCUA, Aero-by-AI/demiurge, yetone/ichor и mahimairaja/tinyasr.blood. Звёзды, лицензии и дата push сняты с GitHub 1 января 2027, ~06:26 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2027-01-01-morning-skycua-demiurge-ichor-tinyasr/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2027-01-01-morning-skycua-demiurge-ichor-tinyasr/">
+  <meta property="og:title" content="SkyCUA, Demiurge, Ichor и tinyasr.blood: утренний выпуск 1 января 2027">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar 1 января 2027, утром: SkyCUA, Demiurge, Ichor и tinyasr.blood",
+        "datePublished": "2027-01-01",
+        "dateModified": "2027-01-01",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2027-01-01-morning-skycua-demiurge-ichor-tinyasr/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Accio-org/SkyCUA, Aero-by-AI/demiurge, yetone/ichor и mahimairaja/tinyasr.blood. Данные GitHub API на 01.01.2027, ~06:26 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 01.01.2027, ~06:26 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "1 января 2027, утро", "item": "https://snezhko.ru/radar/blog/2027-01-01-morning-skycua-demiurge-ichor-tinyasr/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">1 января 2027, утро · 06:00 МСК · Сергей Снежко · данные GitHub API на 01.01.2027, ~06:26 МСК</p>
+    <h1>GitHub Radar 1 января 2027, утром: SkyCUA, Demiurge, Ichor и tinyasr.blood</h1>
+    <p>Утренний выпуск — четыре свежих репозитория: SkyCUA ведёт компьютер в реальном времени и думает, когда это нужно; Demiurge через MCP разбирает, почему локальная Qwen4 35B выбрала слово; Ichor — самодостаточный системный язык без LLVM; tinyasr.blood гоняет модель TinyASR на GPU Mac. Данные сняты с GitHub API 01.01.2027 около 06:26 МСК. Все четыре репозитория не в архиве. Предыдущий выпуск: <a href="/radar/blog/2026-12-31-evening-picgrep-kandinsky3d-goatbase-carnage/">31 декабря 2026, вечер</a>.</p>
+
+    <h2>Снимок на 1 января 2027</h2>
+    <p class="meta">Снимок GitHub API на 01.01.2027, ~06:26 МСК. В колонке push — дата из этого снимка.</p>
+    <table>
+      <caption>Снимок GitHub API на 01.01.2027, ~06:26 МСК</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>★</th><th>Последний push (UTC)</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/Accio-org/SkyCUA">Accio-org/SkyCUA</a></td>
+          <td>агент компьютерного управления в реальном времени: быстрый ход, размышление когда нужно</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>238</td>
+          <td>2026-12-31</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Aero-by-AI/demiurge">Aero-by-AI/demiurge</a></td>
+          <td>отладчик внутренностей модели: агент через MCP спрашивает, почему Qwen4 35B выбрала слово, и проверяет гипотезу на случайных кусках</td>
+          <td>C++</td>
+          <td>MIT</td>
+          <td>105</td>
+          <td>2026-12-30</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/yetone/ichor">yetone/ichor</a></td>
+          <td>самодостаточный системный язык без сборщика мусора и без LLVM, с нативными бэкендами ARM64, x86-64 и Wasm32</td>
+          <td>не указан</td>
+          <td>MIT</td>
+          <td>267</td>
+          <td>2027-01-01</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/mahimairaja/tinyasr.blood">mahimairaja/tinyasr.blood</a></td>
+          <td>модель TinyASR на Blood и Metal: локальное распознавание речи на GPU Mac</td>
+          <td>Python</td>
+          <td>Apache-2.0</td>
+          <td>263</td>
+          <td>2026-12-31</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>SkyCUA: компьютерное управление, где быстрый ход отделён от размышления</h2>
+    <p><a href="https://github.com/Accio-org/SkyCUA">Accio-org/SkyCUA</a> в описании GitHub — компьютерное управление в реальном времени: действовать быстро, думать когда нужно. Лицензия Apache-2.0, основной язык Python, 238 звёзд, последний push 2026-12-31. Репозиторий создан 2026-12-30. Страница проекта: <a href="https://accio-org.github.io/SkyCUA/">https://accio-org.github.io/SkyCUA/</a>.</p>
+    <p>README называет статью SkyCUA: Towards Real-Time Computer-Use Agents и даёт код обучения, инференса и оценки. На Hugging Face README указывает веса SkyCUA-27B и набор SkyCUA-Data. Движок на vLLM, по README, держит одну общую основу модели: быстрый путь действия и генерация делят визуальные признаки между ходами, а план медленного пути возвращается быстрому. Сервис по умолчанию слушает 127.0.0.1:8000. Для запуска README просит Linux x86-64 и CUDA. Таблицы OSWorld, WebArena и ускорения в README — замеры авторов; этот выпуск их не повторял. Команды установки этот выпуск тоже не повторяет. Кому: тем, кто собирает агента, который кликает по экрану, и хочет отделить мгновенное действие от шага, где модели нужно подумать.</p>
+
+    <h2>Demiurge: агент смотрит внутрь локальной Qwen4</h2>
+    <p><a href="https://github.com/Aero-by-AI/demiurge">Aero-by-AI/demiurge</a> в описании GitHub даёт агенту инструменты открыть другую модель: через MCP он спрашивает, почему запущенная Qwen4 35B предпочла одно слово, вынимает подозреваемые головы внимания и экспертов, переигрывает решение и сверяет себя со случайными кусками. Описание называет это отладчиком внутренностей модели на C++, без GPU. Лицензия MIT, основной язык C++, 105 звёзд, последний push 2026-12-30. Репозиторий создан 2026-12-29.</p>
+    <p>README помечает проект как experimental. Движок написан под одну семью: Qwen4 35B A3B в квантовании Q8_0; другие файлы README отвергает, пока не передан отдельный флаг для крошечных тестовых моделей. Сервер MCP, по README, работает на Linux-машине, где лежит модель. Файл модели README только читает. README прямо пишет: сегодня только Linux, порт на Windows написан и ни разу не собирался; проект — исследовательский движок для одной семьи моделей, не замена llama.cpp. Цифры скорости и разбор одной сессии в README — материалы авторов; выпуск их не повторял. Кому: тем, кто гоняет Qwen4 локально и хочет дать агенту проверяемые вопросы к внутренностям ответа, а не только новый промпт.</p>
+
+    <h2>Ichor: системный язык, который собирает сам себя</h2>
+    <p><a href="https://github.com/yetone/ichor">yetone/ichor</a> в описании GitHub — на 100% самодостаточный системный язык без сборщика мусора и без LLVM, с нативными бэкендами ARM64, x86-64 и Wasm32, доказательствами Octagon DBM, статическими capabilities и встроенной стандартной библиотекой для базы, HTTP и UI. Лицензия MIT, язык в API не указан, 267 звёзд, последний push 2027-01-01. Репозиторий создан 2026-12-28. Сайт: <a href="https://ichorlang.org">https://ichorlang.org</a>.</p>
+    <p>README пишет, что компилятор, рантайм, стандартная библиотека и тесты написаны на самом Ichor: в репозитории нет файлов <code>.c</code>, <code>.go</code>, <code>.rs</code>, <code>.py</code>, <code>.sh</code> и <code>.js</code>. Цель README — собрать системный стек без многогигабайтного LLVM/Clang и без внешних линкеров. README перечисляет цели: macOS ARM64, Linux x86-64 и ARM64, Windows x86-64 и WebAssembly. В комплекте README называет TLS 1.3, HTTP, SQLite, PostgreSQL, MySQL, Redis, UI, редактор ivim и браузерный движок. Таблицы сравнения и аудита в документации — материалы авторов. Кому: тем, кому интересен маленький самодостаточный тулчейн и кто готов читать спецификацию, а не ждать привычной экосистемы C или Rust.</p>
+
+    <h2>tinyasr.blood: TinyASR на GPU Mac</h2>
+    <p><a href="https://github.com/mahimairaja/tinyasr.blood">mahimairaja/tinyasr.blood</a> в описании GitHub — модель TinyASR на Blood и Metal, в описании указано ускорение относительно реального времени на GPU. Лицензия Apache-2.0, основной язык Python, 263 звезды, последний push 2026-12-31. Репозиторий создан 2026-12-30. Веса: <a href="https://huggingface.co/mahimairaja/tinyasr.blood">https://huggingface.co/mahimairaja/tinyasr.blood</a>.</p>
+    <p>README описывает локальное распознавание речи: запись или микрофон, без ключа API. Модель TinyASR, по README, не меняли; ускорение даёт энкодер, переписанный под GPU Mac на языке Blood с ручными ядрами Metal. Нужны Apple Silicon и macOS 15 или новее. Intel Mac, Linux и Windows README не поддерживает. README пишет, что проверяли только английский; модель также знает испанский, итальянский и португальский. Для клипов в несколько секунд README оставляет обычный TinyASR быстрее, потому что старт GPU занимает около 0,2 с. Инструмент, по README, ещё не нотаризован Apple. Таблицы времени и сверки слов в README сняты авторами на одной записи; выпуск их не повторял. Кому: тем, у кого Mac на Apple Silicon и кому нужна расшифровка длинной записи или живая речь без облака.</p>
+
+    <h2>Вывод</h2>
+    <p>Утро про агента, который кликает по экрану, отладку локальной модели через MCP, самодостаточный системный язык и распознавание речи на GPU Mac. Ichor создан 28 декабря 2026, Demiurge — 29 декабря, SkyCUA и tinyasr.blood — 30 декабря; Demiurge в README прямо назван экспериментальным и пока только для Linux, у tinyasr.blood в README нет поддержки Intel Mac, Linux и Windows. Число звёзд — снимок на момент выпуска, не оценка качества кода.</p>
+
+    <h2>Больше находок — в каналах GitHub Radar</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Канал в MAX: <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>. Сообщество ВК: <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 01.01.2027, ~06:26 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
