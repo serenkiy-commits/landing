@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080F">
+  <meta name="robots" content="index, follow">
+  <title>LastKV, smear, firecrawl-blood и firecracker-macos: вечерний выпуск 1 января 2027 | GitHub Radar</title>
+  <meta name="description" content="Разбор Zefan-Cai/LastKV, alecharmon/smear, firecrawl/firecrawl-blood и exoharness/firecracker-macos. Звёзды, лицензии и дата push сняты с GitHub 1 января 2027, ~21:22 МСК. Канал GitHub Radar в MAX и ВК.">
+  <link rel="canonical" href="https://snezhko.ru/radar/blog/2027-01-01-evening-lastkv-smear-firecrawl-blood-firecracker-macos/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://snezhko.ru/radar/blog/2027-01-01-evening-lastkv-smear-firecrawl-blood-firecracker-macos/">
+  <meta property="og:title" content="LastKV, smear, firecrawl-blood и firecracker-macos: вечерний выпуск 1 января 2027">
+  <meta property="og:description" content="Факты с GitHub: звёзды, лицензии и дата push. Куда читать следующие выпуски.">
+  <meta property="og:image" content="https://snezhko.ru/radar/og-radar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "GitHub Radar — 1 января 2027, вечерний выпуск (21:00 МСК)",
+        "datePublished": "2027-01-01",
+        "dateModified": "2027-01-01",
+        "inLanguage": "ru",
+        "mainEntityOfPage": "https://snezhko.ru/radar/blog/2027-01-01-evening-lastkv-smear-firecrawl-blood-firecracker-macos/",
+        "image": "https://snezhko.ru/radar/og-radar.png",
+        "author": {"@type": "Person", "name": "Сергей Снежко", "url": "https://snezhko.ru/"},
+        "publisher": {"@type": "Organization", "name": "Snezhko AI", "url": "https://snezhko.ru/"},
+        "description": "Разбор Zefan-Cai/LastKV, alecharmon/smear, firecrawl/firecrawl-blood и exoharness/firecracker-macos. Данные GitHub API на 01.01.2027, ~21:22 МСК."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Откуда взяты звёзды и лицензии?", "acceptedAnswer": {"@type": "Answer", "text": "С публичного API GitHub. Данные GitHub API на 01.01.2027, ~21:22 МСК. Звёзды — на момент выпуска, не прогноз роста."}},
+          {"@type": "Question", "name": "Где выходят следующие выпуски?", "acceptedAnswer": {"@type": "Answer", "text": "На странице GitHub Radar, в канале MAX и во ВК."}}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Snezhko AI", "item": "https://snezhko.ru/"},
+          {"@type": "ListItem", "position": 2, "name": "GitHub Radar", "item": "https://snezhko.ru/radar/"},
+          {"@type": "ListItem", "position": 3, "name": "Выпуски", "item": "https://snezhko.ru/radar/blog/"},
+          {"@type": "ListItem", "position": 4, "name": "1 января 2027, вечер", "item": "https://snezhko.ru/radar/blog/2027-01-01-evening-lastkv-smear-firecrawl-blood-firecracker-macos/"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#06080f; --text:#f2f7ff; --muted:#9ba9bd; --cyan:#00f0ff; --line:rgba(139,168,205,.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:
+      radial-gradient(circle at 18% 8%, rgba(0,119,255,.14), transparent 28rem),
+      var(--bg); color:var(--text); font-family:Onest,sans-serif; font-size:18px; line-height:1.65; }
+    .shell { width:min(760px, calc(100% - 32px)); margin:0 auto; }
+    a { color:var(--cyan); }
+    header, footer { padding:24px 0; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+    h1, h2 { font-family:Unbounded,sans-serif; line-height:1.2; }
+    h1 { font-size:clamp(30px, 5vw, 46px); }
+    h2 { font-size:24px; margin-top:36px; }
+    .meta, .crumbs { color:var(--muted); font-size:14px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0; }
+    .cta-row a { display:inline-flex; min-height:48px; align-items:center; padding:10px 16px; border:1px solid rgba(0,240,255,.35); border-radius:14px; text-decoration:none; font-weight:800; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    caption { color:var(--muted); font-size:14px; text-align:left; caption-side:top; padding:0 0 8px; }
+    th, td { border-bottom:1px solid var(--line); text-align:left; padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="crumbs"><a href="https://snezhko.ru/">Snezhko AI</a> / <a href="/radar/">GitHub Radar</a> / <a href="/radar/blog/">Выпуски</a></div>
+  </header>
+  <article class="shell">
+    <p class="meta">1 января 2027, вечер · 21:00 МСК · Сергей Снежко · данные GitHub API на 01.01.2027, ~21:22 МСК</p>
+    <h1>GitHub Radar — 1 января 2027, вечерний выпуск (21:00 МСК)</h1>
+    <p>Вечерний выпуск — четыре свежих репозитория: LastKV держит общий KV-кэш в одном слое для 3D, видео и языковых моделей; smear режет и перекодирует медиа привычными аргументами FFmpeg; firecrawl-blood снимает страницы в Markdown локальной программой <code>fcb</code>; firecracker-macos запускает Firecracker на Mac с Apple Silicon. Данные сняты с GitHub API 01.01.2027 около 21:22 МСК. Все четыре репозитория не в архиве. Предыдущий выпуск: <a href="/radar/blog/2027-01-01-midday-ling-harness-stem-fission-dt-ocr-qwendive/">1 января 2027, день</a>.</p>
+
+    <h2>Снимок на 1 января 2027</h2>
+    <p class="meta">Снимок GitHub API на 01.01.2027, ~21:22 МСК. В колонке push — дата из этого снимка.</p>
+    <table>
+      <caption>Снимок GitHub API на 01.01.2027, ~21:22 МСК</caption>
+      <thead>
+        <tr><th>Репозиторий</th><th>Что это</th><th>Язык</th><th>Лицензия</th><th>★</th><th>Последний push (UTC)</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/Zefan-Cai/LastKV">Zefan-Cai/LastKV</a></td>
+          <td>библиотека PyTorch и Triton: общий KV-кэш в одном слое для 3D, видео и языковых моделей; описание в API на момент снимка пустое</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>894</td>
+          <td>2027-01-01</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/alecharmon/smear">alecharmon/smear</a></td>
+          <td>аудио- и видеоинструменты на Blood с командной строкой, совместимой с FFmpeg, для macOS и Linux</td>
+          <td>Python</td>
+          <td>MIT</td>
+          <td>465</td>
+          <td>2027-01-01</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/firecrawl/firecrawl-blood">firecrawl/firecrawl-blood</a></td>
+          <td>Firecrawl Local, переписанный на Blood: личный эксперимент со scrape, crawl, map и serve</td>
+          <td>Python</td>
+          <td>AGPL-3.0</td>
+          <td>416</td>
+          <td>2027-01-01</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/exoharness/firecracker-macos">exoharness/firecracker-macos</a></td>
+          <td>Firecracker как обычный процесс macOS на Apple Silicon, для разработки</td>
+          <td>Rust</td>
+          <td>Apache-2.0</td>
+          <td>147</td>
+          <td>2027-01-01</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>LastKV: один слой KV вместо полного кэша</h2>
+    <p><a href="https://github.com/Zefan-Cai/LastKV">Zefan-Cai/LastKV</a> на момент снимка не имеет описания в GitHub API. Лицензия MIT, основной язык Python, 894 звезды, последний push 2027-01-01. Репозиторий создан 2026-12-30. Блог: <a href="https://zefancai.com/en/blog/lastkv/">https://zefancai.com/en/blog/lastkv/</a>. Веса: <a href="https://huggingface.co/collections/ZefanCai/lastkv">коллекция LastKV на Hugging Face</a>.</p>
+    <p>README называет LastKV общей библиотекой на PyTorch и Triton: инференс и обучение с общим KV-кэшем в одном слое для трёх задач. Первая — синтез новых ракурсов 3D-сцены. Вторая — авторегрессионная генерация видео. Третья — языковые и мультимодальные модели: обучение с нуля и дообучение уже готовой модели так, чтобы полный KV остался у одного слоя-донора. README прямо пишет, что LastKV не является плагином, который включают без дообучения: для готовой модели нужны отдельные проекции, а выложенные веса уже можно запускать. Код библиотеки README отдаёт под MIT; веса дообученных чекпоинтов наследуют лицензии исходных моделей. Для LastKV-Qwen4-Preview README указывает около 70 ГБ в BF16 на GPU. Таблицы RULER, скорости и памяти в README — замеры авторов на H100; этот выпуск их не повторял. Команды установки этот выпуск тоже не повторяет. Кому: тем, кто упирается в память KV на длинном контексте, видео или 3D и готов держать модель на своей GPU.</p>
+
+    <h2>smear: привычные аргументы FFmpeg на Blood</h2>
+    <p><a href="https://github.com/alecharmon/smear">alecharmon/smear</a> в описании GitHub — аудио- и видеоинструменты на Blood с командной строкой, совместимой с FFmpeg, для macOS и Linux. Лицензия MIT, основной язык Python, 465 звёзд, последний push 2027-01-01. Репозиторий создан 2026-12-30.</p>
+    <p>README называет smear медиатекой для Linux, macOS и Windows. Знакомыми аргументами FFmpeg можно обрезать ролик, сменить контейнер, вынуть звук, сделать кадр или перекодировать файл. Если smear не закрывает команду целиком, README передаёт исходные аргументы установленному FFmpeg. Рядом README даёт <code>smear-probe</code> в духе ffprobe и скилл для агентов. Готовые сборки Homebrew README ограничивает Apple silicon с macOS 15 или новее и Linux x86-64 с AVX2 и glibc 2.34 или новее. Windows x86-64 README предлагает собирать из исходников; HTTPS-входы на Windows уходят в FFmpeg. Для запасного пути нужен FFmpeg в PATH. Кому: тем, кто уже пишет команды FFmpeg руками или из агента и хочет локальный инструмент с тем же синтаксисом.</p>
+
+    <h2>firecrawl-blood: локальный scrape, crawl и map</h2>
+    <p><a href="https://github.com/firecrawl/firecrawl-blood">firecrawl/firecrawl-blood</a> в описании GitHub — Firecrawl Local, переписанный на Blood: личный эксперимент со scrape, crawl, map и serve. Лицензия AGPL-3.0, основной язык Python, 416 звёзд, последний push 2027-01-01. Репозиторий создан 2026-12-28. Официальный Firecrawl Local: <a href="https://github.com/firecrawl/firecrawl/tree/main/apps/local">apps/local</a>.</p>
+    <p>README описывает программу <code>fcb</code>: снять страницу, обойти сайт, построить карту ссылок, поднять API Firecrawl и отдать инструменты агентам через MCP. Страницы и документы README чистит на вашей машине. Поиск в вебе, страницы, которые не отдаются локально, и провайдеры Alexandria README по умолчанию отправляет в Firecrawl Cloud; облако можно выключить. README прямо называет проект личным экспериментом, не официальным релизом, и для поддерживаемой CLI отсылает к Firecrawl Local на Rust. Ещё README пишет: Blood в статусе pre-alpha, стек TLS не аудирован, брать стоит только публичные страницы; JavaScript <code>fcb</code> не исполняет. Готовых загрузок для Windows и Intel Mac README не даёт. Цифры скорости в README — замеры автора; выпуск их не повторял. Кому: тем, кому нужен локальный съём публичных страниц в Markdown и кто готов читать ограничения экспериментальной сборки.</p>
+
+    <h2>firecracker-macos: Firecracker на Mac без Linux-обёртки</h2>
+    <p><a href="https://github.com/exoharness/firecracker-macos">exoharness/firecracker-macos</a> в описании GitHub — Firecracker как обычный процесс macOS на Apple Silicon, для разработки. Лицензия Apache-2.0, основной язык Rust, 147 звёзд, последний push 2027-01-01. Репозиторий создан 2026-12-31.</p>
+    <p>README адаптирует Firecracker 1.19.0, чтобы виртуальная машина шла прямо на Mac: каждая ВМ — один процесс <code>firecracker</code> на Hypervisor.framework. API, устройства гостя и снимки README оставляет как у Firecracker, чтобы тот же код говорил с тем же VMM, что и в проде на Linux. Проект собрали для Exo и закрывают им те части Firecracker, которые нужны Exo. README требует Mac на Apple Silicon и macOS 15 или новее. Запускать README просит только локально: нет jailer и фильтров seccomp, команда Firecracker этот проект не сопровождает. Снимок с Mac README не грузит на Linux и наоборот. Сеть внутри процесса несёт TCP и UDP по IPv4. Не поддерживаются vhost-user, io_uring, PCI-устройства хоста, huge pages и обработка page fault другим процессом. Кому: тем, кто пишет код под Firecracker на Linux и хочет поднимать те же ВМ на рабочем Mac.</p>
+
+    <h2>Вывод</h2>
+    <p>Вечер про память длинного контекста, локальную работу с медиа и страницами и разработку микроВМ на Mac. firecrawl-blood создан 28 декабря 2026, LastKV и smear — 30 декабря, firecracker-macos — 31 декабря. У LastKV описание в API пустое; firecrawl-blood в README прямо назван личным экспериментом, не официальным релизом; firecracker-macos README оставляет только для локальной разработки. Число звёзд — снимок на момент выпуска, не оценка качества кода.</p>
+
+    <h2>Больше находок — в каналах GitHub Radar</h2>
+    <p>Лента карточек живёт на <a href="/radar/">странице GitHub Radar</a>. Канал в MAX: <a href="https://max.ru/id10604113677_biz">GitHub Radar | AI-находки</a>. Сообщество ВК: <a href="https://vk.com/club226261628">ВК</a>.</p>
+    <div class="cta-row">
+      <a href="https://max.ru/id10604113677_biz">Открыть MAX</a>
+      <a href="https://vk.com/club226261628">ВК</a>
+    </div>
+
+    <h2>Короткие ответы</h2>
+    <h3>Откуда взяты звёзды и лицензии?</h3>
+    <p>С публичного API GitHub. Данные GitHub API на 01.01.2027, ~21:22 МСК. Звёзды — на момент выпуска, не прогноз роста.</p>
+    <h3>Где выходят следующие выпуски?</h3>
+    <p>На странице GitHub Radar, в канале MAX и во ВК.</p>
+  </article>
+  <footer class="shell">
+    <div>ИП Снежко Сергей Андреевич · ИНН 010604113677 · ОГРНИП 321010500006225</div>
+    <div><a href="/privacy/">Политика конфиденциальности</a> · <a href="/radar/blog/">Все выпуски</a></div>
+  </footer>
+  <script>
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t);
+      a = e.getElementsByTagName(t)[0];
+      k.async = 1;
+      k.src = r;
+      a.parentNode.insertBefore(k, a);
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(112187050, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+  </script>
+</body>
+</html>
